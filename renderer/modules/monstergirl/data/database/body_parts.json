@@ -1,0 +1,2624 @@
+{
+  "horns_antlers": [
+    {
+      "text": "no_horns",
+      "threshold": 0,
+      "weight": 10
+    },
+    {
+      "text": "no_horns",
+      "threshold": 0,
+      "weight": 10
+    },
+    {
+      "text": "tiny_horns",
+      "threshold": 10,
+      "weight": 7
+    },
+    {
+      "text": "stubby_horns",
+      "threshold": 12,
+      "weight": 6
+    },
+    {
+      "text": "cute_curved_horns",
+      "threshold": 15,
+      "weight": 6
+    },
+    {
+      "text": "sparkly_horns",
+      "threshold": 18,
+      "weight": 5
+    },
+    {
+      "text": "flower_adorned_horns",
+      "threshold": 20,
+      "weight": 5
+    },
+    {
+      "text": "ribbons_on_horns",
+      "threshold": 22,
+      "weight": 4
+    },
+    {
+      "text": "small_horns",
+      "threshold": 20,
+      "weight": 5
+    },
+    {
+      "text": "small_horns",
+      "threshold": 20,
+      "weight": 5
+    },
+    {
+      "text": "curved_horns",
+      "threshold": 30,
+      "weight": 6
+    },
+    {
+      "text": "spiral_horns",
+      "threshold": 35,
+      "weight": 5
+    },
+    {
+      "text": "straight_horns",
+      "threshold": 30,
+      "weight": 5
+    },
+    {
+      "text": "ram_horns",
+      "threshold": 35,
+      "weight": 5
+    },
+    {
+      "text": "goat_horns",
+      "threshold": 35,
+      "weight": 5
+    },
+    {
+      "text": "bull_horns",
+      "threshold": 35,
+      "weight": 5
+    },
+    {
+      "text": "cow_horns",
+      "threshold": 35,
+      "weight": 4
+    },
+    {
+      "text": "antlers",
+      "threshold": 30,
+      "weight": 6
+    },
+    {
+      "text": "large_antlers",
+      "threshold": 40,
+      "weight": 5
+    },
+    {
+      "text": "branching_antlers",
+      "threshold": 40,
+      "weight": 4
+    },
+    {
+      "text": "deer_antlers",
+      "threshold": 30,
+      "weight": 5
+    },
+    {
+      "text": "elk_antlers",
+      "threshold": 35,
+      "weight": 4
+    },
+    {
+      "text": "moose_antlers",
+      "threshold": 45,
+      "weight": 3
+    },
+    {
+      "text": "dragon_horns",
+      "threshold": 40,
+      "weight": 7
+    },
+    {
+      "text": "oni_horns",
+      "threshold": 45,
+      "weight": 6
+    },
+    {
+      "text": "demon_horns",
+      "threshold": 50,
+      "weight": 6
+    },
+    {
+      "text": "devil_horns",
+      "threshold": 50,
+      "weight": 5
+    },
+    {
+      "text": "imp_horns",
+      "threshold": 40,
+      "weight": 4
+    },
+    {
+      "text": "succubus_horns",
+      "threshold": 50,
+      "weight": 5
+    },
+    {
+      "text": "crown_of_horns",
+      "threshold": 55,
+      "weight": 3
+    },
+    {
+      "text": "kirin_horns",
+      "threshold": 45,
+      "weight": 4
+    },
+    {
+      "text": "unicorn_horn",
+      "threshold": 40,
+      "weight": 5
+    },
+    {
+      "text": "spiral_unicorn_horn",
+      "threshold": 40,
+      "weight": 5
+    },
+    {
+      "text": "crystal_horns",
+      "threshold": 45,
+      "weight": 4
+    },
+    {
+      "text": "glowing_horns",
+      "threshold": 50,
+      "weight": 4
+    },
+    {
+      "text": "obsidian_horns",
+      "threshold": 45,
+      "weight": 4
+    },
+    {
+      "text": "bone_horns",
+      "threshold": 40,
+      "weight": 5
+    },
+    {
+      "text": "antler_crown",
+      "threshold": 50,
+      "weight": 4
+    },
+    {
+      "text": "broken_antlers",
+      "threshold": 45,
+      "weight": 4
+    },
+    {
+      "text": "regrowing_horns",
+      "threshold": 55,
+      "weight": 3
+    },
+    {
+      "text": "twisted_horns",
+      "threshold": 50,
+      "weight": 5
+    },
+    {
+      "text": "asymmetrical_horns",
+      "threshold": 55,
+      "weight": 4
+    },
+    {
+      "text": "bleeding_horns",
+      "threshold": 70,
+      "weight": 3
+    },
+    {
+      "text": "pulsating_horns",
+      "threshold": 75,
+      "weight": 3
+    },
+    {
+      "text": "horn_tendrils",
+      "threshold": 80,
+      "weight": 3
+    },
+    {
+      "text": "horns_with_eyes",
+      "threshold": 85,
+      "weight": 3
+    },
+    {
+      "text": "horns_with_mouths",
+      "threshold": 90,
+      "weight": 2
+    },
+    {
+      "text": "fractal_horns",
+      "threshold": 95,
+      "weight": 2
+    },
+    {
+      "text": "void_horns",
+      "threshold": 95,
+      "weight": 2
+    },
+    {
+      "text": "impossible_horns",
+      "threshold": 100,
+      "weight": 2
+    },
+    {
+      "text": "non_euclidean_horns",
+      "threshold": 100,
+      "weight": 1
+    },
+    {
+      "text": "horns_made_of_stars",
+      "threshold": 90,
+      "weight": 2
+    },
+    {
+      "text": "horns_of_dark_matter",
+      "threshold": 98,
+      "weight": 1
+    }
+  ],
+  "ears": [
+    {
+      "text": "human_ears",
+      "threshold": 0,
+      "weight": 10
+    },
+    {
+      "text": "tiny_animal_ears",
+      "threshold": 8,
+      "weight": 7
+    },
+    {
+      "text": "fluffy_round_ears",
+      "threshold": 10,
+      "weight": 7
+    },
+    {
+      "text": "perky_kitten_ears",
+      "threshold": 12,
+      "weight": 6
+    },
+    {
+      "text": "sparkly_fairy_ears",
+      "threshold": 15,
+      "weight": 5
+    },
+    {
+      "text": "elf_ears_with_tuft",
+      "threshold": 18,
+      "weight": 5
+    },
+    {
+      "text": "droopy_puppy_ears",
+      "threshold": 20,
+      "weight": 6
+    },
+    {
+      "text": "pointed_ears",
+      "threshold": 15,
+      "weight": 8
+    },
+    {
+      "text": "long_pointed_ears",
+      "threshold": 20,
+      "weight": 6
+    },
+    {
+      "text": "cat_ears",
+      "threshold": 10,
+      "weight": 8
+    },
+    {
+      "text": "nekomimi",
+      "threshold": 10,
+      "weight": 8
+    },
+    {
+      "text": "fox_ears",
+      "threshold": 15,
+      "weight": 8
+    },
+    {
+      "text": "kitsune_ears",
+      "threshold": 15,
+      "weight": 7
+    },
+    {
+      "text": "wolf_ears",
+      "threshold": 20,
+      "weight": 7
+    },
+    {
+      "text": "dog_ears",
+      "threshold": 15,
+      "weight": 7
+    },
+    {
+      "text": "rabbit_ears",
+      "threshold": 15,
+      "weight": 7
+    },
+    {
+      "text": "long_rabbit_ears",
+      "threshold": 15,
+      "weight": 6
+    },
+    {
+      "text": "lop_ears",
+      "threshold": 15,
+      "weight": 5
+    },
+    {
+      "text": "mouse_ears",
+      "threshold": 20,
+      "weight": 5
+    },
+    {
+      "text": "squirrel_ears",
+      "threshold": 20,
+      "weight": 5
+    },
+    {
+      "text": "bear_ears",
+      "threshold": 25,
+      "weight": 5
+    },
+    {
+      "text": "panda_ears",
+      "threshold": 25,
+      "weight": 4
+    },
+    {
+      "text": "deer_ears",
+      "threshold": 25,
+      "weight": 5
+    },
+    {
+      "text": "cow_ears",
+      "threshold": 25,
+      "weight": 5
+    },
+    {
+      "text": "goat_ears",
+      "threshold": 25,
+      "weight": 5
+    },
+    {
+      "text": "sheep_ears",
+      "threshold": 25,
+      "weight": 5
+    },
+    {
+      "text": "horse_ears",
+      "threshold": 30,
+      "weight": 4
+    },
+    {
+      "text": "scaled_ears",
+      "threshold": 30,
+      "weight": 5
+    },
+    {
+      "text": "fin_like_ears",
+      "threshold": 35,
+      "weight": 5
+    },
+    {
+      "text": "feathered_ears",
+      "threshold": 38,
+      "weight": 5
+    },
+    {
+      "text": "long_drooping_ears",
+      "threshold": 40,
+      "weight": 4
+    },
+    {
+      "text": "horned_ears",
+      "threshold": 45,
+      "weight": 4
+    },
+    {
+      "text": "glowing_ears",
+      "threshold": 48,
+      "weight": 4
+    },
+    {
+      "text": "bat_ears",
+      "threshold": 35,
+      "weight": 4
+    },
+    {
+      "text": "large_bat_ears",
+      "threshold": 35,
+      "weight": 3
+    },
+    {
+      "text": "fin_ears",
+      "threshold": 40,
+      "weight": 4
+    },
+    {
+      "text": "pulsating_ears",
+      "threshold": 60,
+      "weight": 3
+    },
+    {
+      "text": "ears_with_eyes",
+      "threshold": 70,
+      "weight": 3
+    },
+    {
+      "text": "tentacle_ears",
+      "threshold": 75,
+      "weight": 3
+    },
+    {
+      "text": "fanged_ears",
+      "threshold": 78,
+      "weight": 3
+    },
+    {
+      "text": "melting_ears",
+      "threshold": 80,
+      "weight": 3
+    },
+    {
+      "text": "asymmetrical_ears",
+      "threshold": 82,
+      "weight": 3
+    },
+    {
+      "text": "void_ears",
+      "threshold": 90,
+      "weight": 2
+    },
+    {
+      "text": "fractal_ears",
+      "threshold": 92,
+      "weight": 2
+    },
+    {
+      "text": "non_euclidean_ears",
+      "threshold": 95,
+      "weight": 2
+    },
+    {
+      "text": "ears_of_impossible_shape",
+      "threshold": 98,
+      "weight": 1
+    },
+    {
+      "text": "ears_that_bleed_stars",
+      "threshold": 100,
+      "weight": 1
+    }
+  ],
+  "wings": [
+    {
+      "text": "no_wings",
+      "threshold": 0,
+      "weight": 10
+    },
+    {
+      "text": "tiny_wings",
+      "threshold": 10,
+      "weight": 7
+    },
+    {
+      "text": "fluffy_small_wings",
+      "threshold": 12,
+      "weight": 6
+    },
+    {
+      "text": "sparkly_fairy_wings",
+      "threshold": 15,
+      "weight": 6
+    },
+    {
+      "text": "butterfly_tiny_wings",
+      "threshold": 18,
+      "weight": 5
+    },
+    {
+      "text": "angelic_mini_wings",
+      "threshold": 20,
+      "weight": 5
+    },
+    {
+      "text": "cute_feather_tufts",
+      "threshold": 22,
+      "weight": 5
+    },
+    {
+      "text": "scaled_wings",
+      "threshold": 30,
+      "weight": 5
+    },
+    {
+      "text": "membrane_wings",
+      "threshold": 35,
+      "weight": 5
+    },
+    {
+      "text": "glowing_feathered_wings",
+      "threshold": 40,
+      "weight": 5
+    },
+    {
+      "text": "insectoid_wings",
+      "threshold": 45,
+      "weight": 4
+    },
+    {
+      "text": "tattered_wings",
+      "threshold": 48,
+      "weight": 4
+    },
+    {
+      "text": "bone_wings",
+      "threshold": 50,
+      "weight": 4
+    },
+    {
+      "text": "feathered_wings",
+      "threshold": 35,
+      "weight": 7
+    },
+    {
+      "text": "white_wings",
+      "threshold": 35,
+      "weight": 6
+    },
+    {
+      "text": "black_wings",
+      "threshold": 40,
+      "weight": 6
+    },
+    {
+      "text": "angel_wings",
+      "threshold": 40,
+      "weight": 7
+    },
+    {
+      "text": "demon_wings",
+      "threshold": 45,
+      "weight": 7
+    },
+    {
+      "text": "bat_wings",
+      "threshold": 40,
+      "weight": 7
+    },
+    {
+      "text": "leathery_wings",
+      "threshold": 40,
+      "weight": 6
+    },
+    {
+      "text": "dragon_wings",
+      "threshold": 45,
+      "weight": 7
+    },
+    {
+      "text": "reptile_wings",
+      "threshold": 45,
+      "weight": 5
+    },
+    {
+      "text": "butterfly_wings",
+      "threshold": 40,
+      "weight": 6
+    },
+    {
+      "text": "moth_wings",
+      "threshold": 40,
+      "weight": 5
+    },
+    {
+      "text": "insect_wings",
+      "threshold": 45,
+      "weight": 5
+    },
+    {
+      "text": "dragonfly_wings",
+      "threshold": 45,
+      "weight": 4
+    },
+    {
+      "text": "bee_wings",
+      "threshold": 40,
+      "weight": 4
+    },
+    {
+      "text": "fairy_wings",
+      "threshold": 35,
+      "weight": 6
+    },
+    {
+      "text": "small_wings",
+      "threshold": 30,
+      "weight": 5
+    },
+    {
+      "text": "large_wings",
+      "threshold": 40,
+      "weight": 5
+    },
+    {
+      "text": "multiple_wings",
+      "threshold": 55,
+      "weight": 4
+    },
+    {
+      "text": "six_wings",
+      "threshold": 60,
+      "weight": 3
+    },
+    {
+      "text": "pulsating_wings",
+      "threshold": 60,
+      "weight": 4
+    },
+    {
+      "text": "wings_with_eyes",
+      "threshold": 70,
+      "weight": 3
+    },
+    {
+      "text": "tentacle_wings",
+      "threshold": 75,
+      "weight": 3
+    },
+    {
+      "text": "melting_wings",
+      "threshold": 78,
+      "weight": 3
+    },
+    {
+      "text": "bleeding_wings",
+      "threshold": 80,
+      "weight": 3
+    },
+    {
+      "text": "asymmetrical_wings",
+      "threshold": 82,
+      "weight": 3
+    },
+    {
+      "text": "energy_wings",
+      "threshold": 50,
+      "weight": 4
+    },
+    {
+      "text": "shadow_wings",
+      "threshold": 50,
+      "weight": 4
+    },
+    {
+      "text": "void_wings",
+      "threshold": 90,
+      "weight": 2
+    },
+    {
+      "text": "fractal_wings",
+      "threshold": 92,
+      "weight": 2
+    },
+    {
+      "text": "non_euclidean_wings",
+      "threshold": 95,
+      "weight": 2
+    },
+    {
+      "text": "wings_of_impossible_shape",
+      "threshold": 98,
+      "weight": 1
+    },
+    {
+      "text": "wings_that_bleed_stars",
+      "threshold": 100,
+      "weight": 1
+    },
+    {
+      "text": "wings_of_dark_matter",
+      "threshold": 100,
+      "weight": 1
+    },
+    {
+      "text": "mechanical_wings",
+      "threshold": 50,
+      "weight": 4
+    }
+  ],
+  "tails": [
+    {
+      "text": "no_tail",
+      "threshold": 0,
+      "weight": 10
+    },
+    {
+      "text": "tiny_tail",
+      "threshold": 8,
+      "weight": 7
+    },
+    {
+      "text": "fluffy_puff_tail",
+      "threshold": 10,
+      "weight": 7
+    },
+    {
+      "text": "wagging_puppy_tail",
+      "threshold": 12,
+      "weight": 6
+    },
+    {
+      "text": "sparkly_fairy_tail",
+      "threshold": 15,
+      "weight": 6
+    },
+    {
+      "text": "ribbon_tied_tail",
+      "threshold": 18,
+      "weight": 5
+    },
+    {
+      "text": "bell_on_tail",
+      "threshold": 20,
+      "weight": 5
+    },
+    {
+      "text": "tail",
+      "threshold": 10,
+      "weight": 8
+    },
+    {
+      "text": "cat_tail",
+      "threshold": 10,
+      "weight": 8
+    },
+    {
+      "text": "long_tail",
+      "threshold": 15,
+      "weight": 7
+    },
+    {
+      "text": "fluffy_tail",
+      "threshold": 15,
+      "weight": 8
+    },
+    {
+      "text": "bushy_tail",
+      "threshold": 15,
+      "weight": 7
+    },
+    {
+      "text": "fox_tail",
+      "threshold": 15,
+      "weight": 7
+    },
+    {
+      "text": "kitsune_tail",
+      "threshold": 20,
+      "weight": 6
+    },
+    {
+      "text": "wolf_tail",
+      "threshold": 20,
+      "weight": 6
+    },
+    {
+      "text": "dog_tail",
+      "threshold": 15,
+      "weight": 6
+    },
+    {
+      "text": "rabbit_tail",
+      "threshold": 15,
+      "weight": 5
+    },
+    {
+      "text": "puff_tail",
+      "threshold": 15,
+      "weight": 5
+    },
+    {
+      "text": "squirrel_tail",
+      "threshold": 15,
+      "weight": 6
+    },
+    {
+      "text": "mouse_tail",
+      "threshold": 20,
+      "weight": 4
+    },
+    {
+      "text": "rat_tail",
+      "threshold": 20,
+      "weight": 4
+    },
+    {
+      "text": "bear_tail",
+      "threshold": 20,
+      "weight": 4
+    },
+    {
+      "text": "cow_tail",
+      "threshold": 20,
+      "weight": 4
+    },
+    {
+      "text": "horse_tail",
+      "threshold": 20,
+      "weight": 4
+    },
+    {
+      "text": "reptile_tail",
+      "threshold": 35,
+      "weight": 6
+    },
+    {
+      "text": "dragon_tail",
+      "threshold": 40,
+      "weight": 7
+    },
+    {
+      "text": "lizard_tail",
+      "threshold": 35,
+      "weight": 5
+    },
+    {
+      "text": "snake_tail",
+      "threshold": 45,
+      "weight": 5
+    },
+    {
+      "text": "serpent_tail",
+      "threshold": 45,
+      "weight": 5
+    },
+    {
+      "text": "scorpion_tail",
+      "threshold": 55,
+      "weight": 4
+    },
+    {
+      "text": "stinger_tail",
+      "threshold": 55,
+      "weight": 4
+    },
+    {
+      "text": "insect_tail",
+      "threshold": 50,
+      "weight": 4
+    },
+    {
+      "text": "fish_tail",
+      "threshold": 45,
+      "weight": 5
+    },
+    {
+      "text": "mermaid_tail",
+      "threshold": 45,
+      "weight": 6
+    },
+    {
+      "text": "fluke_tail",
+      "threshold": 45,
+      "weight": 4
+    },
+    {
+      "text": "tentacle_tail",
+      "threshold": 65,
+      "weight": 4
+    },
+    {
+      "text": "multiple_tails",
+      "threshold": 35,
+      "weight": 5
+    },
+    {
+      "text": "two_tails",
+      "threshold": 30,
+      "weight": 4
+    },
+    {
+      "text": "scaled_tail",
+      "threshold": 30,
+      "weight": 5
+    },
+    {
+      "text": "fin_tail",
+      "threshold": 35,
+      "weight": 5
+    },
+    {
+      "text": "feathered_tail",
+      "threshold": 38,
+      "weight": 5
+    },
+    {
+      "text": "spiked_tail",
+      "threshold": 42,
+      "weight": 5
+    },
+    {
+      "text": "glowing_tail",
+      "threshold": 45,
+      "weight": 4
+    },
+    {
+      "text": "bone_tail",
+      "threshold": 50,
+      "weight": 4
+    },
+    {
+      "text": "nine_tails",
+      "threshold": 45,
+      "weight": 4
+    },
+    {
+      "text": "prehensile_tail",
+      "threshold": 35,
+      "weight": 4
+    },
+    {
+      "text": "curled_tail",
+      "threshold": 20,
+      "weight": 4
+    },
+    {
+      "text": "spaded_tail",
+      "threshold": 30,
+      "weight": 4
+    },
+    {
+      "text": "heart-shaped_tail",
+      "threshold": 35,
+      "weight": 3
+    },
+    {
+      "text": "pulsating_tail",
+      "threshold": 60,
+      "weight": 4
+    },
+    {
+      "text": "tail_with_eyes",
+      "threshold": 70,
+      "weight": 3
+    },
+    {
+      "text": "fanged_tail_tip",
+      "threshold": 75,
+      "weight": 3
+    },
+    {
+      "text": "melting_tail",
+      "threshold": 78,
+      "weight": 3
+    },
+    {
+      "text": "bleeding_tail",
+      "threshold": 80,
+      "weight": 3
+    },
+    {
+      "text": "asymmetrical_tail",
+      "threshold": 82,
+      "weight": 3
+    },
+    {
+      "text": "mechanical_tail",
+      "threshold": 50,
+      "weight": 4
+    },
+    {
+      "text": "void_tail",
+      "threshold": 90,
+      "weight": 2
+    },
+    {
+      "text": "fractal_tail",
+      "threshold": 92,
+      "weight": 2
+    },
+    {
+      "text": "non_euclidean_tail",
+      "threshold": 95,
+      "weight": 2
+    },
+    {
+      "text": "tail_of_impossible_shape",
+      "threshold": 98,
+      "weight": 1
+    },
+    {
+      "text": "tail_that_bleeds_stars",
+      "threshold": 100,
+      "weight": 1
+    },
+    {
+      "text": "tail_of_dark_matter",
+      "threshold": 100,
+      "weight": 1
+    }
+  ],
+  "extra_limbs": [
+    {
+      "text": "normal_arms",
+      "threshold": 0,
+      "weight": 10
+    },
+    {
+      "text": "extra_arms",
+      "threshold": 65,
+      "weight": 2
+    },
+    {
+      "text": "multiple_arms",
+      "threshold": 80,
+      "weight": 1.5
+    },
+    {
+      "text": "four_arms",
+      "threshold": 70,
+      "weight": 3
+    },
+    {
+      "text": "six_arms",
+      "threshold": 75,
+      "weight": 2
+    },
+    {
+      "text": "tentacle_arms",
+      "threshold": 65,
+      "weight": 4
+    },
+    {
+      "text": "tentacles",
+      "threshold": 65,
+      "weight": 4
+    },
+    {
+      "text": "spider_legs",
+      "threshold": 60,
+      "weight": 3
+    },
+    {
+      "text": "arachnid_legs",
+      "threshold": 60,
+      "weight": 3
+    },
+    {
+      "text": "insect_legs",
+      "threshold": 60,
+      "weight": 3
+    },
+    {
+      "text": "pulsating_extra_limbs",
+      "threshold": 70,
+      "weight": 3
+    },
+    {
+      "text": "extra_limbs_with_eyes",
+      "threshold": 80,
+      "weight": 3
+    },
+    {
+      "text": "fanged_extra_arms",
+      "threshold": 85,
+      "weight": 2
+    },
+    {
+      "text": "melting_extra_limbs",
+      "threshold": 88,
+      "weight": 2
+    },
+    {
+      "text": "void_extra_limbs",
+      "threshold": 95,
+      "weight": 2
+    },
+    {
+      "text": "fractal_extra_limbs",
+      "threshold": 98,
+      "weight": 1
+    }
+  ],
+  "body_modifications": [
+    {
+      "text": "human_body",
+      "threshold": 0,
+      "weight": 10
+    },
+    {
+      "text": "faint_freckles",
+      "threshold": 8,
+      "weight": 7
+    },
+    {
+      "text": "soft_glow_skin",
+      "threshold": 10,
+      "weight": 7
+    },
+    {
+      "text": "tiny_sparkles",
+      "threshold": 12,
+      "weight": 6
+    },
+    {
+      "text": "delicate_tattoos",
+      "threshold": 15,
+      "weight": 6
+    },
+    {
+      "text": "cute_patch_fur",
+      "threshold": 18,
+      "weight": 5
+    },
+    {
+      "text": "ribboned_skin_marks",
+      "threshold": 20,
+      "weight": 5
+    },
+    {
+      "text": "iridescent_skin",
+      "threshold": 30,
+      "weight": 5
+    },
+    {
+      "text": "crystal_growths",
+      "threshold": 35,
+      "weight": 5
+    },
+    {
+      "text": "glowing_runes",
+      "threshold": 38,
+      "weight": 5
+    },
+    {
+      "text": "bark_like_skin",
+      "threshold": 42,
+      "weight": 5
+    },
+    {
+      "text": "metallic_sheen",
+      "threshold": 45,
+      "weight": 4
+    },
+    {
+      "text": "veins_of_light",
+      "threshold": 50,
+      "weight": 4
+    },
+    {
+      "text": "scales_on_body",
+      "threshold": 35,
+      "weight": 5
+    },
+    {
+      "text": "fur_on_body",
+      "threshold": 25,
+      "weight": 6
+    },
+    {
+      "text": "feathers_on_body",
+      "threshold": 35,
+      "weight": 5
+    },
+    {
+      "text": "chitin_plates",
+      "threshold": 50,
+      "weight": 4
+    },
+    {
+      "text": "spikes_on_body",
+      "threshold": 50,
+      "weight": 3
+    },
+    {
+      "text": "pulsating_skin",
+      "threshold": 60,
+      "weight": 4
+    },
+    {
+      "text": "skin_with_eyes",
+      "threshold": 70,
+      "weight": 3
+    },
+    {
+      "text": "open_wounds",
+      "threshold": 75,
+      "weight": 3
+    },
+    {
+      "text": "melting_flesh",
+      "threshold": 78,
+      "weight": 3
+    },
+    {
+      "text": "bleeding_pores",
+      "threshold": 80,
+      "weight": 3
+    },
+    {
+      "text": "asymmetrical_growths",
+      "threshold": 82,
+      "weight": 3
+    },
+    {
+      "text": "mane",
+      "threshold": 30,
+      "weight": 4
+    },
+    {
+      "text": "dorsal_fin",
+      "threshold": 45,
+      "weight": 4
+    },
+    {
+      "text": "spines",
+      "threshold": 50,
+      "weight": 3
+    },
+    {
+      "text": "quills",
+      "threshold": 50,
+      "weight": 3
+    },
+    {
+      "text": "void_skin",
+      "threshold": 90,
+      "weight": 2
+    },
+    {
+      "text": "fractal_skin",
+      "threshold": 92,
+      "weight": 2
+    },
+    {
+      "text": "non_euclidean_flesh",
+      "threshold": 95,
+      "weight": 2
+    },
+    {
+      "text": "skin_of_impossible_texture",
+      "threshold": 98,
+      "weight": 1
+    },
+    {
+      "text": "skin_that_bleeds_stars",
+      "threshold": 100,
+      "weight": 1
+    },
+    {
+      "text": "flesh_of_dark_matter",
+      "threshold": 100,
+      "weight": 1
+    }
+  ],
+  "fur_colors": [
+    {
+      "text": "white_fur",
+      "threshold": 20,
+      "weight": 6
+    },
+    {
+      "text": "black_fur",
+      "threshold": 20,
+      "weight": 6
+    },
+    {
+      "text": "brown_fur",
+      "threshold": 20,
+      "weight": 7
+    },
+    {
+      "text": "tan_fur",
+      "threshold": 20,
+      "weight": 5
+    },
+    {
+      "text": "ginger_fur",
+      "threshold": 20,
+      "weight": 4
+    },
+    {
+      "text": "red_fur",
+      "threshold": 25,
+      "weight": 4
+    },
+    {
+      "text": "orange_fur",
+      "threshold": 25,
+      "weight": 3
+    },
+    {
+      "text": "yellow_fur",
+      "threshold": 25,
+      "weight": 3
+    },
+    {
+      "text": "golden_fur",
+      "threshold": 30,
+      "weight": 4
+    },
+    {
+      "text": "soft_pastel_fur",
+      "threshold": 10,
+      "weight": 7
+    },
+    {
+      "text": "creamy_fur",
+      "threshold": 12,
+      "weight": 6
+    },
+    {
+      "text": "lavender_fur",
+      "threshold": 15,
+      "weight": 6
+    },
+    {
+      "text": "mint_fur",
+      "threshold": 18,
+      "weight": 5
+    },
+    {
+      "text": "peach_fur",
+      "threshold": 20,
+      "weight": 5
+    },
+    {
+      "text": "cotton_candy_fur",
+      "threshold": 22,
+      "weight": 5
+    },
+    {
+      "text": "grey_fur",
+      "threshold": 20,
+      "weight": 5
+    },
+    {
+      "text": "silver_fur",
+      "threshold": 30,
+      "weight": 4
+    },
+    {
+      "text": "blue_fur",
+      "threshold": 35,
+      "weight": 3
+    },
+    {
+      "text": "purple_fur",
+      "threshold": 35,
+      "weight": 3
+    },
+    {
+      "text": "pink_fur",
+      "threshold": 30,
+      "weight": 3
+    },
+    {
+      "text": "spotted_fur",
+      "threshold": 25,
+      "weight": 4
+    },
+    {
+      "text": "striped_fur",
+      "threshold": 25,
+      "weight": 4
+    },
+    {
+      "text": "brindle_fur",
+      "threshold": 30,
+      "weight": 2
+    },
+    {
+      "text": "emerald_fur",
+      "threshold": 30,
+      "weight": 5
+    },
+    {
+      "text": "sapphire_fur",
+      "threshold": 35,
+      "weight": 5
+    },
+    {
+      "text": "amethyst_fur",
+      "threshold": 38,
+      "weight": 5
+    },
+    {
+      "text": "ruby_fur",
+      "threshold": 42,
+      "weight": 5
+    },
+    {
+      "text": "aurora_fur",
+      "threshold": 45,
+      "weight": 4
+    },
+    {
+      "text": "metallic_fur",
+      "threshold": 50,
+      "weight": 4
+    },
+    {
+      "text": "pulsating_fur",
+      "threshold": 60,
+      "weight": 4
+    },
+    {
+      "text": "glowing_fur",
+      "threshold": 70,
+      "weight": 3
+    },
+    {
+      "text": "bloodstained_fur",
+      "threshold": 75,
+      "weight": 3
+    },
+    {
+      "text": "moldy_fur",
+      "threshold": 78,
+      "weight": 3
+    },
+    {
+      "text": "rotting_fur",
+      "threshold": 80,
+      "weight": 3
+    },
+    {
+      "text": "shadow_fur",
+      "threshold": 82,
+      "weight": 3
+    },
+    {
+      "text": "calico_fur",
+      "threshold": 30,
+      "weight": 2
+    },
+    {
+      "text": "tabby_fur",
+      "threshold": 25,
+      "weight": 3
+    },
+    {
+      "text": "void_fur",
+      "threshold": 90,
+      "weight": 2
+    },
+    {
+      "text": "fractal_fur",
+      "threshold": 92,
+      "weight": 2
+    },
+    {
+      "text": "non_euclidean_fur",
+      "threshold": 95,
+      "weight": 2
+    },
+    {
+      "text": "fur_of_impossible_color",
+      "threshold": 98,
+      "weight": 1
+    },
+    {
+      "text": "fur_that_bleeds_stars",
+      "threshold": 100,
+      "weight": 1
+    },
+    {
+      "text": "fur_of_dark_matter",
+      "threshold": 100,
+      "weight": 1
+    }
+  ],
+  "scale_colors": [
+    {
+      "text": "green_scales",
+      "threshold": 35,
+      "weight": 6
+    },
+    {
+      "text": "emerald_scales",
+      "threshold": 40,
+      "weight": 4
+    },
+    {
+      "text": "teal_scales",
+      "threshold": 35,
+      "weight": 4
+    },
+    {
+      "text": "blue_scales",
+      "threshold": 35,
+      "weight": 5
+    },
+    {
+      "text": "azure_scales",
+      "threshold": 40,
+      "weight": 3
+    },
+    {
+      "text": "cyan_scales",
+      "threshold": 40,
+      "weight": 3
+    },
+    {
+      "text": "red_scales",
+      "threshold": 35,
+      "weight": 5
+    },
+    {
+      "text": "crimson_scales",
+      "threshold": 40,
+      "weight": 4
+    },
+    {
+      "text": "orange_scales",
+      "threshold": 35,
+      "weight": 3
+    },
+    {
+      "text": "gold_scales",
+      "threshold": 45,
+      "weight": 4
+    },
+    {
+      "text": "yellow_scales",
+      "threshold": 35,
+      "weight": 3
+    },
+    {
+      "text": "brown_scales",
+      "threshold": 30,
+      "weight": 4
+    },
+    {
+      "text": "copper_scales",
+      "threshold": 40,
+      "weight": 3
+    },
+    {
+      "text": "black_scales",
+      "threshold": 30,
+      "weight": 5
+    },
+    {
+      "text": "grey_scales",
+      "threshold": 30,
+      "weight": 4
+    },
+    {
+      "text": "silver_scales",
+      "threshold": 40,
+      "weight": 4
+    },
+    {
+      "text": "white_scales",
+      "threshold": 35,
+      "weight": 4
+    },
+    {
+      "text": "purple_scales",
+      "threshold": 40,
+      "weight": 4
+    },
+    {
+      "text": "violet_scales",
+      "threshold": 40,
+      "weight": 3
+    },
+    {
+      "text": "iridescent_scales",
+      "threshold": 50,
+      "weight": 4
+    },
+    {
+      "text": "soft_pastel_scales",
+      "threshold": 10,
+      "weight": 7
+    },
+    {
+      "text": "pearl_scales",
+      "threshold": 12,
+      "weight": 6
+    },
+    {
+      "text": "lavender_scales",
+      "threshold": 15,
+      "weight": 6
+    },
+    {
+      "text": "mint_scales",
+      "threshold": 18,
+      "weight": 5
+    },
+    {
+      "text": "peach_scales",
+      "threshold": 20,
+      "weight": 5
+    },
+    {
+      "text": "candy_scales",
+      "threshold": 22,
+      "weight": 5
+    },
+    {
+      "text": "sapphire_scales",
+      "threshold": 30,
+      "weight": 5
+    },
+    {
+      "text": "amethyst_scales",
+      "threshold": 35,
+      "weight": 5
+    },
+    {
+      "text": "ruby_scales",
+      "threshold": 38,
+      "weight": 5
+    },
+    {
+      "text": "onyx_scales",
+      "threshold": 42,
+      "weight": 5
+    },
+    {
+      "text": "aurora_scales",
+      "threshold": 45,
+      "weight": 4
+    },
+    {
+      "text": "metallic_scales",
+      "threshold": 50,
+      "weight": 4
+    },
+    {
+      "text": "pulsating_scales",
+      "threshold": 60,
+      "weight": 4
+    },
+    {
+      "text": "glowing_scales",
+      "threshold": 70,
+      "weight": 3
+    },
+    {
+      "text": "bloodstained_scales",
+      "threshold": 75,
+      "weight": 3
+    },
+    {
+      "text": "moldy_scales",
+      "threshold": 78,
+      "weight": 3
+    },
+    {
+      "text": "rotting_scales",
+      "threshold": 80,
+      "weight": 3
+    },
+    {
+      "text": "shadow_scales",
+      "threshold": 82,
+      "weight": 3
+    },
+    {
+      "text": "void_scales",
+      "threshold": 90,
+      "weight": 2
+    },
+    {
+      "text": "fractal_scales",
+      "threshold": 92,
+      "weight": 2
+    },
+    {
+      "text": "non_euclidean_scales",
+      "threshold": 95,
+      "weight": 2
+    },
+    {
+      "text": "scales_of_impossible_color",
+      "threshold": 98,
+      "weight": 1
+    },
+    {
+      "text": "scales_that_bleed_stars",
+      "threshold": 100,
+      "weight": 1
+    },
+    {
+      "text": "scales_of_dark_matter",
+      "threshold": 100,
+      "weight": 1
+    }
+  ],
+  "feather_colors": [
+    {
+      "text": "white_feathers",
+      "threshold": 30,
+      "weight": 7
+    },
+    {
+      "text": "black_feathers",
+      "threshold": 30,
+      "weight": 6
+    },
+    {
+      "text": "grey_feathers",
+      "threshold": 30,
+      "weight": 5
+    },
+    {
+      "text": "brown_feathers",
+      "threshold": 30,
+      "weight": 5
+    },
+    {
+      "text": "tan_feathers",
+      "threshold": 30,
+      "weight": 4
+    },
+    {
+      "text": "red_feathers",
+      "threshold": 35,
+      "weight": 4
+    },
+    {
+      "text": "orange_feathers",
+      "threshold": 35,
+      "weight": 3
+    },
+    {
+      "text": "yellow_feathers",
+      "threshold": 35,
+      "weight": 3
+    },
+    {
+      "text": "blue_feathers",
+      "threshold": 35,
+      "weight": 4
+    },
+    {
+      "text": "cyan_feathers",
+      "threshold": 35,
+      "weight": 3
+    },
+    {
+      "text": "green_feathers",
+      "threshold": 35,
+      "weight": 4
+    },
+    {
+      "text": "purple_feathers",
+      "threshold": 40,
+      "weight": 3
+    },
+    {
+      "text": "pink_feathers",
+      "threshold": 35,
+      "weight": 3
+    },
+    {
+      "text": "iridescent_feathers",
+      "threshold": 45,
+      "weight": 4
+    },
+    {
+      "text": "peacock_feathers",
+      "threshold": 45,
+      "weight": 3
+    },
+    {
+      "text": "rainbow_feathers",
+      "threshold": 50,
+      "weight": 2
+    },
+    {
+      "text": "soft_pastel_feathers",
+      "threshold": 10,
+      "weight": 7
+    },
+    {
+      "text": "pearly_feathers",
+      "threshold": 12,
+      "weight": 6
+    },
+    {
+      "text": "lavender_feathers",
+      "threshold": 15,
+      "weight": 6
+    },
+    {
+      "text": "mint_feathers",
+      "threshold": 18,
+      "weight": 5
+    },
+    {
+      "text": "peach_feathers",
+      "threshold": 20,
+      "weight": 5
+    },
+    {
+      "text": "fluffy_feathers",
+      "threshold": 22,
+      "weight": 5
+    },
+    {
+      "text": "emerald_feathers",
+      "threshold": 30,
+      "weight": 5
+    },
+    {
+      "text": "sapphire_feathers",
+      "threshold": 35,
+      "weight": 5
+    },
+    {
+      "text": "amethyst_feathers",
+      "threshold": 38,
+      "weight": 5
+    },
+    {
+      "text": "ruby_feathers",
+      "threshold": 42,
+      "weight": 5
+    },
+    {
+      "text": "aurora_feathers",
+      "threshold": 45,
+      "weight": 4
+    },
+    {
+      "text": "metallic_feathers",
+      "threshold": 50,
+      "weight": 4
+    },
+    {
+      "text": "pulsating_feathers",
+      "threshold": 60,
+      "weight": 4
+    },
+    {
+      "text": "glowing_feathers",
+      "threshold": 70,
+      "weight": 3
+    },
+    {
+      "text": "bloodstained_feathers",
+      "threshold": 75,
+      "weight": 3
+    },
+    {
+      "text": "moldy_feathers",
+      "threshold": 78,
+      "weight": 3
+    },
+    {
+      "text": "rotting_feathers",
+      "threshold": 80,
+      "weight": 3
+    },
+    {
+      "text": "shadow_feathers",
+      "threshold": 82,
+      "weight": 3
+    },
+    {
+      "text": "void_feathers",
+      "threshold": 90,
+      "weight": 2
+    },
+    {
+      "text": "fractal_feathers",
+      "threshold": 92,
+      "weight": 2
+    },
+    {
+      "text": "non_euclidean_feathers",
+      "threshold": 95,
+      "weight": 2
+    },
+    {
+      "text": "feathers_of_impossible_color",
+      "threshold": 98,
+      "weight": 1
+    },
+    {
+      "text": "feathers_that_bleed_stars",
+      "threshold": 100,
+      "weight": 1
+    },
+    {
+      "text": "feathers_of_dark_matter",
+      "threshold": 100,
+      "weight": 1
+    }
+  ],
+  "archetypes": [
+    {
+      "id": "neko",
+      "label": "Cat Girl",
+      "threshold": 10,
+      "weight": 8,
+      "required_tags": [
+        "cat_ears",
+        "cat_tail",
+        "cat_paws"
+      ],
+      "slot_overrides": {
+        "ears": "cat_ears",
+        "tails": "cat_tail"
+      },
+      "free_slots": [
+        "horns_antlers",
+        "wings",
+        "body_modifications",
+        "extra_limbs"
+      ],
+      "material_hints": [
+        "fur"
+      ],
+      "morph_weight_tier": "light"
+    },
+    {
+      "id": "kitsune",
+      "label": "Kitsune",
+      "threshold": 15,
+      "weight": 7,
+      "required_tags": [
+        "fox_ears",
+        "fox_tail",
+        "multiple_tails"
+      ],
+      "slot_overrides": {
+        "ears": "fox_ears",
+        "tails": "multiple_tails"
+      },
+      "free_slots": [
+        "horns_antlers",
+        "wings",
+        "body_modifications"
+      ],
+      "material_hints": [
+        "fur"
+      ],
+      "morph_weight_tier": "light"
+    },
+    {
+      "id": "bunny_girl",
+      "label": "Bunny Girl",
+      "threshold": 10,
+      "weight": 6,
+      "required_tags": [
+        "rabbit_ears",
+        "fluffy_tail",
+        "rabbit_tail"
+      ],
+      "slot_overrides": {
+        "ears": "rabbit_ears",
+        "tails": "rabbit_tail"
+      },
+      "free_slots": [
+        "horns_antlers",
+        "wings",
+        "body_modifications"
+      ],
+      "material_hints": [
+        "fur"
+      ],
+      "morph_weight_tier": "light"
+    },
+    {
+      "id": "wolf_girl",
+      "label": "Wolf Girl",
+      "threshold": 15,
+      "weight": 6,
+      "required_tags": [
+        "wolf_ears",
+        "wolf_tail",
+        "claws"
+      ],
+      "slot_overrides": {
+        "ears": "wolf_ears",
+        "tails": "wolf_tail"
+      },
+      "free_slots": [
+        "horns_antlers",
+        "wings",
+        "body_modifications"
+      ],
+      "material_hints": [
+        "fur"
+      ],
+      "morph_weight_tier": "light"
+    },
+    {
+      "id": "fox_girl",
+      "label": "Fox Girl",
+      "threshold": 15,
+      "weight": 6,
+      "required_tags": [
+        "fox_ears",
+        "fox_tail"
+      ],
+      "slot_overrides": {
+        "ears": "fox_ears",
+        "tails": "fox_tail"
+      },
+      "free_slots": [
+        "horns_antlers",
+        "wings",
+        "body_modifications"
+      ],
+      "material_hints": [
+        "fur"
+      ],
+      "morph_weight_tier": "light"
+    },
+    {
+      "id": "elf",
+      "label": "Elf",
+      "threshold": 15,
+      "weight": 7,
+      "required_tags": [
+        "elf",
+        "pointed_ears",
+        "long_ears"
+      ],
+      "slot_overrides": {
+        "ears": "pointed_ears"
+      },
+      "free_slots": [
+        "horns_antlers",
+        "wings",
+        "tails",
+        "body_modifications"
+      ],
+      "material_hints": [],
+      "morph_weight_tier": "light"
+    },
+    {
+      "id": "dark_elf",
+      "label": "Dark Elf",
+      "threshold": 20,
+      "weight": 5,
+      "required_tags": [
+        "dark_elf",
+        "pointed_ears",
+        "dark_skin"
+      ],
+      "slot_overrides": {
+        "ears": "pointed_ears"
+      },
+      "free_slots": [
+        "horns_antlers",
+        "wings",
+        "tails",
+        "body_modifications"
+      ],
+      "material_hints": [],
+      "morph_weight_tier": "light"
+    },
+    {
+      "id": "fairy",
+      "label": "Fairy",
+      "threshold": 20,
+      "weight": 5,
+      "required_tags": [
+        "fairy",
+        "fairy_wings",
+        "small_body"
+      ],
+      "slot_overrides": {
+        "wings": "fairy_wings",
+        "tails": null,
+        "extra_limbs": null
+      },
+      "free_slots": [
+        "horns_antlers",
+        "ears",
+        "body_modifications"
+      ],
+      "material_hints": [],
+      "morph_weight_tier": "medium"
+    },
+    {
+      "id": "succubus",
+      "label": "Succubus",
+      "threshold": 25,
+      "weight": 6,
+      "required_tags": [
+        "succubus",
+        "demon_wings",
+        "spaded_tail",
+        "pointed_ears",
+        "horns"
+      ],
+      "slot_overrides": {
+        "wings": "demon_wings",
+        "tails": "spaded_tail",
+        "ears": "pointed_ears",
+        "horns_antlers": "horns"
+      },
+      "free_slots": [
+        "body_modifications",
+        "extra_limbs"
+      ],
+      "material_hints": [],
+      "morph_weight_tier": "medium"
+    },
+    {
+      "id": "angel",
+      "label": "Angel",
+      "threshold": 25,
+      "weight": 5,
+      "required_tags": [
+        "angel",
+        "feathered_wings",
+        "halo"
+      ],
+      "slot_overrides": {
+        "wings": "feathered_wings",
+        "tails": null
+      },
+      "free_slots": [
+        "horns_antlers",
+        "ears",
+        "body_modifications"
+      ],
+      "material_hints": [
+        "feathers"
+      ],
+      "morph_weight_tier": "medium"
+    },
+    {
+      "id": "oni",
+      "label": "Oni",
+      "threshold": 25,
+      "weight": 5,
+      "required_tags": [
+        "oni",
+        "demon_horns",
+        "fang",
+        "muscular"
+      ],
+      "slot_overrides": {
+        "horns_antlers": "demon_horns"
+      },
+      "free_slots": [
+        "wings",
+        "ears",
+        "tails",
+        "body_modifications"
+      ],
+      "material_hints": [],
+      "morph_weight_tier": "medium"
+    },
+    {
+      "id": "vampire",
+      "label": "Vampire",
+      "threshold": 25,
+      "weight": 5,
+      "required_tags": [
+        "vampire",
+        "pale_skin",
+        "fangs",
+        "red_eyes"
+      ],
+      "slot_overrides": {
+        "tails": null
+      },
+      "free_slots": [
+        "horns_antlers",
+        "wings",
+        "ears",
+        "body_modifications"
+      ],
+      "material_hints": [],
+      "morph_weight_tier": "light"
+    },
+    {
+      "id": "dragon_girl",
+      "label": "Dragon Girl",
+      "threshold": 35,
+      "weight": 5,
+      "required_tags": [
+        "dragon_girl",
+        "dragon_horns",
+        "dragon_wings",
+        "scales_on_body",
+        "dragon_tail"
+      ],
+      "slot_overrides": {
+        "horns_antlers": "dragon_horns",
+        "wings": "dragon_wings",
+        "tails": "dragon_tail",
+        "body_modifications": "scales_on_body"
+      },
+      "free_slots": [
+        "ears",
+        "extra_limbs"
+      ],
+      "material_hints": [
+        "scales"
+      ],
+      "morph_weight_tier": "heavy"
+    },
+    {
+      "id": "mermaid",
+      "label": "Mermaid",
+      "threshold": 30,
+      "weight": 5,
+      "required_tags": [
+        "mermaid",
+        "fish_tail",
+        "scales"
+      ],
+      "slot_overrides": {
+        "tails": "fish_tail",
+        "extra_limbs": null,
+        "body_modifications": "scales"
+      },
+      "proportions_override": [
+        "mermaid_tail"
+      ],
+      "free_slots": [
+        "horns_antlers",
+        "wings",
+        "ears"
+      ],
+      "material_hints": [
+        "scales"
+      ],
+      "morph_weight_tier": "heavy"
+    },
+    {
+      "id": "harpy",
+      "label": "Harpy",
+      "threshold": 30,
+      "weight": 5,
+      "required_tags": [
+        "harpy",
+        "bird_wings",
+        "talons",
+        "feathers"
+      ],
+      "slot_overrides": {
+        "wings": "bird_wings",
+        "extra_limbs": null,
+        "body_modifications": "feathers"
+      },
+      "free_slots": [
+        "horns_antlers",
+        "ears",
+        "tails"
+      ],
+      "material_hints": [
+        "feathers"
+      ],
+      "morph_weight_tier": "heavy"
+    },
+    {
+      "id": "lamia",
+      "label": "Lamia",
+      "threshold": 35,
+      "weight": 5,
+      "required_tags": [
+        "lamia",
+        "snake_lower_body",
+        "serpent_tail",
+        "scales"
+      ],
+      "slot_overrides": {
+        "tails": "serpent_tail",
+        "extra_limbs": null,
+        "body_modifications": "scales"
+      },
+      "proportions_override": [
+        "snake_lower_body"
+      ],
+      "free_slots": [
+        "horns_antlers",
+        "wings",
+        "ears"
+      ],
+      "material_hints": [
+        "scales"
+      ],
+      "morph_weight_tier": "heavy"
+    },
+    {
+      "id": "naga",
+      "label": "Naga",
+      "threshold": 40,
+      "weight": 4,
+      "required_tags": [
+        "naga",
+        "snake_lower_body",
+        "serpent_tail",
+        "cobra_hood",
+        "scales"
+      ],
+      "slot_overrides": {
+        "tails": "serpent_tail",
+        "extra_limbs": null,
+        "body_modifications": "scales"
+      },
+      "proportions_override": [
+        "snake_lower_body"
+      ],
+      "free_slots": [
+        "horns_antlers",
+        "wings",
+        "ears"
+      ],
+      "material_hints": [
+        "scales"
+      ],
+      "morph_weight_tier": "heavy"
+    },
+    {
+      "id": "centaur",
+      "label": "Centaur",
+      "threshold": 35,
+      "weight": 4,
+      "required_tags": [
+        "centaur",
+        "horse_lower_body",
+        "horse_ears",
+        "hooves"
+      ],
+      "slot_overrides": {
+        "tails": "horse_tail",
+        "extra_limbs": null,
+        "body_modifications": null,
+        "ears": "horse_ears"
+      },
+      "proportions_override": [
+        "horse_lower_body",
+        "hooved_feet"
+      ],
+      "free_slots": [
+        "horns_antlers",
+        "wings"
+      ],
+      "material_hints": [
+        "fur"
+      ],
+      "morph_weight_tier": "heavy"
+    },
+    {
+      "id": "arachne",
+      "label": "Arachne",
+      "threshold": 45,
+      "weight": 4,
+      "required_tags": [
+        "arachne",
+        "spider_lower_body",
+        "spider_legs",
+        "multiple_eyes"
+      ],
+      "slot_overrides": {
+        "extra_limbs": "spider_legs",
+        "tails": null,
+        "body_modifications": "chitin_plates"
+      },
+      "proportions_override": [
+        "spider_lower_body"
+      ],
+      "free_slots": [
+        "horns_antlers",
+        "wings",
+        "ears"
+      ],
+      "material_hints": [],
+      "morph_weight_tier": "heavy"
+    },
+    {
+      "id": "scylla",
+      "label": "Scylla",
+      "threshold": 45,
+      "weight": 3,
+      "required_tags": [
+        "scylla",
+        "tentacle_lower_body",
+        "tentacles",
+        "suction_cups"
+      ],
+      "slot_overrides": {
+        "extra_limbs": "tentacles",
+        "tails": "tentacle_tail",
+        "body_modifications": null
+      },
+      "proportions_override": [
+        "tentacle_lower_body"
+      ],
+      "free_slots": [
+        "horns_antlers",
+        "wings",
+        "ears"
+      ],
+      "material_hints": [],
+      "morph_weight_tier": "heavy"
+    },
+    {
+      "id": "slime_girl",
+      "label": "Slime Girl",
+      "threshold": 35,
+      "weight": 5,
+      "required_tags": [
+        "slime_girl",
+        "slime_body",
+        "transparent_body",
+        "gooey"
+      ],
+      "slot_overrides": {
+        "tails": null,
+        "extra_limbs": null,
+        "body_modifications": "translucent_skin"
+      },
+      "free_slots": [
+        "horns_antlers",
+        "ears"
+      ],
+      "material_hints": [],
+      "morph_weight_tier": "heavy"
+    },
+    {
+      "id": "plant_girl",
+      "label": "Plant Girl",
+      "threshold": 40,
+      "weight": 4,
+      "required_tags": [
+        "plant_girl",
+        "vines",
+        "floral_body",
+        "flower_in_hair",
+        "leaf_clothing"
+      ],
+      "slot_overrides": {
+        "tails": null,
+        "extra_limbs": null,
+        "body_modifications": "bark_like_skin"
+      },
+      "free_slots": [
+        "horns_antlers",
+        "ears",
+        "wings"
+      ],
+      "material_hints": [],
+      "morph_weight_tier": "heavy"
+    },
+    {
+      "id": "mushroom_girl",
+      "label": "Mushroom Girl",
+      "threshold": 40,
+      "weight": 3,
+      "required_tags": [
+        "mushroom_girl",
+        "mushroom_cap",
+        "fungal_body",
+        "spores"
+      ],
+      "slot_overrides": {
+        "tails": null,
+        "extra_limbs": null,
+        "body_modifications": "fungal_growths"
+      },
+      "free_slots": [
+        "ears"
+      ],
+      "material_hints": [],
+      "morph_weight_tier": "heavy"
+    },
+    {
+      "id": "golem",
+      "label": "Golem",
+      "threshold": 50,
+      "weight": 3,
+      "required_tags": [
+        "golem",
+        "stone_body",
+        "construct",
+        "mechanical_joints"
+      ],
+      "slot_overrides": {
+        "tails": null,
+        "extra_limbs": null,
+        "body_modifications": "stone_skin"
+      },
+      "free_slots": [
+        "horns_antlers",
+        "ears"
+      ],
+      "material_hints": [],
+      "morph_weight_tier": "heavy"
+    },
+    {
+      "id": "ghost",
+      "label": "Ghost",
+      "threshold": 40,
+      "weight": 4,
+      "required_tags": [
+        "ghost",
+        "ethereal_body",
+        "translucent",
+        "floating",
+        "spectral_tail"
+      ],
+      "slot_overrides": {
+        "tails": "spectral_tail",
+        "extra_limbs": null,
+        "body_modifications": "translucent_skin"
+      },
+      "free_slots": [
+        "horns_antlers",
+        "ears",
+        "wings"
+      ],
+      "material_hints": [],
+      "morph_weight_tier": "medium"
+    },
+    {
+      "id": "zombie",
+      "label": "Zombie",
+      "threshold": 45,
+      "weight": 3,
+      "required_tags": [
+        "zombie",
+        "undead",
+        "decayed_skin",
+        "hollow_eyes"
+      ],
+      "slot_overrides": {
+        "tails": null
+      },
+      "free_slots": [
+        "horns_antlers",
+        "wings",
+        "ears",
+        "body_modifications",
+        "extra_limbs"
+      ],
+      "material_hints": [],
+      "morph_weight_tier": "medium"
+    },
+    {
+      "id": "automaton",
+      "label": "Automaton",
+      "threshold": 35,
+      "weight": 4,
+      "required_tags": [
+        "automaton",
+        "mechanical_body",
+        "cybernetic_implants",
+        "synthetic_skin"
+      ],
+      "slot_overrides": {
+        "tails": null,
+        "body_modifications": "metallic_sheen"
+      },
+      "free_slots": [
+        "horns_antlers",
+        "ears",
+        "wings",
+        "extra_limbs"
+      ],
+      "material_hints": [],
+      "morph_weight_tier": "heavy"
+    }
+  ]
+}

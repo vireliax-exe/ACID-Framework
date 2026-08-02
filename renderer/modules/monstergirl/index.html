@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>ACID Framework - Monster Girl Generator</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="app" id="app" data-mode="select">
+
+  <!-- ══ HEADER ════════════════════════════════════════════════════ -->
+  <header class="top">
+    <div class="brand">
+      <button id="backToMainBtn" class="backToMainBtn" type="button" aria-label="Back to main menu">
+        <img src="../../../assets/acid-header-tight.png" alt="Back to main menu" />
+      </button>
+    </div>
+    <div class="topRightRow">
+      <div class="topTabs" id="topTabs">
+        <button id="tabGenTop" class="tabBtnTop active">GENERATOR</button>
+        <button id="tabHistTop" class="tabBtnTop">HISTORY</button>
+      </div>
+      <div class="badge moduleWrap" id="moduleWrap">
+        <button id="moduleBtn" class="badge moduleBtn" type="button" aria-haspopup="true" aria-expanded="false">
+          ACTIVE MODULE:
+          <span id="activeModuleLabel" class="hl">MONSTERGIRL</span>
+          <span class="caret">▾</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ══ MODE SELECT ══════════════════════════════════════════════ -->
+  <div id="modeSelect" class="modeSelect-screen">
+    <div class="modeSelect-inner">
+      <div class="modeSelect-title">// SELECT MODE</div>
+      <div class="modeCards">
+        <button id="btnInstantBuild" class="modeCard" type="button">
+          <div class="modeCard-icon">⚄</div>
+          <div class="modeCard-name">INSTANT BUILD</div>
+          <div class="modeCard-desc">Sliders + themes → generate.<br>Fast, procedural, always surprising.</div>
+        </button>
+        <button id="btnPreciseGraft" class="modeCard" type="button">
+          <div class="modeCard-icon">⬡</div>
+          <div class="modeCard-name">PRECISE GRAFT</div>
+          <div class="modeCard-desc">DNA base → body scan → wizard.<br>Total control over every trait.</div>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ INSTANT BUILD ════════════════════════════════════════════ -->
+  <div id="instantBuildLayout" class="ib-layout">
+    <div class="content">
+
+      <aside class="panel controls panelStrong">
+        <div class="panelTitle">
+          CONTROL DECK
+          <button type="button" id="embedToggleBtn" class="embedToggleBtn embedToggleInTitle" title="Manage embeddings">
+            <span class="embedToggleDot" id="embedToggleDot"></span> EMBEDS
+          </button>
+          <button id="instantBackBtn" class="backModeBtn" type="button" title="Back">←</button>
+        </div>
+
+        <div class="sectionTitle">MONSTER INTENSITY</div>
+        <div class="sliderBlock">
+          <div class="sliderTop">
+            <span class="lbl">TRANSFORMATION</span>
+            <span id="monsterVal" class="val">50%</span>
+          </div>
+          <div class="rangeShell" id="monsterShell">
+            <div class="rangeFill"></div>
+            <input id="monsterSlider" type="range" min="0" max="100" value="50">
+          </div>
+          <div class="mode" id="monsterMode">KEMONOMIMI</div>
+        </div>
+
+        <div class="sectionTitle">SUGGESTIVE INTENSITY</div>
+        <div class="sliderBlock">
+          <div class="sliderTop">
+            <span class="lbl">EXPLICITNESS</span>
+            <span id="nsfwVal" class="val">30%</span>
+          </div>
+          <div class="rangeShell" id="nsfwShell">
+            <div class="rangeFill"></div>
+            <input id="nsfwSlider" type="range" min="0" max="100" value="30">
+          </div>
+          <div class="modeRow">
+            <div class="mode" id="nsfwMode">GENERAL</div>
+            <div class="clothesThemeRow clothesThemeRowInline">
+              <div id="clothesThemeMode" class="triSlider" role="group" aria-label="Clothes theme mode" data-mode="biased" tabindex="0">
+                <div class="triTrack"></div>
+                <button type="button" class="triZone" data-mode="unlocked" aria-label="Unlocked"></button>
+                <button type="button" class="triZone" data-mode="biased" aria-label="Theme biased"></button>
+                <button type="button" class="triZone" data-mode="locked" aria-label="Theme locked"></button>
+                <div class="triTicks">
+                  <span class="triTick"></span><span class="triTick"></span><span class="triTick"></span>
+                </div>
+                <div class="triThumb" aria-hidden="true"></div>
+                <div class="triTooltip" role="tooltip" aria-hidden="true">
+                  <div class="triTooltipTitle">CLOTHES THEME MODE</div>
+                  <div class="triTooltipLine"><span class="triDot">🔓</span> UNLOCKED : freestyle</div>
+                  <div class="triTooltipLine"><span class="triDot">◆</span> BIASED : prefers theme accurate clothing</div>
+                  <div class="triTooltipLine"><span class="triDot">🔒</span> LOCKED : only theme accurate clothing</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="themesBox">
+          <div class="themesTitle">THEMES</div>
+          <div id="themes" class="themesGrid"></div>
+        </div>
+
+      </aside>
+
+      <!-- Embed popover -->
+      <div id="embedPopover" class="embedPopover" hidden>
+        <div class="embedPopoverTitle">EMBEDDINGS</div>
+        <div class="embedBlock">
+          <div class="embedInputRow">
+            <input type="text" id="embedInput" class="embedInput" placeholder="embed name..." autocomplete="off" />
+            <button type="button" id="embedSaveBtn" class="embedIconBtn" title="Save">SAVE</button>
+          </div>
+          <div id="savedEmbedList" class="savedEmbedList"></div>
+        </div>
+      </div>
+
+      <main class="panel main panelStrong panelOutput">
+        <div class="panelTitle">OUTPUT</div>
+
+        <div id="viewGen" class="view active">
+          <div class="crtScope">
+            <div id="outputDisplay" class="mg-prompt-display"></div>
+            <textarea id="output" class="mg-output-hidden" spellcheck="false" readonly></textarea>
+            <div class="crtVignette"></div><div class="crtRGB"></div><div class="crtTracking"></div>
+            <div class="cryptTear"></div><div class="crtNoise"></div><div class="crtFlicker"></div>
+            <div class="crtBurn"></div><div class="crtGlow"></div><div class="crtReflection"></div>
+            <div class="crtHorizontalWobble"></div>
+          </div>
+          <div class="dock dock4">
+            <button id="lockBtn" class="btn lockBtn">🔓</button>
+            <button id="generateBtn" class="btn primary">
+              <span class="tearBand"></span><span class="scanPop"></span><span class="surgeFlash"></span>
+              <span class="btnLabel" data-text="GENERATE">GENERATE</span>
+            </button>
+            <div class="meta slim" id="meta">MONSTER 50% | SUGGESTIVE 30%</div>
+            <button id="copyBtn" class="btn">COPY</button>
+          </div>
+        </div>
+
+        <div id="viewHist" class="view">
+          <div class="historyTitle">HISTORY (LAST 10)</div>
+          <div class="history" id="historyList"></div>
+          <div class="dock dock2">
+            <div class="meta slim" id="historyHint">CLICK TO LOAD</div>
+            <button id="copyBtn2" class="btn" type="button">COPY</button>
+          </div>
+        </div>
+      </main>
+
+    </div>
+  </div>
+
+  <!-- ══ PRECISE GRAFT ════════════════════════════════════════════ -->
+  <div id="preciseGraftLayout" class="pg-layout">
+
+    <!-- Step nav -->
+    <div class="pg-topbar">
+      <button id="pgBackBtn" class="backModeBtn" type="button" title="Back">←</button>
+      <div class="pgSteps">
+        <button class="pgStep active" data-step="dna">01 DNA BASE</button>
+        <button class="pgStep locked" data-step="scan" disabled>02 BODY SCAN</button>
+        
+        <button class="pgStep locked" data-step="review" disabled>03 REVIEW</button>
+        <button class="pgStep locked" data-step="outfit" disabled>04 OUTFIT</button>
+        <button class="pgStep locked" data-step="scene" disabled>05 SCENE</button>
+        <button class="pgStep locked" data-step="output" disabled>06 OUTPUT</button>
+      </div>
+      <div class="pg-workspace-title" id="pgWorkspaceTitle">DNA BASE</div>
+    </div>
+
+    <!-- Workspace -->
+    <div class="pg-workspace">
+
+      <!-- 01 DNA BASE -->
+      <div class="pgStep-panel active" data-step-panel="dna">
+        <div class="pgPanel-inner">
+          <div class="pgSection-title">SELECT DNA BASE</div>
+
+          <div class="dnaGroupLabel">── HUMANOID ──</div>
+          <div id="dnaGrid" class="dnaGrid">
+            <button class="dnaCard" data-dna="human"     data-outline="human"   type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">HUMAN</div></button>
+            <button class="dnaCard" data-dna="feline"    data-outline="human"   type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">FELINE</div></button>
+            <button class="dnaCard" data-dna="canine"    data-outline="human"   type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">CANINE</div></button>
+            <button class="dnaCard" data-dna="avian"     data-outline="human"   type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">AVIAN</div></button>
+            <button class="dnaCard" data-dna="insectoid" data-outline="human"   type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">INSECTOID</div></button>
+            <button class="dnaCard" data-dna="eldritch"  data-outline="human"   type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">ELDRITCH</div></button>
+          </div>
+
+          <div class="dnaGroupLabel">── HYBRID LOWER BODY ──</div>
+          <div class="dnaGrid dnaGrid-hybrid">
+            <button class="dnaCard" data-dna="equine"  data-outline="equine"  type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">EQUINE</div></button>
+            <button class="dnaCard" data-dna="lamia"   data-outline="serpent" type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">LAMIA</div></button>
+            <button class="dnaCard" data-dna="aquatic" data-outline="serpent" type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">AQUATIC</div></button>
+            <button class="dnaCard" data-dna="arachne" data-outline="spider"  type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">ARACHNE</div></button>
+          </div>
+
+          <div class="pgStep-footer">
+            <button class="btn primary" id="dnaContinue" data-target="scan" disabled type="button">CONTINUE →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 02 BODY SCAN -->
+      <div class="pgStep-panel" data-step-panel="scan">
+        <div class="scanLayout">
+
+          <!-- Left zone buttons -->
+          <div class="scanButtons scanButtons-left" id="scanBtnsLeft"></div>
+
+          <!-- Center image -->
+          <div id="scanContainer" class="scanContainer scanCenter" data-corruption="">
+            <img id="scanImgBase" class="scanImgBase" src="" alt="body outline">
+            <img id="glowHead"  class="scanGlow" src="" alt="">
+            <img id="glowTorso" class="scanGlow" src="" alt="">
+            <img id="glowArms"  class="scanGlow" src="" alt="">
+            <img id="glowLower" class="scanGlow" src="" alt="">
+            <img id="glowTail"  class="scanGlow" src="" alt="">
+            <div class="scanScanlines"></div>
+            <div class="scanCorner tl"></div>
+            <div class="scanCorner tr"></div>
+            <div class="scanCorner br"></div>
+            <div class="scanCorner bl"></div>
+          </div>
+
+          <!-- Right zone buttons -->
+          <div class="scanButtons scanButtons-right" id="scanBtnsRight"></div>
+
+        </div>
+
+        <!-- Scan bottom bar: label + corruption slider -->
+        <div class="scanBottomBar">
+          <span id="scanDnaLabel" class="scanDnaLabelBar">HUMAN BASE</span>
+          <div class="scanCorruptionInline">
+            <span class="lbl">CORRUPTION</span>
+            <div class="corruptTrack" id="corruptionTrack">
+              <div class="corruptFill" id="corruptionFill"></div>
+              <div class="corruptThumb" id="corruptionThumb">&#11042;</div>
+            </div>
+            <span id="corruptionVal" class="val">0%</span>
+            <span id="corruptionMode" class="scanCorrMode">PURE</span>
+            <input id="corruptionSlider" type="range" min="0" max="100" value="0" style="display:none">
+          </div>
+        </div>
+
+        <!-- Zone popup -->
+        <div id="zonePopup" class="zonePopup" hidden>
+          <div class="zonePopupHeader">
+            <span id="zonePopupTitle" class="zonePopupTitle">HEAD</span>
+            <button id="zonePopupClose" class="zonePopupClose" type="button">✕</button>
+          </div>
+          <div id="zonePopupFields" class="zonePopupFields"></div>
+        </div>
+
+        <div class="pgStep-footer pgStep-footer-scan">
+          <button class="btn pgPrevBtn" data-target="dna" type="button">← DNA BASE</button>
+          <button class="btn primary pgNextBtn" data-target="outfit" type="button">OUTFIT →</button>
+        </div>
+      </div>
+
+
+
+      <!-- 04 OUTFIT -->
+      <!-- REVIEW STEP -->
+      <div class="pgStep-panel" data-step-panel="review">
+        <div class="pgStep-header">
+          <span>REVIEW &amp; REROLL</span>
+          <button id="reviewRerollAll" type="button" class="pgRerollAll">⟳ REROLL RANDOM</button>
+        </div>
+        <div id="reviewContainer" class="reviewContainer"></div>
+        <div class="pgStep-footer">
+          <button class="pgStepNav" data-target="scan">← BODY SCAN</button>
+          <button class="pgStepNav" data-target="outfit">OUTFIT →</button>
+        </div>
+      </div>
+
+            <div class="pgStep-panel" data-step-panel="outfit">
+        <div class="pgPanel-inner pgPanel-outfit">
+
+          <!-- Left: controls -->
+          <div class="outfitLeft">
+            <div class="pgSection-title">OUTFIT</div>
+
+            <div class="pgSubSection">SUGGESTIVE INTENSITY</div>
+            <div class="sliderBlock">
+              <div class="sliderTop">
+                <span class="lbl">EXPLICITNESS</span>
+                <span id="pgNsfwVal" class="val">30%</span>
+              </div>
+              <div class="rangeShell" id="pgNsfwShell">
+                <div class="rangeFill"></div>
+                <input id="pgNsfwSlider" type="range" min="0" max="100" value="30">
+              </div>
+              <div class="mode" id="pgNsfwMode">GENERAL</div>
+            </div>
+
+            <div class="pgSubSection">THEME</div>
+            <div id="pgThemes" class="themesGrid"></div>
+          </div>
+
+          <!-- Right: outfit preview -->
+          <div class="outfitRight">
+            <div class="pgSection-title" style="display:flex;justify-content:space-between;align-items:center;">
+              OUTFIT PREVIEW
+              <button id="pgOutfitReroll" class="btn pgRerollBtn" type="button">⟳ REROLL</button>
+            </div>
+            <div id="pgOutfitPreview" class="pgOutfitPreview">
+              <div class="pgOutfitHint">Generate a preview to see outfit tags</div>
+            </div>
+          </div>
+
+        </div>
+        <div class="pgStep-footer pgStep-footer-scan">
+          <button class="btn pgPrevBtn" data-target="scan" type="button">← BODY SCAN</button>
+          <button class="btn primary pgNextBtn" data-target="scene" type="button">SCENE →</button>
+        </div>
+      </div>
+
+      <!-- 04 SCENE -->
+      <div class="pgStep-panel" data-step-panel="scene">
+        <div class="pgPanel-inner">
+          <div class="pgSection-title">SCENE</div>
+
+          <!-- POSE block -->
+          <div class="sceneBlock">
+            <div class="sceneBlockTitle">POSE</div>
+
+            <!-- Threshold toggles — independent -->
+            <div class="sceneToggles">
+              <button class="sceneToggle active" data-thresh="sfw"     type="button">SFW</button>
+              <button class="sceneToggle active" data-thresh="ecchi"   type="button">ECCHI</button>
+              <button class="sceneToggle"        data-thresh="nsfw"    type="button">NSFW</button>
+              <button class="sceneToggle"        data-thresh="extreme" type="button">EXTREME</button>
+            </div>
+
+            <!-- Family + Pose dropdowns -->
+            <div class="sceneSelects">
+              <div class="pgField">
+                <div class="pgFieldLabel">FAMILY</div>
+                <select id="sceneFamilySelect" class="pgFieldSelect">
+                  <option value="">— RANDOM —</option>
+                </select>
+              </div>
+              <div class="pgField">
+                <div class="pgFieldLabel">POSE</div>
+                <select id="scenePoseSelect" class="pgFieldSelect">
+                  <option value="">— RANDOM —</option>
+                </select>
+              </div>
+            </div>
+
+
+          </div>
+
+          <!-- Expression + Background -->
+          <div class="sceneBlock">
+            <div class="sceneBlockTitle">MOOD &amp; SETTING</div>
+            <div class="sceneSelects">
+              <div class="pgField">
+                <div class="pgFieldLabel">EXPRESSION</div>
+                <select id="sceneExprSelect" class="pgFieldSelect">
+                  <option value="">— RANDOM —</option>
+                </select>
+              </div>
+              <div class="pgField">
+                <div class="pgFieldLabel">BG THEME</div>
+                <select id="sceneBgThemeSelect" class="pgFieldSelect">
+                  <option value="">— RANDOM —</option>
+                </select>
+              </div>
+            </div>
+            <div class="pgField" style="margin-top:4px;">
+              <div class="pgFieldLabel">BACKGROUND</div>
+              <select id="sceneBgSelect" class="pgFieldSelect">
+                <option value="">— RANDOM —</option>
+              </select>
+            </div>
+          </div>
+
+        </div>
+        <div class="pgStep-footer">
+          <button class="btn pgPrevBtn" data-target="outfit" type="button">← OUTFIT</button>
+          <button class="btn primary pgNextBtn" data-target="output" type="button">GENERATE →</button>
+        </div>
+      </div>
+
+      <!-- 06 OUTPUT -->
+      <div class="pgStep-panel" data-step-panel="output">
+        <div class="pgPanel-inner pgPanel-output">
+
+          <div class="pgOutputLeft">
+            <div class="pgSection-title">EMBEDDINGS</div>
+            <div class="embedBlock">
+              <div class="embedInputRow">
+                <input type="text" id="pgEmbedInput" class="embedInput" placeholder="embed name..." autocomplete="off" />
+                <button type="button" id="pgEmbedSaveBtn" class="embedIconBtn" title="Save">SAVE</button>
+              </div>
+              <div id="pgSavedEmbedList" class="savedEmbedList"></div>
+            </div>
+
+            <div class="pgOutputActions">
+              <button id="pgGenerateBtn" class="btn primary" type="button">
+                <span class="btnLabel" data-text="GENERATE">GENERATE</span>
+              </button>
+              <button id="pgLockBtn" class="btn lockBtn" type="button">🔓</button>
+              <button id="pgCopyBtn" class="btn" type="button">COPY</button>
+            </div>
+
+            <div class="pgStep-footer">
+              <button class="btn pgPrevBtn" data-target="scene" type="button">← SCENE</button>
+            </div>
+          </div>
+
+          <div class="pgOutputRight">
+            <div class="crtScope">
+              <div id="pgOutputDisplay" class="mg-prompt-display"></div>
+              <textarea id="pgOutput" class="mg-output-hidden" spellcheck="false" readonly></textarea>
+              <div class="crtVignette"></div><div class="crtRGB"></div><div class="crtTracking"></div>
+              <div class="cryptTear"></div><div class="crtNoise"></div><div class="crtFlicker"></div>
+              <div class="crtBurn"></div><div class="crtGlow"></div><div class="crtReflection"></div>
+              <div class="crtHorizontalWobble"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div><!-- /pg-workspace -->
+  </div><!-- /preciseGraftLayout -->
+
+</div><!-- /app -->
+
+<div id="globalModuleMenu" class="moduleMenu global" hidden></div>
+
+<div id="mainMenuWipModal" class="wipModal" hidden>
+  <div class="wipModalCard" role="dialog" aria-modal="true" aria-labelledby="wipTitle">
+    <div id="wipTitle" class="wipTitle">MAIN MENU</div>
+    <div class="wipText">Main menu is a WIP.</div>
+    <button id="wipCloseBtn" class="btn primary wipCloseBtn" type="button">OK</button>
+  </div>
+</div>
+
+<script src="./app.js"></script>
+<script>
+  const isEmbedded = (window.self !== window.top);
+  document.documentElement.classList.toggle('embedded', isEmbedded);
+  if (!isEmbedded) {
+    function getWindowBorderSize() {
+      try {
+        const testWin = window.open('', '', 'width=200,height=200');
+        if (testWin) { const bx=200-testWin.innerWidth, by=200-testWin.innerHeight; testWin.close(); return {x:bx,y:by}; }
+      } catch(e){}
+      return {x:16,y:39};
+    }
+    const border = getWindowBorderSize();
+    window.addEventListener('load', () => { if(window.innerWidth<1218||window.innerHeight<863) window.resizeTo(1218+border.x,863+border.y); });
+    window.addEventListener('resize', () => {
+      let nw=window.outerWidth,nh=window.outerHeight,nr=false;
+      if(window.innerWidth<1218){nw=1218+border.x;nr=true;}
+      if(window.innerHeight<863){nh=863+border.y;nr=true;}
+      if(nr) window.resizeTo(nw,nh);
+    });
+  }
+</script>
+</body>
+</html>

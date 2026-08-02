@@ -1,0 +1,534 @@
+{
+  "schema": "acidfw.arcaneforge.weapons_items.v1",
+  "generated_for": "ACID Framework - Arcane Forge",
+  "version": "1.0.0",
+  "weapons_items": {
+    "weapons_melee_one_handed": [
+      {
+        "id": "arming_sword",
+        "label": "Arming Sword",
+        "tags": ["arming_sword", "one_handed_sword", "medieval_weapon"],
+        "style_tags": ["martial", "historical", "heroic"],
+        "handling_tags": ["one_handed", "one_handed_upright", "one_handed_ready", "weapon_rest", "side_carry"],
+        "class_bias": ["fighter", "paladin", "knight", "guard"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "longsword_one_hand",
+        "label": "Longsword One-Handed",
+        "tags": ["longsword", "one_handed_blade", "knightly_weapon"],
+        "style_tags": ["martial", "heroic"],
+        "handling_tags": ["one_handed", "one_handed_upright", "one_handed_ready", "weapon_rest"],
+        "class_bias": ["fighter", "paladin", "knight"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "rapier",
+        "label": "Rapier",
+        "tags": ["rapier", "dueling_sword", "slender_blade"],
+        "style_tags": ["duelist", "elegant", "court"],
+        "handling_tags": ["one_handed", "one_handed_upright", "one_handed_ready", "duelist_extension", "side_carry"],
+        "class_bias": ["duelist", "bard", "rogue", "noble"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "scimitar",
+        "label": "Scimitar",
+        "tags": ["scimitar", "curved_blade", "desert_weapon"],
+        "style_tags": ["desert", "martial", "ornamental_fantasy"],
+        "handling_tags": ["one_handed", "one_handed_ready", "one_handed_upright", "side_carry"],
+        "class_bias": ["fighter", "rogue", "merchant", "bard"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "falchion",
+        "label": "Falchion",
+        "tags": ["falchion", "broad_blade", "heavy_one_handed_weapon"],
+        "style_tags": ["martial", "rugged"],
+        "handling_tags": ["one_handed", "one_handed_ready", "weapon_rest", "side_carry"],
+        "class_bias": ["fighter", "barbarian"],
+        "alignment_bias": ["neutral", "hellbound", "paragon"]
+      },
+      {
+        "id": "short_sword",
+        "label": "Short Sword",
+        "tags": ["short_sword", "sidearm_blade", "compact_weapon"],
+        "style_tags": ["rogue", "martial", "travel"],
+        "handling_tags": ["one_handed", "one_handed_ready", "side_carry", "casual_hold"],
+        "class_bias": ["rogue", "fighter", "ranger", "guard"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "mace",
+        "label": "Mace",
+        "tags": ["mace", "blunt_weapon", "holy_or_military_weapon"],
+        "style_tags": ["martial", "holy", "historical"],
+        "handling_tags": ["one_handed", "one_handed_upright", "one_handed_ready", "weapon_rest"],
+        "class_bias": ["cleric", "paladin", "fighter", "guard"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "warhammer_one_hand",
+        "label": "Warhammer One-Handed",
+        "tags": ["warhammer", "one_handed_hammer", "martial_weapon"],
+        "style_tags": ["martial", "heavy", "rugged"],
+        "handling_tags": ["one_handed", "one_handed_ready", "weapon_rest", "side_carry"],
+        "class_bias": ["fighter", "paladin", "barbarian"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "hand_axe",
+        "label": "Hand Axe",
+        "tags": ["hand_axe", "one_handed_axe", "rugged_weapon"],
+        "style_tags": ["martial", "tribal", "rugged"],
+        "handling_tags": ["one_handed", "one_handed_ready", "weapon_rest", "side_carry", "throwing_ready"],
+        "class_bias": ["barbarian", "fighter", "ranger"],
+        "alignment_bias": ["neutral", "hellbound", "paragon"]
+      },
+      {
+        "id": "ritual_dagger",
+        "label": "Ritual Dagger",
+        "tags": ["ritual_dagger", "ceremonial_blade", "occult_weapon"],
+        "style_tags": ["ritual", "dark_fantasy", "ornamental_fantasy"],
+        "handling_tags": ["one_handed", "one_handed_ready", "ritual_hold", "close_to_body_hold", "side_carry"],
+        "class_bias": ["warlock", "necromancer", "bloodmage", "cleric"],
+        "alignment_bias": ["neutral", "hellbound", "paragon"]
+      }
+    ],
+
+    "weapons_melee_two_handed": [
+      {
+        "id": "greatsword",
+        "label": "Greatsword",
+        "tags": ["greatsword", "two_handed_sword", "heavy_blade"],
+        "style_tags": ["martial", "heroic", "heavy"],
+        "handling_tags": ["two_handed", "two_handed_upright", "two_handed_ready", "rest_on_ground"],
+        "class_bias": ["fighter", "barbarian", "knight"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "claymore",
+        "label": "Claymore",
+        "tags": ["claymore", "two_handed_blade", "highland_weapon"],
+        "style_tags": ["martial", "heroic", "northern"],
+        "handling_tags": ["two_handed", "two_handed_upright", "two_handed_ready", "rest_on_ground"],
+        "class_bias": ["fighter", "barbarian", "knight"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "battle_axe_two_hand",
+        "label": "Battle Axe Two-Handed",
+        "tags": ["battle_axe", "two_handed_axe", "heavy_weapon"],
+        "style_tags": ["martial", "tribal", "rugged"],
+        "handling_tags": ["two_handed", "two_handed_ready", "rest_on_ground", "over_shoulder_carry"],
+        "class_bias": ["barbarian", "fighter"],
+        "alignment_bias": ["neutral", "hellbound", "paragon"]
+      },
+      {
+        "id": "maul",
+        "label": "Maul",
+        "tags": ["maul", "two_handed_hammer", "crushing_weapon"],
+        "style_tags": ["martial", "heavy", "brutal"],
+        "handling_tags": ["two_handed", "two_handed_ready", "rest_on_ground", "over_shoulder_carry"],
+        "class_bias": ["barbarian", "fighter", "paladin"],
+        "alignment_bias": ["neutral", "hellbound", "paragon"]
+      },
+      {
+        "id": "halberd",
+        "label": "Halberd",
+        "tags": ["halberd", "polearm", "two_handed_polearm"],
+        "style_tags": ["martial", "guard", "historical"],
+        "handling_tags": ["two_handed", "two_handed_upright", "two_handed_ready", "polearm_guard", "rest_on_ground"],
+        "class_bias": ["guard", "fighter", "knight"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "glaive",
+        "label": "Glaive",
+        "tags": ["glaive", "polearm_blade", "sweeping_weapon"],
+        "style_tags": ["martial", "fantasy", "elegant"],
+        "handling_tags": ["two_handed", "two_handed_upright", "two_handed_ready", "polearm_guard"],
+        "class_bias": ["fighter", "duelist", "ranger"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "yari",
+        "label": "Yari",
+        "tags": ["yari", "japanese_spear", "polearm"],
+        "style_tags": ["japanese_inspired", "martial", "historical"],
+        "handling_tags": ["two_handed", "two_handed_upright", "two_handed_ready", "polearm_guard"],
+        "class_bias": ["fighter", "guard", "monk"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "quarterstaff",
+        "label": "Quarterstaff",
+        "tags": ["quarterstaff", "wooden_staff", "martial_staff"],
+        "style_tags": ["monk", "martial", "travel"],
+        "handling_tags": ["two_handed", "staff_hold", "two_handed_ready", "upright_staff", "rest_on_ground"],
+        "class_bias": ["monk", "fighter", "druid"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      }
+    ],
+
+    "weapons_ranged": [
+      {
+        "id": "longbow",
+        "label": "Longbow",
+        "tags": ["longbow", "bow_weapon", "archery"],
+        "style_tags": ["ranger", "martial", "wilderness"],
+        "handling_tags": ["bow_hold", "bow_ready", "carried", "one_hand_relaxed"],
+        "class_bias": ["ranger", "fighter"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "shortbow",
+        "label": "Shortbow",
+        "tags": ["shortbow", "compact_bow", "archery"],
+        "style_tags": ["ranger", "rogue", "travel"],
+        "handling_tags": ["bow_hold", "bow_ready", "carried"],
+        "class_bias": ["ranger", "rogue", "fighter"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "recurve_bow",
+        "label": "Recurve Bow",
+        "tags": ["recurve_bow", "curved_bow", "mounted_or_mobile_archery"],
+        "style_tags": ["martial", "steppe_fantasy", "ranger"],
+        "handling_tags": ["bow_hold", "bow_ready", "carried"],
+        "class_bias": ["ranger", "fighter"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "crossbow",
+        "label": "Crossbow",
+        "tags": ["crossbow", "ranged_weapon", "mechanical_bow"],
+        "style_tags": ["martial", "guard", "artificer"],
+        "handling_tags": ["crossbow_hold", "aiming_pose_required", "carried", "rest_hold"],
+        "class_bias": ["fighter", "guard", "artificer", "rogue"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "hand_crossbow",
+        "label": "Hand Crossbow",
+        "tags": ["hand_crossbow", "compact_crossbow", "concealable_ranged_weapon"],
+        "style_tags": ["rogue", "dark_fantasy", "utility"],
+        "handling_tags": ["one_handed", "aiming_pose_required", "one_handed_ready", "side_carry"],
+        "class_bias": ["rogue", "fighter", "artificer"],
+        "alignment_bias": ["neutral", "hellbound", "paragon"]
+      },
+      {
+        "id": "throwing_knives",
+        "label": "Throwing Knives",
+        "tags": ["throwing_knives", "knife_set", "small_ranged_weapon"],
+        "style_tags": ["rogue", "stealth", "martial"],
+        "handling_tags": ["one_handed", "throwing_ready", "close_to_body_hold", "offhand_possible"],
+        "class_bias": ["rogue", "fighter", "assassin"],
+        "alignment_bias": ["neutral", "hellbound", "paragon"]
+      }
+    ],
+
+    "magic_focus": [
+      {
+        "id": "wizard_staff",
+        "label": "Wizard Staff",
+        "tags": ["wizard_staff", "arcane_staff", "spellcaster_focus"],
+        "style_tags": ["arcane", "wizard", "ritual"],
+        "handling_tags": ["staff_hold", "upright_staff", "rest_on_ground", "casting_focus"],
+        "class_bias": ["wizard", "sorcerer", "summoner"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "druid_staff",
+        "label": "Druid Staff",
+        "tags": ["druid_staff", "nature_staff", "wooden_focus"],
+        "style_tags": ["nature", "druid", "ritual"],
+        "handling_tags": ["staff_hold", "upright_staff", "rest_on_ground", "casting_focus"],
+        "class_bias": ["druid", "shaman", "cleric"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "ornate_wand",
+        "label": "Ornate Wand",
+        "tags": ["wand", "ornate_wand", "spell_focus"],
+        "style_tags": ["arcane", "ornamental_fantasy", "wizard"],
+        "handling_tags": ["one_handed", "casting_focus", "gesture_pose_compatible", "close_to_body_hold"],
+        "class_bias": ["wizard", "sorcerer", "warlock"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "bone_wand",
+        "label": "Bone Wand",
+        "tags": ["bone_wand", "ritual_focus", "dark_magic_focus"],
+        "style_tags": ["dark_fantasy", "ritual", "warlock"],
+        "handling_tags": ["one_handed", "casting_focus", "ritual_hold", "close_to_body_hold"],
+        "class_bias": ["warlock", "necromancer", "bloodmage"],
+        "alignment_bias": ["neutral", "hellbound"]
+      },
+      {
+        "id": "holy_scepter",
+        "label": "Holy Scepter",
+        "tags": ["holy_scepter", "sacred_focus", "ceremonial_staff_short"],
+        "style_tags": ["holy", "ceremonial", "cleric"],
+        "handling_tags": ["one_handed", "one_handed_upright", "casting_focus", "ceremonial_hold"],
+        "class_bias": ["cleric", "paladin", "summoner"],
+        "alignment_bias": ["paragon", "neutral"]
+      },
+      {
+        "id": "arcane_orb",
+        "label": "Arcane Orb",
+        "tags": ["arcane_orb", "magic_orb", "focus_sphere"],
+        "style_tags": ["arcane", "mystical", "wizard"],
+        "handling_tags": ["one_handed", "close_to_body_hold", "presenting_hold", "casting_focus"],
+        "class_bias": ["wizard", "sorcerer", "summoner"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "crystal_focus",
+        "label": "Crystal Focus",
+        "tags": ["crystal_focus", "magic_crystal", "ritual_focus"],
+        "style_tags": ["arcane", "ritual", "ornamental_fantasy"],
+        "handling_tags": ["one_handed", "presenting_hold", "casting_focus", "close_to_body_hold"],
+        "class_bias": ["wizard", "sorcerer", "warlock", "summoner"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "totem_focus",
+        "label": "Totem Focus",
+        "tags": ["totem_focus", "shaman_totem", "spirit_focus"],
+        "style_tags": ["tribal", "ritual", "shaman"],
+        "handling_tags": ["one_handed", "presenting_hold", "ritual_hold", "close_to_body_hold"],
+        "class_bias": ["shaman", "druid", "summoner"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      }
+    ],
+
+    "books_scrolls_relics": [
+      {
+        "id": "spellbook",
+        "label": "Spellbook",
+        "tags": ["spellbook", "arcane_book", "magic_tome"],
+        "style_tags": ["arcane", "scholar", "wizard"],
+        "handling_tags": ["book_hold", "open_book_hold", "close_to_body_hold", "reading_pose_required"],
+        "class_bias": ["wizard", "scholar", "warlock"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "grimoire",
+        "label": "Grimoire",
+        "tags": ["grimoire", "dark_tome", "forbidden_book"],
+        "style_tags": ["dark_fantasy", "occult", "warlock"],
+        "handling_tags": ["book_hold", "open_book_hold", "ritual_hold", "close_to_body_hold"],
+        "class_bias": ["warlock", "necromancer", "bloodmage"],
+        "alignment_bias": ["neutral", "hellbound"]
+      },
+      {
+        "id": "holy_book",
+        "label": "Holy Book",
+        "tags": ["holy_book", "sacred_text", "religious_tome"],
+        "style_tags": ["holy", "cleric", "ceremonial"],
+        "handling_tags": ["book_hold", "open_book_hold", "ceremonial_hold", "close_to_body_hold"],
+        "class_bias": ["cleric", "paladin", "scholar"],
+        "alignment_bias": ["paragon", "neutral"]
+      },
+      {
+        "id": "scroll_bundle",
+        "label": "Scroll Bundle",
+        "tags": ["scroll_bundle", "rolled_scrolls", "document_prop"],
+        "style_tags": ["scholar", "merchant", "arcane"],
+        "handling_tags": ["one_handed", "close_to_body_hold", "presenting_hold", "carried"],
+        "class_bias": ["scholar", "wizard", "merchant", "cleric"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "sealed_scroll",
+        "label": "Sealed Scroll",
+        "tags": ["sealed_scroll", "message_scroll", "formal_document"],
+        "style_tags": ["court", "merchant", "scholar"],
+        "handling_tags": ["one_handed", "presenting_hold", "close_to_body_hold"],
+        "class_bias": ["merchant", "noble", "scholar", "cleric"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "holy_relic_handheld",
+        "label": "Holy Relic",
+        "tags": ["holy_relic", "relic_prop", "sacred_object"],
+        "style_tags": ["holy", "ceremonial", "ornamental_fantasy"],
+        "handling_tags": ["one_handed", "ceremonial_hold", "presenting_hold", "close_to_body_hold"],
+        "class_bias": ["cleric", "paladin", "summoner"],
+        "alignment_bias": ["paragon", "neutral"]
+      }
+    ],
+
+    "musical_social_props": [
+      {
+        "id": "lute",
+        "label": "Lute",
+        "tags": ["lute", "string_instrument", "bard_prop"],
+        "style_tags": ["bard", "social", "travelling_performer"],
+        "handling_tags": ["instrument_pose_required", "carried", "seated_instrument_pose", "standing_instrument_pose"],
+        "class_bias": ["bard", "merchant"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "violin",
+        "label": "Violin",
+        "tags": ["violin", "bow_instrument", "court_music_prop"],
+        "style_tags": ["bard", "court", "elite"],
+        "handling_tags": ["instrument_pose_required", "standing_instrument_pose", "seated_instrument_pose"],
+        "class_bias": ["bard", "noble"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "flute",
+        "label": "Flute",
+        "tags": ["flute", "wind_instrument", "bard_prop"],
+        "style_tags": ["bard", "nature", "social"],
+        "handling_tags": ["instrument_pose_required", "close_to_face_hold", "standing_instrument_pose"],
+        "class_bias": ["bard", "druid"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "goblet",
+        "label": "Goblet",
+        "tags": ["goblet", "cup_prop", "court_or_tavern_item"],
+        "style_tags": ["social", "court", "elite"],
+        "handling_tags": ["one_handed", "casual_hold", "presenting_hold", "seated_pose_compatible"],
+        "class_bias": ["noble", "bard", "merchant", "warlock"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "tankard",
+        "label": "Tankard",
+        "tags": ["tankard", "mug_prop", "tavern_item"],
+        "style_tags": ["social", "commonwear", "nautical_fantasy"],
+        "handling_tags": ["one_handed", "casual_hold", "seated_pose_compatible", "close_to_body_hold"],
+        "class_bias": ["innkeeper", "bard", "barbarian", "cityfolk"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "wine_bottle",
+        "label": "Wine Bottle",
+        "tags": ["wine_bottle", "bottle_prop", "tavern_or_court_item"],
+        "style_tags": ["social", "court", "tavern"],
+        "handling_tags": ["one_handed", "casual_hold", "presenting_hold"],
+        "class_bias": ["bard", "noble", "merchant", "innkeeper"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "rose",
+        "label": "Rose",
+        "tags": ["rose", "flower_prop", "romantic_item"],
+        "style_tags": ["romantic_fantasy", "court", "seductive"],
+        "handling_tags": ["one_handed", "presenting_hold", "close_to_body_hold"],
+        "class_bias": ["bard", "noble", "courtesan"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "fan",
+        "label": "Fan",
+        "tags": ["fan", "ornamental_fan", "court_prop"],
+        "style_tags": ["court", "ornamental_fantasy", "social"],
+        "handling_tags": ["one_handed", "presenting_hold", "close_to_face_hold", "seated_pose_compatible"],
+        "class_bias": ["noble", "bard", "merchant"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      }
+    ],
+
+    "utility_tools_props": [
+      {
+        "id": "lantern",
+        "label": "Lantern",
+        "tags": ["lantern", "light_source_prop", "traveler_item"],
+        "style_tags": ["travel", "adventure", "dark_fantasy"],
+        "handling_tags": ["one_handed", "carried", "casual_hold", "presenting_hold"],
+        "class_bias": ["ranger", "rogue", "fighter", "scholar"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "rope_coil",
+        "label": "Rope Coil",
+        "tags": ["rope_coil", "travel_gear", "utility_prop"],
+        "style_tags": ["travel", "utility", "adventure"],
+        "handling_tags": ["carried", "close_to_body_hold", "offhand_possible"],
+        "class_bias": ["ranger", "fighter", "merchant", "rogue"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "toolkit",
+        "label": "Toolkit",
+        "tags": ["toolkit", "crafting_tools", "artisan_prop"],
+        "style_tags": ["artisan", "utility", "artificer"],
+        "handling_tags": ["carried", "close_to_body_hold", "work_pose_compatible"],
+        "class_bias": ["artificer", "artisan", "alchemist"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "alchemy_vial",
+        "label": "Alchemy Vial",
+        "tags": ["alchemy_vial", "small_flask", "potion_prop"],
+        "style_tags": ["alchemist", "arcane", "utility"],
+        "handling_tags": ["one_handed", "presenting_hold", "close_to_body_hold", "work_pose_compatible"],
+        "class_bias": ["alchemist", "artificer", "wizard"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "potion_bottle",
+        "label": "Potion Bottle",
+        "tags": ["potion_bottle", "glass_bottle", "magic_liquid_prop"],
+        "style_tags": ["arcane", "alchemist", "ritual"],
+        "handling_tags": ["one_handed", "presenting_hold", "close_to_body_hold"],
+        "class_bias": ["alchemist", "wizard", "warlock", "cleric"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "smith_hammer",
+        "label": "Smith Hammer",
+        "tags": ["smith_hammer", "craft_tool", "work_prop"],
+        "style_tags": ["artisan", "workwear", "grounded"],
+        "handling_tags": ["one_handed", "work_pose_compatible", "close_to_body_hold"],
+        "class_bias": ["artisan", "artificer", "fighter"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      }
+    ],
+
+    "shields_offhand": [
+      {
+        "id": "round_shield",
+        "label": "Round Shield",
+        "tags": ["round_shield", "wooden_shield", "martial_offhand"],
+        "style_tags": ["martial", "historical", "northern"],
+        "handling_tags": ["offhand", "shield_guard", "one_handed_weapon_pairing", "carried"],
+        "class_bias": ["fighter", "guard", "barbarian"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "kite_shield",
+        "label": "Kite Shield",
+        "tags": ["kite_shield", "knightly_shield", "large_shield"],
+        "style_tags": ["martial", "heroic", "historical"],
+        "handling_tags": ["offhand", "shield_guard", "one_handed_weapon_pairing", "carried"],
+        "class_bias": ["paladin", "knight", "fighter", "guard"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "tower_shield",
+        "label": "Tower Shield",
+        "tags": ["tower_shield", "heavy_shield", "defensive_shield"],
+        "style_tags": ["martial", "guard", "heavy"],
+        "handling_tags": ["offhand", "shield_guard", "defensive_pose_required", "carried"],
+        "class_bias": ["guard", "fighter", "paladin"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      },
+      {
+        "id": "buckler",
+        "label": "Buckler",
+        "tags": ["buckler", "small_shield", "dueling_offhand"],
+        "style_tags": ["duelist", "martial", "court"],
+        "handling_tags": ["offhand", "one_handed_weapon_pairing", "duelist_extension", "carried"],
+        "class_bias": ["duelist", "fighter", "rogue"],
+        "alignment_bias": ["paragon", "neutral", "hellbound"]
+      }
+    ]
+  }
+}

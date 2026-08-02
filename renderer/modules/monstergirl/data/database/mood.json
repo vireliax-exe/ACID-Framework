@@ -1,0 +1,678 @@
+{
+  "version": "1.0.0",
+  "format": "danbooru_tags",
+  "vibe": [
+    {
+      "text": "mysterious",
+      "weight": 6
+    },
+    {
+      "text": "romantic",
+      "weight": 5
+    },
+    {
+      "text": "cozy",
+      "weight": 4
+    },
+    {
+      "text": "dreamy",
+      "weight": 4
+    },
+    {
+      "text": "whimsical",
+      "weight": 3
+    },
+    {
+      "text": "melancholic",
+      "weight": 3
+    },
+    {
+      "text": "serene",
+      "weight": 4
+    },
+    {
+      "text": "confident",
+      "weight": 5
+    },
+    {
+      "text": "playful",
+      "weight": 5
+    },
+    {
+      "text": "cheerful",
+      "weight": 4
+    },
+    {
+      "text": "calm",
+      "weight": 3
+    },
+    {
+      "text": "aloof",
+      "weight": 3
+    },
+    {
+      "text": "shy",
+      "weight": 3
+    },
+    {
+      "text": "flirty",
+      "weight": 3
+    },
+    {
+      "text": "elegant",
+      "weight": 3
+    },
+    {
+      "text": "cool",
+      "weight": 3
+    },
+    {
+      "text": "intense",
+      "weight": 2
+    },
+    {
+      "text": "ominous",
+      "weight": 2
+    },
+    {
+      "text": "ethereal",
+      "weight": 3
+    },
+    {
+      "text": "unsettling",
+      "weight": 1
+    },
+    {
+      "text": "mischievous",
+      "weight": 2
+    },
+    {
+      "text": "soft",
+      "weight": 3
+    },
+    {
+      "text": "nostalgic",
+      "weight": 2
+    },
+    {
+      "text": "mature",
+      "weight": 2
+    },
+    {
+      "text": "cute",
+      "weight": 3
+    }
+  ],
+  "micro_acting": [
+    {
+      "text": "soft_smile",
+      "weight": 6
+    },
+    {
+      "text": "smile",
+      "weight": 5
+    },
+    {
+      "text": "shy_smile",
+      "weight": 3
+    },
+    {
+      "text": "smirk",
+      "weight": 4
+    },
+    {
+      "text": "smug",
+      "weight": 3
+    },
+    {
+      "text": "pout",
+      "weight": 3
+    },
+    {
+      "text": "blush",
+      "weight": 4
+    },
+    {
+      "text": "light_blush",
+      "weight": 3
+    },
+    {
+      "text": "embarrassed",
+      "weight": 3
+    },
+    {
+      "text": "half-closed_eyes",
+      "weight": 3
+    },
+    {
+      "text": "sleepy",
+      "weight": 2
+    },
+    {
+      "text": "surprised",
+      "weight": 2
+    },
+    {
+      "text": "serious",
+      "weight": 3
+    },
+    {
+      "text": "expressionless",
+      "weight": 3
+    },
+    {
+      "text": "angry",
+      "weight": 1
+    },
+    {
+      "text": "annoyed",
+      "weight": 2
+    },
+    {
+      "text": "determined",
+      "weight": 2
+    },
+    {
+      "text": "intense_gaze",
+      "weight": 3
+    },
+    {
+      "text": "side_glance",
+      "weight": 4
+    },
+    {
+      "text": "looking_at_viewer",
+      "weight": 4
+    },
+    {
+      "text": "looking_away",
+      "weight": 3
+    },
+    {
+      "text": "closed_mouth",
+      "weight": 2
+    },
+    {
+      "text": "open_mouth",
+      "weight": 2
+    },
+    {
+      "text": "fangs",
+      "weight": 1
+    },
+    {
+      "text": "teeth",
+      "weight": 1
+    },
+    {
+      "text": "lip_bite",
+      "weight": 1
+    },
+    {
+      "text": "raised_eyebrow",
+      "weight": 2
+    },
+    {
+      "text": "wink",
+      "weight": 2
+    },
+    {
+      "text": "sparkle_eyes",
+      "weight": 1
+    },
+    {
+      "text": "teary_eyes",
+      "weight": 1
+    }
+  ],
+  "story_beat": [
+    {
+      "text": "after_the_rain",
+      "weight": 3
+    },
+    {
+      "text": "quiet_morning",
+      "weight": 2
+    },
+    {
+      "text": "late_night",
+      "weight": 2
+    },
+    {
+      "text": "golden_hour",
+      "weight": 2
+    },
+    {
+      "text": "blue_hour",
+      "weight": 2
+    },
+    {
+      "text": "caught_off_guard",
+      "weight": 2
+    },
+    {
+      "text": "stolen_moment",
+      "weight": 2
+    },
+    {
+      "text": "waiting",
+      "weight": 2
+    },
+    {
+      "text": "just_arrived",
+      "weight": 2
+    },
+    {
+      "text": "lost_in_thought",
+      "weight": 2
+    },
+    {
+      "text": "daydreaming",
+      "weight": 2
+    },
+    {
+      "text": "secret_meeting",
+      "weight": 1
+    },
+    {
+      "text": "first_date",
+      "weight": 1
+    },
+    {
+      "text": "reading",
+      "weight": 2
+    },
+    {
+      "text": "walking",
+      "weight": 2
+    },
+    {
+      "text": "resting",
+      "weight": 2
+    }
+  ],
+  "ambient_details": [
+    {
+      "text": "wind",
+      "weight": 3
+    },
+    {
+      "text": "windy",
+      "weight": 2
+    },
+    {
+      "text": "hair_fluttering",
+      "weight": 3
+    },
+    {
+      "text": "fabric_fluttering",
+      "weight": 2
+    },
+    {
+      "text": "floating_particles",
+      "weight": 2
+    },
+    {
+      "text": "dust_motes",
+      "weight": 2
+    },
+    {
+      "text": "steam",
+      "weight": 2
+    },
+    {
+      "text": "mist",
+      "weight": 2
+    },
+    {
+      "text": "sparkles",
+      "weight": 2
+    },
+    {
+      "text": "soft_glow",
+      "weight": 3
+    },
+    {
+      "text": "glow",
+      "weight": 1
+    },
+    {
+      "text": "light_rays",
+      "weight": 2
+    },
+    {
+      "text": "lens_flare",
+      "weight": 1
+    },
+    {
+      "text": "rain",
+      "weight": 2
+    },
+    {
+      "text": "raindrops",
+      "weight": 2
+    },
+    {
+      "text": "wet",
+      "weight": 1
+    },
+    {
+      "text": "falling_leaves",
+      "weight": 2
+    },
+    {
+      "text": "snow",
+      "weight": 1
+    },
+    {
+      "text": "fireflies",
+      "weight": 1
+    }
+  ],
+  "themes": {
+    "HIGH_FANTASY": {
+      "vibe": [
+        {
+          "text": "ethereal",
+          "weight": 6
+        },
+        {
+          "text": "dreamy",
+          "weight": 5
+        },
+        {
+          "text": "serene",
+          "weight": 5
+        },
+        {
+          "text": "whimsical",
+          "weight": 4
+        },
+        {
+          "text": "mysterious",
+          "weight": 3
+        }
+      ],
+      "ambient_details": [
+        {
+          "text": "sparkles",
+          "weight": 4
+        },
+        {
+          "text": "light_rays",
+          "weight": 3
+        },
+        {
+          "text": "fireflies",
+          "weight": 2
+        },
+        {
+          "text": "soft_glow",
+          "weight": 3
+        }
+      ]
+    },
+    "DARK_GOTHIC": {
+      "vibe": [
+        {
+          "text": "mysterious",
+          "weight": 6
+        },
+        {
+          "text": "melancholic",
+          "weight": 5
+        },
+        {
+          "text": "ominous",
+          "weight": 4
+        },
+        {
+          "text": "elegant",
+          "weight": 3
+        },
+        {
+          "text": "unsettling",
+          "weight": 2
+        }
+      ],
+      "ambient_details": [
+        {
+          "text": "mist",
+          "weight": 4
+        },
+        {
+          "text": "dust_motes",
+          "weight": 2
+        },
+        {
+          "text": "soft_glow",
+          "weight": 1
+        }
+      ],
+      "micro_acting": [
+        {
+          "text": "serious",
+          "weight": 4
+        },
+        {
+          "text": "expressionless",
+          "weight": 3
+        },
+        {
+          "text": "side_glance",
+          "weight": 3
+        },
+        {
+          "text": "raised_eyebrow",
+          "weight": 2
+        }
+      ]
+    },
+    "FUTURISTIC_SCI_FI": {
+      "vibe": [
+        {
+          "text": "confident",
+          "weight": 5
+        },
+        {
+          "text": "cool",
+          "weight": 4
+        },
+        {
+          "text": "intense",
+          "weight": 3
+        },
+        {
+          "text": "mysterious",
+          "weight": 3
+        }
+      ],
+      "ambient_details": [
+        {
+          "text": "glow",
+          "weight": 3
+        },
+        {
+          "text": "lens_flare",
+          "weight": 2
+        },
+        {
+          "text": "floating_particles",
+          "weight": 2
+        }
+      ],
+      "micro_acting": [
+        {
+          "text": "determined",
+          "weight": 3
+        },
+        {
+          "text": "intense_gaze",
+          "weight": 3
+        },
+        {
+          "text": "expressionless",
+          "weight": 2
+        }
+      ]
+    },
+    "CYBERPUNK": {
+      "vibe": [
+        {
+          "text": "intense",
+          "weight": 5
+        },
+        {
+          "text": "mischievous",
+          "weight": 4
+        },
+        {
+          "text": "confident",
+          "weight": 4
+        },
+        {
+          "text": "mysterious",
+          "weight": 3
+        },
+        {
+          "text": "ominous",
+          "weight": 2
+        }
+      ],
+      "ambient_details": [
+        {
+          "text": "rain",
+          "weight": 3
+        },
+        {
+          "text": "raindrops",
+          "weight": 3
+        },
+        {
+          "text": "mist",
+          "weight": 2
+        },
+        {
+          "text": "glow",
+          "weight": 3
+        },
+        {
+          "text": "lens_flare",
+          "weight": 2
+        }
+      ],
+      "micro_acting": [
+        {
+          "text": "smirk",
+          "weight": 4
+        },
+        {
+          "text": "smug",
+          "weight": 3
+        },
+        {
+          "text": "side_glance",
+          "weight": 3
+        },
+        {
+          "text": "looking_at_viewer",
+          "weight": 2
+        }
+      ]
+    },
+    "MODERN_URBAN": {
+      "vibe": [
+        {
+          "text": "cool",
+          "weight": 4
+        },
+        {
+          "text": "confident",
+          "weight": 4
+        },
+        {
+          "text": "playful",
+          "weight": 3
+        },
+        {
+          "text": "mysterious",
+          "weight": 2
+        }
+      ],
+      "ambient_details": [
+        {
+          "text": "lens_flare",
+          "weight": 2
+        },
+        {
+          "text": "wind",
+          "weight": 2
+        },
+        {
+          "text": "dust_motes",
+          "weight": 1
+        }
+      ]
+    },
+    "SLICE_OF_LIFE": {
+      "vibe": [
+        {
+          "text": "cozy",
+          "weight": 6
+        },
+        {
+          "text": "romantic",
+          "weight": 4
+        },
+        {
+          "text": "soft",
+          "weight": 4
+        },
+        {
+          "text": "cute",
+          "weight": 3
+        },
+        {
+          "text": "serene",
+          "weight": 3
+        }
+      ],
+      "ambient_details": [
+        {
+          "text": "dust_motes",
+          "weight": 3
+        },
+        {
+          "text": "soft_glow",
+          "weight": 2
+        },
+        {
+          "text": "wind",
+          "weight": 1
+        }
+      ],
+      "micro_acting": [
+        {
+          "text": "soft_smile",
+          "weight": 4
+        },
+        {
+          "text": "blush",
+          "weight": 3
+        },
+        {
+          "text": "shy_smile",
+          "weight": 3
+        },
+        {
+          "text": "sleepy",
+          "weight": 2
+        },
+        {
+          "text": "wink",
+          "weight": 1
+        }
+      ]
+    }
+  }
+}

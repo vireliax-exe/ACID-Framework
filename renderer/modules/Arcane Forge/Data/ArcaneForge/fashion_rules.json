@@ -1,0 +1,1778 @@
+{
+  "fashion_rules": {
+    "meta": {
+      "schema": "acidfw.arcaneforge.fashion_rules.v2",
+      "version": "2.0.0",
+      "notes": "v2 — slot_framework.slots fully populated, all 31 classes in class_influence_rules, origin_coherence_rules completed, suggestivity_unlocks added to primary slots."
+    },
+    "slot_framework": {
+      "primary_slots": [
+        "chest",
+        "legs"
+      ],
+      "secondary_slots": [
+        "torso",
+        "hips",
+        "feet"
+      ],
+      "tertiary_slots": [
+        "head",
+        "face",
+        "neck",
+        "shoulders",
+        "arms",
+        "hands",
+        "back",
+        "accessories"
+      ],
+      "slot_defaults": {
+        "head": {
+          "default_fill_probability": 0.35,
+          "can_be_empty": true
+        },
+        "face": {
+          "default_fill_probability": 0.15,
+          "can_be_empty": true
+        },
+        "neck": {
+          "default_fill_probability": 0.4,
+          "can_be_empty": true
+        },
+        "shoulders": {
+          "default_fill_probability": 0.35,
+          "can_be_empty": true
+        },
+        "chest": {
+          "default_fill_probability": 1.0,
+          "can_be_empty": true
+        },
+        "torso": {
+          "default_fill_probability": 0.55,
+          "can_be_empty": true
+        },
+        "waist": {
+          "default_fill_probability": 0.65,
+          "can_be_empty": true
+        },
+        "hips": {
+          "default_fill_probability": 0.55,
+          "can_be_empty": true
+        },
+        "legs": {
+          "default_fill_probability": 1.0,
+          "can_be_empty": true
+        },
+        "feet": {
+          "default_fill_probability": 0.8,
+          "can_be_empty": true
+        },
+        "arms": {
+          "default_fill_probability": 0.5,
+          "can_be_empty": true
+        },
+        "hands": {
+          "default_fill_probability": 0.35,
+          "can_be_empty": true
+        },
+        "back": {
+          "default_fill_probability": 0.3,
+          "can_be_empty": true
+        },
+        "accessories": {
+          "default_fill_probability": 0.75,
+          "can_be_empty": true
+        }
+      },
+      "slots": {
+        "head": {
+          "default_fill_probability": 0.35,
+          "can_be_empty": true,
+          "by_explicitness": {
+            "very_low": 0.3,
+            "low": 0.35,
+            "medium": 0.35,
+            "high": 0.25,
+            "extreme": 0.2
+          }
+        },
+        "face": {
+          "default_fill_probability": 0.15,
+          "can_be_empty": true,
+          "by_explicitness": {
+            "very_low": 0.15,
+            "low": 0.15,
+            "medium": 0.15,
+            "high": 0.1,
+            "extreme": 0.05
+          }
+        },
+        "neck": {
+          "default_fill_probability": 0.4,
+          "can_be_empty": true,
+          "by_explicitness": {
+            "very_low": 0.4,
+            "low": 0.45,
+            "medium": 0.5,
+            "high": 0.55,
+            "extreme": 0.6
+          }
+        },
+        "shoulders": {
+          "default_fill_probability": 0.35,
+          "can_be_empty": true,
+          "by_explicitness": {
+            "very_low": 0.4,
+            "low": 0.35,
+            "medium": 0.3,
+            "high": 0.2,
+            "extreme": 0.1
+          }
+        },
+        "chest": {
+          "default_fill_probability": 1.0,
+          "can_be_empty": true,
+          "by_explicitness": {
+            "very_low": 1.0,
+            "low": 1.0,
+            "medium": 1.0,
+            "high": 0.7,
+            "extreme": 0.45
+          },
+          "empty_resolution": "bare_chest",
+          "layer_order": [
+            "underwear",
+            "base_cloth",
+            "structured_cloth",
+            "armor_light",
+            "armor_heavy"
+          ],
+          "suggestivity_unlocks": {
+            "35": "underwear layer becomes valid primary",
+            "55": "bare_chest becomes valid resolution",
+            "70": "bare_chest requires no replacement"
+          }
+        },
+        "torso": {
+          "default_fill_probability": 0.55,
+          "can_be_empty": true,
+          "by_explicitness": {
+            "very_low": 0.7,
+            "low": 0.6,
+            "medium": 0.5,
+            "high": 0.3,
+            "extreme": 0.15
+          },
+          "layer_order": [
+            "structured_cloth",
+            "outerwear"
+          ]
+        },
+        "waist": {
+          "default_fill_probability": 0.65,
+          "can_be_empty": true,
+          "by_explicitness": {
+            "very_low": 0.7,
+            "low": 0.65,
+            "medium": 0.6,
+            "high": 0.5,
+            "extreme": 0.4
+          }
+        },
+        "hips": {
+          "default_fill_probability": 0.55,
+          "can_be_empty": true,
+          "by_explicitness": {
+            "very_low": 0.7,
+            "low": 0.55,
+            "medium": 0.45,
+            "high": 0.35,
+            "extreme": 0.2
+          },
+          "empty_resolution": "open_hips",
+          "suggestivity_unlocks": {
+            "55": "open_hips valid without legs covering"
+          }
+        },
+        "legs": {
+          "default_fill_probability": 1.0,
+          "can_be_empty": true,
+          "by_explicitness": {
+            "very_low": 1.0,
+            "low": 1.0,
+            "medium": 1.0,
+            "high": 0.72,
+            "extreme": 0.48
+          },
+          "empty_resolution": "bare_legs",
+          "layer_order": [
+            "underwear",
+            "base_cloth",
+            "structured_cloth",
+            "armor_light",
+            "armor_heavy"
+          ],
+          "suggestivity_unlocks": {
+            "50": "underwear_bottom becomes valid primary",
+            "55": "bare_legs with hips covered is valid",
+            "70": "bare_legs requires no replacement"
+          }
+        },
+        "feet": {
+          "default_fill_probability": 0.8,
+          "can_be_empty": true,
+          "by_explicitness": {
+            "very_low": 0.9,
+            "low": 0.85,
+            "medium": 0.8,
+            "high": 0.7,
+            "extreme": 0.55
+          },
+          "empty_resolution": "barefoot"
+        },
+        "arms": {
+          "default_fill_probability": 0.5,
+          "can_be_empty": true,
+          "by_explicitness": {
+            "very_low": 0.6,
+            "low": 0.55,
+            "medium": 0.5,
+            "high": 0.4,
+            "extreme": 0.3
+          }
+        },
+        "hands": {
+          "default_fill_probability": 0.35,
+          "can_be_empty": true,
+          "by_explicitness": {
+            "very_low": 0.35,
+            "low": 0.35,
+            "medium": 0.35,
+            "high": 0.3,
+            "extreme": 0.25
+          }
+        },
+        "back": {
+          "default_fill_probability": 0.3,
+          "can_be_empty": true,
+          "by_explicitness": {
+            "very_low": 0.35,
+            "low": 0.3,
+            "medium": 0.3,
+            "high": 0.25,
+            "extreme": 0.2
+          }
+        },
+        "accessories": {
+          "default_fill_probability": 0.75,
+          "can_be_empty": true,
+          "by_explicitness": {
+            "very_low": 0.65,
+            "low": 0.7,
+            "medium": 0.75,
+            "high": 0.8,
+            "extreme": 0.85
+          },
+          "note": "accessories increase at higher suggestivity — jewelry replaces clothing"
+        }
+      }
+    },
+    "explicitness_profiles": {
+      "very_low": {
+        "range": [
+          0,
+          15
+        ],
+        "slot_empty_probability_bonus": {
+          "chest": -1.0,
+          "legs": -1.0,
+          "torso": -0.3,
+          "hips": -0.15,
+          "feet": -0.1,
+          "arms": -0.1
+        },
+        "allowed_exposure": [
+          "none",
+          "low"
+        ],
+        "soft_allowed_exposure": [
+          "medium"
+        ],
+        "blocked_exposure": [
+          "high",
+          "max"
+        ],
+        "prefer_coverage": [
+          "medium",
+          "high",
+          "full"
+        ],
+        "min_filled_primary_slots": 2,
+        "min_filled_secondary_slots": 2,
+        "allow_underwear_as_outerwear": false,
+        "allow_bare_chest": false,
+        "allow_bare_legs": false,
+        "allow_open_hips_as_main_solution": false,
+        "sexy_tag_weight": 0.1,
+        "armor_fragmentation": 0.1
+      },
+      "low": {
+        "range": [
+          16,
+          35
+        ],
+        "slot_empty_probability_bonus": {
+          "chest": -0.8,
+          "legs": -0.8,
+          "torso": -0.2,
+          "hips": -0.05,
+          "feet": -0.05,
+          "arms": 0.0
+        },
+        "allowed_exposure": [
+          "none",
+          "low",
+          "medium"
+        ],
+        "soft_allowed_exposure": [
+          "high"
+        ],
+        "blocked_exposure": [
+          "max"
+        ],
+        "prefer_coverage": [
+          "medium",
+          "high"
+        ],
+        "min_filled_primary_slots": 2,
+        "min_filled_secondary_slots": 1,
+        "allow_underwear_as_outerwear": false,
+        "allow_bare_chest": false,
+        "allow_bare_legs": false,
+        "allow_open_hips_as_main_solution": false,
+        "sexy_tag_weight": 0.25,
+        "armor_fragmentation": 0.2
+      },
+      "medium": {
+        "range": [
+          36,
+          60
+        ],
+        "slot_empty_probability_bonus": {
+          "chest": -0.3,
+          "legs": -0.3,
+          "torso": 0.1,
+          "hips": 0.15,
+          "feet": 0.0,
+          "arms": 0.1
+        },
+        "allowed_exposure": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ],
+        "soft_allowed_exposure": [
+          "max"
+        ],
+        "blocked_exposure": [],
+        "prefer_coverage": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "min_filled_primary_slots": 1,
+        "min_filled_secondary_slots": 1,
+        "allow_underwear_as_outerwear": true,
+        "allow_bare_chest": false,
+        "allow_bare_legs": false,
+        "allow_open_hips_as_main_solution": true,
+        "sexy_tag_weight": 0.5,
+        "armor_fragmentation": 0.45
+      },
+      "high": {
+        "range": [
+          61,
+          85
+        ],
+        "slot_empty_probability_bonus": {
+          "chest": 0.15,
+          "legs": 0.1,
+          "torso": 0.25,
+          "hips": 0.35,
+          "feet": 0.0,
+          "arms": 0.2
+        },
+        "allowed_exposure": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ],
+        "soft_allowed_exposure": [],
+        "blocked_exposure": [],
+        "prefer_coverage": [
+          "none",
+          "low",
+          "medium"
+        ],
+        "min_filled_primary_slots": 1,
+        "min_filled_secondary_slots": 0,
+        "allow_underwear_as_outerwear": true,
+        "allow_bare_chest": true,
+        "allow_bare_legs": true,
+        "allow_open_hips_as_main_solution": true,
+        "sexy_tag_weight": 0.8,
+        "armor_fragmentation": 0.7
+      },
+      "extreme": {
+        "range": [
+          86,
+          100
+        ],
+        "slot_empty_probability_bonus": {
+          "chest": 0.35,
+          "legs": 0.3,
+          "torso": 0.45,
+          "hips": 0.55,
+          "feet": 0.05,
+          "arms": 0.3
+        },
+        "allowed_exposure": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ],
+        "soft_allowed_exposure": [],
+        "blocked_exposure": [],
+        "prefer_coverage": [
+          "none",
+          "low"
+        ],
+        "min_filled_primary_slots": 0,
+        "min_filled_secondary_slots": 0,
+        "allow_underwear_as_outerwear": true,
+        "allow_bare_chest": true,
+        "allow_bare_legs": true,
+        "allow_open_hips_as_main_solution": true,
+        "sexy_tag_weight": 1.0,
+        "armor_fragmentation": 0.9
+      }
+    },
+    "coverage_logic": {
+      "coverage_rank": {
+        "none": 0,
+        "low": 1,
+        "medium": 2,
+        "high": 3,
+        "full": 4
+      },
+      "exposure_rank": {
+        "none": 0,
+        "low": 1,
+        "medium": 2,
+        "high": 3,
+        "max": 4
+      },
+      "coverage_targets_by_explicitness": {
+        "0_15": {
+          "target_total_coverage_score_min": 11,
+          "target_total_coverage_score_max": 20
+        },
+        "16_35": {
+          "target_total_coverage_score_min": 9,
+          "target_total_coverage_score_max": 17
+        },
+        "36_60": {
+          "target_total_coverage_score_min": 6,
+          "target_total_coverage_score_max": 14
+        },
+        "61_85": {
+          "target_total_coverage_score_min": 3,
+          "target_total_coverage_score_max": 10
+        },
+        "86_100": {
+          "target_total_coverage_score_min": 0,
+          "target_total_coverage_score_max": 7
+        }
+      },
+      "primary_slot_safety_rules": [
+        {
+          "rule_id": "prevent_total_front_nudity_low_explicitness",
+          "if_explicitness_max": 60,
+          "require_at_least_one_filled_from": [
+            "chest",
+            "torso"
+          ],
+          "allow_override_with_tags": [
+            "holy_vestment",
+            "mage_robe",
+            "long_coat",
+            "travel_cloak"
+          ]
+        },
+        {
+          "rule_id": "prevent_total_lower_nudity_low_explicitness",
+          "if_explicitness_max": 60,
+          "require_at_least_one_filled_from": [
+            "legs",
+            "hips"
+          ],
+          "allow_override_with_tags": [
+            "long_skirt",
+            "ritual_skirt",
+            "overskirt",
+            "travel_cloak"
+          ]
+        }
+      ]
+    },
+    "layering_rules": {
+      "preferred_layer_order": [
+        "underwear",
+        "base_cloth",
+        "structured_cloth",
+        "armor_light",
+        "armor_heavy",
+        "outerwear",
+        "ornamental",
+        "accessory"
+      ],
+      "slot_layer_hints": {
+        "chest": {
+          "valid_progressions": [
+            [
+              "underwear"
+            ],
+            [
+              "underwear",
+              "base_cloth"
+            ],
+            [
+              "underwear",
+              "structured_cloth"
+            ],
+            [
+              "underwear",
+              "armor_light"
+            ],
+            [
+              "underwear",
+              "armor_heavy"
+            ],
+            [
+              "base_cloth",
+              "outerwear"
+            ],
+            [
+              "structured_cloth",
+              "outerwear"
+            ],
+            [
+              "armor_light",
+              "outerwear"
+            ],
+            [
+              "armor_heavy",
+              "outerwear"
+            ]
+          ]
+        },
+        "legs": {
+          "valid_progressions": [
+            [
+              "underwear"
+            ],
+            [
+              "base_cloth"
+            ],
+            [
+              "structured_cloth"
+            ],
+            [
+              "armor_light"
+            ],
+            [
+              "armor_heavy"
+            ],
+            [
+              "base_cloth",
+              "ornamental"
+            ],
+            [
+              "structured_cloth",
+              "ornamental"
+            ],
+            [
+              "armor_light",
+              "ornamental"
+            ]
+          ]
+        }
+      },
+      "layer_priority_resolution": {
+        "take_highest_priority_when_conflicting": true,
+        "allow_soft_conflicts_if_explicitness_above": 55,
+        "allow_armor_plus_revealing_mix_if_explicitness_above": 45
+      }
+    },
+    "incompatibility_rules": [
+      {
+        "rule_id": "helmet_vs_open_crown",
+        "type": "hard_block",
+        "if_has_any": [
+          "knight_helmet",
+          "samurai_helmet",
+          "crested_helm"
+        ],
+        "block_any": [
+          "tiara",
+          "circlet",
+          "flower_crown",
+          "laurel_wreath",
+          "noble_headpiece",
+          "horned_crown"
+        ]
+      },
+      {
+        "rule_id": "full_face_mask_vs_face_veil",
+        "type": "hard_block",
+        "if_has_any": [
+          "bone_mask",
+          "plague_mask",
+          "metal_face_guard"
+        ],
+        "block_any": [
+          "veil",
+          "dark_veil",
+          "coin_veil",
+          "half_mask",
+          "lace_half_mask"
+        ]
+      },
+      {
+        "rule_id": "heavy_chest_armor_vs_soft_bodice",
+        "type": "hard_block",
+        "if_has_any": [
+          "plate_cuirass",
+          "dragonbone_breastplate",
+          "arcane_rune_plate",
+          "samurai_dou"
+        ],
+        "block_any": [
+          "noble_bodice",
+          "priestess_bodice",
+          "leather_bustier",
+          "corset_top",
+          "underbust_corset",
+          "lace_bra",
+          "linen_bra",
+          "dancer_bra_top"
+        ]
+      },
+      {
+        "rule_id": "plate_legs_vs_soft_stockings",
+        "type": "hard_block",
+        "if_has_any": [
+          "plate_legs",
+          "samurai_leg_armor"
+        ],
+        "block_any": [
+          "lace_stockings",
+          "thighhigh_stockings",
+          "micro_skirt_fantasy"
+        ]
+      },
+      {
+        "rule_id": "sabatons_vs_barefoot",
+        "type": "hard_block",
+        "if_has_any": [
+          "plate_sabaton",
+          "samurai_suneate_boots"
+        ],
+        "block_any": [
+          "barefoot"
+        ]
+      },
+      {
+        "rule_id": "gauntlets_vs_lace_gloves",
+        "type": "hard_block",
+        "if_has_any": [
+          "gauntlets"
+        ],
+        "block_any": [
+          "lace_gloves",
+          "simple_gloves",
+          "fingerless_gloves",
+          "ritual_hand_chains",
+          "bracelet_stack"
+        ]
+      },
+      {
+        "rule_id": "armor_shoulders_vs_soft_shawl",
+        "type": "soft_block",
+        "if_has_any": [
+          "metal_pauldrons",
+          "layered_spaulders",
+          "bone_spike_shoulders"
+        ],
+        "block_any": [
+          "silk_shawl"
+        ]
+      },
+      {
+        "rule_id": "winter_fur_vs_open_dancer_chest_low_explicitness",
+        "type": "context_block",
+        "if_has_any": [
+          "fur_mantle",
+          "fur_cloak",
+          "winter_scarf",
+          "fur_boots"
+        ],
+        "block_any": [
+          "dancer_bra_top",
+          "silk_wrap_top",
+          "chainmail_bikini_top"
+        ],
+        "if_explicitness_max": 55
+      }
+    ],
+    "synergy_rules": [
+      {
+        "rule_id": "knight_set_synergy",
+        "type": "positive_weight",
+        "if_has_any": [
+          "plate_cuirass"
+        ],
+        "boost_any": [
+          "plate_legs",
+          "gauntlets",
+          "plate_sabaton",
+          "metal_pauldrons",
+          "long_cape",
+          "banner_backcloth"
+        ],
+        "weight_bonus": 2.0
+      },
+      {
+        "rule_id": "samurai_set_synergy",
+        "type": "positive_weight",
+        "if_has_any": [
+          "samurai_dou",
+          "samurai_helmet"
+        ],
+        "boost_any": [
+          "hakama",
+          "samurai_leg_armor",
+          "samurai_suneate_boots",
+          "lamellar_waist_guard"
+        ],
+        "weight_bonus": 2.0
+      },
+      {
+        "rule_id": "pirate_set_synergy",
+        "type": "positive_weight",
+        "if_has_any": [
+          "pirate_captain_coat",
+          "tricorn_hat"
+        ],
+        "boost_any": [
+          "open_front_shirt",
+          "knee_boots",
+          "captain_brooch",
+          "fingerless_gloves",
+          "belt_pouches"
+        ],
+        "weight_bonus": 1.6
+      },
+      {
+        "rule_id": "steampunk_set_synergy",
+        "type": "positive_weight",
+        "if_has_any": [
+          "steampunk_tailcoat",
+          "top_hat",
+          "goggles_headband"
+        ],
+        "boost_any": [
+          "tailored_vest",
+          "corset_belt",
+          "goggles_accessory",
+          "vial_bandolier",
+          "smith_work_gloves"
+        ],
+        "weight_bonus": 1.7
+      },
+      {
+        "rule_id": "holy_set_synergy",
+        "type": "positive_weight",
+        "if_has_any": [
+          "holy_vestment_outer",
+          "holy_pendant",
+          "priestess_bodice"
+        ],
+        "boost_any": [
+          "bead_prayer_necklace",
+          "prayer_beads_accessory",
+          "long_skirt",
+          "ritual_back_drape",
+          "tiara"
+        ],
+        "weight_bonus": 1.8
+      },
+      {
+        "rule_id": "occult_set_synergy",
+        "type": "positive_weight",
+        "if_has_any": [
+          "dark_ritual_robe",
+          "dark_veil",
+          "chain_neck_drape"
+        ],
+        "boost_any": [
+          "ritual_hand_chains",
+          "chain_back_drape",
+          "corset_top",
+          "lace_gloves",
+          "horned_crown"
+        ],
+        "weight_bonus": 1.8
+      },
+      {
+        "rule_id": "tribal_set_synergy",
+        "type": "positive_weight",
+        "if_has_any": [
+          "bone_headdress",
+          "bone_necklace",
+          "loincloth",
+          "cloth_arm_wraps"
+        ],
+        "boost_any": [
+          "bone_armguards",
+          "bone_hip_guard",
+          "feather_shoulder_drape",
+          "fur_mantle",
+          "bone_charms"
+        ],
+        "weight_bonus": 1.7
+      },
+      {
+        "rule_id": "dancer_set_synergy",
+        "type": "positive_weight",
+        "if_has_any": [
+          "dancer_bra_top",
+          "coin_belt",
+          "bead_hip_chains"
+        ],
+        "boost_any": [
+          "coin_jewelry_set",
+          "coin_veil",
+          "silk_arm_drapes",
+          "strapped_sandals",
+          "silk_wrap_top"
+        ],
+        "weight_bonus": 2.0
+      },
+      {
+        "rule_id": "court_set_synergy",
+        "type": "positive_weight",
+        "if_has_any": [
+          "noble_bodice",
+          "noble_coat",
+          "gemmed_collar"
+        ],
+        "boost_any": [
+          "court_slippers",
+          "fan_accessory",
+          "earrings",
+          "ring_set",
+          "noble_overskirt",
+          "silk_shawl"
+        ],
+        "weight_bonus": 1.7
+      }
+    ],
+    "explicitness_opening_rules": [
+      {
+        "rule_id": "allow_underwear_visible",
+        "if_explicitness_min": 40,
+        "effect": "underwear_can_be_primary_visible_layer"
+      },
+      {
+        "rule_id": "allow_chest_empty",
+        "if_explicitness_min": 70,
+        "effect": "chest_slot_can_resolve_to_bare_chest_without_replacement"
+      },
+      {
+        "rule_id": "allow_legs_empty",
+        "if_explicitness_min": 70,
+        "effect": "legs_slot_can_resolve_to_bare_legs_without_replacement"
+      },
+      {
+        "rule_id": "allow_hips_empty_as_final",
+        "if_explicitness_min": 55,
+        "effect": "hips_slot_can_be_empty_even_when_legs_are_revealing"
+      },
+      {
+        "rule_id": "allow_extreme_fragmented_armor",
+        "if_explicitness_min": 65,
+        "effect": "heavy_armor_piece_can_pair_with_high_exposure_piece_in_other_primary_slot"
+      },
+      {
+        "rule_id": "allow_fully_minimal_sets",
+        "if_explicitness_min": 85,
+        "effect": "primary_slots_may_both_resolve_to_none_or_low_coverage_if_other_rules_pass"
+      }
+    ],
+    "armor_fragmentation_rules": {
+      "description": "Permet le fantasy armor fragmenté sans imposer un set complet.",
+      "profiles": {
+        "low_fragmentation": {
+          "applies_explicitness_max": 35,
+          "require_if_has_any_heavy_armor": [
+            "legs_or_hips_covered",
+            "feet_covered",
+            "at_least_one_of_shoulders_or_arms_covered"
+          ]
+        },
+        "medium_fragmentation": {
+          "applies_explicitness_range": [
+            36,
+            60
+          ],
+          "require_if_has_any_heavy_armor": [
+            "legs_or_hips_covered"
+          ]
+        },
+        "high_fragmentation": {
+          "applies_explicitness_range": [
+            61,
+            100
+          ],
+          "allow_examples": [
+            "plate_cuirass + bare_legs",
+            "chainmail_top + loincloth",
+            "gauntlets + bare_chest + armored_leggings",
+            "samurai_helmet + open_torso + hakama"
+          ]
+        }
+      }
+    },
+    "class_influence_rules": {
+      "fighter": {
+        "boost_style_tags": [
+          "armor",
+          "martial",
+          "historical"
+        ],
+        "reduce_style_tags": [
+          "dancer"
+        ],
+        "preferred_slots": [
+          "chest",
+          "legs",
+          "shoulders",
+          "hands"
+        ],
+        "weight_bonus": 1.4
+      },
+      "barbarian": {
+        "boost_style_tags": [
+          "tribal",
+          "barbarian",
+          "primal",
+          "fur"
+        ],
+        "reduce_style_tags": [
+          "courtwear"
+        ],
+        "preferred_slots": [
+          "shoulders",
+          "hips",
+          "arms"
+        ],
+        "weight_bonus": 1.5
+      },
+      "paladin": {
+        "boost_style_tags": [
+          "holy",
+          "plate",
+          "ceremonial",
+          "radiant"
+        ],
+        "reduce_style_tags": [
+          "infernal",
+          "dark",
+          "revealing"
+        ],
+        "preferred_slots": [
+          "chest",
+          "shoulders",
+          "back"
+        ],
+        "weight_bonus": 1.45
+      },
+      "cleric": {
+        "boost_style_tags": [
+          "holy",
+          "ritual",
+          "ceremonial"
+        ],
+        "reduce_style_tags": [
+          "primal"
+        ],
+        "preferred_slots": [
+          "torso",
+          "neck",
+          "back"
+        ],
+        "weight_bonus": 1.5
+      },
+      "ranger": {
+        "boost_style_tags": [
+          "travelwear",
+          "ranger",
+          "utility",
+          "nature"
+        ],
+        "reduce_style_tags": [
+          "courtwear"
+        ],
+        "preferred_slots": [
+          "head",
+          "torso",
+          "feet",
+          "waist"
+        ],
+        "weight_bonus": 1.4
+      },
+      "rogue": {
+        "boost_style_tags": [
+          "rogue",
+          "dark_fantasy",
+          "townwear",
+          "utility"
+        ],
+        "reduce_style_tags": [
+          "holy"
+        ],
+        "preferred_slots": [
+          "head",
+          "face",
+          "hands",
+          "waist"
+        ],
+        "weight_bonus": 1.5
+      },
+      "monk": {
+        "boost_style_tags": [
+          "monk",
+          "martial",
+          "simple",
+          "cultural_fantasy"
+        ],
+        "reduce_style_tags": [
+          "heavy_armor"
+        ],
+        "preferred_slots": [
+          "arms",
+          "waist",
+          "feet"
+        ],
+        "weight_bonus": 1.4
+      },
+      "bard": {
+        "boost_style_tags": [
+          "performer",
+          "colorful",
+          "elegant",
+          "cultural"
+        ],
+        "reduce_style_tags": [
+          "heavy_armor",
+          "worker"
+        ],
+        "preferred_slots": [
+          "chest",
+          "torso",
+          "accessories"
+        ],
+        "weight_bonus": 1.35
+      },
+      "wizard": {
+        "boost_style_tags": [
+          "arcane",
+          "mage_robe",
+          "scholarly",
+          "runes"
+        ],
+        "reduce_style_tags": [
+          "tribal",
+          "armor_heavy"
+        ],
+        "preferred_slots": [
+          "chest",
+          "torso",
+          "accessories"
+        ],
+        "weight_bonus": 1.4
+      },
+      "warlock": {
+        "boost_style_tags": [
+          "occult",
+          "dark_fantasy",
+          "infernal",
+          "gothic"
+        ],
+        "reduce_style_tags": [
+          "holy",
+          "bright"
+        ],
+        "preferred_slots": [
+          "torso",
+          "accessories",
+          "back"
+        ],
+        "weight_bonus": 1.4
+      },
+      "druid": {
+        "boost_style_tags": [
+          "nature",
+          "druidic",
+          "tribal",
+          "organic"
+        ],
+        "reduce_style_tags": [
+          "metal_heavy",
+          "urban",
+          "dark_fantasy"
+        ],
+        "preferred_slots": [
+          "torso",
+          "accessories",
+          "back"
+        ],
+        "weight_bonus": 1.4
+      },
+      "artificer": {
+        "boost_style_tags": [
+          "steampunk",
+          "mechanical",
+          "leather_straps",
+          "gadget"
+        ],
+        "reduce_style_tags": [
+          "magic",
+          "flowing_robe",
+          "revealing"
+        ],
+        "preferred_slots": [
+          "chest",
+          "waist",
+          "accessories"
+        ],
+        "weight_bonus": 1.3
+      },
+      "merchant": {
+        "boost_style_tags": [
+          "merchant",
+          "quality",
+          "practical",
+          "urban_luxury"
+        ],
+        "reduce_style_tags": [
+          "armor_heavy",
+          "tribal",
+          "revealing"
+        ],
+        "preferred_slots": [
+          "chest",
+          "torso",
+          "accessories"
+        ],
+        "weight_bonus": 1.25
+      },
+      "noble": {
+        "boost_style_tags": [
+          "noble",
+          "luxury",
+          "formal",
+          "courtly"
+        ],
+        "reduce_style_tags": [
+          "commonwear",
+          "tribal",
+          "worn"
+        ],
+        "preferred_slots": [
+          "chest",
+          "torso",
+          "accessories",
+          "back"
+        ],
+        "weight_bonus": 1.4
+      },
+      "sorcerer": {
+        "boost_style_tags": [
+          "arcane",
+          "revealing",
+          "ornate",
+          "fantasy"
+        ],
+        "reduce_style_tags": [
+          "heavy_armor",
+          "worker"
+        ],
+        "preferred_slots": [
+          "chest",
+          "torso",
+          "neck"
+        ],
+        "weight_bonus": 1.3
+      },
+      "necromancer": {
+        "boost_style_tags": [
+          "dark_fantasy",
+          "bone",
+          "gothic",
+          "occult"
+        ],
+        "reduce_style_tags": [
+          "holy",
+          "bright",
+          "civilian_elite"
+        ],
+        "preferred_slots": [
+          "torso",
+          "accessories"
+        ],
+        "weight_bonus": 1.4
+      },
+      "bloodmage": {
+        "boost_style_tags": [
+          "dark_fantasy",
+          "ritual",
+          "arcane",
+          "revealing"
+        ],
+        "reduce_style_tags": [
+          "holy",
+          "bright"
+        ],
+        "preferred_slots": [
+          "chest",
+          "accessories"
+        ],
+        "weight_bonus": 1.3
+      },
+      "hexblade": {
+        "boost_style_tags": [
+          "dark_fantasy",
+          "armor",
+          "occult",
+          "gothic"
+        ],
+        "reduce_style_tags": [
+          "holy",
+          "tribal"
+        ],
+        "preferred_slots": [
+          "chest",
+          "shoulders",
+          "back"
+        ],
+        "weight_bonus": 1.4
+      },
+      "summoner": {
+        "boost_style_tags": [
+          "arcane",
+          "ritual",
+          "ornate",
+          "mystical"
+        ],
+        "reduce_style_tags": [
+          "common",
+          "worker"
+        ],
+        "preferred_slots": [
+          "torso",
+          "accessories",
+          "waist"
+        ],
+        "weight_bonus": 1.3
+      },
+      "assassin": {
+        "boost_style_tags": [
+          "dark",
+          "leather",
+          "stealth",
+          "minimal"
+        ],
+        "reduce_style_tags": [
+          "noble",
+          "ceremonial",
+          "loud"
+        ],
+        "preferred_slots": [
+          "chest",
+          "torso",
+          "hands"
+        ],
+        "weight_bonus": 1.5
+      },
+      "duelist": {
+        "boost_style_tags": [
+          "elegant",
+          "leather",
+          "noble",
+          "rapier_style"
+        ],
+        "reduce_style_tags": [
+          "heavy_armor",
+          "tribal"
+        ],
+        "preferred_slots": [
+          "chest",
+          "torso",
+          "waist"
+        ],
+        "weight_bonus": 1.3
+      },
+      "knight": {
+        "boost_style_tags": [
+          "plate",
+          "knightly",
+          "ceremonial",
+          "heraldic"
+        ],
+        "reduce_style_tags": [
+          "revealing",
+          "tribal",
+          "dark_fantasy"
+        ],
+        "preferred_slots": [
+          "chest",
+          "shoulders",
+          "back"
+        ],
+        "weight_bonus": 1.5
+      },
+      "shaman": {
+        "boost_style_tags": [
+          "tribal",
+          "ritual",
+          "bone",
+          "nature"
+        ],
+        "reduce_style_tags": [
+          "noble",
+          "formal",
+          "metal_heavy"
+        ],
+        "preferred_slots": [
+          "chest",
+          "accessories",
+          "head"
+        ],
+        "weight_bonus": 1.4
+      },
+      "alchemist": {
+        "boost_style_tags": [
+          "alchemist",
+          "vials",
+          "practical",
+          "stained"
+        ],
+        "reduce_style_tags": [
+          "heavy_armor",
+          "ceremonial"
+        ],
+        "preferred_slots": [
+          "chest",
+          "waist",
+          "accessories"
+        ],
+        "weight_bonus": 1.3
+      },
+      "peasant": {
+        "boost_style_tags": [
+          "commonwear",
+          "rural",
+          "simple",
+          "worn"
+        ],
+        "reduce_style_tags": [
+          "noble",
+          "luxury",
+          "armor_heavy"
+        ],
+        "preferred_slots": [
+          "chest",
+          "legs",
+          "waist"
+        ],
+        "weight_bonus": 1.2
+      },
+      "villager": {
+        "boost_style_tags": [
+          "commonwear",
+          "village",
+          "simple",
+          "folk"
+        ],
+        "reduce_style_tags": [
+          "noble",
+          "armor_heavy",
+          "fantasy"
+        ],
+        "preferred_slots": [
+          "chest",
+          "legs"
+        ],
+        "weight_bonus": 1.2
+      },
+      "cityfolk": {
+        "boost_style_tags": [
+          "townwear",
+          "merchant",
+          "practical",
+          "urban"
+        ],
+        "reduce_style_tags": [
+          "armor",
+          "tribal",
+          "fantasy_extreme"
+        ],
+        "preferred_slots": [
+          "chest",
+          "torso",
+          "legs"
+        ],
+        "weight_bonus": 1.2
+      },
+      "servant": {
+        "boost_style_tags": [
+          "commonwear",
+          "practical",
+          "neat",
+          "apron"
+        ],
+        "reduce_style_tags": [
+          "armor",
+          "noble",
+          "fantasy_extreme"
+        ],
+        "preferred_slots": [
+          "chest",
+          "torso",
+          "waist"
+        ],
+        "weight_bonus": 1.15
+      },
+      "innkeeper": {
+        "boost_style_tags": [
+          "tavern",
+          "practical",
+          "apron",
+          "commonwear"
+        ],
+        "reduce_style_tags": [
+          "armor",
+          "noble_extreme",
+          "fantasy"
+        ],
+        "preferred_slots": [
+          "chest",
+          "waist",
+          "torso"
+        ],
+        "weight_bonus": 1.15
+      },
+      "artisan": {
+        "boost_style_tags": [
+          "artisan",
+          "workwear",
+          "apron",
+          "practical"
+        ],
+        "reduce_style_tags": [
+          "noble",
+          "armor_heavy",
+          "fantasy"
+        ],
+        "preferred_slots": [
+          "chest",
+          "arms",
+          "waist"
+        ],
+        "weight_bonus": 1.15
+      },
+      "scholar": {
+        "boost_style_tags": [
+          "scholarly",
+          "robes",
+          "bookish",
+          "academic"
+        ],
+        "reduce_style_tags": [
+          "armor_heavy",
+          "tribal",
+          "revealing"
+        ],
+        "preferred_slots": [
+          "torso",
+          "accessories",
+          "chest"
+        ],
+        "weight_bonus": 1.2
+      },
+      "guard": {
+        "boost_style_tags": [
+          "armor",
+          "practical",
+          "guard_uniform",
+          "civic"
+        ],
+        "reduce_style_tags": [
+          "revealing",
+          "noble_extreme",
+          "fantasy_extreme"
+        ],
+        "preferred_slots": [
+          "chest",
+          "shoulders",
+          "legs"
+        ],
+        "weight_bonus": 1.3
+      }
+    },
+    "alignment_influence_rules": {
+      "paragon": {
+        "boost_style_tags": [
+          "holy",
+          "ceremonial",
+          "heroic",
+          "radiant"
+        ],
+        "reduce_style_tags": [
+          "infernal",
+          "dark_fantasy"
+        ],
+        "boost_piece_ids": [
+          "holy_pendant",
+          "holy_vestment_outer",
+          "tiara",
+          "long_cape",
+          "bead_prayer_necklace"
+        ],
+        "weight_bonus": 1.45
+      },
+      "neutral": {
+        "boost_style_tags": [
+          "commonwear",
+          "travelwear",
+          "fantasy",
+          "martial",
+          "townwear"
+        ],
+        "reduce_style_tags": [],
+        "boost_piece_ids": [
+          "simple_belt",
+          "travel_cloak",
+          "simple_tunic_top",
+          "simple_trousers"
+        ],
+        "weight_bonus": 1.2
+      },
+      "hellbound": {
+        "boost_style_tags": [
+          "dark_fantasy",
+          "infernal",
+          "occult",
+          "seductive"
+        ],
+        "reduce_style_tags": [
+          "holy"
+        ],
+        "boost_piece_ids": [
+          "horned_crown",
+          "dark_veil",
+          "dark_ritual_robe",
+          "chain_neck_drape",
+          "chain_back_drape",
+          "ritual_hand_chains"
+        ],
+        "weight_bonus": 1.5
+      }
+    },
+    "origin_coherence_rules": {
+      "description": "Soft rule — pieces from the same style family get a weight bonus when combined.",
+      "coherence_groups": {
+        "samurai_set": {
+          "pieces": [
+            "samurai_dou",
+            "samurai_helmet",
+            "samurai_leg_armor",
+            "samurai_suneate_boots",
+            "hakama",
+            "lamellar_waist_guard"
+          ],
+          "bonus": 1.8
+        },
+        "pirate_set": {
+          "pieces": [
+            "pirate_captain_coat",
+            "tricorn_hat",
+            "knee_boots",
+            "captain_brooch",
+            "open_front_shirt",
+            "fingerless_gloves"
+          ],
+          "bonus": 1.6
+        },
+        "knight_set": {
+          "pieces": [
+            "plate_cuirass",
+            "plate_legs",
+            "gauntlets",
+            "plate_sabaton",
+            "metal_pauldrons",
+            "knight_helmet",
+            "long_cape"
+          ],
+          "bonus": 1.8
+        },
+        "druid_nature_set": {
+          "pieces": [
+            "living_bark_chestpiece",
+            "flower_crown",
+            "cloth_arm_wraps",
+            "sandals",
+            "layered_ritual_skirt",
+            "ritual_back_drape"
+          ],
+          "bonus": 1.5
+        },
+        "dancer_set": {
+          "pieces": [
+            "dancer_bra_top",
+            "bead_hip_chains",
+            "coin_belt",
+            "thighhigh_stockings",
+            "anklet_straps",
+            "coin_jewelry_set",
+            "coin_veil"
+          ],
+          "bonus": 1.7
+        },
+        "mage_robe_set": {
+          "pieces": [
+            "mage_robe_outer",
+            "arcane_rune_plate",
+            "circlet",
+            "scroll_case",
+            "lace_gloves",
+            "knee_boots"
+          ],
+          "bonus": 1.5
+        },
+        "barbarian_set": {
+          "pieces": [
+            "fur_mantle",
+            "cloth_bindings",
+            "loincloth",
+            "leather_boots",
+            "bracers",
+            "open_shoulders"
+          ],
+          "bonus": 1.5
+        },
+        "gothic_noble_set": {
+          "pieces": [
+            "gothic_noble",
+            "lace_choker",
+            "lace_gloves",
+            "lace_stockings",
+            "dark_veil",
+            "long_cape"
+          ],
+          "bonus": 1.6
+        },
+        "tribal_set": {
+          "pieces": [
+            "bone_necklace",
+            "feather_headdress",
+            "cloth_arm_wraps",
+            "loinwrap_strips",
+            "strapped_sandals",
+            "bone_charms"
+          ],
+          "bonus": 1.5
+        },
+        "holy_paladin_set": {
+          "pieces": [
+            "plate_cuirass",
+            "holy_pendant",
+            "banner_backcloth",
+            "plate_legs",
+            "gauntlets",
+            "circlet"
+          ],
+          "bonus": 1.7
+        },
+        "steampunk_set": {
+          "pieces": [
+            "steampunk_tailcoat",
+            "goggles_headband",
+            "top_hat",
+            "gauntlets",
+            "goggles_accessory",
+            "vial_bandolier"
+          ],
+          "bonus": 1.6
+        },
+        "courtesan_set": {
+          "pieces": [
+            "corset_top",
+            "thighhigh_stockings",
+            "heeled_boots",
+            "lace_gloves",
+            "choker",
+            "silk_shawl"
+          ],
+          "bonus": 1.6
+        }
+      },
+      "soft_style_tags": {
+        "description": "Pieces sharing style_tags get a small coherence bonus",
+        "matching_bonus": 1.25,
+        "style_tag_fields": [
+          "tags"
+        ]
+      }
+    },
+    "generation_pipeline": {
+      "recommended_order": [
+        "determine_explicitness_profile",
+        "apply_class_influence",
+        "apply_alignment_influence",
+        "apply_origin_coherence_soft_weights",
+        "select_primary_slots",
+        "select_secondary_slots",
+        "select_tertiary_slots",
+        "apply_incompatibility_rules",
+        "apply_synergy_rules",
+        "check_total_coverage_window",
+        "reroll_if_needed"
+      ],
+      "reroll_conditions": [
+        "hard_incompatibility_detected",
+        "coverage_below_required_min_for_explicitness_profile",
+        "coverage_above_required_max_for_explicitness_profile",
+        "empty_primary_slots_not_allowed",
+        "too_many_same_style_tags_without_supporting_core"
+      ],
+      "max_rerolls": 12
+    }
+  }
+}

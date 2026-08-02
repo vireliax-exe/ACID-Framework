@@ -1,0 +1,6154 @@
+{
+  "schema": "acidfw/fashion_db.v2",
+  "type": "randomized_outfit_engine",
+  "notes": "V2 hyper-enriched modular fashion database for ACID Framework. Human fashion only. Built for fully randomized outfit generation with broad style coverage and stronger diversity than v1.",
+  "category_order": [
+    "onesies",
+    "outerwear",
+    "top",
+    "bottom",
+    "underwear",
+    "accessories: hair/head",
+    "accessories: face",
+    "accessories: neck",
+    "accessories: shoulders",
+    "accessories: arms",
+    "accessories: hands",
+    "accessories: chest/torso",
+    "accessories: waist",
+    "accessories: legwear",
+    "footwear",
+    "jewelry: face",
+    "jewelry: neck",
+    "jewelry: hands"
+  ],
+  "categories": {
+    "onesies": [
+      {
+        "tag": "tshirt_dress",
+        "weight": 1,
+        "styles": [
+          "modern",
+          "casual",
+          "summer"
+        ]
+      },
+      {
+        "tag": "sweater_dress",
+        "weight": 1,
+        "styles": [
+          "modern",
+          "casual",
+          "winter",
+          "autumn"
+        ]
+      },
+      {
+        "tag": "shirt_dress",
+        "weight": 1,
+        "styles": [
+          "modern",
+          "smart_casual",
+          "office",
+          "spring",
+          "summer"
+        ]
+      },
+      {
+        "tag": "wrap_dress",
+        "weight": 1,
+        "styles": [
+          "smart_casual",
+          "formal",
+          "romantic",
+          "spring",
+          "summer"
+        ]
+      },
+      {
+        "tag": "slip_dress",
+        "weight": 1,
+        "styles": [
+          "evening",
+          "cocktail",
+          "retro_90s",
+          "romantic",
+          "clubwear"
+        ]
+      },
+      {
+        "tag": "bodycon_dress",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "partywear",
+          "sexy",
+          "evening"
+        ]
+      },
+      {
+        "tag": "halter_dress",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "beachwear",
+          "cocktail",
+          "clubwear"
+        ]
+      },
+      {
+        "tag": "off_shoulder_dress",
+        "weight": 1,
+        "styles": [
+          "romantic",
+          "cocktail",
+          "coquette",
+          "summer"
+        ]
+      },
+      {
+        "tag": "tube_dress",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "partywear",
+          "retro_2000s",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "corset_dress",
+        "weight": 1,
+        "styles": [
+          "goth",
+          "soft_goth",
+          "partywear",
+          "designer"
+        ]
+      },
+      {
+        "tag": "babydoll_dress",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "summer"
+        ]
+      },
+      {
+        "tag": "sundress",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "spring",
+          "boho",
+          "travel"
+        ]
+      },
+      {
+        "tag": "maxi_dress",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "luxury",
+          "summer",
+          "travel",
+          "designer"
+        ]
+      },
+      {
+        "tag": "midi_dress",
+        "weight": 1,
+        "styles": [
+          "smart_casual",
+          "office",
+          "romantic",
+          "minimalist"
+        ]
+      },
+      {
+        "tag": "mini_dress",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "partywear",
+          "modern",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "cocktail_dress",
+        "weight": 1,
+        "styles": [
+          "cocktail",
+          "evening",
+          "formal"
+        ]
+      },
+      {
+        "tag": "evening_gown",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "evening",
+          "luxury",
+          "designer"
+        ]
+      },
+      {
+        "tag": "mermaid_gown",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "luxury",
+          "designer"
+        ]
+      },
+      {
+        "tag": "column_gown",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "evening",
+          "minimalist",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "ball_gown",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "luxury",
+          "designer",
+          "stage"
+        ]
+      },
+      {
+        "tag": "qipao",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "designer",
+          "evening",
+          "retro"
+        ]
+      },
+      {
+        "tag": "cheongsam",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "luxury",
+          "designer",
+          "retro"
+        ]
+      },
+      {
+        "tag": "kimono",
+        "weight": 1,
+        "styles": [
+          "festival",
+          "artsy",
+          "luxury",
+          "retro"
+        ]
+      },
+      {
+        "tag": "yukata",
+        "weight": 1,
+        "styles": [
+          "festival",
+          "summer",
+          "retro"
+        ]
+      },
+      {
+        "tag": "jumpsuit",
+        "weight": 1,
+        "styles": [
+          "modern",
+          "smart_casual",
+          "travel",
+          "minimalist"
+        ]
+      },
+      {
+        "tag": "tailored_jumpsuit",
+        "weight": 1,
+        "styles": [
+          "business",
+          "designer",
+          "cocktail",
+          "minimalist"
+        ]
+      },
+      {
+        "tag": "utility_jumpsuit",
+        "weight": 1,
+        "styles": [
+          "utility",
+          "techwear",
+          "military_style",
+          "outdoor"
+        ]
+      },
+      {
+        "tag": "flight_suit",
+        "weight": 1,
+        "styles": [
+          "military_style",
+          "utility",
+          "techwear"
+        ]
+      },
+      {
+        "tag": "boiler_suit",
+        "weight": 1,
+        "styles": [
+          "utility",
+          "streetwear",
+          "artsy"
+        ]
+      },
+      {
+        "tag": "romper",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "beachwear",
+          "travel",
+          "soft_street"
+        ]
+      },
+      {
+        "tag": "playsuit",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "y2k",
+          "coquette",
+          "festival"
+        ]
+      },
+      {
+        "tag": "bodysuit",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "dancewear",
+          "balletcore",
+          "cyberpunk"
+        ]
+      },
+      {
+        "tag": "leotard",
+        "weight": 1,
+        "styles": [
+          "dancewear",
+          "balletcore",
+          "stage",
+          "performer"
+        ]
+      },
+      {
+        "tag": "unitard",
+        "weight": 1,
+        "styles": [
+          "dancewear",
+          "stage",
+          "cyberpunk",
+          "sport"
+        ]
+      },
+      {
+        "tag": "catsuit",
+        "weight": 1,
+        "styles": [
+          "cyberpunk",
+          "clubwear",
+          "stage",
+          "performer"
+        ]
+      },
+      {
+        "tag": "latex_catsuit",
+        "weight": 1,
+        "styles": [
+          "cyberpunk",
+          "clubwear",
+          "stage"
+        ]
+      },
+      {
+        "tag": "pinafore_dress",
+        "weight": 1,
+        "styles": [
+          "school",
+          "academic",
+          "coquette"
+        ]
+      },
+      {
+        "tag": "apron_dress",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "artsy"
+        ]
+      },
+      {
+        "tag": "overall_dress",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "soft_street",
+          "artsy",
+          "retro_90s"
+        ]
+      },
+      {
+        "tag": "overalls",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "streetwear",
+          "artsy",
+          "retro_90s"
+        ]
+      },
+      {
+        "tag": "ski_suit",
+        "weight": 1,
+        "styles": [
+          "skiwear",
+          "winter",
+          "sport"
+        ]
+      },
+      {
+        "tag": "snowsuit",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "skiwear",
+          "outdoor"
+        ]
+      },
+      {
+        "tag": "raincoat_dress",
+        "weight": 1,
+        "styles": [
+          "rainy_day",
+          "artsy",
+          "designer"
+        ]
+      },
+      {
+        "tag": "tennis_dress",
+        "weight": 1,
+        "styles": [
+          "tennis",
+          "sport",
+          "summer"
+        ]
+      },
+      {
+        "tag": "golf_dress",
+        "weight": 1,
+        "styles": [
+          "golf",
+          "sport",
+          "smart_casual"
+        ]
+      },
+      {
+        "tag": "ballet_dress",
+        "weight": 1,
+        "styles": [
+          "balletcore",
+          "stage",
+          "performer"
+        ]
+      },
+      {
+        "tag": "idol_stage_dress",
+        "weight": 1,
+        "styles": [
+          "idol",
+          "stage",
+          "performer"
+        ]
+      },
+      {
+        "tag": "frilled_stage_dress",
+        "weight": 1,
+        "styles": [
+          "idol",
+          "coquette",
+          "stage"
+        ]
+      },
+      {
+        "tag": "sequined_dress",
+        "weight": 1,
+        "styles": [
+          "partywear",
+          "stage",
+          "clubwear",
+          "designer"
+        ]
+      },
+      {
+        "tag": "cutout_dress",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "cyberpunk",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "asymmetrical_dress",
+        "weight": 1,
+        "styles": [
+          "avant_garde",
+          "designer",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "architectural_dress",
+        "weight": 1,
+        "styles": [
+          "avant_garde",
+          "designer",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "cape_dress",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "formal",
+          "avant_garde"
+        ]
+      },
+      {
+        "tag": "tunic_dress",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "artsy",
+          "travel"
+        ]
+      },
+      {
+        "tag": "caftan",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "luxury",
+          "beachwear",
+          "travel"
+        ]
+      },
+      {
+        "tag": "robe_manteau",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "designer",
+          "formal"
+        ]
+      },
+      {
+        "tag": "nightgown",
+        "weight": 1,
+        "styles": [
+          "sleepwear",
+          "romantic",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "slip_nightdress",
+        "weight": 1,
+        "styles": [
+          "sleepwear",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "onesie_pajamas",
+        "weight": 1,
+        "styles": [
+          "sleepwear",
+          "loungewear"
+        ]
+      },
+      {
+        "tag": "thermal_onesie",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "loungewear",
+          "sleepwear"
+        ]
+      },
+      {
+        "tag": "sweatshirt_dress",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "streetwear",
+          "autumn",
+          "winter"
+        ]
+      },
+      {
+        "tag": "hoodie_dress",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "soft_street",
+          "streetwear",
+          "winter"
+        ]
+      },
+      {
+        "tag": "cami_dress",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "coquette",
+          "romantic",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "linen_dress",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "travel",
+          "minimalist",
+          "boho"
+        ]
+      },
+      {
+        "tag": "lace_dress",
+        "weight": 1,
+        "styles": [
+          "romantic",
+          "coquette",
+          "formal"
+        ]
+      },
+      {
+        "tag": "velvet_dress",
+        "weight": 1,
+        "styles": [
+          "goth",
+          "formal",
+          "winter",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "sequin_gown",
+        "weight": 1,
+        "styles": [
+          "partywear",
+          "evening",
+          "stage",
+          "designer"
+        ]
+      },
+      {
+        "tag": "halter_jumpsuit",
+        "weight": 1,
+        "styles": [
+          "cocktail",
+          "summer",
+          "designer"
+        ]
+      },
+      {
+        "tag": "strapless_jumpsuit",
+        "weight": 1,
+        "styles": [
+          "cocktail",
+          "partywear",
+          "designer"
+        ]
+      },
+      {
+        "tag": "denim_overalls",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "streetwear",
+          "retro_90s"
+        ]
+      },
+      {
+        "tag": "coverall",
+        "weight": 1,
+        "styles": [
+          "utility",
+          "artsy",
+          "outdoor"
+        ]
+      },
+      {
+        "tag": "apron_pinafore",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "uniform",
+          "artsy"
+        ]
+      },
+      {
+        "tag": "maid_dress",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "uniform",
+          "stage"
+        ]
+      },
+      {
+        "tag": "school_onepiece",
+        "weight": 1,
+        "styles": [
+          "school",
+          "academic",
+          "uniform"
+        ]
+      },
+      {
+        "tag": "nurse_dress",
+        "weight": 1,
+        "styles": [
+          "uniform",
+          "retro",
+          "designer"
+        ]
+      },
+      {
+        "tag": "cheer_dress",
+        "weight": 1,
+        "styles": [
+          "stage",
+          "sport",
+          "idol"
+        ]
+      },
+      {
+        "tag": "figure_skating_dress",
+        "weight": 1,
+        "styles": [
+          "stage",
+          "sport",
+          "performer"
+        ]
+      },
+      {
+        "tag": "resort_gown",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "beachwear",
+          "travel"
+        ]
+      },
+      {
+        "tag": "beach_coverup_dress",
+        "weight": 1,
+        "styles": [
+          "beachwear",
+          "summer",
+          "travel"
+        ]
+      },
+      {
+        "tag": "smocked_dress",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "summer"
+        ]
+      },
+      {
+        "tag": "empire_waist_dress",
+        "weight": 1,
+        "styles": [
+          "romantic",
+          "coquette",
+          "formal"
+        ]
+      },
+      {
+        "tag": "drop_waist_dress",
+        "weight": 1,
+        "styles": [
+          "retro",
+          "designer",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "polo_dress",
+        "weight": 1,
+        "styles": [
+          "golf",
+          "smart_casual",
+          "summer"
+        ]
+      }
+    ],
+    "outerwear": [
+      {
+        "tag": "hoodie",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "streetwear",
+          "athleisure",
+          "soft_street"
+        ]
+      },
+      {
+        "tag": "oversized_hoodie",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "streetwear",
+          "soft_street",
+          "loungewear"
+        ]
+      },
+      {
+        "tag": "zip_hoodie",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "streetwear",
+          "retro_2000s",
+          "athleisure"
+        ]
+      },
+      {
+        "tag": "cropped_hoodie",
+        "weight": 1,
+        "styles": [
+          "soft_street",
+          "athleisure",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "sweatshirt",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "athleisure",
+          "loungewear"
+        ]
+      },
+      {
+        "tag": "oversized_sweater",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "loungewear",
+          "autumn",
+          "soft_street"
+        ]
+      },
+      {
+        "tag": "knit_cardigan",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "romantic",
+          "academic",
+          "coquette"
+        ]
+      },
+      {
+        "tag": "oversized_cardigan",
+        "weight": 1,
+        "styles": [
+          "soft_street",
+          "coquette",
+          "loungewear",
+          "academic"
+        ]
+      },
+      {
+        "tag": "cropped_cardigan",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "y2k",
+          "balletcore"
+        ]
+      },
+      {
+        "tag": "bolero",
+        "weight": 1,
+        "styles": [
+          "balletcore",
+          "romantic",
+          "designer",
+          "coquette"
+        ]
+      },
+      {
+        "tag": "shrug",
+        "weight": 1,
+        "styles": [
+          "balletcore",
+          "coquette",
+          "clubwear"
+        ]
+      },
+      {
+        "tag": "denim_jacket",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "streetwear",
+          "retro_90s",
+          "grunge"
+        ]
+      },
+      {
+        "tag": "cropped_denim_jacket",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "streetwear",
+          "retro_2000s"
+        ]
+      },
+      {
+        "tag": "bomber_jacket",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "retro_90s",
+          "techwear",
+          "modern"
+        ]
+      },
+      {
+        "tag": "varsity_jacket",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "school",
+          "retro_90s"
+        ]
+      },
+      {
+        "tag": "track_jacket",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "athleisure",
+          "retro_2000s",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "windbreaker",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "retro_80s",
+          "retro_90s",
+          "outdoor"
+        ]
+      },
+      {
+        "tag": "anorak",
+        "weight": 1,
+        "styles": [
+          "outdoor",
+          "hiking",
+          "rainy_day"
+        ]
+      },
+      {
+        "tag": "rain_jacket",
+        "weight": 1,
+        "styles": [
+          "rainy_day",
+          "outdoor",
+          "hiking"
+        ]
+      },
+      {
+        "tag": "puffer_jacket",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "streetwear",
+          "outdoor"
+        ]
+      },
+      {
+        "tag": "cropped_puffer_jacket",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "streetwear",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "fleece_jacket",
+        "weight": 1,
+        "styles": [
+          "outdoor",
+          "hiking",
+          "loungewear",
+          "winter"
+        ]
+      },
+      {
+        "tag": "trench_coat",
+        "weight": 1,
+        "styles": [
+          "office",
+          "business",
+          "rainy_day",
+          "designer"
+        ]
+      },
+      {
+        "tag": "long_coat",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "formal",
+          "luxury",
+          "minimalist"
+        ]
+      },
+      {
+        "tag": "pea_coat",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "business",
+          "academic"
+        ]
+      },
+      {
+        "tag": "wool_coat",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "business",
+          "luxury",
+          "minimalist"
+        ]
+      },
+      {
+        "tag": "cape_coat",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "designer",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "blazer",
+        "weight": 1,
+        "styles": [
+          "office",
+          "business",
+          "smart_casual",
+          "minimalist"
+        ]
+      },
+      {
+        "tag": "oversized_blazer",
+        "weight": 1,
+        "styles": [
+          "smart_casual",
+          "designer",
+          "modern",
+          "streetwear"
+        ]
+      },
+      {
+        "tag": "cropped_blazer",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "office",
+          "clubwear"
+        ]
+      },
+      {
+        "tag": "double_breasted_blazer",
+        "weight": 1,
+        "styles": [
+          "business",
+          "luxury",
+          "office"
+        ]
+      },
+      {
+        "tag": "suit_jacket",
+        "weight": 1,
+        "styles": [
+          "business",
+          "formal",
+          "designer"
+        ]
+      },
+      {
+        "tag": "tailcoat",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "stage",
+          "performer"
+        ]
+      },
+      {
+        "tag": "military_jacket",
+        "weight": 1,
+        "styles": [
+          "military_style",
+          "utility",
+          "punk"
+        ]
+      },
+      {
+        "tag": "field_jacket",
+        "weight": 1,
+        "styles": [
+          "utility",
+          "outdoor",
+          "military_style"
+        ]
+      },
+      {
+        "tag": "utility_jacket",
+        "weight": 1,
+        "styles": [
+          "utility",
+          "techwear",
+          "outdoor"
+        ]
+      },
+      {
+        "tag": "techwear_jacket",
+        "weight": 1,
+        "styles": [
+          "techwear",
+          "cyberpunk",
+          "utility"
+        ]
+      },
+      {
+        "tag": "cropped_techwear_jacket",
+        "weight": 1,
+        "styles": [
+          "techwear",
+          "cyberpunk",
+          "streetwear"
+        ]
+      },
+      {
+        "tag": "tactical_vest",
+        "weight": 1,
+        "styles": [
+          "techwear",
+          "utility",
+          "military_style"
+        ]
+      },
+      {
+        "tag": "leather_jacket",
+        "weight": 1,
+        "styles": [
+          "rock_chic",
+          "biker",
+          "punk",
+          "grunge"
+        ]
+      },
+      {
+        "tag": "biker_jacket",
+        "weight": 1,
+        "styles": [
+          "biker",
+          "rock_chic",
+          "punk"
+        ]
+      },
+      {
+        "tag": "moto_jacket",
+        "weight": 1,
+        "styles": [
+          "biker",
+          "streetwear",
+          "rock_chic"
+        ]
+      },
+      {
+        "tag": "fur_coat",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "designer",
+          "winter"
+        ]
+      },
+      {
+        "tag": "faux_fur_jacket",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "partywear",
+          "winter"
+        ]
+      },
+      {
+        "tag": "shawl",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "romantic",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "cape",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "designer",
+          "avant_garde",
+          "stage"
+        ]
+      },
+      {
+        "tag": "poncho",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "travel",
+          "outdoor"
+        ]
+      },
+      {
+        "tag": "kimono_jacket",
+        "weight": 1,
+        "styles": [
+          "artsy",
+          "festival",
+          "designer"
+        ]
+      },
+      {
+        "tag": "haori",
+        "weight": 1,
+        "styles": [
+          "festival",
+          "retro",
+          "artsy"
+        ]
+      },
+      {
+        "tag": "furisode_sleeves",
+        "weight": 1,
+        "styles": [
+          "stage",
+          "festival",
+          "designer"
+        ]
+      },
+      {
+        "tag": "apron",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "artsy",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "lab_coat",
+        "weight": 1,
+        "styles": [
+          "utility",
+          "techwear",
+          "artsy"
+        ]
+      },
+      {
+        "tag": "chef_jacket",
+        "weight": 1,
+        "styles": [
+          "uniform",
+          "utility"
+        ]
+      },
+      {
+        "tag": "school_blazer",
+        "weight": 1,
+        "styles": [
+          "school",
+          "academic",
+          "uniform"
+        ]
+      },
+      {
+        "tag": "school_cardigan",
+        "weight": 1,
+        "styles": [
+          "school",
+          "coquette",
+          "academic"
+        ]
+      },
+      {
+        "tag": "maid_bolero",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "stage",
+          "uniform"
+        ]
+      },
+      {
+        "tag": "sequined_jacket",
+        "weight": 1,
+        "styles": [
+          "stage",
+          "partywear",
+          "designer"
+        ]
+      },
+      {
+        "tag": "cropped_fur_jacket",
+        "weight": 1,
+        "styles": [
+          "partywear",
+          "y2k",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "mesh_shrug",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "partywear",
+          "cyberpunk"
+        ]
+      },
+      {
+        "tag": "transparent_raincoat",
+        "weight": 1,
+        "styles": [
+          "rainy_day",
+          "designer",
+          "cyberpunk"
+        ]
+      },
+      {
+        "tag": "ski_jacket",
+        "weight": 1,
+        "styles": [
+          "skiwear",
+          "winter",
+          "sport"
+        ]
+      },
+      {
+        "tag": "snow_parka",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "skiwear",
+          "outdoor"
+        ]
+      },
+      {
+        "tag": "duster_coat",
+        "weight": 1,
+        "styles": [
+          "retro",
+          "boho",
+          "designer",
+          "travel"
+        ]
+      },
+      {
+        "tag": "linen_blazer",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "smart_casual",
+          "travel",
+          "office"
+        ]
+      },
+      {
+        "tag": "vest_jacket",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "techwear",
+          "utility"
+        ]
+      },
+      {
+        "tag": "cropped_vest",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "streetwear",
+          "soft_street"
+        ]
+      },
+      {
+        "tag": "waistcoat_outer",
+        "weight": 1,
+        "styles": [
+          "business",
+          "formal",
+          "designer"
+        ]
+      },
+      {
+        "tag": "quilted_jacket",
+        "weight": 1,
+        "styles": [
+          "autumn",
+          "winter",
+          "casual",
+          "outdoor"
+        ]
+      },
+      {
+        "tag": "duffle_coat",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "academic",
+          "casual"
+        ]
+      },
+      {
+        "tag": "shearling_jacket",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "biker",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "cropped_moto_jacket",
+        "weight": 1,
+        "styles": [
+          "biker",
+          "clubwear",
+          "rock_chic"
+        ]
+      },
+      {
+        "tag": "sequin_bolero",
+        "weight": 1,
+        "styles": [
+          "stage",
+          "partywear",
+          "idol"
+        ]
+      },
+      {
+        "tag": "opera_cape",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "luxury",
+          "stage"
+        ]
+      },
+      {
+        "tag": "utility_overshirt",
+        "weight": 1,
+        "styles": [
+          "utility",
+          "streetwear",
+          "casual"
+        ]
+      },
+      {
+        "tag": "flannel_overshirt",
+        "weight": 1,
+        "styles": [
+          "grunge",
+          "casual",
+          "autumn"
+        ]
+      },
+      {
+        "tag": "satin_bomber_jacket",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "partywear",
+          "streetwear"
+        ]
+      },
+      {
+        "tag": "longline_cardigan",
+        "weight": 1,
+        "styles": [
+          "minimalist",
+          "autumn",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "cashmere_cardigan",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "minimalist",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "cropped_shrug_cardigan",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "balletcore",
+          "summer"
+        ]
+      },
+      {
+        "tag": "parka",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "outdoor",
+          "streetwear"
+        ]
+      },
+      {
+        "tag": "shell_jacket",
+        "weight": 1,
+        "styles": [
+          "hiking",
+          "rainy_day",
+          "sport"
+        ]
+      },
+      {
+        "tag": "warmup_jacket",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "dancewear",
+          "athleisure"
+        ]
+      }
+    ],
+    "top": [
+      {
+        "tag": "tshirt",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "modern",
+          "summer"
+        ]
+      },
+      {
+        "tag": "oversized_tshirt",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "casual",
+          "grunge"
+        ]
+      },
+      {
+        "tag": "graphic_tshirt",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "punk",
+          "grunge",
+          "retro_90s"
+        ]
+      },
+      {
+        "tag": "band_tshirt",
+        "weight": 1,
+        "styles": [
+          "grunge",
+          "punk",
+          "rock_chic"
+        ]
+      },
+      {
+        "tag": "baby_tee",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "soft_street",
+          "retro_2000s"
+        ]
+      },
+      {
+        "tag": "long_sleeve_shirt",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "school",
+          "autumn"
+        ]
+      },
+      {
+        "tag": "waffle_top",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "loungewear",
+          "autumn"
+        ]
+      },
+      {
+        "tag": "henley_shirt",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "outdoor",
+          "autumn"
+        ]
+      },
+      {
+        "tag": "button_up_shirt",
+        "weight": 1,
+        "styles": [
+          "office",
+          "business",
+          "academic",
+          "smart_casual"
+        ]
+      },
+      {
+        "tag": "oversized_shirt",
+        "weight": 1,
+        "styles": [
+          "smart_casual",
+          "streetwear",
+          "sleepwear"
+        ]
+      },
+      {
+        "tag": "dress_shirt",
+        "weight": 1,
+        "styles": [
+          "business",
+          "formal",
+          "office"
+        ]
+      },
+      {
+        "tag": "blouse",
+        "weight": 1,
+        "styles": [
+          "office",
+          "romantic",
+          "coquette",
+          "academic"
+        ]
+      },
+      {
+        "tag": "ruffled_blouse",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "goth",
+          "academic"
+        ]
+      },
+      {
+        "tag": "victorian_blouse",
+        "weight": 1,
+        "styles": [
+          "goth",
+          "romantic",
+          "academic"
+        ]
+      },
+      {
+        "tag": "peasant_blouse",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "festival",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "off_shoulder_top",
+        "weight": 1,
+        "styles": [
+          "romantic",
+          "summer",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "cold_shoulder_top",
+        "weight": 1,
+        "styles": [
+          "partywear",
+          "modern",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "tank_top",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "casual",
+          "sport",
+          "retro_2000s"
+        ]
+      },
+      {
+        "tag": "ribbed_tank_top",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "y2k",
+          "summer"
+        ]
+      },
+      {
+        "tag": "camisole",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "sleepwear",
+          "romantic",
+          "summer"
+        ]
+      },
+      {
+        "tag": "lace_camisole",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "sleepwear",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "crop_top",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "summer",
+          "soft_street",
+          "clubwear"
+        ]
+      },
+      {
+        "tag": "halter_top",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "beachwear",
+          "partywear",
+          "retro_2000s"
+        ]
+      },
+      {
+        "tag": "tube_top",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "clubwear",
+          "summer"
+        ]
+      },
+      {
+        "tag": "bandeau_top",
+        "weight": 1,
+        "styles": [
+          "beachwear",
+          "summer",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "corset_top",
+        "weight": 1,
+        "styles": [
+          "goth",
+          "partywear",
+          "designer",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "bustier",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "designer",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "bodysuit_top",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "cyberpunk",
+          "dancewear"
+        ]
+      },
+      {
+        "tag": "knit_top",
+        "weight": 1,
+        "styles": [
+          "autumn",
+          "winter",
+          "minimalist",
+          "smart_casual"
+        ]
+      },
+      {
+        "tag": "fine_knit_top",
+        "weight": 1,
+        "styles": [
+          "office",
+          "business",
+          "minimalist"
+        ]
+      },
+      {
+        "tag": "turtleneck",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "business",
+          "minimalist",
+          "goth"
+        ]
+      },
+      {
+        "tag": "mock_neck_top",
+        "weight": 1,
+        "styles": [
+          "minimalist",
+          "modern",
+          "winter"
+        ]
+      },
+      {
+        "tag": "sweater",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "casual",
+          "academic"
+        ]
+      },
+      {
+        "tag": "cropped_sweater",
+        "weight": 1,
+        "styles": [
+          "soft_street",
+          "coquette",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "wrap_top",
+        "weight": 1,
+        "styles": [
+          "balletcore",
+          "romantic",
+          "designer"
+        ]
+      },
+      {
+        "tag": "sports_bra",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "athleisure",
+          "dancewear"
+        ]
+      },
+      {
+        "tag": "sports_top",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "athleisure",
+          "tennis",
+          "dancewear"
+        ]
+      },
+      {
+        "tag": "zip_top",
+        "weight": 1,
+        "styles": [
+          "athleisure",
+          "sport",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "compression_top",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "techwear"
+        ]
+      },
+      {
+        "tag": "polo_shirt",
+        "weight": 1,
+        "styles": [
+          "golf",
+          "tennis",
+          "smart_casual",
+          "school"
+        ]
+      },
+      {
+        "tag": "rugby_shirt",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "school",
+          "retro_90s"
+        ]
+      },
+      {
+        "tag": "vest_top",
+        "weight": 1,
+        "styles": [
+          "smart_casual",
+          "office",
+          "academic"
+        ]
+      },
+      {
+        "tag": "sweater_vest",
+        "weight": 1,
+        "styles": [
+          "academic",
+          "school",
+          "coquette"
+        ]
+      },
+      {
+        "tag": "waistcoat",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "business",
+          "designer"
+        ]
+      },
+      {
+        "tag": "mesh_top",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "partywear",
+          "cyberpunk"
+        ]
+      },
+      {
+        "tag": "sheer_top",
+        "weight": 1,
+        "styles": [
+          "partywear",
+          "designer",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "lace_top",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "goth",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "sequined_top",
+        "weight": 1,
+        "styles": [
+          "partywear",
+          "stage",
+          "designer"
+        ]
+      },
+      {
+        "tag": "metallic_top",
+        "weight": 1,
+        "styles": [
+          "cyberpunk",
+          "partywear",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "asymmetrical_top",
+        "weight": 1,
+        "styles": [
+          "avant_garde",
+          "designer",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "one_shoulder_top",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "cocktail",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "cutout_top",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "cyberpunk",
+          "designer"
+        ]
+      },
+      {
+        "tag": "tactical_top",
+        "weight": 1,
+        "styles": [
+          "techwear",
+          "utility",
+          "military_style"
+        ]
+      },
+      {
+        "tag": "thermal_top",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "outdoor",
+          "hiking"
+        ]
+      },
+      {
+        "tag": "rash_guard",
+        "weight": 1,
+        "styles": [
+          "beachwear",
+          "sport",
+          "summer"
+        ]
+      },
+      {
+        "tag": "ballet_leotard_top",
+        "weight": 1,
+        "styles": [
+          "balletcore",
+          "dancewear",
+          "stage"
+        ]
+      },
+      {
+        "tag": "idol_stage_top",
+        "weight": 1,
+        "styles": [
+          "idol",
+          "stage",
+          "performer"
+        ]
+      },
+      {
+        "tag": "maid_top",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "uniform",
+          "stage"
+        ]
+      },
+      {
+        "tag": "sailor_top",
+        "weight": 1,
+        "styles": [
+          "school",
+          "retro",
+          "coquette"
+        ]
+      },
+      {
+        "tag": "school_shirt",
+        "weight": 1,
+        "styles": [
+          "school",
+          "academic",
+          "uniform"
+        ]
+      },
+      {
+        "tag": "school_sweater",
+        "weight": 1,
+        "styles": [
+          "school",
+          "academic"
+        ]
+      },
+      {
+        "tag": "apron_top",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "artsy",
+          "uniform"
+        ]
+      },
+      {
+        "tag": "plunge_top",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "partywear",
+          "sexy"
+        ]
+      },
+      {
+        "tag": "cowl_neck_top",
+        "weight": 1,
+        "styles": [
+          "evening",
+          "designer",
+          "minimalist"
+        ]
+      },
+      {
+        "tag": "muscle_tank",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "streetwear",
+          "summer"
+        ]
+      },
+      {
+        "tag": "boatneck_top",
+        "weight": 1,
+        "styles": [
+          "romantic",
+          "minimalist",
+          "office"
+        ]
+      },
+      {
+        "tag": "square_neck_top",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "designer"
+        ]
+      },
+      {
+        "tag": "sweetheart_top",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "partywear",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "smocked_top",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "coquette",
+          "boho"
+        ]
+      },
+      {
+        "tag": "linen_shirt",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "travel",
+          "smart_casual"
+        ]
+      },
+      {
+        "tag": "cropped_button_up_shirt",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "streetwear",
+          "summer"
+        ]
+      },
+      {
+        "tag": "denim_shirt",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "retro_90s",
+          "travel"
+        ]
+      },
+      {
+        "tag": "plaid_shirt",
+        "weight": 1,
+        "styles": [
+          "grunge",
+          "casual",
+          "autumn"
+        ]
+      },
+      {
+        "tag": "satin_blouse",
+        "weight": 1,
+        "styles": [
+          "office",
+          "luxury",
+          "cocktail"
+        ]
+      },
+      {
+        "tag": "silk_blouse",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "business",
+          "designer"
+        ]
+      },
+      {
+        "tag": "tie_front_top",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "beachwear",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "ruched_top",
+        "weight": 1,
+        "styles": [
+          "partywear",
+          "clubwear",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "peplum_top",
+        "weight": 1,
+        "styles": [
+          "office",
+          "smart_casual",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "tunic_top",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "travel",
+          "artsy"
+        ]
+      },
+      {
+        "tag": "cropped_polo",
+        "weight": 1,
+        "styles": [
+          "tennis",
+          "y2k",
+          "soft_street"
+        ]
+      },
+      {
+        "tag": "halter_neck_top",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "partywear",
+          "designer"
+        ]
+      },
+      {
+        "tag": "athletic_tank",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "athleisure",
+          "tennis"
+        ]
+      },
+      {
+        "tag": "officer_shirt",
+        "weight": 1,
+        "styles": [
+          "military_style",
+          "uniform",
+          "utility"
+        ]
+      },
+      {
+        "tag": "vest_harness_top",
+        "weight": 1,
+        "styles": [
+          "techwear",
+          "cyberpunk",
+          "utility"
+        ]
+      },
+      {
+        "tag": "longline_blouse",
+        "weight": 1,
+        "styles": [
+          "minimalist",
+          "office",
+          "designer"
+        ]
+      },
+      {
+        "tag": "ruffle_sleeve_top",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "summer"
+        ]
+      }
+    ],
+    "bottom": [
+      {
+        "tag": "denim_jeans",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "streetwear",
+          "retro_90s"
+        ]
+      },
+      {
+        "tag": "skinny_jeans",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "rock_chic",
+          "biker"
+        ]
+      },
+      {
+        "tag": "straight_leg_jeans",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "modern",
+          "minimalist"
+        ]
+      },
+      {
+        "tag": "wide_leg_jeans",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "retro_90s",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "baggy_jeans",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "grunge",
+          "retro_90s",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "flared_jeans",
+        "weight": 1,
+        "styles": [
+          "retro_2000s",
+          "boho",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "ripped_jeans",
+        "weight": 1,
+        "styles": [
+          "grunge",
+          "punk",
+          "streetwear"
+        ]
+      },
+      {
+        "tag": "cargo_pants",
+        "weight": 1,
+        "styles": [
+          "utility",
+          "streetwear",
+          "techwear",
+          "military_style"
+        ]
+      },
+      {
+        "tag": "parachute_pants",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "y2k",
+          "techwear"
+        ]
+      },
+      {
+        "tag": "track_pants",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "athleisure",
+          "retro_2000s"
+        ]
+      },
+      {
+        "tag": "jogger_pants",
+        "weight": 1,
+        "styles": [
+          "athleisure",
+          "casual",
+          "loungewear"
+        ]
+      },
+      {
+        "tag": "sweatpants",
+        "weight": 1,
+        "styles": [
+          "loungewear",
+          "athleisure",
+          "casual"
+        ]
+      },
+      {
+        "tag": "leggings",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "athleisure",
+          "loungewear"
+        ]
+      },
+      {
+        "tag": "high_waist_leggings",
+        "weight": 1,
+        "styles": [
+          "athleisure",
+          "sport",
+          "dancewear"
+        ]
+      },
+      {
+        "tag": "flared_leggings",
+        "weight": 1,
+        "styles": [
+          "athleisure",
+          "y2k",
+          "balletcore"
+        ]
+      },
+      {
+        "tag": "biker_shorts",
+        "weight": 1,
+        "styles": [
+          "athleisure",
+          "sport",
+          "streetwear"
+        ]
+      },
+      {
+        "tag": "running_shorts",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "summer"
+        ]
+      },
+      {
+        "tag": "training_shorts",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "athleisure"
+        ]
+      },
+      {
+        "tag": "short_shorts",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "beachwear",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "denim_shorts",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "casual",
+          "streetwear"
+        ]
+      },
+      {
+        "tag": "tailored_shorts",
+        "weight": 1,
+        "styles": [
+          "smart_casual",
+          "summer",
+          "office"
+        ]
+      },
+      {
+        "tag": "bermuda_shorts",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "smart_casual",
+          "travel"
+        ]
+      },
+      {
+        "tag": "cargo_shorts",
+        "weight": 1,
+        "styles": [
+          "utility",
+          "outdoor",
+          "casual"
+        ]
+      },
+      {
+        "tag": "mini_skirt",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "clubwear",
+          "coquette",
+          "soft_street"
+        ]
+      },
+      {
+        "tag": "micro_skirt",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "partywear",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "pleated_skirt",
+        "weight": 1,
+        "styles": [
+          "school",
+          "coquette",
+          "academic",
+          "tennis"
+        ]
+      },
+      {
+        "tag": "tennis_skirt",
+        "weight": 1,
+        "styles": [
+          "tennis",
+          "sport",
+          "soft_street"
+        ]
+      },
+      {
+        "tag": "pencil_skirt",
+        "weight": 1,
+        "styles": [
+          "office",
+          "business",
+          "formal"
+        ]
+      },
+      {
+        "tag": "midi_skirt",
+        "weight": 1,
+        "styles": [
+          "smart_casual",
+          "romantic",
+          "office",
+          "minimalist"
+        ]
+      },
+      {
+        "tag": "maxi_skirt",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "romantic",
+          "travel"
+        ]
+      },
+      {
+        "tag": "flowy_skirt",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "romantic",
+          "festival"
+        ]
+      },
+      {
+        "tag": "layered_skirt",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "idol",
+          "stage"
+        ]
+      },
+      {
+        "tag": "ruffled_skirt",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "idol"
+        ]
+      },
+      {
+        "tag": "tulle_skirt",
+        "weight": 1,
+        "styles": [
+          "balletcore",
+          "coquette",
+          "designer"
+        ]
+      },
+      {
+        "tag": "leather_skirt",
+        "weight": 1,
+        "styles": [
+          "rock_chic",
+          "goth",
+          "clubwear"
+        ]
+      },
+      {
+        "tag": "cargo_skirt",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "techwear",
+          "utility"
+        ]
+      },
+      {
+        "tag": "asymmetrical_skirt",
+        "weight": 1,
+        "styles": [
+          "avant_garde",
+          "designer",
+          "clubwear"
+        ]
+      },
+      {
+        "tag": "wrap_skirt",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "summer",
+          "travel"
+        ]
+      },
+      {
+        "tag": "sarong",
+        "weight": 1,
+        "styles": [
+          "beachwear",
+          "summer",
+          "travel"
+        ]
+      },
+      {
+        "tag": "tailored_trousers",
+        "weight": 1,
+        "styles": [
+          "business",
+          "office",
+          "minimalist",
+          "designer"
+        ]
+      },
+      {
+        "tag": "wide_leg_trousers",
+        "weight": 1,
+        "styles": [
+          "minimalist",
+          "designer",
+          "business"
+        ]
+      },
+      {
+        "tag": "slim_pants",
+        "weight": 1,
+        "styles": [
+          "office",
+          "business",
+          "modern"
+        ]
+      },
+      {
+        "tag": "cigarette_pants",
+        "weight": 1,
+        "styles": [
+          "office",
+          "business",
+          "minimalist"
+        ]
+      },
+      {
+        "tag": "palazzo_pants",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "luxury",
+          "summer",
+          "designer"
+        ]
+      },
+      {
+        "tag": "linen_pants",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "travel",
+          "smart_casual"
+        ]
+      },
+      {
+        "tag": "corduroy_pants",
+        "weight": 1,
+        "styles": [
+          "autumn",
+          "academic",
+          "casual"
+        ]
+      },
+      {
+        "tag": "plaid_skirt",
+        "weight": 1,
+        "styles": [
+          "punk",
+          "school",
+          "academic"
+        ]
+      },
+      {
+        "tag": "plaid_pants",
+        "weight": 1,
+        "styles": [
+          "punk",
+          "grunge",
+          "retro_90s"
+        ]
+      },
+      {
+        "tag": "snow_pants",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "skiwear",
+          "outdoor"
+        ]
+      },
+      {
+        "tag": "hiking_pants",
+        "weight": 1,
+        "styles": [
+          "hiking",
+          "outdoor",
+          "utility"
+        ]
+      },
+      {
+        "tag": "ski_pants",
+        "weight": 1,
+        "styles": [
+          "skiwear",
+          "winter",
+          "sport"
+        ]
+      },
+      {
+        "tag": "dance_shorts",
+        "weight": 1,
+        "styles": [
+          "dancewear",
+          "stage",
+          "performer"
+        ]
+      },
+      {
+        "tag": "performance_shorts",
+        "weight": 1,
+        "styles": [
+          "stage",
+          "performer",
+          "idol"
+        ]
+      },
+      {
+        "tag": "bloomers",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "idol"
+        ]
+      },
+      {
+        "tag": "petticoat_skirt",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "idol",
+          "stage"
+        ]
+      },
+      {
+        "tag": "maid_skirt",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "uniform",
+          "stage"
+        ]
+      },
+      {
+        "tag": "school_skirt",
+        "weight": 1,
+        "styles": [
+          "school",
+          "uniform",
+          "academic"
+        ]
+      },
+      {
+        "tag": "paperbag_shorts",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "travel",
+          "smart_casual"
+        ]
+      },
+      {
+        "tag": "culottes",
+        "weight": 1,
+        "styles": [
+          "smart_casual",
+          "minimalist",
+          "travel"
+        ]
+      },
+      {
+        "tag": "capri_pants",
+        "weight": 1,
+        "styles": [
+          "retro_2000s",
+          "summer",
+          "travel"
+        ]
+      },
+      {
+        "tag": "cargo_joggers",
+        "weight": 1,
+        "styles": [
+          "techwear",
+          "streetwear",
+          "utility"
+        ]
+      },
+      {
+        "tag": "satin_shorts",
+        "weight": 1,
+        "styles": [
+          "sleepwear",
+          "partywear",
+          "summer"
+        ]
+      },
+      {
+        "tag": "skort",
+        "weight": 1,
+        "styles": [
+          "tennis",
+          "golf",
+          "school",
+          "soft_street"
+        ]
+      },
+      {
+        "tag": "bubble_skirt",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "y2k",
+          "designer"
+        ]
+      },
+      {
+        "tag": "godet_skirt",
+        "weight": 1,
+        "styles": [
+          "romantic",
+          "formal",
+          "designer"
+        ]
+      },
+      {
+        "tag": "mermaid_skirt",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "office",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "denim_mini_skirt",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "streetwear",
+          "retro_2000s"
+        ]
+      },
+      {
+        "tag": "pleated_mini_skirt",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "school",
+          "idol"
+        ]
+      },
+      {
+        "tag": "accordion_skirt",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "office",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "track_shorts",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "retro_80s",
+          "athleisure"
+        ]
+      },
+      {
+        "tag": "hot_pants",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "partywear",
+          "retro_2000s"
+        ]
+      },
+      {
+        "tag": "leather_pants",
+        "weight": 1,
+        "styles": [
+          "rock_chic",
+          "biker",
+          "clubwear"
+        ]
+      },
+      {
+        "tag": "split_hem_pants",
+        "weight": 1,
+        "styles": [
+          "minimalist",
+          "designer",
+          "modern"
+        ]
+      },
+      {
+        "tag": "thermal_pants",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "outdoor",
+          "hiking"
+        ]
+      },
+      {
+        "tag": "satin_trousers",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "luxury",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "utility_shorts",
+        "weight": 1,
+        "styles": [
+          "utility",
+          "outdoor",
+          "summer"
+        ]
+      },
+      {
+        "tag": "swim_shorts",
+        "weight": 1,
+        "styles": [
+          "beachwear",
+          "sport",
+          "summer"
+        ]
+      },
+      {
+        "tag": "legging_shorts",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "dancewear",
+          "athleisure"
+        ]
+      },
+      {
+        "tag": "frill_bloomers",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "idol",
+          "romantic"
+        ]
+      }
+    ],
+    "underwear": [
+      {
+        "tag": "bra",
+        "weight": 1,
+        "styles": [
+          "modern",
+          "casual",
+          "formal"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "sports_bra_underwear",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "athleisure"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "bralette",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "sleepwear"
+        ],
+        "moods": [
+          "soft"
+        ]
+      },
+      {
+        "tag": "lace_bra",
+        "weight": 1,
+        "styles": [
+          "romantic",
+          "coquette",
+          "luxury"
+        ],
+        "moods": [
+          "soft"
+        ]
+      },
+      {
+        "tag": "strapless_bra",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "partywear",
+          "clubwear"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "push_up_bra",
+        "weight": 1,
+        "styles": [
+          "partywear",
+          "clubwear",
+          "retro_2000s"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "bikini_top_underwear",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "beachwear"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "panties",
+        "weight": 1,
+        "styles": [
+          "modern",
+          "casual",
+          "formal"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "lace_panties",
+        "weight": 1,
+        "styles": [
+          "romantic",
+          "coquette",
+          "luxury"
+        ],
+        "moods": [
+          "soft"
+        ]
+      },
+      {
+        "tag": "boyshorts",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "sport",
+          "loungewear"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "high_waist_panties",
+        "weight": 1,
+        "styles": [
+          "retro",
+          "coquette",
+          "romantic"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "thong",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "partywear"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "bloomers_underwear",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "idol"
+        ],
+        "moods": [
+          "soft"
+        ]
+      },
+      {
+        "tag": "petticoat_shorts",
+        "weight": 1,
+        "styles": [
+          "idol",
+          "stage",
+          "coquette"
+        ],
+        "moods": [
+          "soft"
+        ]
+      },
+      {
+        "tag": "camisole_underlayer",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "sleepwear",
+          "romantic"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "slip_underlayer",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "romantic",
+          "vintage"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "thermal_underwear",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "outdoor",
+          "skiwear"
+        ],
+        "moods": [
+          "practical"
+        ]
+      },
+      {
+        "tag": "bodysuit_underlayer",
+        "weight": 1,
+        "styles": [
+          "techwear",
+          "cyberpunk",
+          "clubwear"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "seamless_bra",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "modern",
+          "minimalist"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "tshirt_bra",
+        "weight": 1,
+        "styles": [
+          "modern",
+          "office",
+          "casual"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "wireless_bra",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "loungewear",
+          "sleepwear"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "bralette_set",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "sleepwear"
+        ],
+        "moods": [
+          "soft"
+        ]
+      },
+      {
+        "tag": "lace_bodysuit_underwear",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "romantic",
+          "designer"
+        ],
+        "moods": [
+          "soft"
+        ]
+      },
+      {
+        "tag": "bikini_bottom_underwear",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "beachwear"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "high_cut_briefs",
+        "weight": 1,
+        "styles": [
+          "retro_80s",
+          "sport",
+          "beachwear"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "seamless_panties",
+        "weight": 1,
+        "styles": [
+          "modern",
+          "sport",
+          "minimalist"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "cotton_briefs",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "loungewear",
+          "sleepwear"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "satin_shorts_underlayer",
+        "weight": 1,
+        "styles": [
+          "sleepwear",
+          "romantic",
+          "luxury"
+        ],
+        "moods": [
+          "soft"
+        ]
+      }
+    ],
+    "accessories: hair/head": [
+      {
+        "tag": "beanie",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "grunge",
+          "winter"
+        ]
+      },
+      {
+        "tag": "beret",
+        "weight": 1,
+        "styles": [
+          "academic",
+          "artsy",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "baseball_cap",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "sport",
+          "streetwear"
+        ]
+      },
+      {
+        "tag": "dad_cap",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "streetwear",
+          "travel"
+        ]
+      },
+      {
+        "tag": "bucket_hat",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "festival",
+          "summer"
+        ]
+      },
+      {
+        "tag": "sun_hat",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "beachwear",
+          "boho"
+        ]
+      },
+      {
+        "tag": "wide_brim_hat",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "luxury",
+          "designer"
+        ]
+      },
+      {
+        "tag": "fedora",
+        "weight": 1,
+        "styles": [
+          "retro",
+          "designer",
+          "travel"
+        ]
+      },
+      {
+        "tag": "newsboy_cap",
+        "weight": 1,
+        "styles": [
+          "academic",
+          "retro_90s",
+          "artsy"
+        ]
+      },
+      {
+        "tag": "cabbie_hat",
+        "weight": 1,
+        "styles": [
+          "retro",
+          "artsy",
+          "streetwear"
+        ]
+      },
+      {
+        "tag": "cowboy_hat",
+        "weight": 1,
+        "styles": [
+          "festival",
+          "boho",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "straw_hat",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "travel",
+          "beachwear"
+        ]
+      },
+      {
+        "tag": "winter_hat",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "outdoor",
+          "skiwear"
+        ]
+      },
+      {
+        "tag": "headband",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "sport",
+          "school"
+        ]
+      },
+      {
+        "tag": "fabric_headband",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "summer",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "knotted_headband",
+        "weight": 1,
+        "styles": [
+          "romantic",
+          "summer",
+          "retro_90s"
+        ]
+      },
+      {
+        "tag": "hair_ribbon",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "idol"
+        ]
+      },
+      {
+        "tag": "hair_bow",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "idol",
+          "school"
+        ]
+      },
+      {
+        "tag": "hair_clip",
+        "weight": 1,
+        "styles": [
+          "modern",
+          "coquette",
+          "casual"
+        ]
+      },
+      {
+        "tag": "hairpins",
+        "weight": 1,
+        "styles": [
+          "modern",
+          "designer",
+          "casual"
+        ]
+      },
+      {
+        "tag": "butterfly_hairclips",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "retro_2000s",
+          "coquette"
+        ]
+      },
+      {
+        "tag": "barrette",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "academic"
+        ]
+      },
+      {
+        "tag": "scrunchie",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "sport",
+          "retro_90s"
+        ]
+      },
+      {
+        "tag": "lace_headpiece",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "goth"
+        ]
+      },
+      {
+        "tag": "maid_headdress",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "uniform",
+          "stage"
+        ]
+      },
+      {
+        "tag": "mini_top_hat",
+        "weight": 1,
+        "styles": [
+          "goth",
+          "designer",
+          "stage"
+        ]
+      },
+      {
+        "tag": "circlet",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "formal",
+          "stage"
+        ]
+      },
+      {
+        "tag": "tiara",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "luxury",
+          "stage"
+        ]
+      },
+      {
+        "tag": "crown_headpiece",
+        "weight": 1,
+        "styles": [
+          "stage",
+          "designer",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "veil_headpiece",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "goth",
+          "designer"
+        ]
+      },
+      {
+        "tag": "flower_crown",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "festival",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "laurel_headpiece",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "stage",
+          "formal"
+        ]
+      },
+      {
+        "tag": "visor",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "tennis",
+          "golf"
+        ]
+      },
+      {
+        "tag": "earmuffs",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "coquette",
+          "soft_street"
+        ]
+      },
+      {
+        "tag": "bandana",
+        "weight": 1,
+        "styles": [
+          "punk",
+          "streetwear",
+          "retro_90s"
+        ]
+      },
+      {
+        "tag": "headscarf",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "travel",
+          "retro"
+        ]
+      },
+      {
+        "tag": "satin_headband",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "ribbon_headband",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "idol",
+          "school"
+        ]
+      },
+      {
+        "tag": "double_hairclips",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "coquette",
+          "soft_street"
+        ]
+      },
+      {
+        "tag": "star_hairpins",
+        "weight": 1,
+        "styles": [
+          "idol",
+          "y2k",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "chain_headpiece",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "goth",
+          "clubwear"
+        ]
+      },
+      {
+        "tag": "halo_headpiece",
+        "weight": 1,
+        "styles": [
+          "stage",
+          "designer",
+          "idol"
+        ]
+      },
+      {
+        "tag": "baseball_helmet_cap",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "streetwear",
+          "retro_90s"
+        ]
+      },
+      {
+        "tag": "turban_headwrap",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "retro",
+          "designer"
+        ]
+      },
+      {
+        "tag": "balaclava",
+        "weight": 1,
+        "styles": [
+          "techwear",
+          "cyberpunk",
+          "winter"
+        ]
+      },
+      {
+        "tag": "hood_scarf",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "boho",
+          "travel"
+        ]
+      },
+      {
+        "tag": "pilot_cap",
+        "weight": 1,
+        "styles": [
+          "retro",
+          "military_style",
+          "outdoor"
+        ]
+      }
+    ],
+    "accessories: face": [
+      {
+        "tag": "glasses",
+        "weight": 1,
+        "styles": [
+          "academic",
+          "office",
+          "modern"
+        ]
+      },
+      {
+        "tag": "round_glasses",
+        "weight": 1,
+        "styles": [
+          "academic",
+          "artsy",
+          "retro"
+        ]
+      },
+      {
+        "tag": "square_glasses",
+        "weight": 1,
+        "styles": [
+          "office",
+          "business",
+          "modern"
+        ]
+      },
+      {
+        "tag": "oval_glasses",
+        "weight": 1,
+        "styles": [
+          "romantic",
+          "office",
+          "designer"
+        ]
+      },
+      {
+        "tag": "rimless_glasses",
+        "weight": 1,
+        "styles": [
+          "business",
+          "designer",
+          "minimalist"
+        ]
+      },
+      {
+        "tag": "cat_eye_glasses",
+        "weight": 1,
+        "styles": [
+          "retro",
+          "coquette",
+          "designer"
+        ]
+      },
+      {
+        "tag": "sunglasses",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "travel",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "aviator_sunglasses",
+        "weight": 1,
+        "styles": [
+          "biker",
+          "retro",
+          "travel"
+        ]
+      },
+      {
+        "tag": "narrow_sunglasses",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "cyberpunk",
+          "designer"
+        ]
+      },
+      {
+        "tag": "sport_sunglasses",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "outdoor",
+          "skiwear"
+        ]
+      },
+      {
+        "tag": "ski_goggles",
+        "weight": 1,
+        "styles": [
+          "skiwear",
+          "winter",
+          "sport"
+        ]
+      },
+      {
+        "tag": "visor_mask",
+        "weight": 1,
+        "styles": [
+          "cyberpunk",
+          "techwear",
+          "stage"
+        ]
+      },
+      {
+        "tag": "face_mask",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "techwear",
+          "cyberpunk"
+        ]
+      },
+      {
+        "tag": "black_face_mask",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "techwear",
+          "goth"
+        ]
+      },
+      {
+        "tag": "respirator_mask",
+        "weight": 1,
+        "styles": [
+          "cyberpunk",
+          "techwear"
+        ]
+      },
+      {
+        "tag": "half_mask",
+        "weight": 1,
+        "styles": [
+          "partywear",
+          "goth",
+          "designer"
+        ]
+      },
+      {
+        "tag": "lace_mask",
+        "weight": 1,
+        "styles": [
+          "goth",
+          "partywear",
+          "designer"
+        ]
+      },
+      {
+        "tag": "decorative_eye_mask",
+        "weight": 1,
+        "styles": [
+          "partywear",
+          "stage",
+          "designer"
+        ]
+      },
+      {
+        "tag": "monocle",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "retro",
+          "designer"
+        ]
+      },
+      {
+        "tag": "eyepatch",
+        "weight": 1,
+        "styles": [
+          "punk",
+          "cyberpunk",
+          "stage"
+        ]
+      },
+      {
+        "tag": "nose_strip",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "athleisure"
+        ]
+      },
+      {
+        "tag": "face_stickers",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "idol",
+          "festival"
+        ]
+      },
+      {
+        "tag": "star_face_stickers",
+        "weight": 1,
+        "styles": [
+          "idol",
+          "festival",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "heart_face_stickers",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "idol",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "gem_face_stickers",
+        "weight": 1,
+        "styles": [
+          "stage",
+          "designer",
+          "clubwear"
+        ]
+      },
+      {
+        "tag": "tinted_glasses",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "partywear",
+          "streetwear"
+        ]
+      },
+      {
+        "tag": "blue_light_glasses",
+        "weight": 1,
+        "styles": [
+          "modern",
+          "office",
+          "techwear"
+        ]
+      },
+      {
+        "tag": "chain_glasses",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "academic",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "safety_goggles",
+        "weight": 1,
+        "styles": [
+          "utility",
+          "techwear",
+          "artsy"
+        ]
+      },
+      {
+        "tag": "fashion_goggles",
+        "weight": 1,
+        "styles": [
+          "cyberpunk",
+          "y2k",
+          "clubwear"
+        ]
+      }
+    ],
+    "accessories: neck": [
+      {
+        "tag": "scarf",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "autumn",
+          "academic",
+          "travel"
+        ]
+      },
+      {
+        "tag": "knit_scarf",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "casual",
+          "coquette"
+        ]
+      },
+      {
+        "tag": "silk_scarf",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "designer",
+          "retro"
+        ]
+      },
+      {
+        "tag": "neck_ribbon",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "school",
+          "idol"
+        ]
+      },
+      {
+        "tag": "bow_tie",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "school",
+          "stage"
+        ]
+      },
+      {
+        "tag": "necktie",
+        "weight": 1,
+        "styles": [
+          "business",
+          "school",
+          "uniform",
+          "punk"
+        ]
+      },
+      {
+        "tag": "bolo_tie",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "retro",
+          "festival"
+        ]
+      },
+      {
+        "tag": "ascot",
+        "weight": 1,
+        "styles": [
+          "retro",
+          "designer",
+          "formal"
+        ]
+      },
+      {
+        "tag": "choker_collar",
+        "weight": 1,
+        "styles": [
+          "goth",
+          "punk",
+          "clubwear"
+        ]
+      },
+      {
+        "tag": "lace_choker",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "goth",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "ribbon_choker",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "idol",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "metal_choker",
+        "weight": 1,
+        "styles": [
+          "cyberpunk",
+          "punk",
+          "clubwear"
+        ]
+      },
+      {
+        "tag": "turtleneck_collar",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "minimalist",
+          "modern"
+        ]
+      },
+      {
+        "tag": "detachable_collar",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "academic",
+          "designer"
+        ]
+      },
+      {
+        "tag": "fur_stole",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "formal",
+          "winter"
+        ]
+      },
+      {
+        "tag": "beaded_collar",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "festival",
+          "designer"
+        ]
+      },
+      {
+        "tag": "layered_scarves",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "boho",
+          "travel"
+        ]
+      },
+      {
+        "tag": "chain_choker",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "cyberpunk",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "pearl_choker",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "luxury",
+          "formal"
+        ]
+      },
+      {
+        "tag": "neck_bow",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "school"
+        ]
+      },
+      {
+        "tag": "uniform_necktie",
+        "weight": 1,
+        "styles": [
+          "uniform",
+          "school",
+          "office"
+        ]
+      },
+      {
+        "tag": "frill_collar",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "goth",
+          "romantic"
+        ]
+      }
+    ],
+    "accessories: shoulders": [
+      {
+        "tag": "backpack",
+        "weight": 1,
+        "styles": [
+          "school",
+          "travel",
+          "casual",
+          "hiking"
+        ]
+      },
+      {
+        "tag": "mini_backpack",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "y2k",
+          "travel"
+        ]
+      },
+      {
+        "tag": "crossbody_bag",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "travel",
+          "streetwear"
+        ]
+      },
+      {
+        "tag": "messenger_bag",
+        "weight": 1,
+        "styles": [
+          "academic",
+          "casual",
+          "streetwear"
+        ]
+      },
+      {
+        "tag": "tote_bag",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "artsy",
+          "school"
+        ]
+      },
+      {
+        "tag": "structured_handbag",
+        "weight": 1,
+        "styles": [
+          "office",
+          "business",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "shoulder_bag",
+        "weight": 1,
+        "styles": [
+          "modern",
+          "smart_casual",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "hobo_bag",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "casual",
+          "travel"
+        ]
+      },
+      {
+        "tag": "camera_bag",
+        "weight": 1,
+        "styles": [
+          "travel",
+          "artsy",
+          "streetwear"
+        ]
+      },
+      {
+        "tag": "duffel_bag",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "travel",
+          "dancewear"
+        ]
+      },
+      {
+        "tag": "guitar_case",
+        "weight": 1,
+        "styles": [
+          "rock_chic",
+          "performer",
+          "stage"
+        ]
+      },
+      {
+        "tag": "capelet",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "designer",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "shoulder_cape",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "avant_garde",
+          "stage"
+        ]
+      },
+      {
+        "tag": "epaulettes",
+        "weight": 1,
+        "styles": [
+          "military_style",
+          "stage",
+          "designer"
+        ]
+      },
+      {
+        "tag": "fur_shawl",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "winter",
+          "formal"
+        ]
+      },
+      {
+        "tag": "blanket_scarf",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "travel",
+          "casual"
+        ]
+      },
+      {
+        "tag": "satchel_bag",
+        "weight": 1,
+        "styles": [
+          "academic",
+          "retro",
+          "school"
+        ]
+      },
+      {
+        "tag": "chain_shoulder_bag",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "partywear",
+          "designer"
+        ]
+      },
+      {
+        "tag": "mini_purse",
+        "weight": 1,
+        "styles": [
+          "partywear",
+          "coquette",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "clutch_bag",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "cocktail",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "tactical_backpack",
+        "weight": 1,
+        "styles": [
+          "utility",
+          "techwear",
+          "outdoor"
+        ]
+      },
+      {
+        "tag": "cape_shawl",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "romantic",
+          "designer"
+        ]
+      },
+      {
+        "tag": "violin_case",
+        "weight": 1,
+        "styles": [
+          "performer",
+          "stage",
+          "artsy"
+        ]
+      },
+      {
+        "tag": "laptop_bag",
+        "weight": 1,
+        "styles": [
+          "office",
+          "modern",
+          "business"
+        ]
+      }
+    ],
+    "accessories: arms": [
+      {
+        "tag": "detached_sleeves",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "clubwear",
+          "idol",
+          "cyberpunk"
+        ]
+      },
+      {
+        "tag": "arm_warmers",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "soft_street",
+          "balletcore",
+          "winter"
+        ]
+      },
+      {
+        "tag": "fingerless_arm_warmers",
+        "weight": 1,
+        "styles": [
+          "grunge",
+          "punk",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "mesh_sleeves",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "cyberpunk",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "lace_sleeves",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "goth"
+        ]
+      },
+      {
+        "tag": "sleeve_cuffs",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "uniform",
+          "designer"
+        ]
+      },
+      {
+        "tag": "armlet",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "stage",
+          "designer"
+        ]
+      },
+      {
+        "tag": "upper_arm_band",
+        "weight": 1,
+        "styles": [
+          "festival",
+          "boho",
+          "cyberpunk"
+        ]
+      },
+      {
+        "tag": "bicep_strap",
+        "weight": 1,
+        "styles": [
+          "techwear",
+          "cyberpunk",
+          "utility"
+        ]
+      },
+      {
+        "tag": "elbow_pads",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "techwear",
+          "utility"
+        ]
+      },
+      {
+        "tag": "sheer_arm_sleeves",
+        "weight": 1,
+        "styles": [
+          "partywear",
+          "designer",
+          "coquette"
+        ]
+      },
+      {
+        "tag": "armor_bracers",
+        "weight": 1,
+        "styles": [
+          "stage",
+          "designer",
+          "military_style"
+        ]
+      },
+      {
+        "tag": "frill_arm_cuffs",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "idol",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "printed_arm_sleeves",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "sport",
+          "cyberpunk"
+        ]
+      }
+    ],
+    "accessories: hands": [
+      {
+        "tag": "gloves",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "winter",
+          "designer"
+        ]
+      },
+      {
+        "tag": "long_gloves",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "evening",
+          "designer"
+        ]
+      },
+      {
+        "tag": "lace_gloves",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "goth",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "fingerless_gloves",
+        "weight": 1,
+        "styles": [
+          "punk",
+          "grunge",
+          "techwear"
+        ]
+      },
+      {
+        "tag": "leather_gloves",
+        "weight": 1,
+        "styles": [
+          "biker",
+          "formal",
+          "winter"
+        ]
+      },
+      {
+        "tag": "driving_gloves",
+        "weight": 1,
+        "styles": [
+          "retro",
+          "biker",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "mittens",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "coquette",
+          "casual"
+        ]
+      },
+      {
+        "tag": "bracelet",
+        "weight": 1,
+        "styles": [
+          "modern",
+          "romantic",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "stacked_bracelets",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "festival",
+          "artsy"
+        ]
+      },
+      {
+        "tag": "cuff_bracelet",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "cyberpunk",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "wristband",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "punk",
+          "streetwear"
+        ]
+      },
+      {
+        "tag": "sweatbands",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "retro_80s",
+          "tennis"
+        ]
+      },
+      {
+        "tag": "smartwatch",
+        "weight": 1,
+        "styles": [
+          "modern",
+          "sport",
+          "techwear"
+        ]
+      },
+      {
+        "tag": "watch",
+        "weight": 1,
+        "styles": [
+          "business",
+          "minimalist",
+          "modern"
+        ]
+      },
+      {
+        "tag": "opera_gloves",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "luxury",
+          "designer"
+        ]
+      },
+      {
+        "tag": "mesh_gloves",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "cyberpunk",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "studded_bracelet",
+        "weight": 1,
+        "styles": [
+          "punk",
+          "grunge",
+          "rock_chic"
+        ]
+      },
+      {
+        "tag": "beaded_bracelet",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "festival",
+          "coquette"
+        ]
+      },
+      {
+        "tag": "friendship_bracelet",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "festival",
+          "casual"
+        ]
+      },
+      {
+        "tag": "lace_wrist_cuffs",
+        "weight": 1,
+        "styles": [
+          "goth",
+          "coquette",
+          "romantic"
+        ]
+      }
+    ],
+    "accessories: chest/torso": [
+      {
+        "tag": "suspenders",
+        "weight": 1,
+        "styles": [
+          "academic",
+          "punk",
+          "retro"
+        ]
+      },
+      {
+        "tag": "chest_harness",
+        "weight": 1,
+        "styles": [
+          "techwear",
+          "cyberpunk",
+          "clubwear"
+        ]
+      },
+      {
+        "tag": "leather_harness",
+        "weight": 1,
+        "styles": [
+          "punk",
+          "clubwear",
+          "cyberpunk"
+        ]
+      },
+      {
+        "tag": "corset_belt_torso",
+        "weight": 1,
+        "styles": [
+          "goth",
+          "designer",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "brooch",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "academic",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "name_tag",
+        "weight": 1,
+        "styles": [
+          "uniform",
+          "office",
+          "utility"
+        ]
+      },
+      {
+        "tag": "badge",
+        "weight": 1,
+        "styles": [
+          "school",
+          "uniform",
+          "military_style"
+        ]
+      },
+      {
+        "tag": "medal_ribbon",
+        "weight": 1,
+        "styles": [
+          "military_style",
+          "stage",
+          "designer"
+        ]
+      },
+      {
+        "tag": "apron_bib",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "uniform",
+          "artsy"
+        ]
+      },
+      {
+        "tag": "body_chain_torso",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "beachwear",
+          "designer"
+        ]
+      },
+      {
+        "tag": "vest_harness",
+        "weight": 1,
+        "styles": [
+          "techwear",
+          "utility",
+          "cyberpunk"
+        ]
+      },
+      {
+        "tag": "chest_ribbon",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "idol",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "necktie_pin",
+        "weight": 1,
+        "styles": [
+          "business",
+          "formal",
+          "uniform"
+        ]
+      },
+      {
+        "tag": "decorative_brooch_cluster",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "designer",
+          "formal"
+        ]
+      },
+      {
+        "tag": "idol_bow_bib",
+        "weight": 1,
+        "styles": [
+          "idol",
+          "stage",
+          "coquette"
+        ]
+      }
+    ],
+    "accessories: waist": [
+      {
+        "tag": "belt",
+        "weight": 1,
+        "styles": [
+          "modern",
+          "casual",
+          "business"
+        ],
+        "moods": [
+          "base"
+        ]
+      },
+      {
+        "tag": "leather_belt",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "business",
+          "biker"
+        ]
+      },
+      {
+        "tag": "statement_belt",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "partywear",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "corset_belt",
+        "weight": 1,
+        "styles": [
+          "goth",
+          "designer",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "obi_belt",
+        "weight": 1,
+        "styles": [
+          "festival",
+          "designer",
+          "retro"
+        ]
+      },
+      {
+        "tag": "utility_belt",
+        "weight": 1,
+        "styles": [
+          "utility",
+          "techwear",
+          "military_style"
+        ]
+      },
+      {
+        "tag": "holster_belt",
+        "weight": 1,
+        "styles": [
+          "techwear",
+          "cyberpunk",
+          "military_style"
+        ]
+      },
+      {
+        "tag": "chain_belt",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "punk",
+          "clubwear"
+        ]
+      },
+      {
+        "tag": "hip_bag",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "travel",
+          "sport"
+        ]
+      },
+      {
+        "tag": "fanny_pack",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "travel",
+          "retro_90s"
+        ]
+      },
+      {
+        "tag": "apron_tie",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "uniform",
+          "artsy"
+        ]
+      },
+      {
+        "tag": "side_pouch",
+        "weight": 1,
+        "styles": [
+          "techwear",
+          "utility",
+          "cyberpunk"
+        ]
+      },
+      {
+        "tag": "double_belt",
+        "weight": 1,
+        "styles": [
+          "punk",
+          "streetwear",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "rope_belt",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "festival",
+          "travel"
+        ]
+      },
+      {
+        "tag": "belt_bag",
+        "weight": 1,
+        "styles": [
+          "travel",
+          "streetwear",
+          "utility"
+        ]
+      },
+      {
+        "tag": "dress_sash",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "romantic",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "waist_chain",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "beachwear",
+          "designer"
+        ]
+      }
+    ],
+    "accessories: legwear": [
+      {
+        "tag": "ankle_socks",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "sport",
+          "summer"
+        ]
+      },
+      {
+        "tag": "crew_socks",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "school",
+          "casual"
+        ]
+      },
+      {
+        "tag": "striped_socks",
+        "weight": 1,
+        "styles": [
+          "retro_90s",
+          "school",
+          "punk"
+        ]
+      },
+      {
+        "tag": "frilled_ankle_socks",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "idol"
+        ]
+      },
+      {
+        "tag": "knee_socks",
+        "weight": 1,
+        "styles": [
+          "school",
+          "coquette",
+          "academic"
+        ]
+      },
+      {
+        "tag": "thighhighs",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "goth",
+          "clubwear",
+          "soft_street"
+        ]
+      },
+      {
+        "tag": "striped_thighhighs",
+        "weight": 1,
+        "styles": [
+          "punk",
+          "grunge",
+          "goth"
+        ]
+      },
+      {
+        "tag": "fishnet_tights",
+        "weight": 1,
+        "styles": [
+          "punk",
+          "goth",
+          "clubwear"
+        ]
+      },
+      {
+        "tag": "tights",
+        "weight": 1,
+        "styles": [
+          "office",
+          "autumn",
+          "winter",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "opaque_tights",
+        "weight": 1,
+        "styles": [
+          "office",
+          "winter",
+          "minimalist"
+        ]
+      },
+      {
+        "tag": "patterned_tights",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "coquette",
+          "goth"
+        ]
+      },
+      {
+        "tag": "lace_tights",
+        "weight": 1,
+        "styles": [
+          "romantic",
+          "coquette",
+          "goth"
+        ]
+      },
+      {
+        "tag": "sheer_pantyhose",
+        "weight": 1,
+        "styles": [
+          "office",
+          "formal",
+          "cocktail"
+        ]
+      },
+      {
+        "tag": "stockings",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "romantic",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "garter_stockings",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "goth",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "leg_warmers",
+        "weight": 1,
+        "styles": [
+          "balletcore",
+          "retro_80s",
+          "y2k",
+          "dancewear"
+        ]
+      },
+      {
+        "tag": "compression_socks",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "hiking"
+        ]
+      },
+      {
+        "tag": "thermal_leggings",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "outdoor",
+          "skiwear"
+        ]
+      },
+      {
+        "tag": "stirrup_leggings",
+        "weight": 1,
+        "styles": [
+          "dancewear",
+          "retro_80s",
+          "athleisure"
+        ]
+      },
+      {
+        "tag": "frill_knee_socks",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "idol",
+          "school"
+        ]
+      },
+      {
+        "tag": "mesh_tights",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "cyberpunk",
+          "designer"
+        ]
+      },
+      {
+        "tag": "sparkle_tights",
+        "weight": 1,
+        "styles": [
+          "partywear",
+          "idol",
+          "stage"
+        ]
+      },
+      {
+        "tag": "ribbed_tights",
+        "weight": 1,
+        "styles": [
+          "autumn",
+          "winter",
+          "coquette"
+        ]
+      },
+      {
+        "tag": "striped_knee_socks",
+        "weight": 1,
+        "styles": [
+          "school",
+          "punk",
+          "retro_90s"
+        ]
+      },
+      {
+        "tag": "printed_stockings",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "goth",
+          "partywear"
+        ]
+      }
+    ],
+    "footwear": [
+      {
+        "tag": "sneakers",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "streetwear",
+          "sport"
+        ]
+      },
+      {
+        "tag": "low_top_sneakers",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "summer",
+          "soft_street"
+        ]
+      },
+      {
+        "tag": "high_top_sneakers",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "retro_90s",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "chunky_sneakers",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "streetwear",
+          "athleisure"
+        ]
+      },
+      {
+        "tag": "running_shoes",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "athleisure",
+          "travel"
+        ]
+      },
+      {
+        "tag": "training_shoes",
+        "weight": 1,
+        "styles": [
+          "sport",
+          "gym",
+          "dancewear"
+        ]
+      },
+      {
+        "tag": "tennis_shoes",
+        "weight": 1,
+        "styles": [
+          "tennis",
+          "sport"
+        ]
+      },
+      {
+        "tag": "golf_shoes",
+        "weight": 1,
+        "styles": [
+          "golf",
+          "sport"
+        ]
+      },
+      {
+        "tag": "trail_shoes",
+        "weight": 1,
+        "styles": [
+          "hiking",
+          "outdoor",
+          "travel"
+        ]
+      },
+      {
+        "tag": "combat_boots",
+        "weight": 1,
+        "styles": [
+          "punk",
+          "grunge",
+          "techwear",
+          "military_style"
+        ]
+      },
+      {
+        "tag": "ankle_boots",
+        "weight": 1,
+        "styles": [
+          "casual",
+          "office",
+          "autumn",
+          "rock_chic"
+        ]
+      },
+      {
+        "tag": "knee_boots",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "winter",
+          "clubwear"
+        ]
+      },
+      {
+        "tag": "thigh_boots",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "designer",
+          "goth"
+        ]
+      },
+      {
+        "tag": "biker_boots",
+        "weight": 1,
+        "styles": [
+          "biker",
+          "rock_chic",
+          "punk"
+        ]
+      },
+      {
+        "tag": "cowboy_boots",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "festival",
+          "retro"
+        ]
+      },
+      {
+        "tag": "chelsea_boots",
+        "weight": 1,
+        "styles": [
+          "smart_casual",
+          "office",
+          "minimalist"
+        ]
+      },
+      {
+        "tag": "platform_boots",
+        "weight": 1,
+        "styles": [
+          "goth",
+          "y2k",
+          "cyberpunk",
+          "clubwear"
+        ]
+      },
+      {
+        "tag": "snow_boots",
+        "weight": 1,
+        "styles": [
+          "winter",
+          "skiwear",
+          "outdoor"
+        ]
+      },
+      {
+        "tag": "hiking_boots",
+        "weight": 1,
+        "styles": [
+          "hiking",
+          "outdoor",
+          "travel"
+        ]
+      },
+      {
+        "tag": "loafers",
+        "weight": 1,
+        "styles": [
+          "school",
+          "office",
+          "academic",
+          "business"
+        ]
+      },
+      {
+        "tag": "oxford_shoes",
+        "weight": 1,
+        "styles": [
+          "academic",
+          "business",
+          "formal"
+        ]
+      },
+      {
+        "tag": "derby_shoes",
+        "weight": 1,
+        "styles": [
+          "business",
+          "formal",
+          "retro"
+        ]
+      },
+      {
+        "tag": "mary_janes",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "school",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "ballet_flats",
+        "weight": 1,
+        "styles": [
+          "balletcore",
+          "romantic",
+          "minimalist"
+        ]
+      },
+      {
+        "tag": "flats",
+        "weight": 1,
+        "styles": [
+          "romantic",
+          "office",
+          "summer"
+        ]
+      },
+      {
+        "tag": "mules",
+        "weight": 1,
+        "styles": [
+          "minimalist",
+          "luxury",
+          "summer"
+        ]
+      },
+      {
+        "tag": "slippers",
+        "weight": 1,
+        "styles": [
+          "loungewear",
+          "sleepwear",
+          "homewear"
+        ]
+      },
+      {
+        "tag": "heels",
+        "weight": 1,
+        "styles": [
+          "office",
+          "formal",
+          "cocktail",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "kitten_heels",
+        "weight": 1,
+        "styles": [
+          "office",
+          "romantic",
+          "designer"
+        ]
+      },
+      {
+        "tag": "stiletto_heels",
+        "weight": 1,
+        "styles": [
+          "cocktail",
+          "clubwear",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "platform_heels",
+        "weight": 1,
+        "styles": [
+          "retro_2000s",
+          "y2k",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "wedge_heels",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "boho",
+          "travel"
+        ]
+      },
+      {
+        "tag": "strappy_heels",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "evening",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "sandals",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "beachwear",
+          "travel"
+        ]
+      },
+      {
+        "tag": "flat_sandals",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "beachwear",
+          "boho"
+        ]
+      },
+      {
+        "tag": "gladiator_sandals",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "festival",
+          "designer"
+        ]
+      },
+      {
+        "tag": "flip_flops",
+        "weight": 1,
+        "styles": [
+          "beachwear",
+          "summer",
+          "casual"
+        ]
+      },
+      {
+        "tag": "geta",
+        "weight": 1,
+        "styles": [
+          "festival",
+          "retro"
+        ]
+      },
+      {
+        "tag": "tabi_boots",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "avant_garde",
+          "techwear"
+        ]
+      },
+      {
+        "tag": "platform_sneakers",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "streetwear",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "sock_boots",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "clubwear",
+          "modern"
+        ]
+      },
+      {
+        "tag": "mary_jane_heels",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "espadrilles",
+        "weight": 1,
+        "styles": [
+          "summer",
+          "travel",
+          "boho"
+        ]
+      },
+      {
+        "tag": "boat_shoes",
+        "weight": 1,
+        "styles": [
+          "travel",
+          "summer",
+          "smart_casual"
+        ]
+      },
+      {
+        "tag": "clogs",
+        "weight": 1,
+        "styles": [
+          "artsy",
+          "casual",
+          "retro"
+        ]
+      },
+      {
+        "tag": "heeled_booties",
+        "weight": 1,
+        "styles": [
+          "office",
+          "partywear",
+          "designer"
+        ]
+      },
+      {
+        "tag": "metallic_heels",
+        "weight": 1,
+        "styles": [
+          "partywear",
+          "designer",
+          "cyberpunk"
+        ]
+      },
+      {
+        "tag": "rave_boots",
+        "weight": 1,
+        "styles": [
+          "cyberpunk",
+          "clubwear",
+          "stage"
+        ]
+      }
+    ],
+    "jewelry: face": [
+      {
+        "tag": "earrings",
+        "weight": 1,
+        "styles": [
+          "modern",
+          "formal",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "stud_earrings",
+        "weight": 1,
+        "styles": [
+          "minimalist",
+          "office",
+          "modern"
+        ]
+      },
+      {
+        "tag": "pearl_earrings",
+        "weight": 1,
+        "styles": [
+          "romantic",
+          "luxury",
+          "formal"
+        ]
+      },
+      {
+        "tag": "hoop_earrings",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "partywear",
+          "streetwear"
+        ]
+      },
+      {
+        "tag": "drop_earrings",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "designer",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "chain_earrings",
+        "weight": 1,
+        "styles": [
+          "cyberpunk",
+          "punk",
+          "designer"
+        ]
+      },
+      {
+        "tag": "ear_cuff",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "cyberpunk",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "multiple_ear_piercings",
+        "weight": 1,
+        "styles": [
+          "punk",
+          "cyberpunk",
+          "streetwear"
+        ]
+      },
+      {
+        "tag": "nose_piercing",
+        "weight": 1,
+        "styles": [
+          "punk",
+          "streetwear",
+          "cyberpunk"
+        ]
+      },
+      {
+        "tag": "septum_ring",
+        "weight": 1,
+        "styles": [
+          "punk",
+          "grunge",
+          "cyberpunk"
+        ]
+      },
+      {
+        "tag": "lip_piercing",
+        "weight": 1,
+        "styles": [
+          "punk",
+          "cyberpunk",
+          "goth"
+        ]
+      },
+      {
+        "tag": "bridge_piercing",
+        "weight": 1,
+        "styles": [
+          "cyberpunk",
+          "punk"
+        ]
+      },
+      {
+        "tag": "eyebrow_piercing",
+        "weight": 1,
+        "styles": [
+          "punk",
+          "cyberpunk"
+        ]
+      },
+      {
+        "tag": "face_chain",
+        "weight": 1,
+        "styles": [
+          "designer",
+          "clubwear",
+          "stage"
+        ]
+      },
+      {
+        "tag": "pearl_face_chain",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "designer",
+          "stage"
+        ]
+      },
+      {
+        "tag": "gem_ear_cuff",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "designer",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "cross_earrings",
+        "weight": 1,
+        "styles": [
+          "goth",
+          "punk",
+          "rock_chic"
+        ]
+      },
+      {
+        "tag": "heart_earrings",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "y2k",
+          "romantic"
+        ]
+      }
+    ],
+    "jewelry: neck": [
+      {
+        "tag": "necklace",
+        "weight": 1,
+        "styles": [
+          "modern",
+          "formal",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "pendant_necklace",
+        "weight": 1,
+        "styles": [
+          "romantic",
+          "casual",
+          "boho"
+        ]
+      },
+      {
+        "tag": "layered_necklaces",
+        "weight": 1,
+        "styles": [
+          "y2k",
+          "partywear",
+          "boho"
+        ]
+      },
+      {
+        "tag": "pearl_necklace",
+        "weight": 1,
+        "styles": [
+          "formal",
+          "luxury",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "chain_necklace",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "punk",
+          "cyberpunk"
+        ]
+      },
+      {
+        "tag": "locket_necklace",
+        "weight": 1,
+        "styles": [
+          "romantic",
+          "vintage",
+          "coquette"
+        ]
+      },
+      {
+        "tag": "gem_choker",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "designer",
+          "stage"
+        ]
+      },
+      {
+        "tag": "body_chain_neck",
+        "weight": 1,
+        "styles": [
+          "clubwear",
+          "designer",
+          "beachwear"
+        ]
+      },
+      {
+        "tag": "collar_necklace",
+        "weight": 1,
+        "styles": [
+          "goth",
+          "designer",
+          "clubwear"
+        ]
+      },
+      {
+        "tag": "beaded_necklace",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "festival",
+          "travel"
+        ]
+      },
+      {
+        "tag": "ribbon_necklace",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "idol"
+        ]
+      },
+      {
+        "tag": "statement_necklace",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "designer",
+          "cocktail"
+        ]
+      }
+    ],
+    "jewelry: hands": [
+      {
+        "tag": "ring",
+        "weight": 1,
+        "styles": [
+          "modern",
+          "romantic",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "stacked_rings",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "partywear",
+          "designer"
+        ]
+      },
+      {
+        "tag": "signet_ring",
+        "weight": 1,
+        "styles": [
+          "business",
+          "retro",
+          "luxury"
+        ]
+      },
+      {
+        "tag": "gem_ring",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "formal",
+          "designer"
+        ]
+      },
+      {
+        "tag": "midi_rings",
+        "weight": 1,
+        "styles": [
+          "boho",
+          "y2k",
+          "partywear"
+        ]
+      },
+      {
+        "tag": "pearl_bracelet",
+        "weight": 1,
+        "styles": [
+          "luxury",
+          "formal",
+          "romantic"
+        ]
+      },
+      {
+        "tag": "charm_bracelet",
+        "weight": 1,
+        "styles": [
+          "coquette",
+          "romantic",
+          "y2k"
+        ]
+      },
+      {
+        "tag": "chain_bracelet",
+        "weight": 1,
+        "styles": [
+          "streetwear",
+          "punk",
+          "cyberpunk"
+        ]
+      }
+    ]
+  }
+}

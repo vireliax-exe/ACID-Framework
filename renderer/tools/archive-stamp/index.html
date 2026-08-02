@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Archive Stamp</title>
+
+<link rel="icon" type="image/png" href="../../../assets/acid-favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="archive-shell">
+
+<div class="archive-wallpaper-glow"></div>
+
+<header class="archive-header">
+
+<div class="archive-header-left">
+
+<div class="archive-kicker">
+SUBSYSTEM UTILITIES // ARCHIVE STAMP
+</div>
+
+<h1>ARCHIVE STAMP</h1>
+
+<div class="archive-subtitle">
+ACID-FW SUBJECTS CLASSIFICATION SYSTEM
+</div>
+
+<div class="archive-statusline">
+<span id="statusText">READY</span>
+<span class="status-cursor">▋</span>
+</div>
+
+</div>
+
+<div class="archive-header-right">
+
+<button id="watermarkLabBtn" class="header-btn">
+WATERMARK LAB
+</button>
+
+<button id="settingsBtn" class="header-btn">
+SETTINGS
+</button>
+
+<button id="backToMenuBtn" class="header-btn">
+RETURN TO MENU
+</button>
+
+</div>
+
+</header>
+
+<main class="archive-layout">
+
+<aside id="controlDeck" class="control-deck">
+
+<div class="deck-panel">
+<div class="deck-label">REGISTRY SCAN</div>
+<div class="deck-actions">
+<button id="scanBtn" class="deck-btn primary">
+SCAN
+</button>
+</div>
+</div>
+
+<div class="deck-panel">
+<div class="deck-label">PLACEMENT PRESET</div>
+
+<div id="batchPresetStatusText" class="inline-info compact-inline">
+NO PRESET LOADED
+</div>
+
+<div class="deck-actions preset-load-stack">
+<button class="deck-btn batch-preset-load" data-slot="slot1">
+LOAD P1
+</button>
+
+<button class="deck-btn batch-preset-load" data-slot="slot2">
+LOAD P2
+</button>
+
+<button class="deck-btn batch-preset-load" data-slot="slot3">
+LOAD P3
+</button>
+</div>
+</div>
+
+<div class="deck-panel">
+<div class="deck-label">SELECTION</div>
+
+<div class="selection-stats">
+<span id="galleryCountText">0 IMAGE(S) READY</span>
+<span id="selectionCountText">0 SELECTED</span>
+</div>
+
+<div class="deck-actions two-cols">
+<button id="selectAllBtn" class="deck-btn">
+SELECT ALL
+</button>
+
+<button id="clearSelectionBtn" class="deck-btn">
+CLEAR
+</button>
+</div>
+
+<div class="deck-actions">
+<button id="applyStampBtn" class="deck-btn danger">
+APPLY STAMP
+</button>
+</div>
+</div>
+
+</aside>
+
+<section id="registryPanel" class="gallery-section">
+
+<div class="gallery-header">
+<div class="gallery-title-block">
+<div class="gallery-kicker">
+PENDING SUBJECT OUTPUT
+</div>
+
+<h2>
+UNSTAMPED IMAGE REGISTRY
+</h2>
+</div>
+</div>
+
+<div id="galleryGrid" class="gallery-grid">
+<div class="empty-gallery">
+Configure folders in SETTINGS, then run a scan.
+</div>
+</div>
+
+</section>
+
+<section id="settingsPanel" class="gallery-section hidden">
+
+<div class="gallery-header">
+<div class="gallery-title-block">
+<div class="gallery-kicker">
+CONFIGURATION INTERFACE
+</div>
+
+<h2>
+ARCHIVE STAMP SETTINGS
+</h2>
+</div>
+</div>
+
+<div class="settings-body">
+
+<div class="settings-block">
+<div class="deck-label">SOURCE FOLDER</div>
+<div id="sourceFolderPath" class="path-box">
+Not set
+</div>
+<div class="deck-actions">
+<button id="changeSourceBtn" class="deck-btn">
+CHANGE SOURCE
+</button>
+</div>
+</div>
+
+<div class="settings-block">
+<div class="deck-label">EXPORT FOLDER</div>
+<div id="exportFolderPath" class="path-box">
+Not set
+</div>
+<div class="deck-actions">
+<button id="changeExportBtn" class="deck-btn">
+CHANGE EXPORT
+</button>
+</div>
+</div>
+
+<div class="settings-block">
+<div class="deck-label">WATERMARK ASSET</div>
+
+<div id="watermarkModeText" class="inline-info">
+DEFAULT // acid-fw-watermark.png
+</div>
+
+<div id="watermarkPathText" class="path-box compact">
+Using bundled default watermark
+</div>
+
+<div class="deck-actions two-cols">
+<button id="chooseWatermarkBtn" class="deck-btn">
+CUSTOM FILE
+</button>
+
+<button id="resetWatermarkBtn" class="deck-btn">
+USE DEFAULT
+</button>
+</div>
+
+<input id="watermarkFileInput" type="file" accept="image/*" hidden>
+</div>
+
+</div>
+
+</section>
+
+<section id="stampLabPanel" class="gallery-section hidden">
+
+<div class="gallery-header">
+<div class="gallery-title-block">
+<div class="gallery-kicker">
+WATERMARK LAB // FULLSCREEN RECOMMENDED
+</div>
+
+<h2>
+WATERMARK LAB
+</h2>
+</div>
+</div>
+
+<div class="stamp-lab-layout">
+
+<div class="lab-side-panel">
+
+<div class="deck-panel">
+<div class="lab-side-title">STAMP POSITION</div>
+
+<div class="position-grid">
+<button class="pos-btn lab-pos-btn" data-position="top-left">
+TOP LEFT
+</button>
+
+<button class="pos-btn lab-pos-btn" data-position="top-right">
+TOP RIGHT
+</button>
+
+<button class="pos-btn lab-pos-btn" data-position="center">
+CENTER
+</button>
+
+<button class="pos-btn lab-pos-btn" data-position="bottom-left">
+BOTTOM LEFT
+</button>
+
+<button class="pos-btn lab-pos-btn" data-position="bottom-right">
+BOTTOM RIGHT
+</button>
+</div>
+</div>
+
+<div class="deck-panel">
+<div class="slider-row">
+<div class="deck-label">OFFSET X</div>
+<div id="labOffsetXValue" class="slider-value">0</div>
+</div>
+<input id="labOffsetXSlider" class="slider" type="range" min="-4000" max="4000" step="1" value="0">
+
+<div class="slider-row second">
+<div class="deck-label">OFFSET Y</div>
+<div id="labOffsetYValue" class="slider-value">0</div>
+</div>
+<input id="labOffsetYSlider" class="slider" type="range" min="-4000" max="4000" step="1" value="0">
+</div>
+
+<div class="deck-panel">
+<div class="slider-row">
+<div class="deck-label">STAMP SCALE</div>
+<div id="labScaleValue" class="slider-value">25%</div>
+</div>
+<input id="labScaleSlider" class="slider" type="range" min="5" max="100" step="1" value="25">
+
+<div class="slider-row second">
+<div class="deck-label">OPACITY</div>
+<div id="labOpacityValue" class="slider-value">43%</div>
+</div>
+<input id="labOpacitySlider" class="slider" type="range" min="5" max="100" step="1" value="43">
+</div>
+
+<div class="deck-panel">
+<div class="lab-side-title">PLACEMENT PRESETS</div>
+
+<div class="preset-grid">
+<button class="deck-btn lab-preset-save" data-slot="slot1">SAVE P1</button>
+<button class="deck-btn lab-preset-load" data-slot="slot1">LOAD P1</button>
+
+<button class="deck-btn lab-preset-save" data-slot="slot2">SAVE P2</button>
+<button class="deck-btn lab-preset-load" data-slot="slot2">LOAD P2</button>
+
+<button class="deck-btn lab-preset-save" data-slot="slot3">SAVE P3</button>
+<button class="deck-btn lab-preset-load" data-slot="slot3">LOAD P3</button>
+</div>
+</div>
+
+<div class="deck-panel">
+<div class="deck-label">CURRENT IMAGE</div>
+
+<div class="selection-stats">
+<span id="labSelectedCountText">0 SELECTED</span>
+<span id="labCurrentFileText">NO IMAGE</span>
+</div>
+
+<div class="deck-actions">
+<button id="removeCurrentFromSelectionBtn" class="deck-btn">
+REMOVE CURRENT FROM SELECTION
+</button>
+</div>
+
+<div class="deck-actions">
+<button id="labApplyStampBtn" class="deck-btn danger">
+APPLY STAMP
+</button>
+</div>
+</div>
+
+</div>
+
+<div class="lab-main-panel">
+
+<div id="labThumbStrip" class="lab-thumb-strip">
+<div class="empty-lab">
+Select one or more images in the registry to use Watermark Lab.
+</div>
+</div>
+
+<div class="lab-stage">
+<button id="labPrevBtn" class="lab-nav-btn">
+◄ PREV
+</button>
+
+<div class="lab-preview-wrap">
+<div class="lab-corner tl"></div>
+<div class="lab-corner tr"></div>
+<div class="lab-corner bl"></div>
+<div class="lab-corner br"></div>
+
+<div class="lab-hud top-left">
+<div>SUBJECT PREVIEW</div>
+<div>WATERMARK TEST</div>
+</div>
+
+<div class="lab-hud top-right">
+<div id="labHudResText">NO DATA</div>
+<div id="labHudStampText">SCALE 0% // OPACITY 0%</div>
+</div>
+
+<div class="lab-hud bottom-left">
+<div id="labHudOffsetText">OFFSET X 0 // OFFSET Y 0</div>
+<div id="labHudPositionText">POSITION UNKNOWN</div>
+</div>
+
+<canvas id="labPreviewCanvas" width="1200" height="760"></canvas>
+</div>
+
+<button id="labNextBtn" class="lab-nav-btn">
+NEXT ►
+</button>
+</div>
+
+<div class="lab-meta">
+<span id="labImageIndexText">IMAGE 0 / 0</span>
+<span id="labImageNameText">NO IMAGE SELECTED</span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<footer class="archive-footer">
+
+<div class="ops-panel">
+
+<div class="ops-top">
+
+<div class="footer-label">
+PROCESS LOG
+</div>
+
+<div class="progress-bar-shell compact">
+<div id="progressBar" class="progress-bar-fill"></div>
+</div>
+
+</div>
+
+<div id="terminalLog" class="terminal-log compact"></div>
+
+</div>
+
+</footer>
+
+</div>
+
+<div class="crt-scanlines"></div>
+<div class="crt-vignette"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

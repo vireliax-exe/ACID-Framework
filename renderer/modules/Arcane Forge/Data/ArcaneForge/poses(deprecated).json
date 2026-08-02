@@ -1,0 +1,4520 @@
+{
+  "schema": "acidfw.arcaneforge.poses.v3",
+  "generated_for": "ACID Framework - Arcane Forge",
+  "version": "3.0.0",
+  "notes": "SFW + Ecchi + NSFW + Extreme only. Labels revus pour lisibilité app. Tags enrichis Danbooru-style courts + détails fluides pour Illustrious. NO clothing/nudity references. NO weapons. Gender ONLY when biologically impossible.",
+  "poses": {
+    "idle": [
+      {
+        "id": "idle_neutral_stand",
+        "label": "Idle - Neutral Stand",
+        "tags": ["standing", "neutral_posture", "arms_at_sides", "relaxed_shoulders", "balanced_weight"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "idle_relaxed_stand",
+        "label": "Idle - Relaxed Stand",
+        "tags": ["standing", "relaxed_posture", "weight_shift", "loose_shoulders", "casual"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "idle_hands_behind_back",
+        "label": "Idle - Hands Behind Back",
+        "tags": ["standing", "hands_behind_back", "upright", "confident", "straight_back"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "idle_looking_away",
+        "label": "Idle - Looking Away",
+        "tags": ["standing", "looking_away", "profile_view", "distant_gaze"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "idle_head_tilt",
+        "label": "Idle - Head Tilt",
+        "tags": ["standing", "head_tilt", "curious_expression", "soft_smile"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "idle_arms_crossed",
+        "label": "Idle - Arms Crossed",
+        "tags": ["standing", "arms_crossed", "composed", "defensive"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "idle_weight_shifted",
+        "label": "Idle - Weight Shifted",
+        "tags": ["standing", "hip_pop", "weight_shift", "casual"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "idle_looking_up",
+        "label": "Idle - Looking Up",
+        "tags": ["standing", "looking_up", "contemplative", "sky_gaze"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "idle_eyes_closed",
+        "label": "Idle - Eyes Closed",
+        "tags": ["standing", "eyes_closed", "serene", "peaceful"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "idle_chin_resting",
+        "label": "Idle - Chin Resting",
+        "tags": ["standing", "chin_rest", "pondering", "thoughtful"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "idle_ecchi_hand_hip_tilt",
+        "label": "Idle - Hand On Hip Tilt",
+        "tags": ["standing", "hand_on_hip", "hip_tilt", "inviting"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "idle_ecchi_back_arch",
+        "label": "Idle - Back Arch",
+        "tags": ["standing", "back_arched", "chest_forward", "sensual"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "idle_ecchi_finger_lip",
+        "label": "Idle - Finger On Lip",
+        "tags": ["standing", "finger_on_lip", "coy", "teasing"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "idle_ecchi_hair_tuck",
+        "label": "Idle - Hair Tuck Tease",
+        "tags": ["standing", "hair_tuck", "flirtatious"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "idle_nsfw_aroused_stand",
+        "label": "Idle - Aroused Stand",
+        "tags": ["standing", "aroused", "nipples_erect", "flushed_skin", "heavy_breathing"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["lustful"]
+      },
+      {
+        "id": "idle_nsfw_self_touch_standing",
+        "label": "Idle - Self Touch Standing",
+        "tags": ["standing", "hand_on_breast", "hand_on_thigh", "slow_caress"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["pleasure"]
+      },
+      {
+        "id": "idle_extreme_chained_overhead",
+        "label": "Idle - Chained Overhead",
+        "tags": ["standing", "wrists_chained_above", "arms_stretched", "helpless"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["helpless", "submissive"]
+      },
+      {
+        "id": "idle_extreme_whip_fresh_marks",
+        "label": "Idle - Fresh Whip Marks",
+        "tags": ["standing", "whip_welts", "blood_trails", "raised_lines"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["pain"]
+      },
+      {
+        "id": "idle_nsfw_breasts_squeezed",
+        "label": "Idle - Breasts Squeezed",
+        "tags": ["standing", "hands_squeezing_breasts", "nipples_pinch"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["pleasure"]
+      },
+      {
+        "id": "idle_nsfw_fingers_spreading",
+        "label": "Idle - Fingers Spreading",
+        "tags": ["standing", "fingers_spreading_labia", "exposed", "view_from_front"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["seductive"],
+        "gender": "female"
+      },
+      {
+        "id": "idle_nsfw_clit_circling",
+        "label": "Idle - Clit Circling",
+        "tags": ["standing", "fingers_circling_clit", "trembling_thighs", "moaning"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["ecstasy"],
+        "gender": "female"
+      },
+      {
+        "id": "idle_nsfw_ass_presented",
+        "label": "Idle - Ass Presented",
+        "tags": ["standing", "bent_over", "hands_spreading_asscheeks", "ass_focus", "view_from_behind", "looking_back_over_shoulder", "arched_back"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["teasing"]
+      },
+      {
+        "id": "idle_nsfw_ahegao_stand",
+        "label": "Idle - Ahegao Stand",
+        "tags": ["standing", "ahegao", "tongue_out", "eyes_rolled_back"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["lost_in_pleasure"]
+      },
+      {
+        "id": "idle_nsfw_dripping_arousal",
+        "label": "Idle - Dripping Arousal",
+        "tags": ["standing", "juices_dripping_thighs", "wet", "aroused"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["aroused"]
+      },
+      {
+        "id": "idle_nsfw_squirting_stand",
+        "label": "Idle - Squirting Stand",
+        "tags": ["standing", "squirting", "squirt_jet_powerful", "cyprine_spray", "trembling_legs"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "idle_nsfw_male_cock_stroke",
+        "label": "Idle - Male Cock Stroke",
+        "tags": ["standing", "hand_stroking_cock", "erect", "slow_stroke", "pre_cum_drip"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["lustful"],
+        "gender": "male"
+      },
+      {
+        "id": "idle_nsfw_male_urethral_rune",
+        "label": "Idle - Male Urethral Rune",
+        "tags": ["standing", "urethral_rune_glowing", "cock_twitching", "fluid_leak"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["overwhelmed"],
+        "gender": "male"
+      },
+      {
+        "id": "idle_nsfw_male_prostate_milking",
+        "label": "Idle - Male Prostate Milking",
+        "tags": ["standing", "prostate_milking", "milky_fluid_drip", "anal_stim"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["ecstasy"],
+        "gender": "male"
+      },
+      {
+        "id": "idle_nsfw_male_cum_inflation",
+        "label": "Idle - Male Cum Inflation",
+        "tags": ["standing", "cum_inflation", "belly_swollen", "hands_on_belly"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["pleasure"],
+        "gender": "male"
+      },
+      {
+        "id": "idle_nsfw_lactation",
+        "label": "Idle - Lactation",
+        "tags": ["standing", "milk_dripping", "breasts_squeezed", "flowing_milk"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["pleasure"],
+        "gender": "female"
+      },
+      {
+        "id": "idle_nsfw_belly_inflated",
+        "label": "Idle - Belly Inflation",
+        "tags": ["standing", "belly_swollen", "distended", "hands_on_belly"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["pleasure"]
+      },
+      {
+        "id": "idle_nsfw_creampie_drip",
+        "label": "Idle - Creampie Drip",
+        "tags": ["standing", "creampie_drip", "semen_leaking_thighs"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["used"]
+      },
+      {
+        "id": "idle_nsfw_armpit_raise",
+        "label": "Idle - Armpit Raised Tease",
+        "tags": ["standing", "armpit_raised", "exposed_armpit"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["teasing"]
+      },
+      {
+        "id": "idle_nsfw_feet_present",
+        "label": "Idle - Feet Presented",
+        "tags": ["standing", "foot_raised", "toes_pointed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["teasing"]
+      },
+      {
+        "id": "idle_nsfw_uro_stand",
+        "label": "Idle - Uro Release",
+        "tags": ["standing", "pissing_stream", "legs_apart"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["embarrassed"]
+      },
+      {
+        "id": "idle_extreme_vines_wrapping_full",
+        "label": "Idle - Vines Full Body",
+        "tags": ["standing", "vines_wrapping_body", "vines_penetrating", "tight_coiling"],
+        "suggestive_tags": ["extreme"],
+        "weight": 3,
+        "moods": ["bound", "overwhelmed"]
+      },
+      {
+        "id": "idle_extreme_pillory_locked",
+        "label": "Idle - Pillory Locked",
+        "tags": ["standing", "pillory_locked", "neck_wrists_locked"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["humiliated"]
+      },
+      {
+        "id": "idle_extreme_ritual_cuts_chest",
+        "label": "Idle - Ritual Chest Cuts",
+        "tags": ["standing", "ritual_cuts_chest", "blood_flowing"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["sacrificial"]
+      },
+      {
+        "id": "idle_extreme_demonic_possession",
+        "label": "Idle - Demonic Possession",
+        "tags": ["standing", "demonic_runes_glowing", "contorted_body"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["possessed"]
+      },
+      {
+        "id": "idle_extreme_tentacle_vines_penetration",
+        "label": "Idle - Tentacle Penetration",
+        "tags": ["standing", "tentacles_penetrating", "lifted_by_tentacles"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["violated", "ecstatic"]
+      },
+      {
+        "id": "idle_extreme_whip_full_body",
+        "label": "Idle - Full Body Whip Marks",
+        "tags": ["standing", "whip_welts_full_body", "blood_droplets"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["pain", "ecstatic"]
+      },
+      {
+        "id": "idle_extreme_sacrifice_offering",
+        "label": "Idle - Sacrifice Offering",
+        "tags": ["standing", "arms_raised_offering", "ritual_altar"],
+        "suggestive_tags": ["extreme"],
+        "weight": 1,
+        "moods": ["sacrificial"]
+      },
+      {
+        "id": "idle_extreme_petplay_collar",
+        "label": "Idle - Petplay Collar",
+        "tags": ["standing", "pet_collar_glowing", "submissive_posture"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["submissive"]
+      },
+      {
+        "id": "idle_extreme_mind_break",
+        "label": "Idle - Mind Break",
+        "tags": ["standing", "ahegao_mindbreak", "drooling_heavily", "eyes_rolled_back", "trembling"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["broken"]
+      },
+      {
+        "id": "idle_nsfw_facesitting",
+        "label": "Idle - Facesitting",
+        "tags": ["sitting", "facesitting", "thighs_smothering", "view_from_below", "aroused"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["dominant"]
+      },
+      {
+        "id": "idle_extreme_vines_choking",
+        "label": "Idle - Vines Choking",
+        "tags": ["standing", "vines_around_neck", "choking_tight", "gasping", "aroused"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["overwhelmed"]
+      },
+      {
+        "id": "idle_extreme_double_vines",
+        "label": "Idle - Double Vines Penetration",
+        "tags": ["standing", "double_vines_penetration", "vagina_and_anus", "stretched", "ecstasy"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["ecstasy"],
+        "gender": "female"
+      }
+    ],
+        "standing": [
+      {
+        "id": "stand_hands_on_hips",
+        "label": "Standing - Hands On Hips",
+        "tags": ["standing", "hands_on_hips", "confident", "wide_stance"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "stand_one_hand_hip",
+        "label": "Standing - One Hand On Hip",
+        "tags": ["standing", "one_hand_hip", "hip_tilt", "elegant"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "stand_pointing_forward",
+        "label": "Standing - Pointing Forward",
+        "tags": ["standing", "pointing_forward", "arm_extended", "commanding"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stand_arms_wide",
+        "label": "Standing - Arms Wide Open",
+        "tags": ["standing", "arms_wide", "welcoming", "open_chest"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stand_fist_pump",
+        "label": "Standing - Fist Pump",
+        "tags": ["standing", "fist_pump", "victorious", "raised_arm"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stand_salute",
+        "label": "Standing - Salute",
+        "tags": ["standing", "salute", "upright", "formal"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stand_over_shoulder",
+        "label": "Standing - Over The Shoulder",
+        "tags": ["standing", "looking_back_over_shoulder", "glance", "seductive"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stand_guard_attention",
+        "label": "Standing - Guard Attention",
+        "tags": ["standing", "guard_posture", "straight", "alert"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stand_waving",
+        "label": "Standing - Waving",
+        "tags": ["standing", "hand_raised_waving", "friendly"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stand_ecchi_stretch",
+        "label": "Standing - Arching Stretch",
+        "tags": ["standing", "arms_overhead", "back_arched", "chest_forward"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stand_ecchi_hip_pop",
+        "label": "Standing - Hip Pop",
+        "tags": ["standing", "hip_pop", "hand_on_thigh", "tease"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stand_ecchi_over_shoulder_wink",
+        "label": "Standing - Shoulder Wink",
+        "tags": ["standing", "looking_back", "wink", "flirtatious"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stand_ecchi_hand_on_chest",
+        "label": "Standing - Hand On Chest",
+        "tags": ["standing", "hand_on_chest", "accent_chest", "demure"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stand_ecchi_adjusting_cleavage",
+        "label": "Standing - Adjusting Cleavage",
+        "tags": ["standing", "hands_adjusting_chest", "accent_chest", "coy"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stand_ecchi_adjusting_legwear",
+        "label": "Standing - Adjusting Legwear",
+        "tags": ["standing", "hands_sliding_thighs", "accent_legs", "tease"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stand_ecchi_back_to_viewer",
+        "label": "Standing - Back Turned Glance",
+        "tags": ["standing", "back_to_viewer", "glance_over_shoulder"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stand_nsfw_nude_hips_forward",
+        "label": "Standing - Hips Forward",
+        "tags": ["standing", "hips_thrust_forward", "legs_apart", "inviting"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["seductive"]
+      },
+      {
+        "id": "stand_nsfw_breasts_cupped",
+        "label": "Standing - Breasts Cupped",
+        "tags": ["standing", "hands_cupping_breasts", "thumbs_on_nipples"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["teasing"]
+      },
+      {
+        "id": "stand_nsfw_nude_masturbating",
+        "label": "Standing - Masturbating",
+        "tags": ["standing", "fingers_inside_vagina", "legs_apart", "deep_penetration"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["ecstasy"],
+        "gender": "female"
+      },
+      {
+        "id": "stand_nsfw_nude_ass_spread",
+        "label": "Standing - Ass Spread",
+        "tags": ["standing", "bent_over", "hands_spreading_asscheeks", "ass_focus", "view_from_behind", "looking_back_over_shoulder", "arched_back"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["explicit"]
+      },
+      {
+        "id": "stand_nsfw_nude_climax_shaking",
+        "label": "Standing - Climax Shaking",
+        "tags": ["standing", "climax", "body_shaking", "juices_dripping"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"]
+      },
+      {
+        "id": "stand_nsfw_nude_spread_eagle",
+        "label": "Standing - Spread Eagle",
+        "tags": ["standing", "legs_wide", "arms_raised", "everything_exposed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["inviting"]
+      },
+      {
+        "id": "stand_nsfw_nude_tongue_ahegao",
+        "label": "Standing - Ahegao",
+        "tags": ["standing", "ahegao", "tongue_out", "eyes_crossed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["lost_in_pleasure"]
+      },
+      {
+        "id": "stand_nsfw_squirting_standing",
+        "label": "Standing - Squirting",
+        "tags": ["standing", "squirting", "squirt_jet_powerful", "cyprine_spray", "legs_shaking"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "stand_nsfw_male_erection_display",
+        "label": "Standing - Male Erection Display",
+        "tags": ["standing", "cock_erect_forward", "light_stroke"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["confident"],
+        "gender": "male"
+      },
+      {
+        "id": "stand_nsfw_male_cumming",
+        "label": "Standing - Male Cumming",
+        "tags": ["standing", "cumming", "cum_spurt", "semen_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "male"
+      },
+      {
+        "id": "stand_nsfw_male_urethral_play",
+        "label": "Standing - Male Urethral Rune",
+        "tags": ["standing", "urethral_rune_glowing", "cock_twitching", "fluid_leak"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["overwhelmed"],
+        "gender": "male"
+      },
+      {
+        "id": "stand_nsfw_male_prostate_milking",
+        "label": "Standing - Male Prostate Milking",
+        "tags": ["standing", "prostate_milking", "milky_fluid_drip", "anal_stim"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["ecstasy"],
+        "gender": "male"
+      },
+      {
+        "id": "stand_nsfw_male_cum_inflation",
+        "label": "Standing - Male Cum Inflation",
+        "tags": ["standing", "cum_inflation", "belly_swollen", "distended"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["pleasure"],
+        "gender": "male"
+      },
+      {
+        "id": "stand_nsfw_lactation_standing",
+        "label": "Standing - Lactation",
+        "tags": ["standing", "milk_dripping", "breasts_squeezed", "flowing_milk"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["pleasure"],
+        "gender": "female"
+      },
+      {
+        "id": "stand_nsfw_belly_inflation_standing",
+        "label": "Standing - Belly Inflation",
+        "tags": ["standing", "belly_swollen", "hands_on_belly"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["pleasure"]
+      },
+      {
+        "id": "stand_nsfw_creampie_overflow",
+        "label": "Standing - Creampie Overflow",
+        "tags": ["standing", "creampie_drip", "semen_leaking_thighs"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["used"]
+      },
+      {
+        "id": "stand_nsfw_armpit_worship",
+        "label": "Standing - Armpit Raised",
+        "tags": ["standing", "armpit_raised", "exposed_armpit"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["teasing"]
+      },
+      {
+        "id": "stand_nsfw_feet_arch",
+        "label": "Standing - Feet Arch",
+        "tags": ["standing", "foot_raised", "toes_pointed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["teasing"]
+      },
+      {
+        "id": "stand_nsfw_uro_release",
+        "label": "Standing - Uro Release",
+        "tags": ["standing", "pissing_stream", "legs_apart"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["embarrassed"]
+      },
+      {
+        "id": "stand_extreme_chains_spread_eagle",
+        "label": "Standing - Chained Spread Eagle",
+        "tags": ["standing", "wrists_and_ankles_chained", "spread_eagle"],
+        "suggestive_tags": ["extreme"],
+        "weight": 3,
+        "moods": ["helpless"]
+      },
+      {
+        "id": "stand_extreme_whip_front_marks",
+        "label": "Standing - Front Whipped",
+        "tags": ["standing", "whip_welts_front", "blood_trails"],
+        "suggestive_tags": ["extreme"],
+        "weight": 3,
+        "moods": ["pain", "ecstatic"]
+      },
+      {
+        "id": "stand_extreme_vines_penetrating_deep",
+        "label": "Standing - Vines Penetrating Deep",
+        "tags": ["standing", "vines_penetrating_deep", "arched_back", "thrusting"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["overwhelmed"]
+      },
+      {
+        "id": "stand_extreme_sacrificial_knife_cuts",
+        "label": "Standing - Sacrificial Knife Cuts",
+        "tags": ["standing", "knife_cuts_torso", "blood_flowing"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["sacrificial"]
+      },
+      {
+        "id": "stand_extreme_demon_possession_stand",
+        "label": "Standing - Demon Possession",
+        "tags": ["standing", "demonic_runes", "forced_arousal"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["possessed"]
+      },
+      {
+        "id": "stand_extreme_public_pillory",
+        "label": "Standing - Public Pillory",
+        "tags": ["standing", "pillory_locked", "exposed"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["humiliated"]
+      },
+      {
+        "id": "stand_extreme_gore_chest_open",
+        "label": "Standing - Gore Chest Open",
+        "tags": ["standing", "chest_wound_open", "blood_pouring"],
+        "suggestive_tags": ["extreme"],
+        "weight": 1,
+        "moods": ["dramatic"]
+      },
+      {
+        "id": "stand_extreme_tentacle_full_body",
+        "label": "Standing - Full Tentacle Bind",
+        "tags": ["standing", "tentacles_in_mouth_vagina_anus", "lifted"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["violated"]
+      },
+      {
+        "id": "stand_extreme_infernal_brand",
+        "label": "Standing - Infernal Brand",
+        "tags": ["standing", "brand_marks_burning", "smoke"],
+        "suggestive_tags": ["extreme"],
+        "weight": 1,
+        "moods": ["tormented"]
+      },
+      {
+        "id": "stand_extreme_petplay_collar_stand",
+        "label": "Standing - Petplay Collar",
+        "tags": ["standing", "pet_collar_glowing", "submissive"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["submissive"]
+      },
+      {
+        "id": "stand_extreme_mind_break_stand",
+        "label": "Standing - Mind Break",
+        "tags": ["standing", "ahegao_mindbreak", "drooling", "eyes_rolled"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["broken"]
+      },
+      {
+        "id": "stand_nsfw_facesitting_stand",
+        "label": "Standing - Facesitting",
+        "tags": ["standing", "facesitting", "thighs_around_head", "smothering", "view_from_below"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["dominant"]
+      },
+      {
+        "id": "stand_extreme_spanking_marks",
+        "label": "Standing - Spanking Marks",
+        "tags": ["standing", "red_handprints_on_ass", "bent_slightly", "ass_focus"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["submissive"]
+      },
+      {
+        "id": "stand_extreme_corruption_aura",
+        "label": "Standing - Corruption Aura",
+        "tags": ["standing", "demonic_runes_glowing", "mind_corrupted", "ahegao"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["broken"]
+      }
+    ],
+        "walking": [
+      {
+        "id": "walk_casual_stroll",
+        "label": "Walking - Casual Stroll",
+        "tags": ["walking", "casual_stride", "relaxed_arms", "natural_gait"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "walk_determined_march",
+        "label": "Walking - Determined March",
+        "tags": ["walking", "purposeful_stride", "straight_posture", "focused_gaze"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "walk_patrol",
+        "label": "Walking - Patrol",
+        "tags": ["walking", "patrol_stride", "scanning_environment", "alert"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "walk_looking_back",
+        "label": "Walking - Looking Back",
+        "tags": ["walking", "glance_back_over_shoulder", "alert_expression"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "walk_victory_stride",
+        "label": "Walking - Victory Stride",
+        "tags": ["walking", "triumphant_stride", "shoulders_back"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "walk_ecchi_sway",
+        "label": "Walking - Confident Sway",
+        "tags": ["walking", "exaggerated_hip_sway", "sensual_gait"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "walk_ecchi_slow_stride",
+        "label": "Walking - Slow Deliberate Stride",
+        "tags": ["walking", "slow_stride", "eye_contact", "teasing"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "walk_nsfw_nude_hip_sway",
+        "label": "Walking - Nude Hip Sway",
+        "tags": ["walking", "nude", "exaggerated_hip_sway", "breasts_bouncing"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["alluring"]
+      },
+      {
+        "id": "walk_nsfw_fingers_while_walking",
+        "label": "Walking - Fingers While Walking",
+        "tags": ["walking", "hand_between_thighs", "fingers_rubbing", "juices_dripping"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["pleasure"]
+      },
+      {
+        "id": "walk_nsfw_ass_shake_walk",
+        "label": "Walking - Ass Shake",
+        "tags": ["walking", "ass_shaking", "hands_on_hips", "exaggerated"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["teasing"]
+      },
+      {
+        "id": "walk_nsfw_breasts_bouncing",
+        "label": "Walking - Breasts Bouncing",
+        "tags": ["walking", "breasts_bouncing_heavily", "brisk_stride"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["sensual"]
+      },
+      {
+        "id": "walk_nsfw_dripping_trail",
+        "label": "Walking - Dripping Trail",
+        "tags": ["walking", "juices_dripping_trail", "legs_apart"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["aroused"]
+      },
+      {
+        "id": "walk_nsfw_squirting_walk",
+        "label": "Walking - Squirting",
+        "tags": ["walking", "squirting_with_each_step", "squirt_jet_powerful", "cyprine_spray", "legs_shaking"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "walk_nsfw_male_stroking_walk",
+        "label": "Walking - Male Cock Stroke",
+        "tags": ["walking", "hand_stroking_cock", "erect", "pre_cum_drip"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["lustful"],
+        "gender": "male"
+      },
+      {
+        "id": "walk_nsfw_male_urethral_walk",
+        "label": "Walking - Male Urethral Rune",
+        "tags": ["walking", "urethral_rune_glowing", "cock_leaking", "pulsing"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["overwhelmed"],
+        "gender": "male"
+      },
+      {
+        "id": "walk_nsfw_armpit_sway",
+        "label": "Walking - Armpit Sway",
+        "tags": ["walking", "armpit_raised", "exposed_armpit", "swaying"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["teasing"]
+      },
+      {
+        "id": "walk_nsfw_feet_step",
+        "label": "Walking - Feet Tease",
+        "tags": ["walking", "deliberate_foot_steps", "toes_pointed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["teasing"]
+      },
+      {
+        "id": "walk_nsfw_belly_inflation_walk",
+        "label": "Walking - Belly Inflation",
+        "tags": ["walking", "belly_swollen_swaying", "hands_on_belly"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["pleasure"]
+      },
+      {
+        "id": "walk_nsfw_creampie_walk",
+        "label": "Walking - Creampie Drip",
+        "tags": ["walking", "creampie_drip", "semen_leaking_thighs"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["used"]
+      },
+      {
+        "id": "walk_extreme_chained_ankle_drag",
+        "label": "Walking - Chained Ankle Drag",
+        "tags": ["walking", "ankles_chained", "dragging", "struggling"],
+        "suggestive_tags": ["extreme"],
+        "weight": 3,
+        "moods": ["helpless"]
+      },
+      {
+        "id": "walk_extreme_whip_streaks_walk",
+        "label": "Walking - Whip Streaks",
+        "tags": ["walking", "whip_welts", "blood_trails", "painful_gait"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["pain"]
+      },
+      {
+        "id": "walk_extreme_vines_pulling",
+        "label": "Walking - Vines Pulling",
+        "tags": ["walking", "vines_wrapping_waist", "pulling_forward", "resisting"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["struggle"]
+      },
+      {
+        "id": "walk_extreme_blood_trail_walk",
+        "label": "Walking - Blood Trail",
+        "tags": ["walking", "blood_trail_on_ground", "limping", "deep_wounds"],
+        "suggestive_tags": ["extreme"],
+        "weight": 1,
+        "moods": ["suffering"]
+      }
+    ],
+        "running": [
+      {
+        "id": "run_sprint",
+        "label": "Running - Full Sprint",
+        "tags": ["running", "full_speed_sprint", "arms_pumping", "legs_extended", "dynamic_motion"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "run_battle_charge",
+        "label": "Running - Battle Charge",
+        "tags": ["running", "battle_charge", "war_cry", "forward_momentum", "aggressive"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "run_retreat",
+        "label": "Running - Retreat",
+        "tags": ["running", "retreat", "looking_back", "desperate_stride"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "run_parkour_dash",
+        "label": "Running - Parkour Dash",
+        "tags": ["running", "parkour_dash", "agile", "nimble", "mid_leap"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "run_leaping_stride",
+        "label": "Running - Leaping Stride",
+        "tags": ["running", "long_leap", "mid_air", "dynamic_stride"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "run_ecchi_sway_run",
+        "label": "Running - Confident Sway",
+        "tags": ["running", "exaggerated_hip_sway", "breasts_bouncing", "sensual_gait"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "run_nsfw_nude_sprint",
+        "label": "Running - Nude Sprint",
+        "tags": ["running", "nude", "full_speed_sprint", "breasts_bouncing_heavily", "hair_flying"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["wild"]
+      },
+      {
+        "id": "run_nsfw_nude_clutch_run",
+        "label": "Running - Nude Clutch",
+        "tags": ["running", "hand_between_thighs", "clutching", "desperate_pleasure"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["desperate"]
+      },
+      {
+        "id": "run_nsfw_squirting_run",
+        "label": "Running - Squirting",
+        "tags": ["running", "squirting_with_each_step", "squirt_jet_powerful", "cyprine_spray", "legs_shaking"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "run_nsfw_male_cock_run",
+        "label": "Running - Male Cock",
+        "tags": ["running", "cock_bouncing", "erect", "swaying_with_stride"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["wild"],
+        "gender": "male"
+      },
+      {
+        "id": "run_nsfw_male_urethral_run",
+        "label": "Running - Male Urethral Rune",
+        "tags": ["running", "urethral_rune_glowing", "cock_leaking", "pulsing_fluid"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["overwhelmed"],
+        "gender": "male"
+      },
+      {
+        "id": "run_nsfw_male_cum_spurt_run",
+        "label": "Running - Male Cumming",
+        "tags": ["running", "cumming_while_running", "cum_spurt", "semen_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "male"
+      },
+      {
+        "id": "run_extreme_bound_sprint",
+        "label": "Running - Bound Sprint",
+        "tags": ["running", "wrists_tied", "desperate_escape", "bound"],
+        "suggestive_tags": ["extreme"],
+        "weight": 3,
+        "moods": ["fear"]
+      },
+      {
+        "id": "run_extreme_wounded_charge",
+        "label": "Running - Gore Wounded Charge",
+        "tags": ["running", "deep_wounds", "blood_spray", "berserker_rage"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["berserker"]
+      },
+      {
+        "id": "run_extreme_vines_pulling_run",
+        "label": "Running - Vines Pulling",
+        "tags": ["running", "vines_wrapping_legs", "pulling_back", "struggling"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["struggle"]
+      }
+    ],
+        "jumping": [
+      {
+        "id": "jump_leap_high",
+        "label": "Jumping - High Leap",
+        "tags": ["jumping", "high_leap", "arms_outstretched", "mid_air", "dynamic"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "jump_battle_leap",
+        "label": "Jumping - Battle Leap",
+        "tags": ["jumping", "battle_leap", "airborne", "strike_ready", "aggressive"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "jump_leap_of_faith",
+        "label": "Jumping - Leap Of Faith",
+        "tags": ["jumping", "leap_of_faith", "arms_out", "fearless"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "jump_backflip",
+        "label": "Jumping - Backflip",
+        "tags": ["jumping", "backflip", "mid_flip", "acrobatic"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "jump_joyful_hop",
+        "label": "Jumping - Joyful Hop",
+        "tags": ["jumping", "joyful_hop", "small_leap", "arms_up"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["happy", "cute"]
+      },
+      {
+        "id": "jump_ecchi_split_leap",
+        "label": "Jumping - Split Leap",
+        "tags": ["jumping", "split_leap", "legs_wide", "graceful"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "jump_nsfw_nude_leap_spread",
+        "label": "Jumping - Nude Spread",
+        "tags": ["jumping", "mid_air", "legs_spread_wide", "everything_exposed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["playful"]
+      },
+      {
+        "id": "jump_nsfw_nude_bounce_midair",
+        "label": "Jumping - Nude Midair Bounce",
+        "tags": ["jumping", "mid_air", "breasts_bouncing", "hand_on_thigh"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["ecstasy"]
+      },
+      {
+        "id": "jump_nsfw_squirting_leap",
+        "label": "Jumping - Squirting",
+        "tags": ["jumping", "mid_air", "squirting", "squirt_jet_powerful", "cyprine_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "jump_nsfw_male_cock_leap",
+        "label": "Jumping - Male Cock",
+        "tags": ["jumping", "mid_air", "cock_bouncing", "erect"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["wild"],
+        "gender": "male"
+      },
+      {
+        "id": "jump_extreme_vines_bound_leap",
+        "label": "Jumping - Vines Bound",
+        "tags": ["jumping", "mid_air", "vines_wrapping", "struggling"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["struggle"]
+      }
+    ],
+        "sitting": [
+      {
+        "id": "sit_relaxed_chair",
+        "label": "Sitting - Relaxed Chair",
+        "tags": ["sitting", "relaxed_in_chair", "legs_crossed", "casual_posture"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "sit_throne_commanding",
+        "label": "Sitting - Throne Commanding",
+        "tags": ["sitting", "throne", "commanding_posture", "regal"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "sit_throne_recline",
+        "label": "Sitting - Throne Recline",
+        "tags": ["sitting", "throne_recline", "noble", "watching"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "sit_log_campfire",
+        "label": "Sitting - Campfire Log",
+        "tags": ["sitting", "on_log", "campfire", "relaxed"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "sit_edge_dangle",
+        "label": "Sitting - Edge Dangling",
+        "tags": ["sitting", "edge_dangling", "legs_swinging"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "sit_cross_legged",
+        "label": "Sitting - Cross Legged",
+        "tags": ["sitting", "cross_legged", "floor", "casual"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "sit_hugging_knees",
+        "label": "Sitting - Hugging Knees",
+        "tags": ["sitting", "hugging_knees", "introspective"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["sad", "thoughtful"]
+      },
+      {
+        "id": "sit_cheek_in_hand",
+        "label": "Sitting - Cheek In Hand",
+        "tags": ["sitting", "cheek_in_hand", "dreamy"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["dreamy", "cute"]
+      },
+      {
+        "id": "sit_ecchi_legs_crossed",
+        "label": "Sitting - Crossed Legs",
+        "tags": ["sitting", "legs_crossed", "elegant", "revealing"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "sit_ecchi_knees_up",
+        "label": "Sitting - Knees Drawn Up",
+        "tags": ["sitting", "knees_up", "tease", "playful"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "sit_ecchi_side_lean",
+        "label": "Sitting - Side Lean",
+        "tags": ["sitting", "side_lean", "arm_extended", "alluring"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "sit_ecchi_hands_between",
+        "label": "Sitting - Hands Between Knees",
+        "tags": ["sitting", "hands_between_knees", "shy"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "sit_ecchi_on_heels",
+        "label": "Sitting - On Heels",
+        "tags": ["sitting", "on_heels", "hands_on_knees", "submissive"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "sit_ecchi_floor_spread",
+        "label": "Sitting - Floor Spread",
+        "tags": ["sitting", "legs_spread", "lean_back", "floor"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "sit_nsfw_legs_wide_open",
+        "label": "Sitting - Legs Wide Open",
+        "tags": ["sitting", "legs_spread_wide", "hands_on_thighs", "exposed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["inviting"]
+      },
+      {
+        "id": "sit_nsfw_fingers_penetrating",
+        "label": "Sitting - Fingers Inside",
+        "tags": ["sitting", "fingers_inside_vagina", "legs_raised", "deep"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["pleasure"],
+        "gender": "female"
+      },
+      {
+        "id": "sit_nsfw_spread_on_floor",
+        "label": "Sitting - Floor Spread",
+        "tags": ["sitting", "legs_spread", "fingers_spreading_labia", "floor"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["inviting"],
+        "gender": "female"
+      },
+      {
+        "id": "sit_nsfw_clit_rubbing",
+        "label": "Sitting - Clit Rubbing",
+        "tags": ["sitting", "fingers_rubbing_clit", "rapid", "shaking"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["ecstasy"],
+        "gender": "female"
+      },
+      {
+        "id": "sit_nsfw_squirting_sit",
+        "label": "Sitting - Squirting",
+        "tags": ["sitting", "squirting", "squirt_jet_powerful", "cyprine_spray", "onto_floor"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "sit_nsfw_male_stroke_sit",
+        "label": "Sitting - Male Cock Stroke",
+        "tags": ["sitting", "hand_stroking_cock", "erect", "slow_stroke"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["pleasure"],
+        "gender": "male"
+      },
+      {
+        "id": "sit_nsfw_male_prostate_sit",
+        "label": "Sitting - Male Prostate Milking",
+        "tags": ["sitting", "prostate_milking", "milky_fluid_drip", "anal"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["ecstasy"],
+        "gender": "male"
+      },
+      {
+        "id": "sit_nsfw_feet_up",
+        "label": "Sitting - Feet Up",
+        "tags": ["sitting", "feet_up", "toes_pointed", "present"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["teasing"]
+      },
+      {
+        "id": "sit_nsfw_belly_inflated_sit",
+        "label": "Sitting - Belly Inflation",
+        "tags": ["sitting", "belly_swollen", "hands_on_belly"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["pleasure"]
+      },
+      {
+        "id": "sit_nsfw_lactation_sit",
+        "label": "Sitting - Lactation",
+        "tags": ["sitting", "milk_dripping", "breasts_squeezed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["pleasure"],
+        "gender": "female"
+      },
+      {
+        "id": "sit_extreme_chained_to_throne",
+        "label": "Sitting - Chained Throne",
+        "tags": ["sitting", "chained_to_throne", "wrists_ankles_locked"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["submissive", "helpless"]
+      },
+      {
+        "id": "sit_extreme_bloody_lap_pool",
+        "label": "Sitting - Bloody Lap",
+        "tags": ["sitting", "blood_pooling_lap", "ritual_cuts"],
+        "suggestive_tags": ["extreme"],
+        "weight": 1,
+        "moods": ["sacrificial"]
+      },
+      {
+        "id": "sit_extreme_vines_forced_spread",
+        "label": "Sitting - Vines Forced Spread",
+        "tags": ["sitting", "vines_spreading_legs", "vines_penetrating"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["violated"]
+      },
+      {
+        "id": "sit_nsfw_facesitting_sit",
+        "label": "Sitting - Facesitting",
+        "tags": ["sitting", "facesitting", "thighs_smothering", "ground_view"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["dominant"]
+      },
+      {
+        "id": "sit_extreme_double_pen_sit",
+        "label": "Sitting - Double Penetration",
+        "tags": ["sitting", "double_vines_penetration", "vagina_and_anus", "stretched"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["ecstasy"],
+        "gender": "female"
+      }
+    ],
+        "kneeling": [
+      {
+        "id": "kneel_one_knee",
+        "label": "Kneeling - One Knee Down",
+        "tags": ["kneeling", "one_knee_down", "upright_torso", "respectful"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "kneel_battle_prayer",
+        "label": "Kneeling - Battle Prayer",
+        "tags": ["kneeling", "one_knee", "hands_clasped", "devotion"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "kneel_both_knees",
+        "label": "Kneeling - Both Knees",
+        "tags": ["kneeling", "both_knees", "low_posture", "supplication"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "kneel_prayer_clasped",
+        "label": "Kneeling - Prayer",
+        "tags": ["kneeling", "hands_clasped", "bowed_head", "devotion"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "kneel_over_fallen",
+        "label": "Kneeling - Over Fallen",
+        "tags": ["kneeling", "over_fallen_body", "grieving"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["sad"]
+      },
+      {
+        "id": "kneel_ecchi_submissive",
+        "label": "Kneeling - Submissive",
+        "tags": ["kneeling", "knees_wide", "hands_on_thighs", "looking_up"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "kneel_ecchi_stretch_back",
+        "label": "Kneeling - Back Arch",
+        "tags": ["kneeling", "back_arched", "arms_over_head"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "kneel_nsfw_wide_knees",
+        "label": "Kneeling - Wide Knees",
+        "tags": ["kneeling", "knees_spread_wide", "hands_on_thighs", "submissive"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "kneel_nsfw_mouth_offering",
+        "label": "Kneeling - Mouth Offering",
+        "tags": ["kneeling", "mouth_open", "tongue_out", "eyes_up"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "kneel_nsfw_fingers_from_behind",
+        "label": "Kneeling - Fingers From Behind",
+        "tags": ["kneeling", "ass_up", "fingers_penetrating", "view_from_behind"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["pleasure"],
+        "gender": "female"
+      },
+      {
+        "id": "kneel_nsfw_squirting_kneel",
+        "label": "Kneeling - Squirting",
+        "tags": ["kneeling", "squirting", "squirt_jet_powerful", "cyprine_spray", "onto_floor"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "kneel_nsfw_male_kneel_stroke",
+        "label": "Kneeling - Male Cock Stroke",
+        "tags": ["kneeling", "hand_stroking_cock", "erect", "slow_stroke"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["lustful"],
+        "gender": "male"
+      },
+      {
+        "id": "kneel_nsfw_male_prostate_kneel",
+        "label": "Kneeling - Male Prostate Milking",
+        "tags": ["kneeling", "prostate_milking", "milky_fluid_drip", "anal"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["ecstasy"],
+        "gender": "male"
+      },
+      {
+        "id": "kneel_nsfw_male_urethral_kneel",
+        "label": "Kneeling - Male Urethral Rune",
+        "tags": ["kneeling", "urethral_rune_glowing", "cock_twitching", "fluid_leak"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["overwhelmed"],
+        "gender": "male"
+      },
+      {
+        "id": "kneel_nsfw_feet_worship_kneel",
+        "label": "Kneeling - Feet Worship",
+        "tags": ["kneeling", "hands_on_feet", "toes_in_mouth"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["submissive"]
+      },
+      {
+        "id": "kneel_extreme_back_whipped",
+        "label": "Kneeling - Whipped Back",
+        "tags": ["kneeling", "whip_welts_back", "blood_trails", "bowed"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["pain"]
+      },
+      {
+        "id": "kneel_extreme_vines_forced",
+        "label": "Kneeling - Vines Forced",
+        "tags": ["kneeling", "vines_wrapping_wrists_neck", "druidic"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["bound"]
+      },
+      {
+        "id": "kneel_extreme_altar_head_down",
+        "label": "Kneeling - Altar Head Down",
+        "tags": ["kneeling", "head_pressed_to_altar", "blood_on_back"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["sacrificial"]
+      },
+      {
+        "id": "kneel_extreme_petplay_kneel",
+        "label": "Kneeling - Petplay Collar",
+        "tags": ["kneeling", "pet_collar", "quadruped_posture"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["submissive"]
+      },
+      {
+        "id": "kneel_extreme_mind_break_kneel",
+        "label": "Kneeling - Mind Break",
+        "tags": ["kneeling", "ahegao_mindbreak", "drooling", "eyes_rolled"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["broken"]
+      },
+      {
+        "id": "kneel_nsfw_facesitting_kneel",
+        "label": "Kneeling - Facesitting",
+        "tags": ["kneeling", "facesitting", "thighs_around_head", "submissive"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["dominant"]
+      },
+      {
+        "id": "kneel_extreme_choking_kneel",
+        "label": "Kneeling - Choking",
+        "tags": ["kneeling", "vines_around_neck", "choking", "gasping"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["overwhelmed"]
+      }
+    ],
+        "crouching": [
+      {
+        "id": "crouch_combat_ready",
+        "label": "Crouching - Combat Ready",
+        "tags": ["crouching", "combat_ready", "low_stance", "alert_gaze"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "crouch_stealth_low",
+        "label": "Crouching - Stealth Low",
+        "tags": ["crouching", "stealth_low", "low_profile", "hidden"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "crouch_tracker_scan",
+        "label": "Crouching - Tracker Scan",
+        "tags": ["crouching", "tracker_scan", "focused", "low_to_ground"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "crouch_perch",
+        "label": "Crouching - Perch",
+        "tags": ["crouching", "perched_on_edge", "high_view", "balanced"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "crouch_dagger_ready",
+        "label": "Crouching - Dagger Ready",
+        "tags": ["crouching", "dagger_ready", "low_stance", "assassin"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "crouch_ecchi_low",
+        "label": "Crouching - Low Tease",
+        "tags": ["crouching", "low_posture", "looking_up", "teasing_expression"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "crouch_ecchi_look_over_shoulder",
+        "label": "Crouching - Look Back",
+        "tags": ["crouching", "looking_back_over_shoulder", "ass_up"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "crouch_ecchi_knees_together",
+        "label": "Crouching - Knees Together",
+        "tags": ["crouching", "knees_together", "hugging_knees", "shy"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "crouch_nsfw_low_spread",
+        "label": "Crouching - Low Spread",
+        "tags": ["crouching", "knees_wide", "fingers_spreading_labia", "low_view"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["teasing"],
+        "gender": "female"
+      },
+      {
+        "id": "crouch_nsfw_ass_up_crouch",
+        "label": "Crouching - Ass Up",
+        "tags": ["crouching", "ass_up_high", "face_down", "submissive_posture"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["submissive"]
+      },
+      {
+        "id": "crouch_nsfw_squirting_crouch",
+        "label": "Crouching - Squirting",
+        "tags": ["crouching", "squirting", "squirt_jet_powerful", "cyprine_spray", "onto_ground"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "crouch_nsfw_male_crouch_stroke",
+        "label": "Crouching - Male Cock Stroke",
+        "tags": ["crouching", "hand_stroking_cock", "erect", "slow"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["lustful"],
+        "gender": "male"
+      },
+      {
+        "id": "crouch_nsfw_male_prostate_crouch",
+        "label": "Crouching - Male Prostate",
+        "tags": ["crouching", "prostate_milking", "milky_fluid_drip", "anal"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["ecstasy"],
+        "gender": "male"
+      },
+      {
+        "id": "crouch_extreme_shadow_chains",
+        "label": "Crouching - Shadow Chains",
+        "tags": ["crouching", "shadow_chains_wrapping", "bound_low"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["helpless"]
+      }
+    ],
+        "crawling": [
+      {
+        "id": "crawl_dungeon_low",
+        "label": "Crawling - Dungeon Low",
+        "tags": ["crawling", "on_all_fours", "low_to_ground", "tight_space"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "crawl_wounded",
+        "label": "Crawling - Wounded",
+        "tags": ["crawling", "wounded_crawl", "desperate", "blood_trail"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["dramatic"]
+      },
+      {
+        "id": "crawl_stealth",
+        "label": "Crawling - Stealth",
+        "tags": ["crawling", "stealth_crawl", "low_profile", "hidden"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "crawl_ecchi_all_fours",
+        "label": "Crawling - All Fours",
+        "tags": ["crawling", "on_all_fours", "ass_up", "looking_up"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "crawl_ecchi_slow",
+        "label": "Crawling - Slow Tease",
+        "tags": ["crawling", "slow_crawl", "deliberate", "gaze_up"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "crawl_nsfw_all_fours",
+        "label": "Crawling - All Fours Nude",
+        "tags": ["crawling", "on_all_fours", "ass_up_high", "nude", "view_from_behind"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["submissive"]
+      },
+      {
+        "id": "crawl_nsfw_petplay_crawl",
+        "label": "Crawling - Petplay",
+        "tags": ["crawling", "petplay_crawl", "collar", "quadruped"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["submissive"]
+      },
+      {
+        "id": "crawl_nsfw_squirting_crawl",
+        "label": "Crawling - Squirting",
+        "tags": ["crawling", "squirting_while_crawling", "squirt_jet", "cyprine_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "crawl_extreme_gore_crawl",
+        "label": "Crawling - Gore",
+        "tags": ["crawling", "gore_crawl", "blood_trail", "deep_wounds"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["desperate"]
+      },
+      {
+        "id": "crawl_extreme_vines_dragging",
+        "label": "Crawling - Vines Dragging",
+        "tags": ["crawling", "vines_wrapping_legs", "dragged", "bound"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["struggle"]
+      }
+    ],
+        "laying": [
+      {
+        "id": "lay_on_back_arms_out",
+        "label": "Laying - Back Open",
+        "tags": ["lying_on_back", "arms_spread", "relaxed_posture", "open_chest"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "lay_on_side_propped",
+        "label": "Laying - Side Propped",
+        "tags": ["lying_on_side", "propped_on_elbow", "graceful"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "lay_wounded_ground",
+        "label": "Laying - Wounded Ground",
+        "tags": ["lying_on_back", "wounded", "exhausted", "blood_stains"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["dramatic"]
+      },
+      {
+        "id": "lay_sleeping_peaceful",
+        "label": "Laying - Sleeping Peaceful",
+        "tags": ["lying_on_back", "eyes_closed", "serene", "resting"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["calm"]
+      },
+      {
+        "id": "lay_gazing_sky",
+        "label": "Laying - Gazing Sky",
+        "tags": ["lying_on_back", "gazing_up", "contemplative"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["dreamy"]
+      },
+      {
+        "id": "lay_ecchi_on_side",
+        "label": "Laying - Side Suggestive",
+        "tags": ["lying_on_side", "curves_emphasized", "hand_on_hip"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "lay_ecchi_face_down",
+        "label": "Laying - Face Down Arch",
+        "tags": ["lying_face_down", "back_arched", "looking_back"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "lay_ecchi_stretch_arms",
+        "label": "Laying - Full Body Stretch",
+        "tags": ["lying_on_back", "arms_stretched_overhead", "arching"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "lay_ecchi_knees_up_back",
+        "label": "Laying - Knees Up Back",
+        "tags": ["lying_on_back", "knees_up", "vulnerable"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "lay_nsfw_on_back_legs_up",
+        "label": "Laying - Legs Up",
+        "tags": ["lying_on_back", "legs_up_high", "hands_spreading_thighs", "exposed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["inviting"],
+        "gender": "female"
+      },
+      {
+        "id": "lay_nsfw_prone_arch",
+        "label": "Laying - Prone Arch",
+        "tags": ["lying_face_down", "back_arched", "hips_raised", "view_from_behind"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["teasing"]
+      },
+      {
+        "id": "lay_nsfw_squirting_lay",
+        "label": "Laying - Squirting",
+        "tags": ["lying_on_back", "legs_spread_wide", "squirting", "squirt_jet_powerful", "cyprine_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "lay_nsfw_male_cock_lay",
+        "label": "Laying - Male Cock Stroke",
+        "tags": ["lying_on_back", "hand_stroking_cock", "erect", "slow_stroke"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["pleasure"],
+        "gender": "male"
+      },
+      {
+        "id": "lay_nsfw_male_prostate_lay",
+        "label": "Laying - Male Prostate",
+        "tags": ["lying_on_back", "prostate_milking", "milky_fluid_drip", "anal"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["ecstasy"],
+        "gender": "male"
+      },
+      {
+        "id": "lay_nsfw_lactation_lay",
+        "label": "Laying - Lactation",
+        "tags": ["lying_on_back", "milk_dripping", "breasts_squeezed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["pleasure"],
+        "gender": "female"
+      },
+      {
+        "id": "lay_extreme_chained_bed",
+        "label": "Laying - Chained Bed",
+        "tags": ["lying_on_back", "wrists_and_ankles_chained", "spread_eagle"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["helpless"]
+      },
+      {
+        "id": "lay_extreme_vines_wrap",
+        "label": "Laying - Vines Wrap",
+        "tags": ["lying_on_back", "vines_wrapping_full_body", "vines_penetrating"],
+        "suggestive_tags": ["extreme"],
+        "weight": 3,
+        "moods": ["overwhelmed"]
+      },
+      {
+        "id": "lay_extreme_bloody_ground",
+        "label": "Laying - Bloody Ground",
+        "tags": ["lying_on_back", "blood_pool", "multiple_wounds"],
+        "suggestive_tags": ["extreme"],
+        "weight": 1,
+        "moods": ["sacrificial"]
+      },
+      {
+        "id": "lay_nsfw_facesitting_lay",
+        "label": "Laying - Facesitting",
+        "tags": ["lying_on_back", "facesitting", "thighs_smothering", "view_from_above"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["dominant"]
+      },
+      {
+        "id": "lay_extreme_spanking_lay",
+        "label": "Laying - Spanking",
+        "tags": ["lying_face_down", "red_spanking_marks", "ass_focus", "bent"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["submissive"]
+      }
+    ],
+        "leaning": [
+      {
+        "id": "lean_wall_casual",
+        "label": "Leaning - Wall Casual",
+        "tags": ["leaning", "against_wall", "one_foot_up", "relaxed"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "lean_tavern_bar",
+        "label": "Leaning - Tavern Bar",
+        "tags": ["leaning", "on_bar", "casual", "relaxed"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "lean_pillar",
+        "label": "Leaning - Pillar",
+        "tags": ["leaning", "against_pillar", "arms_crossed", "surveying"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "lean_ecchi_wall",
+        "label": "Leaning - Wall Suggestive",
+        "tags": ["leaning", "against_wall", "hip_thrust", "inviting"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "lean_ecchi_forward",
+        "label": "Leaning - Forward Tease",
+        "tags": ["leaning", "forward", "hands_on_knees", "accent_chest"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "lean_ecchi_doorframe",
+        "label": "Leaning - Doorframe",
+        "tags": ["leaning", "doorframe", "arm_raised", "relaxed"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "lean_ecchi_table_forward",
+        "label": "Leaning - Over Table",
+        "tags": ["leaning", "over_table", "eye_contact", "close"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "lean_nsfw_wall_spread",
+        "label": "Leaning - Wall Spread",
+        "tags": ["leaning", "against_wall", "legs_spread", "fingers_inside"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["seductive"],
+        "gender": "female"
+      },
+      {
+        "id": "lean_extreme_wall_chained",
+        "label": "Leaning - Wall Chained",
+        "tags": ["leaning", "against_wall", "wrists_chained", "bound"],
+        "suggestive_tags": ["extreme"],
+        "weight": 3,
+        "moods": ["submissive"]
+      },
+      {
+        "id": "lean_nsfw_creampie_lean",
+        "label": "Leaning - Creampie Drip",
+        "tags": ["leaning", "against_wall", "creampie_drip", "semen_leaking"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["used"]
+      },
+      {
+        "id": "lean_nsfw_lactation_lean",
+        "label": "Leaning - Lactation",
+        "tags": ["leaning", "milk_dripping", "breasts_squeezed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["pleasure"],
+        "gender": "female"
+      }
+    ],
+        "posing": [
+      {
+        "id": "pose_fashion_stand",
+        "label": "Posing - Fashion Stand",
+        "tags": ["standing", "fashion_pose", "hand_on_hip", "confident_gaze"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "pose_dramatic_cape",
+        "label": "Posing - Dramatic Cape",
+        "tags": ["standing", "cape_billowing", "heroic", "dramatic_silhouette"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "pose_arms_crossed_cool",
+        "label": "Posing - Arms Crossed Cool",
+        "tags": ["standing", "arms_crossed", "cool_posture", "stylish"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "pose_seated_noble",
+        "label": "Posing - Seated Noble",
+        "tags": ["sitting", "seated_noble", "composed", "regal"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "pose_back_to_viewer",
+        "label": "Posing - Back To Viewer",
+        "tags": ["standing", "back_to_viewer", "glance_over_shoulder"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "pose_cute_wink",
+        "label": "Posing - Cute Wink",
+        "tags": ["standing", "wink", "cute_smile", "playful"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["cute"]
+      },
+      {
+        "id": "pose_heart_gesture",
+        "label": "Posing - Heart Gesture",
+        "tags": ["standing", "heart_hands", "sweet_gesture"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["cute"]
+      },
+      {
+        "id": "pose_ecchi_suggestive",
+        "label": "Posing - Suggestive",
+        "tags": ["standing", "body_emphasized", "alluring_posture"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "pose_ecchi_on_display",
+        "label": "Posing - On Display",
+        "tags": ["standing", "confident_display", "exhibition_pose"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "pose_ecchi_mirror_pose",
+        "label": "Posing - Mirror",
+        "tags": ["standing", "mirror_pose", "self_assured", "sensual"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "pose_ecchi_hands_frame_face",
+        "label": "Posing - Hands Frame Face",
+        "tags": ["standing", "hands_framing_face", "alluring_gaze"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "pose_ecchi_wrists_above",
+        "label": "Posing - Wrists Above Head",
+        "tags": ["standing", "wrists_above_head", "surrender_posture"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "pose_nsfw_display",
+        "label": "Posing - Nude Display",
+        "tags": ["standing", "legs_spread", "hands_spreading_labia", "inviting"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["seductive"],
+        "gender": "female"
+      },
+      {
+        "id": "pose_nsfw_male_display",
+        "label": "Posing - Male Display",
+        "tags": ["standing", "cock_erect_forward", "hands_presenting"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["confident"],
+        "gender": "male"
+      },
+      {
+        "id": "pose_nsfw_squirting_pose",
+        "label": "Posing - Squirting Pose",
+        "tags": ["standing", "squirting", "squirt_jet_powerful", "cyprine_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "pose_extreme_bound_display",
+        "label": "Posing - Bound Display",
+        "tags": ["standing", "wrists_chained_above", "spread_eagle", "exposed"],
+        "suggestive_tags": ["extreme"],
+        "weight": 3,
+        "moods": ["helpless"]
+      },
+      {
+        "id": "pose_extreme_mind_break_pose",
+        "label": "Posing - Mind Break Pose",
+        "tags": ["standing", "ahegao_mindbreak", "drooling", "eyes_rolled"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["broken"]
+      },
+      {
+        "id": "pose_extreme_petplay_pose",
+        "label": "Posing - Petplay Pose",
+        "tags": ["kneeling", "pet_collar", "quadruped_display"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["submissive"]
+      }
+    ],
+        "dancing": [
+      {
+        "id": "dance_bard_spin",
+        "label": "Dancing - Bard Spin",
+        "tags": ["dancing", "spinning", "graceful", "arms_out"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "dance_ritual_fire",
+        "label": "Dancing - Ritual Fire",
+        "tags": ["dancing", "ritual_dance", "fire_light", "tribal"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "dance_battle_celebration",
+        "label": "Dancing - Battle Celebration",
+        "tags": ["dancing", "victory_dance", "arms_raised", "energetic"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "dance_folk_step",
+        "label": "Dancing - Folk Step",
+        "tags": ["dancing", "folk_step", "lively", "rhythmic"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "dance_ecchi_sway",
+        "label": "Dancing - Sensual Sway",
+        "tags": ["dancing", "sensual_sway", "hip_movement", "alluring"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "dance_ecchi_spin_tease",
+        "label": "Dancing - Spin Tease",
+        "tags": ["dancing", "spinning_tease", "twirl", "flirtatious"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "dance_ecchi_slow_sway",
+        "label": "Dancing - Slow Sway",
+        "tags": ["dancing", "slow_sway", "eyes_closed", "seductive"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "dance_ecchi_belly_roll",
+        "label": "Dancing - Belly Roll",
+        "tags": ["dancing", "belly_roll", "hip_isolation", "sensual"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "dance_nsfw_nude_sensual_sway",
+        "label": "Dancing - Nude Sensual",
+        "tags": ["dancing", "nude", "sensual_sway", "hands_on_body"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["alluring"]
+      },
+      {
+        "id": "dance_nsfw_squirting_dance",
+        "label": "Dancing - Squirting",
+        "tags": ["dancing", "squirting_while_dancing", "squirt_jet", "cyprine_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "dance_nsfw_male_sensual_dance",
+        "label": "Dancing - Male Sensual",
+        "tags": ["dancing", "male", "sensual_movement", "hip_thrust"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["lustful"],
+        "gender": "male"
+      },
+      {
+        "id": "dance_extreme_ritual_blood_dance",
+        "label": "Dancing - Ritual Blood",
+        "tags": ["dancing", "blood_smeared_body", "ritual_dance"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["trance"]
+      },
+      {
+        "id": "dance_extreme_bound_dance",
+        "label": "Dancing - Bound Dance",
+        "tags": ["dancing", "wrists_chained", "forced_movement"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["helpless"]
+      }
+    ],
+        "fighting": [
+      {
+        "id": "fight_guard_stance",
+        "label": "Fighting - Guard Stance",
+        "tags": ["fighting", "guard_stance", "defensive", "balanced_weight", "alert_gaze"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "fight_offensive_stance",
+        "label": "Fighting - Offensive Stance",
+        "tags": ["fighting", "offensive_stance", "aggressive", "forward_lean"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "fight_mid_punch",
+        "label": "Fighting - Mid Punch",
+        "tags": ["fighting", "mid_punch", "fist_extended", "dynamic_motion"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "fight_high_kick",
+        "label": "Fighting - High Kick",
+        "tags": ["fighting", "high_kick", "leg_extended", "martial"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "fight_parry_riposte",
+        "label": "Fighting - Parry Riposte",
+        "tags": ["fighting", "parry", "riposte", "deflect"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "fight_berserker_rush",
+        "label": "Fighting - Berserker Rush",
+        "tags": ["fighting", "berserker_rush", "wild_swing", "aggressive"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "fight_defensive_block",
+        "label": "Fighting - Defensive Block",
+        "tags": ["fighting", "defensive_block", "arm_guard"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "fight_grapple_hold",
+        "label": "Fighting - Grapple Hold",
+        "tags": ["fighting", "grapple_hold", "close_combat", "struggle"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "fight_exhausted_stance",
+        "label": "Fighting - Exhausted",
+        "tags": ["fighting", "exhausted", "hunched", "heavy_breathing"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["tired"]
+      },
+      {
+        "id": "fight_nsfw_nude_guard",
+        "label": "Fighting - Nude Guard",
+        "tags": ["fighting", "nude_guard_stance", "defensive", "exposed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["wild"]
+      },
+      {
+        "id": "fight_nsfw_nude_kick",
+        "label": "Fighting - Nude High Kick",
+        "tags": ["fighting", "nude_high_kick", "leg_extended", "everything_exposed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["wild"]
+      },
+      {
+        "id": "fight_nsfw_squirting_fight",
+        "label": "Fighting - Squirting",
+        "tags": ["fighting", "squirting_during_fight", "squirt_jet", "cyprine_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "fight_nsfw_male_cock_fight",
+        "label": "Fighting - Male Cock",
+        "tags": ["fighting", "nude", "cock_erect", "dynamic_movement"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["wild"],
+        "gender": "male"
+      },
+      {
+        "id": "fight_extreme_gore_fight",
+        "label": "Fighting - Gore Stance",
+        "tags": ["fighting", "gore", "blood_smeared_body", "wounds"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["berserker"]
+      },
+      {
+        "id": "fight_extreme_bound_fight",
+        "label": "Fighting - Bound Struggle",
+        "tags": ["fighting", "wrists_chained", "struggling", "desperate"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["helpless"]
+      }
+    ],
+        "combat_weapon": [
+      {
+        "id": "weapon_sword_guard",
+        "label": "Combat - Sword Guard",
+        "tags": ["combat_stance", "sword_guard", "blade_forward", "en_garde"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "weapon_sword_overhead",
+        "label": "Combat - Sword Overhead",
+        "tags": ["combat_stance", "sword_overhead", "strike_ready", "downward"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "weapon_sword_two_hand",
+        "label": "Combat - Two-Handed Sword",
+        "tags": ["combat_stance", "two_handed", "wide_stance", "powerful"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "weapon_axe_carry",
+        "label": "Combat - Axe Over Shoulder",
+        "tags": ["combat_stance", "axe_over_shoulder", "casual_warrior"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "weapon_axe_swing",
+        "label": "Combat - Axe Swing",
+        "tags": ["combat_stance", "axe_swing", "wide_arc", "brutal"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "weapon_spear_thrust",
+        "label": "Combat - Spear Thrust",
+        "tags": ["combat_stance", "spear_thrust", "forward", "polearm"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "weapon_bow_drawn",
+        "label": "Combat - Bow Drawn",
+        "tags": ["combat_stance", "bow_drawn", "arrow_nocked", "aim"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "weapon_bow_released",
+        "label": "Combat - Bow Released",
+        "tags": ["combat_stance", "bow_release", "follow_through"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "weapon_staff_planted",
+        "label": "Combat - Staff Planted",
+        "tags": ["combat_stance", "staff_planted", "leaning", "rest"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "weapon_staff_raised",
+        "label": "Combat - Staff Raised",
+        "tags": ["combat_stance", "staff_raised", "channeling", "overhead"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "weapon_dagger_reverse",
+        "label": "Combat - Dagger Reverse",
+        "tags": ["combat_stance", "dagger_reverse_grip", "assassin"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "weapon_dual_wield",
+        "label": "Combat - Dual Wield",
+        "tags": ["combat_stance", "dual_wield", "twin_blades", "ready"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "weapon_channeled_strike",
+        "label": "Combat - Channeled Strike",
+        "tags": ["combat_stance", "channeled", "overhead", "glowing_energy"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "weapon_shield_raised",
+        "label": "Combat - Shield Raised",
+        "tags": ["combat_stance", "shield_raised", "braced", "defense"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "weapon_crossbow_aim",
+        "label": "Combat - Crossbow Aim",
+        "tags": ["combat_stance", "crossbow_aim", "leveled", "steady"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "weapon_nsfw_nude_sword_guard",
+        "label": "Combat - Nude Sword Guard",
+        "tags": ["combat_stance", "nude", "guard_posture", "exposed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["wild"]
+      },
+      {
+        "id": "weapon_nsfw_nude_bow_drawn",
+        "label": "Combat - Nude Bow Drawn",
+        "tags": ["combat_stance", "nude", "bow_drawn", "everything_exposed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["wild"]
+      },
+      {
+        "id": "weapon_extreme_bloody_blade_pose",
+        "label": "Combat - Bloody Pose",
+        "tags": ["combat_stance", "blood_smeared_body", "wounds"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["berserker"]
+      },
+      {
+        "id": "weapon_extreme_bound_weapon",
+        "label": "Combat - Bound Weapon",
+        "tags": ["combat_stance", "wrists_chained", "struggling"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["helpless"]
+      }
+    ],
+        "spellcasting": [
+      {
+        "id": "spell_one_hand_cast",
+        "label": "Spellcasting - One Hand",
+        "tags": ["casting", "one_hand_gesture", "raised_hand", "arcane_energy"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "spell_dual_cast",
+        "label": "Spellcasting - Dual Hands",
+        "tags": ["casting", "dual_hands", "arcane_gesture", "energy_between_hands"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "spell_staff_channel",
+        "label": "Spellcasting - Staff Channel",
+        "tags": ["casting", "staff_raised", "channeling", "glowing_energy"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "spell_orb_conjure",
+        "label": "Spellcasting - Orb Conjure",
+        "tags": ["casting", "orb_between_hands", "energy_orb", "concentrating"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "spell_blast_forward",
+        "label": "Spellcasting - Blast Forward",
+        "tags": ["casting", "blast_forward", "energy_discharge", "arm_extended"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "spell_levitation",
+        "label": "Spellcasting - Levitation",
+        "tags": ["casting", "levitating", "hover", "glowing_aura"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "spell_concentration",
+        "label": "Spellcasting - Concentration",
+        "tags": ["casting", "eyes_closed", "meditation_pose", "focused"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "spell_runic_inscription",
+        "label": "Spellcasting - Rune Inscription",
+        "tags": ["casting", "tracing_runes", "glowing_sigils", "finger_trace"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "spell_ecchi_magic_touch",
+        "label": "Spellcasting - Magic Touch",
+        "tags": ["casting", "hand_on_body", "magical_energy_flow", "aroused"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "spell_nsfw_magic_arousal",
+        "label": "Spellcasting - Magic Arousal",
+        "tags": ["casting", "hand_on_thigh", "glowing_energy", "aroused_expression"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["ecstasy"],
+        "gender": "female"
+      },
+      {
+        "id": "spell_nsfw_clit_magic",
+        "label": "Spellcasting - Clit Magic",
+        "tags": ["casting", "fingers_glowing_on_clit", "magical_stimulation"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["ecstasy"],
+        "gender": "female"
+      },
+      {
+        "id": "spell_extreme_ritual_blood_cast",
+        "label": "Spellcasting - Ritual Blood",
+        "tags": ["casting", "blood_on_hands", "dark_ritual_sigils"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["dark"]
+      },
+      {
+        "id": "spell_extreme_demonic_summon",
+        "label": "Spellcasting - Demonic Summon",
+        "tags": ["casting", "demonic_summon_circle", "binding_runes", "forced_arousal"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["possessed"]
+      }
+    ],
+        "prayer": [
+      {
+        "id": "pray_hands_clasped",
+        "label": "Prayer - Hands Clasped",
+        "tags": ["kneeling", "hands_clasped", "bowed_head", "devotion"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "pray_arms_wide",
+        "label": "Prayer - Arms Wide",
+        "tags": ["standing", "arms_wide", "invocation", "holy_light"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "pray_radiant_blessing",
+        "label": "Prayer - Radiant Blessing",
+        "tags": ["standing", "hands_raised", "holy_light", "blessing"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "pray_prostrate",
+        "label": "Prayer - Full Prostration",
+        "tags": ["lying_face_down", "prostrate", "reverence"],
+        "suggestive_tags": ["sfw"],
+        "weight": 1,
+        "moods": []
+      },
+      {
+        "id": "pray_battle_prayer",
+        "label": "Prayer - Battle Prayer",
+        "tags": ["kneeling", "one_knee", "sword_plant", "battle_prayer"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "pray_vigil_standing",
+        "label": "Prayer - Vigil Stand",
+        "tags": ["standing", "eyes_closed", "candle_vigil", "devotion"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "pray_ecchi_submissive_kneel",
+        "label": "Prayer - Submissive Kneel",
+        "tags": ["kneeling", "hands_on_thighs", "looking_up", "submissive"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "pray_nsfw_devotion_kneel",
+        "label": "Prayer - Devotion Kneel",
+        "tags": ["kneeling", "aroused_expression", "hands_clasped", "flushed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["submissive"]
+      },
+      {
+        "id": "pray_nsfw_squirting_prayer",
+        "label": "Prayer - Squirting",
+        "tags": ["kneeling", "squirting", "squirt_jet_powerful", "cyprine_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "pray_nsfw_lactation_prayer",
+        "label": "Prayer - Lactation",
+        "tags": ["kneeling", "milk_dripping", "breasts_squeezed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["pleasure"],
+        "gender": "female"
+      },
+      {
+        "id": "pray_extreme_sacrifice_pray",
+        "label": "Prayer - Sacrificial",
+        "tags": ["kneeling", "blood_altar", "ritual_cuts"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["devout"]
+      },
+      {
+        "id": "pray_extreme_chained_prayer",
+        "label": "Prayer - Chained Prayer",
+        "tags": ["kneeling", "wrists_chained", "praying_while_bound"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["helpless"]
+      }
+    ],
+        "magic_ritual": [
+      {
+        "id": "magic_ritual_circle_standing",
+        "label": "Magic Ritual - Circle Standing",
+        "tags": ["standing", "inside_magic_circle", "arms_raised", "glowing_runes"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "magic_ritual_blood_offering",
+        "label": "Magic Ritual - Blood Offering",
+        "tags": ["standing", "blood_on_hands", "altar_offering", "dark_sigils"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "magic_ritual_summoning",
+        "label": "Magic Ritual - Summoning Circle",
+        "tags": ["standing", "summon_circle", "runes_glowing", "energy_rising"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "magic_ritual_chant",
+        "label": "Magic Ritual - Chant",
+        "tags": ["standing", "hands_clasped", "eyes_closed", "chanting"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "magic_ritual_ecchi_altar_pose",
+        "label": "Magic Ritual - Altar Pose",
+        "tags": ["standing", "on_altar", "arched_back", "sensual"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "magic_ritual_nsfw_rune_carving",
+        "label": "Magic Ritual - Rune Carving",
+        "tags": ["standing", "rune_carving_on_body", "glowing_sigils", "aroused"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["ecstasy"]
+      },
+      {
+        "id": "magic_ritual_nsfw_sacrificial_offering",
+        "label": "Magic Ritual - Sacrificial Offering",
+        "tags": ["kneeling", "on_altar", "legs_spread", "offering_body"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["submissive"],
+        "gender": "female"
+      },
+      {
+        "id": "magic_ritual_nsfw_squirting_ritual",
+        "label": "Magic Ritual - Squirting",
+        "tags": ["standing", "squirting", "squirt_jet_powerful", "cyprine_spray", "ritual_circle"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "magic_ritual_extreme_blood_binding",
+        "label": "Magic Ritual - Blood Binding",
+        "tags": ["standing", "blood_sigils_on_body", "vines_binding", "forced_arousal"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["possessed"]
+      },
+      {
+        "id": "magic_ritual_extreme_tentacle_summon",
+        "label": "Magic Ritual - Tentacle Summon",
+        "tags": ["standing", "tentacles_rising", "penetrating", "lifted"],
+        "suggestive_tags": ["extreme"],
+        "weight": 3,
+        "moods": ["violated"]
+      },
+      {
+        "id": "magic_ritual_extreme_mind_break_ritual",
+        "label": "Magic Ritual - Mind Break",
+        "tags": ["kneeling", "ahegao_mindbreak", "ritual_runes", "drooling"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["broken"]
+      },
+      {
+        "id": "magic_ritual_extreme_sacrifice_knife",
+        "label": "Magic Ritual - Knife Sacrifice",
+        "tags": ["standing", "knife_to_chest", "blood_flowing", "altar"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["sacrificial"]
+      }
+    ],
+        "heroic": [
+      {
+        "id": "hero_sword_aloft",
+        "label": "Heroic - Arms Raised",
+        "tags": ["standing", "arms_raised_high", "victorious_posture", "heroic"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "hero_weapon_shoulder",
+        "label": "Heroic - Shoulder Rest",
+        "tags": ["standing", "shoulder_rest", "at_ease", "heroic"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "hero_surveying_field",
+        "label": "Heroic - Surveying Field",
+        "tags": ["standing", "hand_over_eyes", "battlefield_gaze", "heroic"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "hero_kneel_sword_plant",
+        "label": "Heroic - Kneeling Plant",
+        "tags": ["kneeling", "one_knee", "head_bowed", "weary_hero"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "hero_over_fallen_enemy",
+        "label": "Heroic - Over Fallen Enemy",
+        "tags": ["standing", "over_fallen", "victory_pose"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "hero_rally_cry",
+        "label": "Heroic - Rally Cry",
+        "tags": ["standing", "fist_raised", "shouting", "rally"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "hero_back_to_back",
+        "label": "Heroic - Back To Back",
+        "tags": ["standing", "back_to_back", "surrounded", "duo_heroic"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "hero_charge_forward",
+        "label": "Heroic - Charge Forward",
+        "tags": ["running", "charge_forward", "arms_pumping", "battle_cry"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "hero_cape_wind",
+        "label": "Heroic - Cape In Wind",
+        "tags": ["standing", "cape_billowing", "windswept", "silhouette"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "hero_victorious_breathe",
+        "label": "Heroic - Victorious Breath",
+        "tags": ["standing", "hunched", "heavy_breathing", "post_battle"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["tired"]
+      },
+      {
+        "id": "hero_ecchi_damaged_armor",
+        "label": "Heroic - Damaged Pose",
+        "tags": ["standing", "flushed", "intense_gaze"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "hero_nsfw_victorious_nude",
+        "label": "Heroic - Victorious Nude",
+        "tags": ["standing", "victorious_pose", "nude", "triumphant"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["triumphant"]
+      },
+      {
+        "id": "hero_nsfw_squirting_victory",
+        "label": "Heroic - Squirting Victory",
+        "tags": ["standing", "squirting", "squirt_jet_powerful", "cyprine_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "hero_extreme_gore_damaged",
+        "label": "Heroic - Gore Damaged",
+        "tags": ["standing", "blood_smeared", "wounds", "defiant"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["heroic"]
+      },
+      {
+        "id": "hero_extreme_bound_hero",
+        "label": "Heroic - Bound Hero",
+        "tags": ["standing", "wrists_chained", "struggling"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["helpless"]
+      }
+    ],
+        "stealth": [
+      {
+        "id": "stealth_wall_hug",
+        "label": "Stealth - Wall Hug",
+        "tags": ["stealth", "pressed_against_wall", "low_profile", "hiding"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "stealth_crouch_shadow",
+        "label": "Stealth - Shadow Crouch",
+        "tags": ["crouching", "shadow_crouch", "low_to_ground", "hidden"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "stealth_prone_crawl",
+        "label": "Stealth - Prone Crawl",
+        "tags": ["crawling", "prone_crawl", "low_profile", "infiltration"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stealth_perch_gargoyle",
+        "label": "Stealth - Gargoyle Perch",
+        "tags": ["crouching", "perched_high", "overlooking", "balanced"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stealth_shadow_meld",
+        "label": "Stealth - Shadow Meld",
+        "tags": ["standing", "merging_with_shadow", "vanishing", "ethereal"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stealth_dagger_ready",
+        "label": "Stealth - Dagger Ready",
+        "tags": ["crouching", "dagger_reverse_grip", "assassin_pose", "low_stance"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stealth_ecchi_shadow_tease",
+        "label": "Stealth - Shadow Tease",
+        "tags": ["standing", "pressed_against_wall", "hip_thrust", "glance_back"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "stealth_nsfw_shadow_nude",
+        "label": "Stealth - Shadow Nude",
+        "tags": ["standing", "pressed_against_wall", "nude", "exposed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["seductive"]
+      },
+      {
+        "id": "stealth_nsfw_crouch_stroke",
+        "label": "Stealth - Crouch Stroke",
+        "tags": ["crouching", "hand_between_thighs", "fingers_rubbing", "hidden"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["pleasure"],
+        "gender": "female"
+      },
+      {
+        "id": "stealth_nsfw_squirting_crouch",
+        "label": "Stealth - Squirting Crouch",
+        "tags": ["crouching", "squirting", "squirt_jet_powerful", "cyprine_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "stealth_nsfw_male_shadow_stroke",
+        "label": "Stealth - Male Shadow Stroke",
+        "tags": ["crouching", "hand_stroking_cock", "erect", "hidden"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["lustful"],
+        "gender": "male"
+      },
+      {
+        "id": "stealth_extreme_bound_shadow",
+        "label": "Stealth - Bound Shadow",
+        "tags": ["crouching", "shadow_chains_wrapping", "bound_low"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["helpless"]
+      },
+      {
+        "id": "stealth_extreme_vines_stealth",
+        "label": "Stealth - Vines Stealth",
+        "tags": ["crouching", "vines_wrapping", "silent_struggle"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["bound"]
+      }
+    ],
+        "social": [
+      {
+        "id": "social_tavern_lean",
+        "label": "Social - Tavern Lean",
+        "tags": ["standing", "leaning_on_bar", "casual", "relaxed_posture"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "social_storytelling",
+        "label": "Social - Storytelling",
+        "tags": ["standing", "gesturing_hands", "expressive", "group_talk"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "social_merchant_offer",
+        "label": "Social - Merchant Offer",
+        "tags": ["standing", "offering_item", "hands_forward", "friendly"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "social_deep_bow",
+        "label": "Social - Deep Bow",
+        "tags": ["standing", "deep_bow", "courtly", "respect"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "social_toast_goblet",
+        "label": "Social - Toast Goblet",
+        "tags": ["standing", "raising_goblet", "cheers", "smiling"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "social_conspiratorial",
+        "label": "Social - Conspiratorial Whisper",
+        "tags": ["standing", "leaning_in_close", "whisper", "secretive"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "social_negotiation",
+        "label": "Social - Negotiation",
+        "tags": ["standing", "arms_crossed", "firm_posture", "serious"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "social_ecchi_flirt",
+        "label": "Social - Flirtatious Chat",
+        "tags": ["standing", "leaning_close", "playful_smile", "teasing_gaze"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "social_ecchi_lean_in_close",
+        "label": "Social - Leaning Close",
+        "tags": ["standing", "leaning_in", "intimate", "eye_contact"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "social_ecchi_hand_on_chest",
+        "label": "Social - Hand On Chest",
+        "tags": ["standing", "hand_on_chest", "flirtatious", "soft_touch"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "social_nsfw_flirt_nude",
+        "label": "Social - Flirt Nude",
+        "tags": ["standing", "nude", "inviting_gaze", "close_lean"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["flirty"]
+      },
+      {
+        "id": "social_nsfw_tavern_touch",
+        "label": "Social - Tavern Touch",
+        "tags": ["standing", "hand_on_thigh", "aroused", "whisper"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["lustful"]
+      },
+      {
+        "id": "social_nsfw_squirting_chat",
+        "label": "Social - Squirting Chat",
+        "tags": ["standing", "squirting", "squirt_jet_powerful", "cyprine_spray", "hidden"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "social_nsfw_male_flirt",
+        "label": "Social - Male Flirt",
+        "tags": ["standing", "hand_on_crotch", "erect", "teasing"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["lustful"],
+        "gender": "male"
+      },
+      {
+        "id": "social_extreme_slave_offer",
+        "label": "Social - Slave Offer",
+        "tags": ["kneeling", "chained", "offering_body", "submissive"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["submissive"]
+      },
+      {
+        "id": "social_extreme_petplay_offer",
+        "label": "Social - Petplay Offer",
+        "tags": ["kneeling", "pet_collar", "quadruped", "offering"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["submissive"]
+      }
+    ],
+        "interaction": [
+      {
+        "id": "inter_map_study",
+        "label": "Interaction - Map Study",
+        "tags": ["standing", "holding_map", "pointing_finger", "focused_gaze"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "inter_torch_hold",
+        "label": "Interaction - Torch Hold",
+        "tags": ["standing", "holding_torch", "lighting_path", "upward_gaze"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "inter_coin_toss",
+        "label": "Interaction - Coin Toss",
+        "tags": ["standing", "flipping_coin", "casual_gesture"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "inter_examining_item",
+        "label": "Interaction - Examining Item",
+        "tags": ["standing", "holding_item_close", "inspecting"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "inter_helping_up",
+        "label": "Interaction - Helping Up",
+        "tags": ["standing", "hand_extended_down", "helping_person_up"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "inter_writing_scroll",
+        "label": "Interaction - Writing Scroll",
+        "tags": ["sitting", "quill_in_hand", "writing_on_scroll"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "inter_lockpicking",
+        "label": "Interaction - Lockpicking",
+        "tags": ["crouching", "lockpicking_pose", "focused"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "inter_ecchi_gift",
+        "label": "Interaction - Gift Presenting",
+        "tags": ["standing", "offering_gift", "flirtatious_smile"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "inter_ecchi_adjusting",
+        "label": "Interaction - Adjusting Pose",
+        "tags": ["standing", "hands_sliding_body", "teasing"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "inter_ecchi_drink_sip",
+        "label": "Interaction - Drink Sip",
+        "tags": ["standing", "sipping_drink", "eye_contact"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "inter_nsfw_gift_nude",
+        "label": "Interaction - Nude Gift",
+        "tags": ["standing", "offering_body", "hands_presenting"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["seductive"]
+      },
+      {
+        "id": "inter_nsfw_touch",
+        "label": "Interaction - Intimate Touch",
+        "tags": ["standing", "hand_on_thigh", "close_contact"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["lustful"]
+      },
+      {
+        "id": "inter_nsfw_squirting_interact",
+        "label": "Interaction - Squirting",
+        "tags": ["standing", "squirting", "squirt_jet_powerful", "cyprine_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "inter_nsfw_male_offer",
+        "label": "Interaction - Male Offer",
+        "tags": ["standing", "hand_presenting_cock", "erect"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["lustful"],
+        "gender": "male"
+      },
+      {
+        "id": "inter_extreme_chain_adjust",
+        "label": "Interaction - Chain Adjust",
+        "tags": ["standing", "adjusting_chains", "nude", "bound"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["submissive"]
+      },
+      {
+        "id": "inter_extreme_petplay_offer",
+        "label": "Interaction - Petplay Offer",
+        "tags": ["kneeling", "pet_collar", "offering_leash"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["submissive"]
+      }
+    ],
+        "special": [
+      {
+        "id": "spec_ritual_trance",
+        "label": "Special - Ritual Trance",
+        "tags": ["standing", "eyes_rolled_back", "trance_expression", "glowing_aura"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "spec_transformation",
+        "label": "Special - Transformation",
+        "tags": ["standing", "body_shifting", "power_burst", "glowing"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["dramatic"]
+      },
+      {
+        "id": "spec_power_aura",
+        "label": "Special - Power Aura",
+        "tags": ["standing", "energy_aura_radiating", "intense_gaze"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "spec_meditation_deep",
+        "label": "Special - Deep Meditation",
+        "tags": ["sitting", "cross_legged", "eyes_closed", "inner_focus"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["calm"]
+      },
+      {
+        "id": "spec_dying_dramatic",
+        "label": "Special - Dramatic Death",
+        "tags": ["lying_on_back", "falling_pose", "blood_stains", "final_breath"],
+        "suggestive_tags": ["sfw"],
+        "weight": 1,
+        "moods": ["dramatic"]
+      },
+      {
+        "id": "spec_ecchi_blush",
+        "label": "Special - Flustered Blush",
+        "tags": ["standing", "heavy_blush", "embarrassed_expression", "hands_on_cheeks"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": ["cute", "embarrassed"]
+      },
+      {
+        "id": "spec_ecchi_power_overwhelm",
+        "label": "Special - Power Overwhelm",
+        "tags": ["standing", "knees_buckling", "gasping", "overwhelmed"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "spec_ecchi_wet_from_rain",
+        "label": "Special - Caught In Rain",
+        "tags": ["standing", "soaked_body", "hair_plastered", "wet_skin"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "spec_ecchi_just_woken",
+        "label": "Special - Just Woken Up",
+        "tags": ["sitting_up", "disheveled_hair", "drowsy_expression", "half_dressed_feel"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "spec_nsfw_blush_nude",
+        "label": "Special - Nude Flustered",
+        "tags": ["standing", "heavy_blush", "nude", "embarrassed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["embarrassed"]
+      },
+      {
+        "id": "spec_nsfw_squirting_special",
+        "label": "Special - Squirting",
+        "tags": ["standing", "squirting", "squirt_jet_powerful", "cyprine_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "spec_nsfw_male_power_arousal",
+        "label": "Special - Male Power Arousal",
+        "tags": ["standing", "erect_cock", "power_aura", "pulsing"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["lustful"],
+        "gender": "male"
+      },
+      {
+        "id": "spec_extreme_power_overwhelm",
+        "label": "Special - Overwhelmed Extreme",
+        "tags": ["standing", "power_overwhelm", "blood_trails", "forced_arousal"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["overwhelmed"]
+      },
+      {
+        "id": "spec_extreme_rain_blood",
+        "label": "Special - Blood Rain",
+        "tags": ["standing", "blood_rain_soaked", "nude", "dramatic"],
+        "suggestive_tags": ["extreme"],
+        "weight": 1,
+        "moods": ["dramatic"]
+      },
+      {
+        "id": "spec_extreme_just_woken_bound",
+        "label": "Special - Woken Chained",
+        "tags": ["sitting_up", "wrists_chained", "nude", "helpless"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["submissive"]
+      },
+      {
+        "id": "spec_extreme_mind_break_special",
+        "label": "Special - Mind Break",
+        "tags": ["standing", "ahegao_mindbreak", "drooling", "eyes_rolled"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["broken"]
+      },
+      {
+        "id": "spec_extreme_ritual_trance_extreme",
+        "label": "Special - Ritual Trance Extreme",
+        "tags": ["standing", "eyes_rolled", "blood_sigils", "possessed"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["possessed"]
+      }
+    ],
+        "dramatic": [
+      {
+        "id": "drama_fallen_hero",
+        "label": "Dramatic - Fallen Hero",
+        "tags": ["lying_on_back", "wounded", "blood_stains", "final_breath", "cinematic"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["dramatic", "intense"]
+      },
+      {
+        "id": "drama_last_stand",
+        "label": "Dramatic - Last Stand",
+        "tags": ["standing", "defiant_posture", "bloodied", "raised_weapon"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": ["heroic", "dramatic"]
+      },
+      {
+        "id": "drama_betrayal_stagger",
+        "label": "Dramatic - Betrayal Stagger",
+        "tags": ["standing", "hand_on_chest", "staggering", "shocked_expression"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["dramatic", "sad"]
+      },
+      {
+        "id": "drama_silent_scream",
+        "label": "Dramatic - Silent Scream",
+        "tags": ["standing", "mouth_open_wide", "anguish_expression", "clenched_fists"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["dramatic", "intense"]
+      },
+      {
+        "id": "drama_kneel_grief",
+        "label": "Dramatic - Kneel Grief",
+        "tags": ["kneeling", "bowed_head", "hands_on_ground", "sorrow"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["sad", "dramatic"]
+      },
+      {
+        "id": "drama_rising_from_dark",
+        "label": "Dramatic - Rising From Dark",
+        "tags": ["standing", "rising_from_shadow", "dramatic_reveal", "glowing_eyes"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["mysterious", "dramatic"]
+      },
+      {
+        "id": "drama_ecchi_clothes_torn",
+        "label": "Dramatic - Torn Pose",
+        "tags": ["standing", "torn_clothes_reveal", "flushed", "intense_gaze"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "drama_nsfw_fallen_nude",
+        "label": "Dramatic - Nude Fallen",
+        "tags": ["lying_on_back", "nude", "wounded", "dramatic_pose"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["dramatic"]
+      },
+      {
+        "id": "drama_nsfw_squirting_fall",
+        "label": "Dramatic - Squirting Fall",
+        "tags": ["lying_on_back", "squirting", "squirt_jet_powerful", "cyprine_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "drama_nsfw_male_last_stand",
+        "label": "Dramatic - Male Last Stand",
+        "tags": ["standing", "erect_cock", "bloodied", "defiant"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["heroic"],
+        "gender": "male"
+      },
+      {
+        "id": "drama_extreme_gore_fall",
+        "label": "Dramatic - Gore Fall",
+        "tags": ["lying_on_back", "gore_wounds", "blood_pouring", "final_moment"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["intense"]
+      },
+      {
+        "id": "drama_extreme_betrayal_knife",
+        "label": "Dramatic - Betrayal Knife",
+        "tags": ["standing", "knife_in_chest", "blood_flowing", "shocked"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["dramatic"]
+      },
+      {
+        "id": "drama_extreme_mind_break_dramatic",
+        "label": "Dramatic - Mind Break",
+        "tags": ["standing", "ahegao_mindbreak", "drooling", "eyes_rolled"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["broken"]
+      }
+    ],
+        "riding": [
+      {
+        "id": "ride_horse_gallop",
+        "label": "Riding - Horse Gallop",
+        "tags": ["riding", "horse_gallop", "dynamic", "mounted", "full_speed"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "ride_horse_command",
+        "label": "Riding - Commanding",
+        "tags": ["riding", "horse_rearing", "commanding_posture", "upright"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "ride_horse_steady",
+        "label": "Riding - Steady Mounted",
+        "tags": ["riding", "steady_gait", "composed", "relaxed"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "ride_creature_fantasy",
+        "label": "Riding - Fantasy Creature",
+        "tags": ["riding", "fantasy_mount", "dragon_or_griffin", "soaring"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "ride_bareback_casual",
+        "label": "Riding - Bareback Casual",
+        "tags": ["riding", "bareback", "relaxed", "casual_gait"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "ride_ecchi_suggestive",
+        "label": "Riding - Suggestive Saddle",
+        "tags": ["riding", "hip_movement", "flushed", "sensual"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "ride_ecchi_grip_forward",
+        "label": "Riding - Leaning Forward",
+        "tags": ["riding", "leaning_forward", "close_grip", "intense"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "ride_ecchi_wind_lift",
+        "label": "Riding - Wind Lift",
+        "tags": ["riding", "wind_lifting_hair", "sensual_posture"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "ride_nsfw_saddle",
+        "label": "Riding - Nude Suggestive",
+        "tags": ["riding", "nude", "hip_rolling", "aroused_expression"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["alluring"]
+      },
+      {
+        "id": "ride_nsfw_squirting_ride",
+        "label": "Riding - Squirting",
+        "tags": ["riding", "squirting_with_each_stride", "squirt_jet_powerful", "cyprine_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "ride_nsfw_male_erect_ride",
+        "label": "Riding - Male Erect",
+        "tags": ["riding", "cock_erect", "bouncing_with_gait"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["lustful"],
+        "gender": "male"
+      },
+      {
+        "id": "ride_extreme_bound_ride",
+        "label": "Riding - Chained",
+        "tags": ["riding", "wrists_chained_to_saddle", "struggling"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["helpless"]
+      },
+      {
+        "id": "ride_extreme_vines_ride",
+        "label": "Riding - Vines Bound",
+        "tags": ["riding", "vines_wrapping_legs", "penetrating_while_riding"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["overwhelmed"]
+      }
+    ],
+        "flying": [
+      {
+        "id": "fly_gliding_forward",
+        "label": "Flying - Gliding Forward",
+        "tags": ["flying", "gliding_forward", "arms_spread", "soaring", "dynamic"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "fly_battle_dive",
+        "label": "Flying - Battle Dive",
+        "tags": ["flying", "battle_dive", "downward_strike", "arms_back", "aggressive"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "fly_ascending",
+        "label": "Flying - Ascending",
+        "tags": ["flying", "ascending", "rising", "arms_up", "skyward"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "fly_arms_spread_soar",
+        "label": "Flying - Arms Spread Soar",
+        "tags": ["flying", "arms_spread_wide", "soaring", "freedom_pose"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "fly_arcane_glide",
+        "label": "Flying - Arcane Glide",
+        "tags": ["flying", "arcane_glide", "glowing_aura", "forward"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "fly_crash_landing",
+        "label": "Flying - Crash Landing",
+        "tags": ["flying", "crash_landing", "rough_impact", "dramatic"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["dramatic"]
+      },
+      {
+        "id": "fly_ecchi_wind_lift",
+        "label": "Flying - Wind Lift",
+        "tags": ["flying", "wind_lifting_body", "hair_flowing", "sensual"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "fly_ecchi_dive_garments",
+        "label": "Flying - Dive Pose",
+        "tags": ["flying", "dive_pose", "arched_back", "dynamic"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "fly_nsfw_wind_lift_nude",
+        "label": "Flying - Wind Lift Nude",
+        "tags": ["flying", "nude", "wind_lifting", "everything_exposed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["free"]
+      },
+      {
+        "id": "fly_nsfw_squirting_fly",
+        "label": "Flying - Squirting",
+        "tags": ["flying", "squirting_mid_air", "squirt_jet_powerful", "cyprine_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "fly_nsfw_male_cock_fly",
+        "label": "Flying - Male Cock",
+        "tags": ["flying", "cock_erect", "bouncing_with_wind"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["wild"],
+        "gender": "male"
+      },
+      {
+        "id": "fly_extreme_wounded_fly",
+        "label": "Flying - Gore Wounded",
+        "tags": ["flying", "wounded_flight", "blood_trail", "desperate"],
+        "suggestive_tags": ["extreme"],
+        "weight": 1,
+        "moods": ["dramatic"]
+      },
+      {
+        "id": "fly_extreme_vines_flying",
+        "label": "Flying - Vines Bound",
+        "tags": ["flying", "vines_wrapping_body", "penetrating_while_flying"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["overwhelmed"]
+      }
+    ],
+        "floating": [
+      {
+        "id": "float_serene_hover",
+        "label": "Floating - Serene Hover",
+        "tags": ["floating", "serene_hover", "calm_posture", "arms_relaxed"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "float_arms_wide_levitate",
+        "label": "Floating - Arms Wide",
+        "tags": ["floating", "arms_wide_open", "levitating", "ascent"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "float_meditation_hover",
+        "label": "Floating - Meditation",
+        "tags": ["floating", "cross_legged_hover", "eyes_closed", "inner_focus"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": ["calm"]
+      },
+      {
+        "id": "float_battle_position",
+        "label": "Floating - Battle Position",
+        "tags": ["floating", "battle_stance", "arcane_energy", "ready"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "float_ecchi_weightless",
+        "label": "Floating - Weightless",
+        "tags": ["floating", "weightless_pose", "sensual_arch", "ethereal"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "float_ecchi_arms_back",
+        "label": "Floating - Arms Behind",
+        "tags": ["floating", "arms_behind_back", "arched_back", "upward"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "float_nsfw_weightless_nude",
+        "label": "Floating - Weightless Nude",
+        "tags": ["floating", "nude", "weightless", "ethereal_pose"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["ethereal"]
+      },
+      {
+        "id": "float_nsfw_squirting_hover",
+        "label": "Floating - Squirting",
+        "tags": ["floating", "squirting_mid_air", "squirt_jet_powerful", "cyprine_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "float_nsfw_male_erect_hover",
+        "label": "Floating - Male Erect",
+        "tags": ["floating", "cock_erect", "weightless", "pulsing"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["lustful"],
+        "gender": "male"
+      },
+      {
+        "id": "float_extreme_vines_float",
+        "label": "Floating - Vines Bound",
+        "tags": ["floating", "vines_wrapping_body", "vines_penetrating", "coiling"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["bound"]
+      },
+      {
+        "id": "float_extreme_demonic_hover",
+        "label": "Floating - Demonic Hover",
+        "tags": ["floating", "demonic_runes_glowing", "forced_arousal", "levitating"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["possessed"]
+      }
+    ],
+        "swimming": [
+      {
+        "id": "swim_surface_stroke",
+        "label": "Swimming - Surface Stroke",
+        "tags": ["swimming", "surface_stroke", "arms_forward", "graceful", "head_above_water"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "swim_underwater_glide",
+        "label": "Swimming - Underwater Glide",
+        "tags": ["swimming", "underwater_glide", "arms_extended", "serene", "streamlined"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "swim_merfolk_dive",
+        "label": "Swimming - Merfolk Dive",
+        "tags": ["swimming", "merfolk_dive", "elegant", "downward", "fantasy"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "swim_ecchi_float",
+        "label": "Swimming - Surface Float",
+        "tags": ["swimming", "back_float", "relaxed", "breasts_above_water"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "swim_ecchi_emerge_water",
+        "label": "Swimming - Emerge Water",
+        "tags": ["swimming", "emerging", "wet_hair", "dramatic_reveal"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "swim_ecchi_floating_arms",
+        "label": "Swimming - Back Float Arms",
+        "tags": ["swimming", "back_float", "arms_spread", "open_chest"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "swim_nsfw_float",
+        "label": "Swimming - Nude Float",
+        "tags": ["swimming", "nude_back_float", "everything_exposed", "sensual"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["sensual"]
+      },
+      {
+        "id": "swim_nsfw_squirting_swim",
+        "label": "Swimming - Squirting",
+        "tags": ["swimming", "squirting_mid_stroke", "squirt_jet_powerful", "cyprine_spray", "water_mix"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "swim_nsfw_male_erect_swim",
+        "label": "Swimming - Male Erect",
+        "tags": ["swimming", "nude", "cock_erect", "bouncing_with_stroke"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["lustful"],
+        "gender": "male"
+      },
+      {
+        "id": "swim_extreme_bloody_water",
+        "label": "Swimming - Bloody",
+        "tags": ["swimming", "blood_in_water", "wounded", "desperate"],
+        "suggestive_tags": ["extreme"],
+        "weight": 1,
+        "moods": ["dramatic"]
+      },
+      {
+        "id": "swim_extreme_vines_underwater",
+        "label": "Swimming - Vines Underwater",
+        "tags": ["swimming", "vines_wrapping", "penetrating_underwater", "struggle"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["violated"]
+      },
+      {
+        "id": "swim_extreme_chained_swim",
+        "label": "Swimming - Chained",
+        "tags": ["swimming", "wrists_chained", "struggling_to_surface"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["helpless"]
+      }
+    ],
+        "climbing": [
+      {
+        "id": "climb_wall_ascent",
+        "label": "Climbing - Wall Ascent",
+        "tags": ["climbing", "wall_ascent", "hands_gripping_holds", "body_stretched", "upward_view"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "climb_rope",
+        "label": "Climbing - Rope Pull",
+        "tags": ["climbing", "rope_pull", "arms_flexed", "legs_wrapped", "dynamic"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "climb_tree",
+        "label": "Climbing - Tree Ascent",
+        "tags": ["climbing", "tree_climb", "branches_gripped", "forest_view"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "climb_cliff_face",
+        "label": "Climbing - Cliff Face",
+        "tags": ["climbing", "cliff_hanging", "fingertip_grip", "dramatic_drop"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "climb_ecchi_stretch",
+        "label": "Climbing - Stretch Reach",
+        "tags": ["climbing", "reaching_high", "body_elongated", "back_arched"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "climb_ecchi_reaching_high",
+        "label": "Climbing - High Reach",
+        "tags": ["climbing", "arms_stretched_up", "legs_spread_for_balance", "sensual"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "climb_nsfw_stretch_nude",
+        "label": "Climbing - Stretch Nude",
+        "tags": ["climbing", "nude", "body_elongated", "everything_exposed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["alluring"]
+      },
+      {
+        "id": "climb_nsfw_squirting_climb",
+        "label": "Climbing - Squirting",
+        "tags": ["climbing", "squirting_while_climbing", "squirt_jet_powerful", "cyprine_spray", "legs_trembling"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "climb_nsfw_male_erect_climb",
+        "label": "Climbing - Male Erect",
+        "tags": ["climbing", "nude", "cock_erect", "bouncing_with_movement"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["lustful"],
+        "gender": "male"
+      },
+      {
+        "id": "climb_extreme_chain_climb",
+        "label": "Climbing - Chain Climb",
+        "tags": ["climbing", "wrists_chained_to_holds", "struggling_upward"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["helpless"]
+      },
+      {
+        "id": "climb_extreme_vines_climb",
+        "label": "Climbing - Vines Climb",
+        "tags": ["climbing", "vines_wrapping_legs", "vines_penetrating", "forced_ascent"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["overwhelmed"]
+      },
+      {
+        "id": "climb_extreme_gore_climb",
+        "label": "Climbing - Gore Climb",
+        "tags": ["climbing", "bloodied_hands", "wounds", "desperate"],
+        "suggestive_tags": ["extreme"],
+        "weight": 1,
+        "moods": ["dramatic"]
+      }
+    ],
+        "parkour": [
+      {
+        "id": "park_wall_run",
+        "label": "Parkour - Wall Run",
+        "tags": ["parkour", "wall_run", "hands_on_wall", "dynamic_stride", "upward_motion"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "park_vault_over",
+        "label": "Parkour - Vault Over",
+        "tags": ["parkour", "vault_over_obstacle", "hands_on_edge", "mid_air", "smooth"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "park_rooftop_sprint",
+        "label": "Parkour - Rooftop Sprint",
+        "tags": ["parkour", "rooftop_sprint", "full_speed", "arms_pumping", "agile"],
+        "suggestive_tags": ["sfw"],
+        "weight": 3,
+        "moods": []
+      },
+      {
+        "id": "park_slide_under",
+        "label": "Parkour - Slide Under",
+        "tags": ["parkour", "slide_under_obstacle", "low_to_ground", "legs_extended"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "park_hanging_ledge",
+        "label": "Parkour - Hanging Ledge",
+        "tags": ["parkour", "hanging_from_ledge", "fingertip_grip", "body_hanging"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "park_wall_jump",
+        "label": "Parkour - Wall Jump",
+        "tags": ["parkour", "wall_jump", "push_off_wall", "mid_air_flip"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "park_ecchi_wall_run",
+        "label": "Parkour - Ecchi Wall Run",
+        "tags": ["parkour", "wall_run", "body_stretched", "sensual_motion"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "park_ecchi_vault_tease",
+        "label": "Parkour - Vault Tease",
+        "tags": ["parkour", "vault_over", "legs_spread_mid_air", "flirtatious"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "park_nsfw_nude_sprint",
+        "label": "Parkour - Nude Sprint",
+        "tags": ["parkour", "rooftop_sprint", "nude", "breasts_bouncing"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["wild"]
+      },
+      {
+        "id": "park_nsfw_squirting_parkour",
+        "label": "Parkour - Squirting",
+        "tags": ["parkour", "squirting_while_running", "squirt_jet_powerful", "cyprine_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "park_nsfw_male_cock_parkour",
+        "label": "Parkour - Male Cock",
+        "tags": ["parkour", "nude", "cock_erect_bouncing", "dynamic"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["wild"],
+        "gender": "male"
+      },
+      {
+        "id": "park_extreme_bound_parkour",
+        "label": "Parkour - Bound",
+        "tags": ["parkour", "wrists_chained", "struggling_while_running"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["helpless"]
+      },
+      {
+        "id": "park_extreme_vines_parkour",
+        "label": "Parkour - Vines",
+        "tags": ["parkour", "vines_wrapping_legs", "penetrating_while_vaulting"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["overwhelmed"]
+      }
+    ],
+        "hanging": [
+      {
+        "id": "hang_ledge_dangle",
+        "label": "Hanging - Ledge Dangle",
+        "tags": ["hanging", "dangling_from_ledge", "fingertip_grip", "legs_kicking", "desperate"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "hang_rope_tied",
+        "label": "Hanging - Rope Tied",
+        "tags": ["hanging", "wrists_rope_tied", "toes_pointed", "struggling"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "hang_bar_pullup",
+        "label": "Hanging - Bar Pull-Up",
+        "tags": ["hanging", "pull_up_bar", "arms_flexed", "body_lifted"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "hang_ecchi_weightless",
+        "label": "Hanging - Weightless Tease",
+        "tags": ["hanging", "wrists_tied_above", "body_stretched", "sensual_arch"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "hang_nsfw_dangle_nude",
+        "label": "Hanging - Nude Dangle",
+        "tags": ["hanging", "wrists_tied", "nude", "legs_spread", "everything_exposed"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["helpless"]
+      },
+      {
+        "id": "hang_nsfw_squirting_hang",
+        "label": "Hanging - Squirting",
+        "tags": ["hanging", "wrists_tied", "squirting", "squirt_jet_powerful", "cyprine_spray", "legs_trembling"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "hang_nsfw_male_dangle",
+        "label": "Hanging - Male Dangle",
+        "tags": ["hanging", "wrists_tied", "cock_erect", "pre_cum_drip"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["lustful"],
+        "gender": "male"
+      },
+      {
+        "id": "hang_extreme_rope_hang",
+        "label": "Hanging - Rope Suspension",
+        "tags": ["hanging", "wrists_and_ankles_rope", "full_suspension", "body_stretched"],
+        "suggestive_tags": ["extreme"],
+        "weight": 3,
+        "moods": ["helpless"]
+      },
+      {
+        "id": "hang_extreme_vines_hang",
+        "label": "Hanging - Vines Suspension",
+        "tags": ["hanging", "vines_wrapping_full_body", "vines_penetrating", "lifted"],
+        "suggestive_tags": ["extreme"],
+        "weight": 3,
+        "moods": ["overwhelmed"]
+      },
+      {
+        "id": "hang_extreme_chain_suspension",
+        "label": "Hanging - Chain Suspension",
+        "tags": ["hanging", "wrists_chained_above", "ankles_chained", "spread"],
+        "suggestive_tags": ["extreme"],
+        "weight": 3,
+        "moods": ["submissive"]
+      },
+      {
+        "id": "hang_extreme_mind_break_hang",
+        "label": "Hanging - Mind Break",
+        "tags": ["hanging", "wrists_tied", "ahegao_mindbreak", "drooling", "eyes_rolled"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["broken"]
+      },
+      {
+        "id": "hang_nsfw_facesitting_hang",
+        "label": "Hanging - Facesitting Suspension",
+        "tags": ["hanging", "wrists_tied", "facesitting_while_hanging", "smothering"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["dominant"]
+      },
+      {
+        "id": "hang_extreme_choking_hang",
+        "label": "Hanging - Choking Suspension",
+        "tags": ["hanging", "vines_around_neck", "wrists_tied", "choking"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["overwhelmed"]
+      },
+      {
+        "id": "hang_extreme_double_vines_hang",
+        "label": "Hanging - Double Vines Suspension",
+        "tags": ["hanging", "wrists_tied", "double_vines_penetration", "lifted"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["ecstasy"],
+        "gender": "female"
+      }
+    ],
+        "bending": [
+      {
+        "id": "bend_picking_up",
+        "label": "Bending - Picking Up",
+        "tags": ["bending", "bent_over", "reaching_down", "natural"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "bend_low_bow",
+        "label": "Bending - Deep Bow",
+        "tags": ["bending", "deep_bow", "waist_bent", "formal"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "bend_stretching_down",
+        "label": "Bending - Stretching Down",
+        "tags": ["bending", "stretch_down", "hands_to_toes", "athletic"],
+        "suggestive_tags": ["sfw"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "bend_ecchi_over",
+        "label": "Bending - Over Tease",
+        "tags": ["bending", "bent_over", "looking_back", "ass_focus"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "bend_ecchi_through_legs",
+        "label": "Bending - Through Legs",
+        "tags": ["bending", "bent_over", "looking_through_legs", "playful"],
+        "suggestive_tags": ["ecchi"],
+        "weight": 2,
+        "moods": []
+      },
+      {
+        "id": "bend_nsfw_ass_tease",
+        "label": "Bending - Ass Tease",
+        "tags": ["bending", "bent_over", "hands_spreading_asscheeks", "view_from_behind", "arched_back"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["teasing"]
+      },
+      {
+        "id": "bend_nsfw_fingers_from_behind",
+        "label": "Bending - Fingers From Behind",
+        "tags": ["bending", "bent_over", "fingers_penetrating", "view_from_behind"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 3,
+        "moods": ["pleasure"],
+        "gender": "female"
+      },
+      {
+        "id": "bend_nsfw_squirting_bend",
+        "label": "Bending - Squirting",
+        "tags": ["bending", "bent_over", "squirting", "squirt_jet_powerful", "cyprine_spray"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["orgasm"],
+        "gender": "female"
+      },
+      {
+        "id": "bend_nsfw_male_bend",
+        "label": "Bending - Male Bend",
+        "tags": ["bending", "bent_over", "cock_erect", "hands_on_knees"],
+        "suggestive_tags": ["nsfw"],
+        "weight": 2,
+        "moods": ["lustful"],
+        "gender": "male"
+      },
+      {
+        "id": "bend_extreme_vines_forced_bend",
+        "label": "Bending - Vines Forced",
+        "tags": ["bending", "vines_pulling_down", "vines_penetrating", "forced"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["overwhelmed"]
+      },
+      {
+        "id": "bend_extreme_whip_bend",
+        "label": "Bending - Whipped Bend",
+        "tags": ["bending", "whip_welts_back", "bent_over", "pain"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["pain"]
+      },
+      {
+        "id": "bend_extreme_spanking_bend",
+        "label": "Bending - Spanking",
+        "tags": ["bending", "bent_over", "red_handprints", "ass_focus"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["submissive"]
+      },
+      {
+        "id": "bend_extreme_double_pen_bend",
+        "label": "Bending - Double Penetration",
+        "tags": ["bending", "bent_over", "double_vines_penetration", "vagina_and_anus"],
+        "suggestive_tags": ["extreme"],
+        "weight": 2,
+        "moods": ["ecstasy"],
+        "gender": "female"
+      }
+    ]
+  }
+}
+    

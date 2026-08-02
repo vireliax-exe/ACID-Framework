@@ -1,0 +1,1213 @@
+{
+  "schema": "acidfw.background_db.v2",
+  "type": "background_anchor_detail_system",
+  "notes": "Hyper-complete background database for ACID Framework. Pick 1 anchor, then pick background details and microprops from compatible pools. Includes a global monochrome set.",
+  "styles": {
+    "vanilla": [
+      {
+        "anchor": "neutral_studio_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 0, "max": 2 },
+        "background_details": ["soft_gradient_wall", "clean_backdrop", "neutral_floor_shadow", "subtle_vignette", "ambient_falloff", "light_haze", "studio_curve_wall", "soft_backlight"],
+        "microprops": ["floating_dust", "soft_bokeh", "tiny_particles", "light_bloom", "subtle_noise", "floor_reflection", "very_soft_glow", "shadow_falloff"]
+      },
+      {
+        "anchor": "simple_room_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 1, "max": 3 },
+        "background_details": ["plain_wall", "wooden_floor", "simple_window", "curtain_shadow", "indoor_daylight", "clean_room_layout", "light_ceiling", "baseboard_trim"],
+        "microprops": ["chair", "small_table", "book_stack", "floor_rug", "potted_plant", "desk_lamp", "framed_picture", "box_shelf", "phone_cable", "slippers"]
+      },
+      {
+        "anchor": "generic_outdoor_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 1, "max": 3 },
+        "background_details": ["soft_sky", "distant_trees", "open_space", "ground_texture", "ambient_daylight", "faint_clouds", "shallow_depth", "nature_blur"],
+        "microprops": ["grass_tufts", "small_flowers", "pebbles", "pathway", "fence_segment", "wooden_post", "light_breeze_effect", "tiny_leaf_scatter"]
+      },
+      {
+        "anchor": "plain_interior_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 1, "max": 2 },
+        "background_details": ["neutral_wall", "soft_indoor_light", "faint_floor_texture", "empty_room_depth", "window_glow", "clean_shadow_edge"],
+        "microprops": ["small_stool", "folded_blanket", "wall_clock", "simple_shelf", "floor_mat", "ceramic_pot"]
+      }
+    ],
+    "modern": [
+      {
+        "anchor": "city_street_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["glass_storefronts", "sidewalk_tiles", "crosswalk_lines", "street_signs", "urban_building_facades", "parked_cars", "shop_windows", "traffic_lights"],
+        "microprops": ["traffic_cone", "vending_machine", "street_bench", "bike_rack", "trash_bin", "poster_wall", "utility_pole", "small_planter", "parking_meter", "newspaper_box"]
+      },
+      {
+        "anchor": "modern_apartment_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["large_window", "minimalist_wall", "indoor_lamp_light", "wooden_floor", "clean_ceiling_lines", "neutral_furniture_layout", "balcony_door", "soft_city_view"],
+        "microprops": ["sofa", "coffee_table", "floor_lamp", "house_plant", "wall_shelf", "throw_blanket", "magazines", "framed_art", "ceramic_vase", "tablet_device"]
+      },
+      {
+        "anchor": "shopping_district_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["bright_signage", "boutique_windows", "paved_walkway", "urban_crowd_blur", "street_lights", "clean_modern_architecture", "glass_entryways", "display_lighting"],
+        "microprops": ["shopping_bags", "poster_stand", "cafe_sign", "outdoor_menu_board", "planter_box", "bicycle", "small_kiosk", "crossing_signal", "paper_cup", "delivery_box"]
+      },
+      {
+        "anchor": "modern_cafe_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["cafe_counter", "hanging_lamps", "wood_and_concrete_interior", "window_seating", "espresso_bar", "chalk_menu_wall", "tile_floor", "soft_warm_lighting"],
+        "microprops": ["coffee_cup", "menu_board", "pastry_plate", "bar_stool", "table_plant", "napkin_holder", "tray", "laptop", "sugar_jar", "ceramic_mug"]
+      }
+    ],
+    "casual": [
+      {
+        "anchor": "slice_of_life_bedroom_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["bed", "soft_wall_color", "window_light", "wooden_floor", "cozy_layout", "curtains", "desk_corner", "small_shelves"],
+        "microprops": ["pillows", "blanket", "books", "plushie", "laundry_basket", "desk_chair", "small_rug", "phone_charger", "water_bottle", "hairbrush"]
+      },
+      {
+        "anchor": "living_room_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["sofa_area", "tv_stand", "window_light", "warm_indoor_lighting", "low_table", "simple_wall_decor", "bookshelf", "houseplant_corner"],
+        "microprops": ["remote_control", "cushions", "coffee_mug", "magazines", "house_plant", "throw_blanket", "snack_bowl", "table_lamp", "charging_cable", "floor_mat"]
+      },
+      {
+        "anchor": "suburban_street_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["residential_houses", "mailboxes", "driveways", "quiet_street", "telephone_lines", "trees", "garden_fences", "parked_bikes"],
+        "microprops": ["parked_bicycle", "trash_can", "garden_fence", "small_bushes", "flower_pots", "streetlamp", "cat_on_fence", "sidewalk_cracks", "watering_can", "delivery_box"]
+      },
+      {
+        "anchor": "small_kitchen_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["kitchen_counter", "tile_wall", "sink_area", "fridge_corner", "soft_ceiling_light", "cabinet_line", "window_above_sink", "clean_floor_tiles"],
+        "microprops": ["mug", "dish_towel", "fruit_bowl", "cutting_board", "kettle", "toaster", "chair", "kitchen_timer", "pan", "recipe_note"]
+      }
+    ],
+    "streetwear": [
+      {
+        "anchor": "graffiti_alley_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["graffiti_walls", "brick_texture", "narrow_alley", "urban_shadows", "metal_doors", "concrete_ground", "pipework", "sticker_layering"],
+        "microprops": ["spray_cans", "dumpster", "crates", "chain_link_fence", "poster_scraps", "broken_pallet", "neon_sign_fragment", "utility_box", "cigarette_butts", "paint_bucket"]
+      },
+      {
+        "anchor": "rooftop_urban_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["city_skyline", "rooftop_fence", "ventilation_units", "concrete_roof", "distant_billboards", "sunset_haze", "antenna_cluster", "water_tanks"],
+        "microprops": ["air_conditioner_unit", "antenna", "paint_bucket", "coiled_cables", "metal_ladder", "satellite_dish", "plastic_chair", "graffiti_tag", "toolbox", "warning_barrier"]
+      },
+      {
+        "anchor": "basketball_court_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["chain_link_fence", "painted_court_lines", "urban_backdrop", "court_lights", "weathered_asphalt", "backboard", "bench_line", "park_edge"],
+        "microprops": ["basketball", "water_bottle", "sports_bag", "bench", "hoodie_on_fence", "sneaker_box", "graffiti_wall", "street_pole", "cones", "cap"]
+      },
+      {
+        "anchor": "underpass_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["concrete_columns", "shadowed_ceiling", "graffiti_panels", "streetlight_glow", "road_markings", "damp_floor", "overpass_beams", "urban_echo_space"],
+        "microprops": ["skateboard", "plastic_crate", "spray_can", "duffel_bag", "road_barrier", "discarded_poster", "bike", "metal_barrel", "paper_cup", "wire_bundle"]
+      }
+    ],
+    "sportswear": [
+      {
+        "anchor": "gym_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["mirrored_wall", "rubber_flooring", "bright_ceiling_lights", "exercise_zone", "steel_equipment_frames", "open_space", "rack_wall", "fitness_area"],
+        "microprops": ["dumbbells", "yoga_mat", "water_bottle", "bench_press", "towel", "exercise_ball", "jump_rope", "resistance_bands", "kettlebell", "foam_roller"]
+      },
+      {
+        "anchor": "track_field_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["running_track", "field_lines", "stadium_seats", "open_sky", "sports_lighting", "fence", "scoreboard", "lane_markers"],
+        "microprops": ["starting_blocks", "sports_bag", "water_bottle", "cones", "whistle", "towel", "scoreboard_panel", "duffel_bag", "stopwatch", "training_hurdle"]
+      },
+      {
+        "anchor": "indoor_court_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["wooden_court_floor", "court_markings", "bleachers", "overhead_lights", "sports_banners", "goal_frame", "wall_padding", "equipment_corner"],
+        "microprops": ["basketball", "volleyball", "gym_bag", "cones", "water_bottle", "sports_towel", "shoes", "clipboard", "ball_cart", "sweatband"]
+      },
+      {
+        "anchor": "outdoor_training_park_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["pull_up_bars", "rubber_ground", "open_air_space", "city_park_edge", "sunlight", "fitness_stations", "railings", "trackside_trees"],
+        "microprops": ["water_bottle", "sports_bag", "jump_rope", "towel", "cones", "bench", "exercise_bands", "speaker", "cap", "chalk_bag"]
+      }
+    ],
+    "formal": [
+      {
+        "anchor": "grand_ballroom_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["marble_floor", "crystal_chandeliers", "ornate_columns", "gold_trimmed_walls", "arched_windows", "velvet_drapes", "mirror_panels", "ceiling_fresco"],
+        "microprops": ["flower_arrangement", "champagne_glasses", "candelabra", "golden_table", "velvet_rope", "music_stand", "polished_vase", "decorative_statue", "petal_scatter", "silver_tray"]
+      },
+      {
+        "anchor": "opera_hall_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["red_velvet_seats", "ornate_balcony", "golden_moldings", "spotlit_stage", "arched_ceiling", "luxurious_interior", "carpeted_steps", "curtain_stage"],
+        "microprops": ["program_booklet", "candelabra", "flower_bouquet", "music_score", "ticket_stub", "polished_railing", "small_table", "opera_glasses", "violin_case", "white_gloves"]
+      },
+      {
+        "anchor": "luxury_hotel_lobby_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["marble_walls", "polished_floor", "grand_staircase", "luxury_lighting", "high_ceiling", "decorative_mirrors", "reception_area", "flower_display"],
+        "microprops": ["fresh_flowers", "golden_lamp", "reception_desk", "suitcases", "velvet_sofa", "ornate_clock", "table_vase", "bell_cart", "luggage_tag", "silver_signboard"]
+      },
+      {
+        "anchor": "formal_garden_party_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["trimmed_hedges", "white_pavilion", "stone_path", "string_lights", "sunset_glow", "formal_tables", "fountain_view", "flower_arch"],
+        "microprops": ["wine_glass", "small_cake_plate", "rose_petals", "garden_chair", "silver_tray", "flower_bowl", "lantern_post", "parasol", "tea_set", "guest_card"]
+      }
+    ],
+    "business": [
+      {
+        "anchor": "corporate_office_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["glass_partitions", "desk_rows", "office_lighting", "city_window_view", "meeting_area", "clean_floor", "open_workspace", "monitor_glow"],
+        "microprops": ["laptop", "office_chair", "document_stack", "coffee_cup", "printer", "notepad", "desk_phone", "pen_holder", "business_card", "file_folder"]
+      },
+      {
+        "anchor": "conference_room_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["long_meeting_table", "presentation_screen", "office_windows", "recessed_lighting", "glass_wall", "clean_corporate_interior", "conference_chairs", "screen_reflection"],
+        "microprops": ["water_glasses", "laptops", "presentation_remote", "notebooks", "conference_chairs", "projector", "folder_stack", "nameplate", "laser_pointer", "speakerphone"]
+      },
+      {
+        "anchor": "executive_office_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["large_window", "wood_panel_wall", "executive_desk", "city_skyline", "soft_office_lighting", "bookcase", "carpet", "accent_wall"],
+        "microprops": ["desk_lamp", "fountain_pen", "laptop", "whiskey_glass", "framed_certificate", "business_phone", "file_box", "plant_pot", "silver_clock", "tablet"]
+      },
+      {
+        "anchor": "business_lounge_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["modern_sofa_area", "glass_table", "city_view", "warm_lighting", "marble_wall", "lounge_layout", "bar_counter", "clean_carpet"],
+        "microprops": ["coffee_cup", "magazine", "briefcase", "phone", "vase", "low_lamp", "notebook", "tablet_case", "small_plant", "coaster"]
+      }
+    ],
+    "royal": [
+      {
+        "anchor": "throne_room_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["ornate_throne_platform", "golden_columns", "royal_banners", "polished_marble", "high_arches", "red_carpet", "sunlit_windows", "royal_wall_reliefs"],
+        "microprops": ["crown_display", "candelabra", "royal_scepter", "decorative_vase", "flower_petals", "gilded_table", "ceremonial_shield", "polished_statue", "velvet_cushion", "golden_chalice"]
+      },
+      {
+        "anchor": "palace_garden_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["trimmed_hedges", "stone_fountain", "palace_walls", "flowerbeds", "arched_walkways", "sunlit_path", "marble_statues", "topiary_shapes"],
+        "microprops": ["rose_petals", "garden_bench", "marble_urn", "peacock_feathers", "small_statue", "birdbath", "lantern_post", "topiary", "flower_basket", "silk_parasol"]
+      },
+      {
+        "anchor": "royal_bedchamber_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["canopy_bed", "embroidered_curtains", "golden_wall_trim", "luxury_rugs", "arched_window_light", "ornate_furniture", "mirror_frame", "ceiling_canopy"],
+        "microprops": ["jewel_box", "silk_pillows", "vanity_table", "candelabra", "mirror", "flower_vase", "decorative_chest", "velvet_footstool", "perfume_bottle", "lace_fan"]
+      },
+      {
+        "anchor": "royal_banquet_hall_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["long_banquet_table", "golden_plate_settings", "banner_wall", "arched_ceiling", "chandelier_light", "stone_columns", "raised_dais", "rich_tablecloths"],
+        "microprops": ["goblets", "fruit_platter", "candelabra", "silver_tray", "flower_centerpiece", "royal_seal", "chair_row", "wine_carafe", "decorative_plate", "table_runner"]
+      }
+    ],
+    "fantasy": [
+      {
+        "anchor": "fantasy_tavern_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["wooden_beams", "stone_fireplace", "tavern_tables", "warm_candlelight", "bar_counter", "rustic_floor", "hanging_signs", "ceiling_lanterns"],
+        "microprops": ["mugs", "barrels", "wooden_stools", "dice", "hanging_lantern", "roasted_food", "wall_shield", "map_scroll", "plate_stack", "bread_loaf"]
+      },
+      {
+        "anchor": "forest_clearing_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["ancient_trees", "sunbeams", "mossy_ground", "forest_path", "wildflowers", "misty_air", "fern_clusters", "tree_roots"],
+        "microprops": ["mushrooms", "fallen_branch", "small_stones", "camp_bag", "lantern", "wooden_sign", "butterflies", "tiny_stream", "berries", "feather"]
+      },
+      {
+        "anchor": "adventurer_camp_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["canvas_tent", "campfire_glow", "wooden_crates", "forest_edge", "night_sky", "travel_gear", "bedroll_area", "cookfire_smoke"],
+        "microprops": ["bedroll", "lantern", "cooking_pot", "sword_rest", "map_scroll", "backpack", "rope_bundle", "waterskin", "apple_crate", "small_stool"]
+      },
+      {
+        "anchor": "fantasy_market_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["cloth_stalls", "cobblestone_lane", "wooden_shops", "market_banners", "crowd_blur", "sunlit_square", "hanging_lanterns", "merchant_booths"],
+        "microprops": ["fruit_basket", "ceramic_jars", "fabric_roll", "wooden_crate", "merchant_sign", "coin_pouch", "flower_bucket", "bread_basket", "small_cart", "spice_sack"]
+      }
+    ],
+    "dark_fantasy": [
+      {
+        "anchor": "ruined_castle_hall_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["broken_stone_arches", "cracked_floor", "tattered_banners", "dim_torchlight", "fallen_columns", "shadow_fog", "collapsed_ceiling", "dark_wall_stains"],
+        "microprops": ["broken_shield", "rusted_chain", "skull", "splintered_spear", "debris_pile", "candle_cluster", "old_bones", "dark_puddle", "torn_cloth", "burned_torch"]
+      },
+      {
+        "anchor": "graveyard_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["crooked_tombstones", "dead_trees", "ground_mist", "moonlight", "iron_fence", "uneven_ground", "open_graves", "crypt_shadows"],
+        "microprops": ["ravens", "broken_cross", "lantern", "withered_flowers", "shovel", "candles", "skeletal_hand", "grave_chain", "black_crows", "mossy_stone"]
+      },
+      {
+        "anchor": "dark_forest_ruin_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["gnarled_trees", "ruined_stones", "cold_fog", "shadowy_depth", "mossy_ground", "ominous_moonlight", "thorny_brush", "stone_steps"],
+        "microprops": ["bones", "broken_altar_piece", "crow_feathers", "dark_lantern", "thorn_bush", "abandoned_sword", "skull_pile", "dead_branch", "black_candle", "tattered_banner"]
+      },
+      {
+        "anchor": "cursed_cathedral_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["broken_stained_glass", "dark_nave", "fallen_pews", "cold_light_shafts", "stone_columns", "blackened_altar", "dust_haze", "vaulted_ceiling"],
+        "microprops": ["candles", "broken_chalice", "dark_roses", "burned_book", "rusted_censer", "bone_fragment", "torn_prayer_cloth", "iron_chain", "skull_relic", "cracked_icon"]
+      }
+    ],
+    "mage": [
+      {
+        "anchor": "arcane_library_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["towering_bookshelves", "glowing_runes", "candlelight", "stone_arches", "magic_sigils", "floating_scrolls", "book_ladders", "dusty_volumes"],
+        "microprops": ["open_grimoire", "quill", "ink_bottle", "crystal_ball", "stacked_books", "magic_orb", "scroll_case", "spell_components", "bookstand", "wax_seal"]
+      },
+      {
+        "anchor": "wizard_tower_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["circular_room", "star_window", "alchemy_table", "floating_light_motes", "stone_floor_sigils", "high_tower_walls", "spiral_stairs", "cosmic_view"],
+        "microprops": ["cauldron", "staff_rest", "candles", "herb_bundle", "alchemy_flasks", "magic_circle", "bookstand", "hanging_charms", "mortar_pestle", "crystal_cluster"]
+      },
+      {
+        "anchor": "ritual_chamber_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["ritual_circle", "etched_floor_runes", "dark_stone_walls", "arcane_lighting", "pillar_shadows", "incense_haze", "glowing_seals", "summoning_layout"],
+        "microprops": ["candles", "crystals", "ritual_dagger", "scrolls", "magic_powder_bowl", "orb", "bone_charm", "glowing_seal", "silver_chalice", "amulet"]
+      },
+      {
+        "anchor": "observatory_mage_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["star_map_ceiling", "astrolabe_frame", "moonlight_window", "circular_platform", "cosmic_lighting", "stone_balcony", "night_sky", "arcane_devices"],
+        "microprops": ["astrolabe", "star_chart", "crystal_lens", "scroll_tube", "moon_orb", "candle_cluster", "inked_notes", "small_hourglass", "metal_compass", "orb_stand"]
+      }
+    ],
+    "knight": [
+      {
+        "anchor": "castle_courtyard_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["stone_walls", "flag_banners", "training_yard", "castle_gate", "cobblestone_ground", "watchtower", "outer_bailey", "weapon_posts"],
+        "microprops": ["wooden_training_dummy", "sword_rack", "shield", "barrel", "helmet", "banner_pole", "spear_bundle", "horse_hitch", "crate", "rope_coil"]
+      },
+      {
+        "anchor": "armory_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["weapon_racks", "stone_room", "torchlight", "armor_stands", "wooden_beams", "banner_wall", "rack_shadows", "forged_iron_details"],
+        "microprops": ["swords", "shield_stack", "gauntlets", "helmet", "spear", "armor_polish_kit", "wooden_crate", "chainmail_bundle", "greaves", "scabbard"]
+      },
+      {
+        "anchor": "battlefield_encampment_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["military_tents", "muddy_ground", "banner_lines", "campfire_smoke", "wagon_tracks", "distant_fortification", "supply_wagons", "rainy_sky"],
+        "microprops": ["shields", "spear_bundle", "bedroll", "supply_crate", "campfire", "helmet_on_crate", "horseshoe", "lantern", "cookpot", "water_barrel"]
+      },
+      {
+        "anchor": "castle_wall_walk_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["parapet_stones", "banner_posts", "distant_valley", "skyline", "guard_path", "tower_shadows", "merlons", "wind_effect"],
+        "microprops": ["torch", "shield_rest", "arrow_quiver", "bucket", "rope_bundle", "lookout_horn", "stone_crate", "training_sword", "helmet", "lantern"]
+      }
+    ],
+    "sci_fi": [
+      {
+        "anchor": "futuristic_corridor_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["sleek_wall_panels", "floor_light_strips", "automatic_doors", "clean_white_surfaces", "holographic_panels", "ceiling_glow", "sterile_linework", "warning_markings"],
+        "microprops": ["holo_display", "control_console", "storage_case", "maintenance_drone", "warning_light", "energy_cell", "data_pad", "wall_terminal", "security_camera", "small_robot_arm"]
+      },
+      {
+        "anchor": "laboratory_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["glass_tanks", "sterile_floor", "tech_panels", "blue_lighting", "sealed_containers", "clean_benches", "transparent_monitors", "medical_bays"],
+        "microprops": ["vials", "tablet_device", "diagnostic_screen", "sample_box", "robotic_arm", "cable_bundle", "scanner", "medical_cart", "bio_container", "tool_tray"]
+      },
+      {
+        "anchor": "futuristic_city_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["towering_skyscrapers", "hover_lane", "neon_billboards", "clean_plaza", "monorail_line", "hazy_skyline", "glass_bridges", "transit_pods"],
+        "microprops": ["holo_kiosk", "drone", "light_pillar", "floating_sign", "bench_module", "energy_bin", "transit_terminal", "small_hover_vehicle", "ad_panel", "screen_post"]
+      },
+      {
+        "anchor": "research_hub_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["modular_labs", "clean_light_grid", "transparent_bridges", "screen_walls", "metal_walkways", "biolab_doors", "white_glow", "central_core"],
+        "microprops": ["floating_tablet", "tool_cart", "scanner_pad", "sample_capsule", "console_chair", "server_case", "bio_canister", "drone_dock", "energy_battery", "wiring_rack"]
+      }
+    ],
+    "cyberpunk": [
+      {
+        "anchor": "neon_alley_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["wet_pavement", "neon_signs", "dense_wires", "dark_brick_walls", "steam_vents", "holographic_ads", "trash_fire_glow", "flickering_panels"],
+        "microprops": ["vending_machine", "cables", "garbage_bags", "graffiti", "broken_screen", "dripping_pipe", "glow_puddle", "neon_crate", "discarded_mask", "data_chip_box"]
+      },
+      {
+        "anchor": "cyberpunk_rooftop_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["neon_skyline", "antenna_forest", "smog_haze", "metal_railing", "vent_smoke", "ad_holograms", "high_rise_depth", "signal_lights"],
+        "microprops": ["drone", "signal_tower", "holo_screen", "cable_bundle", "light_box", "maintenance_hatch", "neon_barrel", "aircon_unit", "coiled_wire", "metal_toolcase"]
+      },
+      {
+        "anchor": "cyber_club_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["laser_lights", "dark_interior", "neon_wall_panels", "crowd_blur", "stage_platform", "glossy_floor", "dj_booth", "smoke_haze"],
+        "microprops": ["bar_counter", "glowing_drink", "speaker_stack", "holo_menu", "light_cube", "vip_rope", "dj_console", "smoke_machine", "neon_chair", "light_bracelet"]
+      },
+      {
+        "anchor": "cyber_market_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["crowded_stalls", "rainy_walkway", "neon_tarps", "hologram_signs", "street_smoke", "hanging_cables", "dark_shopfronts", "alley_depth"],
+        "microprops": ["tech_vendor_crate", "small_drone", "noodle_bowl", "plastic_chair", "terminal_pad", "stacked_boxes", "neon_banner", "wires", "glow_canister", "junk_pile"]
+      }
+    ],
+    "space": [
+      {
+        "anchor": "spaceship_corridor_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["sealed_bulkheads", "floor_panels", "emergency_lights", "metal_walls", "airlock_door", "screen_panels", "maintenance_hatches", "warning_stripes"],
+        "microprops": ["tool_case", "oxygen_canister", "console", "helmet_rack", "warning_sign", "cable_panel", "medkit", "maintenance_drone", "panel_key", "storage_box"]
+      },
+      {
+        "anchor": "observation_deck_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 1, "max": 3 },
+        "background_details": ["large_viewport", "starfield", "planet_view", "control_railing", "dark_floor", "ambient_blue_light", "glass_curve", "space_glow"],
+        "microprops": ["navigation_console", "floating_display", "small_chair", "tablet", "mug", "emergency_panel", "status_screen", "holo_map", "data_pad", "seat_harness"]
+      },
+      {
+        "anchor": "moon_base_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["lunar_surface_view", "base_modules", "airlock", "low_gravity_scene", "dusty_window", "industrial_supports", "habitat_corridor", "solar_glare"],
+        "microprops": ["rover", "oxygen_tank", "cargo_box", "antenna", "helmet_case", "solar_panel", "maintenance_tool", "supply_pallet", "moon_sample_case", "portable_light"]
+      },
+      {
+        "anchor": "hangar_airlock_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["cargo_airlock", "industrial_space_bay", "metal_floor_grid", "crane_rails", "status_lights", "sealed_doors", "bay_windows", "loading_platform"],
+        "microprops": ["cargo_crate", "helmet", "fuel_line", "drone_trolley", "toolbox", "warning_cone", "oxygen_pack", "storage_rack", "maintenance_console", "small_loader"]
+      }
+    ],
+    "mecha_pilot": [
+      {
+        "anchor": "mecha_hangar_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["massive_hangar_bay", "mech_support_arms", "industrial_floor_markings", "ceiling_cranes", "maintenance_platforms", "warning_lights", "mechanical_scaffolds", "catwalks"],
+        "microprops": ["tool_cart", "helmet", "fuel_hose", "maintenance_console", "supply_crate", "ladder", "warning_barrier", "drone_unit", "spare_parts", "cable_reel"]
+      },
+      {
+        "anchor": "cockpit_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 1, "max": 3 },
+        "background_details": ["instrument_panels", "pilot_seat", "holo_controls", "screen_glow", "reinforced_canopy", "tight_mechanical_interior", "warning_panels", "cable_conduits"],
+        "microprops": ["control_sticks", "status_monitors", "wiring_bundle", "emergency_switch", "helmet_hook", "targeting_ui", "seat_harness", "glove_pair", "checklist", "oxygen_port"]
+      },
+      {
+        "anchor": "military_launch_bay_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["launch_platform", "catwalks", "hangar_doors", "industrial_beams", "lighted_runway", "control_tower_view", "fuel_lines", "blast_shields"],
+        "microprops": ["ammo_crate", "fuel_cell", "maintenance_drone", "safety_cones", "toolbox", "helmet_case", "coiled_cable", "warning_sign", "panel_cart", "spare_battery"]
+      },
+      {
+        "anchor": "simulator_room_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["training_pod", "screen_wall", "diagnostic_panels", "soft_blue_light", "mechanical_chairs", "sealed_room", "data_console", "testing_lane"],
+        "microprops": ["helmet", "gloves", "tablet", "status_printout", "tool_case", "power_cable", "maintenance_kit", "seat_frame", "monitor_arm", "checkpoint_card"]
+      }
+    ],
+    "military": [
+      {
+        "anchor": "military_base_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["barracks_buildings", "training_yard", "flagpole", "gravel_ground", "fence_line", "watchtower", "vehicle_parking", "base_road"],
+        "microprops": ["ammo_box", "duffel_bag", "training_cones", "jeep", "crate_stack", "helmet", "barrier", "radio_case", "canteen", "folding_chair"]
+      },
+      {
+        "anchor": "command_room_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["map_wall", "communications_panels", "dim_monitor_light", "war_table", "reinforced_walls", "overhead_lamps", "screen_cluster", "sealed_shutters"],
+        "microprops": ["radio_set", "tactical_map", "clipboard", "mug", "ammo_case", "screen_terminal", "headset", "file_stack", "marker_pen", "keypad"]
+      },
+      {
+        "anchor": "field_checkpoint_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["sandbag_wall", "guard_post", "camouflage_net", "dirt_road", "barbed_wire", "spotlight", "tent_line", "checkpoint_gate"],
+        "microprops": ["supply_crate", "barrel", "rifle_rest", "canteen", "ammo_box", "portable_radio", "traffic_barrier", "fuel_canister", "helmet", "folding_stool"]
+      },
+      {
+        "anchor": "barracks_room_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["bunk_beds", "lockers", "concrete_floor", "harsh_lighting", "gear_wall", "military_blankets", "window_slit", "storage_shelves"],
+        "microprops": ["boots", "duffel_bag", "helmet", "canteen", "folded_uniform", "ammo_case", "mug", "notebook", "radio", "towel"]
+      }
+    ],
+    "post_apocalyptic": [
+      {
+        "anchor": "wasteland_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["ruined_highway", "dust_haze", "broken_concrete", "dead_landscape", "rusted_structures", "smoky_sky", "collapsed_signage", "distant_ruins"],
+        "microprops": ["rusted_barrel", "scrap_pile", "old_sign", "broken_tire", "fuel_canister", "metal_sheet", "scavenged_crate", "discarded_mask", "chain", "burned_wire"]
+      },
+      {
+        "anchor": "abandoned_gas_station_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["collapsed_roof", "broken_pumps", "cracked_asphalt", "faded_signage", "desert_dust", "rusted_frames", "shattered_windows", "sun_bleached_walls"],
+        "microprops": ["jerrycan", "shopping_cart", "scrap_metal", "broken_glass", "chain", "old_toolbox", "crate", "burned_out_car", "cable_spool", "empty_can"]
+      },
+      {
+        "anchor": "underground_shelter_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["concrete_bunker_walls", "dim_generator_lighting", "bunk_beds", "storage_racks", "sealed_door", "utility_pipes", "small_generator_room", "ventilation_shafts"],
+        "microprops": ["water_container", "food_cans", "generator", "blanket_roll", "tool_kit", "radio", "lamp", "ammo_crate", "medkit", "battery_pack"]
+      },
+      {
+        "anchor": "ruined_city_block_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["collapsed_buildings", "broken_road", "dust_clouds", "exposed_rebar", "hanging_wires", "darkened_sky", "rubble_heaps", "empty_windows"],
+        "microprops": ["shopping_cart", "rebar_bundle", "torn_poster", "scrap_metal", "fuel_drum", "broken_monitor", "wire_coil", "mask_filter", "crate", "old_backpack"]
+      }
+    ],
+    "idol": [
+      {
+        "anchor": "concert_stage_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["stage_lights", "led_screen", "glitter_effects", "crowd_lightsticks", "speaker_stacks", "stage_platform", "spotlight_fan", "confetti_stream"],
+        "microprops": ["microphone_stand", "confetti", "monitor_speaker", "spotlight_beam", "stage_steps", "lightstick", "camera_drone", "flower_bouquet", "wireless_mic", "stage_ribbon"]
+      },
+      {
+        "anchor": "backstage_dressing_room_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["mirror_lights", "costume_rack", "makeup_station", "soft_room_lighting", "curtain_partition", "backstage_boxes", "bench_area", "vanity_counter"],
+        "microprops": ["brush_set", "makeup_palette", "water_bottle", "idol_costume_bag", "flower_gift", "hairdryer", "mirror_note", "sparkly_shoes", "compact_mirror", "ribbon_box"]
+      },
+      {
+        "anchor": "music_video_set_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["colorful_set_panels", "spotlights", "stage_props", "studio_floor", "camera_rig", "decorative_led_wall", "light_beams", "set_arch"],
+        "microprops": ["confetti_cannon", "camera", "light_panel", "speaker", "decorative_stars", "set_cube", "glitter_floor", "fan_machine", "wire_bundle", "set_chair"]
+      },
+      {
+        "anchor": "fan_event_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["small_stage", "event_banner", "decorated_wall", "warm_lighting", "photo_booth_corner", "queue_barrier", "table_setup", "flower_stands"],
+        "microprops": ["signed_poster", "gift_box", "lightstick_bundle", "microphone", "flower_basket", "camera_tripod", "idol_standees", "event_card", "pen", "plush_gift"]
+      }
+    ],
+    "magical_girl": [
+      {
+        "anchor": "magical_transformation_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["sparkling_void", "magic_ribbons", "glow_rings", "star_particles", "radiant_light", "soft_color_gradient", "heart_glow", "swirling_magic_waves"],
+        "microprops": ["magic_sigils", "heart_motes", "sparkles", "light_trails", "small_stars", "petal_particles", "glitter_dust", "wand_glow", "tiny_moons", "floating_crystals"]
+      },
+      {
+        "anchor": "moonlit_city_rooftop_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["moonlit_sky", "city_rooftops", "wind_effect", "distant_lights", "night_clouds", "high_altitude_view", "spark_haze", "balcony_edge"],
+        "microprops": ["glow_particles", "petals", "moon_symbol", "magic_circle_fragment", "sparkle_trail", "roof_railing", "small_lantern", "floating_feathers", "star_charm", "tiny_orb"]
+      },
+      {
+        "anchor": "enchanted_garden_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["flower_arch", "soft_glow_trees", "sparkling_pond", "pastel_sky", "magic_lights", "lush_blossoms", "ribbon_vines", "light_mist"],
+        "microprops": ["butterflies", "petals", "tiny_fairylights", "glowing_orbs", "ribbon_streamers", "flower_lantern", "star_sparkles", "magic_wand_rest", "crystal_petals", "small_fairy_seat"]
+      },
+      {
+        "anchor": "starry_void_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["starfield", "magic_nebula", "glow_trails", "soft_void_gradient", "celestial_symbols", "light_bloom", "pastel_cosmos", "radiant_halo"],
+        "microprops": ["tiny_stars", "runes", "floating_hearts", "glitter_motes", "moon_fragments", "light_ribbons", "small_wand_sparks", "magic_crystals", "petal_stars", "glow_orbs"]
+      }
+    ],
+    "school_uniform": [
+      {
+        "anchor": "classroom_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["desks_rows", "chalkboard", "window_light", "curtains", "school_floor", "notice_board", "teacher_desk", "wall_clock"],
+        "microprops": ["school_bag", "books", "pencil_case", "eraser", "chair", "notebook", "wall_clock", "water_bottle", "chalk", "textbook_stack"]
+      },
+      {
+        "anchor": "school_hallway_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["locker_line", "polished_floor", "window_panels", "hallway_lights", "classroom_doors", "school_posters", "shoe_lockers", "notice_wall"],
+        "microprops": ["shoe_locker", "bulletin_board", "cleaning_bucket", "bag_on_floor", "notice_paper", "wall_clock", "trophy_case", "umbrella_stand", "sports_poster", "lost_item_box"]
+      },
+      {
+        "anchor": "school_rooftop_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["rooftop_fence", "city_view", "blue_sky", "school_building_edges", "wind_effect", "concrete_roof", "bench_area", "water_tank"],
+        "microprops": ["bench", "bento_box", "school_bag", "water_bottle", "flower_pot", "shoes", "umbrella", "paper_sheet", "juice_box", "hair_ribbon"]
+      },
+      {
+        "anchor": "school_courtyard_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["school_building_facade", "walkway_tiles", "flowerbeds", "flagpole", "morning_light", "tree_shade", "entry_steps", "bike_parking"],
+        "microprops": ["bag", "bicycle", "fallen_leaf", "benches", "notice_sign", "sports_ball", "water_bottle", "book_stack", "flower_pot", "cleaning_cart"]
+      }
+    ],
+    "gothic": [
+      {
+        "anchor": "gothic_cathedral_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["stained_glass", "stone_pillars", "high_vaulted_ceiling", "candlelight", "dark_shadows", "gothic_arches", "cold_light_shafts", "altar_depth"],
+        "microprops": ["candles", "rose_petals", "ornate_cross", "stone_statue", "iron_candelabra", "velvet_ribbon", "prayer_bench", "black_vase", "silver_reliquary", "lace_cloth"]
+      },
+      {
+        "anchor": "gothic_mansion_hall_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["dark_wood_panels", "long_hallway", "grand_staircase", "dim_chandelier", "ornate_frames", "shadowy_corner", "heavy_drapes", "deep_carpet"],
+        "microprops": ["candleholder", "black_roses", "old_clock", "lace_curtain", "portrait_frame", "vase", "dark_carpet", "silver_candelabra", "book_stack", "velvet_chair"]
+      },
+      {
+        "anchor": "moonlit_garden_mausoleum_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["iron_gate", "marble_tombs", "moonlight", "fog", "dead_roses", "stone_path", "bare_branches", "mausoleum_arch"],
+        "microprops": ["candles", "crow", "withered_flowers", "small_statue", "broken_cross", "iron_lantern", "petals", "chain", "black_ribbon", "grave_vase"]
+      },
+      {
+        "anchor": "gothic_bedchamber_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["canopy_bed", "dark_wallpaper", "candlelight", "arched_window", "velvet_drapes", "mirror_frame", "lace_shadow", "ornate_furniture"],
+        "microprops": ["candlestick", "lace_fan", "rose_vase", "book", "perfume_bottle", "velvet_cushion", "mirror", "jewel_box", "black_gloves", "small_crow_figurine"]
+      }
+    ],
+    "victorian": [
+      {
+        "anchor": "victorian_parlor_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["wallpaper_patterns", "heavy_curtains", "fireplace", "ornate_furniture", "lamplight", "carpeted_floor", "picture_frames", "lace_drapes"],
+        "microprops": ["tea_set", "book_stack", "candelabra", "velvet_chair", "flower_vase", "grand_clock", "embroidered_cushion", "lace_tablecloth", "porcelain_doll", "silver_tray"]
+      },
+      {
+        "anchor": "victorian_street_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["cobblestone_street", "gas_lamps", "brick_townhouses", "foggy_air", "shopfronts", "horse_carriage_lane", "chimney_smoke", "iron_balconies"],
+        "microprops": ["gas_lamp_post", "newspaper", "umbrella", "carriage_wheel", "flower_box", "signboard", "crate", "luggage_case", "hat_box", "letter_envelope"]
+      },
+      {
+        "anchor": "victorian_greenhouse_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["glass_panels", "iron_framework", "lush_plants", "humid_light", "stone_floor", "flowering_vines", "misty_glass", "garden_tables"],
+        "microprops": ["watering_can", "ceramic_pot", "garden_bench", "plant_labels", "rose_bush", "small_fountain", "birdcage", "scissors", "seed_box", "gardening_gloves"]
+      },
+      {
+        "anchor": "victorian_library_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["tall_bookshelves", "rolling_ladder", "dark_wood", "fireplace", "reading_lamp", "carpet", "arched_window", "book_nook"],
+        "microprops": ["book_stack", "ink_bottle", "quill", "reading_glasses", "table_lamp", "letter_box", "teacup", "bookmark_ribbon", "globe", "hourglass"]
+      }
+    ],
+    "steampunk": [
+      {
+        "anchor": "steampunk_workshop_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["brass_pipes", "gear_walls", "wooden_workbench", "steam_haze", "industrial_lighting", "mechanical_panels", "clockwork_frames", "boiler_glow"],
+        "microprops": ["goggles", "wrench", "gear_pile", "pressure_gauge", "toolbox", "blueprint_scroll", "clockwork_parts", "oil_can", "valve_wheel", "mechanical_arm"]
+      },
+      {
+        "anchor": "airship_deck_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["airship_railing", "cloudy_sky", "brass_fittings", "rope_lines", "wooden_deck", "engine_stack", "steam_chimneys", "altitude_haze"],
+        "microprops": ["compass", "crate", "coiled_rope", "valve_wheel", "binoculars", "lantern", "steam_pipe", "map_case", "tool_roll", "metal_brace"]
+      },
+      {
+        "anchor": "clockwork_city_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["iron_walkways", "clocktower", "steam_vents", "industrial_bridges", "gear_facades", "smoky_sky", "elevated_tracks", "factory_windows"],
+        "microprops": ["pipe_bundle", "metal_crate", "poster", "gear_cluster", "lamp_post", "valve_panel", "cargo_cart", "chain_hook", "brass_sign", "vent_fan"]
+      },
+      {
+        "anchor": "engine_room_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["boiler_wall", "rotating_gears", "pressure_tubes", "steam_clouds", "metal_floor_grates", "furnace_glow", "pipe_maze", "iron_catwalk"],
+        "microprops": ["coal_bucket", "wrench", "pressure_gauge", "oil_can", "toolbox", "metal_crate", "gloves", "chain", "valve_handle", "repair_parts"]
+      }
+    ],
+    "horror": [
+      {
+        "anchor": "abandoned_hospital_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["flickering_lights", "dirty_tiles", "old_beds", "dark_hallway", "stained_walls", "foggy_air", "broken_ceiling_panels", "door_shadows"],
+        "microprops": ["rusted_wheelchair", "medical_tray", "broken_monitor", "iv_stand", "bloody_bandage", "old_mask", "file_folder", "syringe_tray", "pill_bottle", "gurney"]
+      },
+      {
+        "anchor": "abandoned_school_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["dark_classroom", "broken_windows", "dusty_floor", "tilted_desks", "chalkboard_marks", "long_shadows", "door_crack_light", "empty_hallway"],
+        "microprops": ["fallen_chair", "chalk_piece", "torn_notebook", "shoe", "school_bag", "toy_block", "wall_clock", "paper_scraps", "broken_ruler", "desk_drawer"]
+      },
+      {
+        "anchor": "haunted_house_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["rotting_wood", "dark_staircase", "dim_lantern_light", "torn_wallpaper", "shadow_corners", "creaking_floor", "dust_sheets", "old_frames"],
+        "microprops": ["candle", "broken_doll", "old_portrait", "dust_sheet", "spider_webs", "rusted_key", "rocking_chair", "glass_shards", "music_box", "withered_bouquet"]
+      },
+      {
+        "anchor": "forest_cabin_horror_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["dark_pines", "cabin_outline", "fog_layers", "dim_moonlight", "muddy_ground", "broken_fence", "window_glow", "tree_shadows"],
+        "microprops": ["axe", "lantern", "dead_branch", "rope", "broken_sign", "cabin_step", "rusted_bucket", "animal_bones", "old_boot", "candle_jar"]
+      }
+    ],
+    "occult": [
+      {
+        "anchor": "ritual_temple_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["ritual_circle", "stone_pillars", "candles", "arcane_symbols", "dark_floor", "incense_smoke", "altar_platform", "blood_red_lighting"],
+        "microprops": ["ritual_dagger", "black_candles", "bone_charm", "crystal_cluster", "offering_bowl", "scroll", "pentagram_seal", "herb_bundle", "masked_idol", "wax_seal"]
+      },
+      {
+        "anchor": "occult_library_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["forbidden_bookshelves", "dim_candlelight", "sigil_wall", "heavy_drapes", "dark_wood", "floating_dust", "secret_compartment", "shadowed_ceiling"],
+        "microprops": ["grimoire", "skull", "ink_bottle", "wax_seal", "rune_stone", "quill", "occult_mask", "ritual_candle", "obsidian_orb", "bone_bookmark"]
+      },
+      {
+        "anchor": "summoning_chamber_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["etched_stone_floor", "glowing_circle", "pillar_shadows", "black_smoke", "faint_red_light", "sealed_doors", "arcane_cracks", "ritual_chains"],
+        "microprops": ["candles", "chains", "bone_pile", "ritual_bowl", "sigil_scroll", "dark_crystal", "blood_red_petal", "ceremonial_knife", "skull_relic", "black_sand"]
+      },
+      {
+        "anchor": "moon_ritual_grove_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["stone_ring", "moonlight", "dark_forest_edge", "fog_layers", "ritual_marks", "old_tree_roots", "altar_stone", "circle_path"],
+        "microprops": ["candles", "charms", "small_skull", "incense_bowl", "cloth_strip", "crystal", "ritual_bell", "sigil_stone", "black_feather", "herb_bundle"]
+      }
+    ],
+    "eldritch": [
+      {
+        "anchor": "void_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["swirling_void", "impossible_geometry", "floating_shadows", "cosmic_fog", "fractured_space", "dark_glow", "non_euclidean_planes", "abyssal_haze"],
+        "microprops": ["glowing_eyes", "floating_runes", "tentacle_silhouettes", "astral_shards", "void_particles", "anomaly_cracks", "black_stars", "drifting_orbs", "dark_feathers", "glitch_shards"]
+      },
+      {
+        "anchor": "eldritch_temple_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["cyclopean_stonework", "non_euclidean_pillars", "alien_altars", "greenish_fog", "impossible_angles", "abyssal_depth", "blackened_masonry", "occult_archways"],
+        "microprops": ["carved_eye_idol", "black_candle", "tentacle_relief", "alien_tablet", "bone_heap", "mossy_sigil", "void_crystal", "anomalous_pool", "rune_shard", "jawbone_fragment"]
+      },
+      {
+        "anchor": "cosmic_shore_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["black_water", "star_reflections", "strange_horizon", "mist_layers", "alien_moonlight", "shifting_sky", "void_tide", "unnatural_rocks"],
+        "microprops": ["strange_shells", "glowing_pebbles", "tentacle_trace", "astral_foam", "black_sand", "floating_symbol", "bone_fragment", "void_orb", "broken_relic", "eldritch_kelpshadow"]
+      },
+      {
+        "anchor": "anomaly_corridor_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["twisted_hallway", "shifting_walls", "fractured_light", "impossible_depth", "dark_mist", "alien_surfaces", "warped_geometry", "black_portal_glow"],
+        "microprops": ["floating_eye", "cracked_tile", "dark_slime", "void_shard", "rune_fragment", "glow_orb", "bone_piece", "shadow_tendril", "whisper_smoke", "alien_seal"]
+      }
+    ],
+    "beach": [
+      {
+        "anchor": "sunny_beach_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["blue_ocean", "sandy_shore", "bright_sunlight", "beach_sky", "gentle_waves", "palm_shadows", "dune_line", "seaside_haze"],
+        "microprops": ["beach_umbrella", "towel", "sandals", "beach_ball", "cooler_box", "starfish", "shells", "flip_flops", "sunscreen_bottle", "bucket"]
+      },
+      {
+        "anchor": "beach_boardwalk_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["wooden_boardwalk", "shops", "seaside_railing", "coastal_lighting", "vacation_signs", "sunset_sky", "stall_rows", "pier_path"],
+        "microprops": ["ice_cream_stand", "surfboard", "lifebuoy", "bench", "drink_cup", "poster_sign", "bike", "trash_bin", "camera", "bucket_hat"]
+      },
+      {
+        "anchor": "tropical_resort_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["resort_poolside", "palm_trees", "white_pavilion", "sunny_tiles", "sea_view", "lounge_area", "pool_glow", "stone_walkway"],
+        "microprops": ["sun_lounger", "cocktail_glass", "pool_towel", "parasol", "flower_bowl", "sandals", "tray_table", "pool_ring", "sun_hat", "fruit_plate"]
+      },
+      {
+        "anchor": "seaside_cliff_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["coastal_cliff", "ocean_waves", "sea_breeze", "rocky_path", "blue_horizon", "sunlit_sky", "shoreline_depth", "wild_grass"],
+        "microprops": ["shells", "driftwood", "small_lantern", "picnic_cloth", "water_bottle", "beach_hat", "sandals", "camera_bag", "sun_glasses", "seaweed_tuft"]
+      }
+    ],
+    "winter": [
+      {
+        "anchor": "snowy_street_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["snowfall", "snow_covered_sidewalk", "cold_sky", "street_lamps", "building_facades", "breath_fog", "icy_road_edge", "winter_haze"],
+        "microprops": ["snow_pile", "lamppost", "bench", "boot_tracks", "snowman", "scarf_on_bench", "bare_tree", "icicles", "glove", "sled"]
+      },
+      {
+        "anchor": "cabin_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["wooden_cabin_walls", "fireplace_glow", "snowy_window", "warm_lighting", "plaid_blanket", "log_beams", "cozy_corner", "wall_hooks"],
+        "microprops": ["firewood", "mug", "fur_rug", "lantern", "cushions", "knit_hat", "thermos", "small_stool", "wool_gloves", "book_stack"]
+      },
+      {
+        "anchor": "snowy_forest_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["snowy_pine_trees", "cold_mist", "white_ground", "winter_sky", "bare_branches", "distant_hills", "frosted_air", "ice_stream"],
+        "microprops": ["footprints", "snow_drift", "fallen_branch", "lantern", "sled", "bird_tracks", "wooden_sign", "red_berries", "pinecone", "ice_shard"]
+      },
+      {
+        "anchor": "winter_market_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["holiday_stalls", "warm_shop_lights", "snow_dusted_roofs", "hanging_lanterns", "crowd_blur", "cold_evening_sky", "festive_garlands", "wooden_booths"],
+        "microprops": ["hot_drink_cup", "gift_box", "wreath", "bread_bag", "small_lantern", "wool_scarf", "crate", "string_lights", "candy_box", "pine_branch"]
+      }
+    ],
+    "retro_80s": [
+      {
+        "anchor": "retro_arcade_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["arcade_machines", "neon_floor_glow", "retro_posters", "purple_lighting", "checker_floor", "light_reflections", "cabinet_rows", "ceiling_grid"],
+        "microprops": ["token_bucket", "soda_cup", "arcade_stool", "neon_sign", "cassette_player", "poster_stack", "pixel_screen", "coin_machine", "joystick", "jacket_on_chair"]
+      },
+      {
+        "anchor": "retro_diner_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["checkerboard_floor", "vinyl_booths", "chrome_trim", "jukebox_corner", "warm_pink_lighting", "menu_signage", "counter_line", "retro_window_glow"],
+        "microprops": ["milkshake_glass", "burger_tray", "napkin_dispenser", "coffee_mug", "straw_holder", "retro_clock", "bar_stool", "menu_card", "syrup_bottle", "paper_straw"]
+      },
+      {
+        "anchor": "retro_roller_rink_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["disco_lights", "rink_floor", "railings", "neon_wall_patterns", "speaker_lights", "colored_spotlights", "mirror_ball_glow", "arcade_corner"],
+        "microprops": ["roller_skates", "boombox", "glitter_ball", "lightstick", "bench", "sports_bag", "neon_cube", "soda_can", "helmet", "wristbands"]
+      },
+      {
+        "anchor": "retro_record_store_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["vinyl_wall", "poster_frames", "warm_neon", "record_bins", "checker_tiles", "shop_window", "colored_lights", "music_corner"],
+        "microprops": ["vinyl_record", "cassette_tape", "headphones", "sticker_sheet", "small_speaker", "record_player", "poster_tube", "magazine", "coffee_cup", "display_sign"]
+      }
+    ],
+    "y2k": [
+      {
+        "anchor": "futuristic_mall_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["chrome_surfaces", "glossy_floor", "glass_railing", "soft_pink_blue_lighting", "digital_signs", "escalator_view", "mall_atrium", "light_panels"],
+        "microprops": ["shopping_bags", "flip_phone", "chrome_bench", "bubble_chair", "holographic_ad", "poster_board", "small_kiosk", "cd_player", "glossy_box", "tiny_speaker"]
+      },
+      {
+        "anchor": "y2k_bedroom_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["colorful_wall_decor", "glossy_furniture", "string_lights", "desktop_corner", "bubble_textures", "soft_carpet", "poster_wall", "plastic_shelving"],
+        "microprops": ["flip_phone", "cd_stack", "plush_pillow", "mini_tv", "magazine", "makeup_case", "beaded_curtain", "lamp", "clear_chair", "mirror_compact"]
+      },
+      {
+        "anchor": "digital_studio_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["chrome_gradient_wall", "glossy_floor_reflection", "digital_grid", "soft_glow", "light_panels", "bubble_shapes", "screen_reflections", "acrylic_platforms"],
+        "microprops": ["light_cube", "disc_reflection", "floating_icons", "small_speakers", "display_pedestal", "sparkle_overlay", "screen_panel", "clear_acrylic_box", "tiny_stars", "chrome_ball"]
+      },
+      {
+        "anchor": "club_lounge_y2k_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["glossy_wall_panels", "soft_neon", "chrome_bar", "bubble_furniture", "light_beams", "dj_corner", "pink_blue_glow", "reflective_floor"],
+        "microprops": ["glow_drink", "clear_table", "mini_speaker", "flip_phone", "vinyl_chair", "holo_menu", "light_cube", "tiny_discoball", "bracelet", "clear_bag"]
+      }
+    ],
+    "samurai": [
+      {
+        "anchor": "dojo_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["tatami_floor", "wooden_beams", "paper_walls", "training_space", "soft_indoor_light", "weapon_rack", "sliding_doors", "calligraphy_scroll"],
+        "microprops": ["katana_rack", "training_dummy", "scroll", "floor_cushion", "wooden_bucket", "lantern", "practice_staff", "tea_set", "bamboo_vase", "headband"]
+      },
+      {
+        "anchor": "japanese_garden_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["stone_path", "bamboo", "pond", "red_bridge", "maple_trees", "garden_lanterns", "water_reflection", "trimmed_shrubs"],
+        "microprops": ["koi", "fallen_leaves", "stone_lantern", "tea_bench", "small_shrine", "water_basin", "flower_petals", "wooden_sign", "pebble_bed", "ceramic_pot"]
+      },
+      {
+        "anchor": "feudal_castle_courtyard_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["castle_gate", "stone_courtyard", "banner_poles", "wooden_watchtower", "mountain_sky", "outer_wall", "gravel_sections", "training_square"],
+        "microprops": ["katana_stand", "training_spear", "armor_display", "barrel", "lantern", "sand_rake", "rope_bundle", "wooden_crate", "helmet", "water_bucket"]
+      },
+      {
+        "anchor": "temple_steps_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["stone_steps", "temple_gate", "paper_lanterns", "mountain_mist", "pine_trees", "shrine_roof", "breeze_effect", "morning_light"],
+        "microprops": ["lantern", "offerings_box", "wooden_sign", "rope_bell", "fallen_leaves", "small_torii", "prayer_strip", "tea_flask", "sword_case", "straw_hat"]
+      }
+    ],
+    "ninja": [
+      {
+        "anchor": "night_rooftop_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["moonlit_roofs", "night_sky", "roof_tiles", "distant_lanterns", "shadowy_depth", "wind_effect", "chimney_lines", "city_outline"],
+        "microprops": ["shuriken", "rope", "chimney", "cloth_banner", "ninja_scroll", "kunai", "grapple_hook", "tile_fragment", "small_lantern", "hooded_mask"]
+      },
+      {
+        "anchor": "bamboo_forest_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["dense_bamboo", "mist", "moonlight_beams", "forest_floor", "shadow_layers", "narrow_path", "water_reflection", "deep_green_shade"],
+        "microprops": ["fallen_leaves", "kunai", "rope_line", "lantern", "small_stream", "bamboo_stump", "broken_branch", "stepping_stone", "cloth_wrap", "dagger_case"]
+      },
+      {
+        "anchor": "hidden_temple_path_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["stone_steps", "torii_gate", "forest_shadows", "mossy_stones", "night_fog", "old_pathway", "shrine_glow", "narrow_cliffside"],
+        "microprops": ["paper_talisman", "small_lantern", "rope_knot", "scroll_case", "fallen_mask", "leaf_pile", "dagger", "wooden_marker", "kunai_pouch", "water_flask"]
+      },
+      {
+        "anchor": "hidden_dojo_roof_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["roof_beams", "night_clouds", "moonlight", "high_eaves", "shadowed_tiles", "courtyard_depth", "paper_window_glow", "pine_silhouette"],
+        "microprops": ["grapple_hook", "shuriken", "rope_bundle", "katana_case", "lantern", "tile_fragment", "mask", "glove_wrap", "small_scroll", "dark_banner"]
+      }
+    ]
+  },
+  "special_sets": {
+    "monochrome": [
+      {
+        "anchor": "solid_color_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 1, "max": 3 },
+        "background_details": ["flat_color_field", "subtle_gradient_edge", "soft_vignette", "light_falloff", "studio_shadow", "clean_backdrop", "ambient_glow", "depth_fade"],
+        "microprops": ["floating_dust", "soft_bokeh", "tiny_sparkles", "light_bloom", "faint_particles", "ambient_glow", "light_grain", "subtle_noise", "soft_floor_shadow", "mist_flecks"]
+      },
+      {
+        "anchor": "gradient_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 1, "max": 3 },
+        "background_details": ["radial_gradient", "vertical_gradient", "diagonal_gradient", "soft_glow_core", "subtle_vignette", "haze_layer", "blended_tone_transition", "faded_edges"],
+        "microprops": ["spark_particles", "dust_motes", "small_light_trails", "soft_bokeh", "mist_flecks", "glitter_dust", "glow_grains", "tiny_stars", "floating_specks", "light_halo"]
+      },
+      {
+        "anchor": "monochrome_studio_background",
+        "weight": 3,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 0, "max": 2 },
+        "background_details": ["studio_wall_curve", "soft_floor_reflection", "clean_shadow_falloff", "neutral_light_spread", "subtle_backlight", "empty_space", "soft_depth", "shadow_gradient"],
+        "microprops": ["light_glow", "tiny_dust", "floor_bloom", "very_soft_particles", "lens_bloom", "spotlight_haze", "soft_reflection", "ambient_shimmer"]
+      },
+      {
+        "anchor": "particle_monochrome_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["dark_to_light_gradient", "particle_field", "glow_haze", "radial_light", "depth_fog", "ambient_shimmer", "soft_void", "diffuse_light_core"],
+        "microprops": ["floating_particles", "sparkles", "dust_bursts", "tiny_stars", "glitter_dust", "magic_motes", "soft_bokeh", "light_grains", "mist_threads", "glow_specks"]
+      },
+      {
+        "anchor": "magic_circle_monochrome_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["soft_void_field", "glowing_magic_circle", "light_haze", "radial_falloff", "subtle_smoke", "sigil_ring", "energy_pulse", "dark_edge_fade"],
+        "microprops": ["magic_sigils", "rune_fragments", "sparkles", "energy_motes", "tiny_stars", "light_trails", "glow_rings", "floating_symbols", "arcane_dust", "soft_shards"]
+      },
+      {
+        "anchor": "energy_wave_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 2, "max": 4 },
+        "background_details": ["energy_ripples", "wave_lines", "glow_halo", "depth_gradient", "abstract_light_field", "soft_shockwave", "streaked_light", "electro_haze"],
+        "microprops": ["light_streaks", "small_arcs", "spark_particles", "glow_fragments", "mist_flecks", "floating_shards", "thin_light_trails", "subtle_noise", "energy_motes", "glow_dust"]
+      },
+      {
+        "anchor": "foggy_monochrome_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 1, "max": 3 },
+        "background_details": ["layered_fog", "soft_depth", "mist_gradient", "light_diffusion", "shadow_fade", "ambient_haze", "soft_low_contrast", "faded_edges"],
+        "microprops": ["dust_motes", "faint_sparkles", "light_bloom", "tiny_particles", "abstract_smoke", "soft_bokeh", "mist_threads", "small_glow_dots"]
+      },
+      {
+        "anchor": "spotlight_background",
+        "weight": 2,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 1, "max": 3 },
+        "background_details": ["center_spotlight", "dark_edges", "floor_shadow", "light_cone", "theatrical_falloff", "ambient_stage_haze", "focus_pool", "beam_gradient"],
+        "microprops": ["dust_in_light", "tiny_sparkles", "soft_glow", "mist_flecks", "faint_bokeh", "lens_bloom", "light_dust", "tiny_stars"]
+      },
+      {
+        "anchor": "bokeh_monochrome_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 3 },
+        "microprop_pick": { "min": 1, "max": 3 },
+        "background_details": ["soft_blurred_lights", "depth_gradient", "low_contrast_void", "light_falloff", "glow_clusters", "gentle_vignette", "blur_field", "ambient_depth"],
+        "microprops": ["large_bokeh_orbs", "small_bokeh_orbs", "dust", "sparkles", "tiny_glow_points", "mist_haze", "light_grain", "soft_halo"]
+      },
+      {
+        "anchor": "abstract_smoke_background",
+        "weight": 1,
+        "background_detail_pick": { "min": 1, "max": 2 },
+        "microprop_pick": { "min": 1, "max": 3 },
+        "background_details": ["swirling_smoke", "dark_to_light_blend", "soft_depth", "mist_layers", "ambient_glow", "smoke_ribbons", "void_edges", "smoky_gradient"],
+        "microprops": ["light_specks", "dust_motes", "small_sparks", "thin_glow_trails", "subtle_bokeh", "floating_embers", "mist_flecks", "light_shards"]
+      }
+    ]
+  }
+}

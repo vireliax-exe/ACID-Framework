@@ -1,0 +1,308 @@
+{
+  "schema": "acidfw.arcaneforge.alignment_effects.v1",
+  "generated_for": "ACID Framework - Arcane Forge",
+  "version": "2.0.0",
+  "alignment_effects": {
+    "meta": {
+      "slider_range": {
+        "min": -100,
+        "max": 100,
+        "default": 0
+      },
+      "labels": {
+        "min_label": "Paragon",
+        "center_label": "Neutral",
+        "max_label": "Hellbound"
+      }
+    },
+    "neutral_core": {
+      "visual_baseline": {
+        "aura": [
+          "none",
+          "none",
+          "none"
+        ],
+        "skin_finish": [
+          "none",
+          "none",
+          "shiny skin"
+        ],
+        "eyes": [
+          "none",
+          "none"
+        ],
+        "hair": [
+          "none",
+          "none"
+        ],
+        "markings": [
+          "none",
+          "none"
+        ],
+        "gear_condition": [
+          "none",
+          "dirty",
+          "bandages"
+        ],
+        "palette_bias": [
+          "none",
+          "none",
+          "muted colors"
+        ]
+      }
+    },
+    "paragon_side": {
+      "low_intensity": {
+        "aura": [
+          "light particles",
+          "sparkle",
+          "none"
+        ],
+        "eyes": [
+          "glowing eyes",
+          "none"
+        ],
+        "skin": [
+          "shiny skin",
+          "none"
+        ],
+        "markings": [
+          "body markings",
+          "sparkle"
+        ],
+        "gear": [
+          "cape",
+          "gold trim",
+          "white dress"
+        ],
+        "palette_bias": [
+          "white theme",
+          "yellow theme"
+        ]
+      },
+      "mid_intensity": {
+        "aura": [
+          "light particles",
+          "light rays",
+          "sparkle",
+          "glowing"
+        ],
+        "eyes": [
+          "glowing eyes",
+          "white eyes"
+        ],
+        "skin": [
+          "shiny skin",
+          "glowing"
+        ],
+        "markings": [
+          "body markings",
+          "magic circle"
+        ],
+        "special_traits": [
+          "halo",
+          "feathered wings",
+          "angel wings"
+        ],
+        "gear": [
+          "cape",
+          "gold trim",
+          "armor"
+        ],
+        "palette_bias": [
+          "white theme",
+          "yellow theme"
+        ]
+      },
+      "high_intensity": {
+        "aura": [
+          "light rays",
+          "light particles",
+          "glowing",
+          "sparkle"
+        ],
+        "eyes": [
+          "glowing eyes",
+          "white eyes"
+        ],
+        "skin": [
+          "shiny skin",
+          "glowing"
+        ],
+        "markings": [
+          "magic circle",
+          "body markings"
+        ],
+        "special_traits": [
+          "halo",
+          "angel wings",
+          "feathered wings",
+          "multiple wings"
+        ],
+        "gear": [
+          "armor",
+          "cape",
+          "gold trim"
+        ],
+        "palette_bias": [
+          "white theme",
+          "yellow theme"
+        ]
+      }
+    },
+    "hellbound_side": {
+      "low_intensity": {
+        "aura": [
+          "smoke",
+          "dark aura",
+          "none"
+        ],
+        "eyes": [
+          "red eyes",
+          "none"
+        ],
+        "skin": [
+          "veins",
+          "none"
+        ],
+        "markings": [
+          "body markings",
+          "veins"
+        ],
+        "gear": [
+          "torn clothes",
+          "chain",
+          "black gloves"
+        ],
+        "palette_bias": [
+          "black theme",
+          "red theme"
+        ]
+      },
+      "mid_intensity": {
+        "aura": [
+          "dark aura",
+          "smoke",
+          "embers",
+          "shadow"
+        ],
+        "eyes": [
+          "glowing eyes",
+          "red eyes"
+        ],
+        "skin": [
+          "veins",
+          "burn scar"
+        ],
+        "markings": [
+          "body markings",
+          "veins"
+        ],
+        "special_traits": [
+          "demon horns",
+          "demon tail",
+          "dark persona"
+        ],
+        "gear": [
+          "torn clothes",
+          "chain",
+          "spikes"
+        ],
+        "palette_bias": [
+          "black theme",
+          "red theme"
+        ]
+      },
+      "high_intensity": {
+        "aura": [
+          "fire",
+          "embers",
+          "dark aura",
+          "smoke",
+          "shadow"
+        ],
+        "eyes": [
+          "glowing eyes",
+          "red eyes"
+        ],
+        "skin": [
+          "burn scar",
+          "veins",
+          "blood"
+        ],
+        "markings": [
+          "body markings",
+          "veins"
+        ],
+        "special_traits": [
+          "demon horns",
+          "demon tail",
+          "demon wings",
+          "dark persona"
+        ],
+        "gear": [
+          "torn clothes",
+          "chain",
+          "spikes",
+          "armor"
+        ],
+        "palette_bias": [
+          "black theme",
+          "red theme"
+        ]
+      }
+    },
+    "blending_rules": {
+      "neutral_zone": {
+        "range": [
+          -15,
+          15
+        ],
+        "bias": "mostly_neutral_core"
+      },
+      "soft_influence_zone": {
+        "paragon_range": [
+          -35,
+          -16
+        ],
+        "hellbound_range": [
+          16,
+          35
+        ],
+        "bias": "neutral_core_plus_low_intensity"
+      },
+      "moderate_influence_zone": {
+        "paragon_range": [
+          -70,
+          -36
+        ],
+        "hellbound_range": [
+          36,
+          70
+        ],
+        "bias": "neutral_core_plus_mid_intensity"
+      },
+      "extreme_influence_zone": {
+        "paragon_range": [
+          -100,
+          -71
+        ],
+        "hellbound_range": [
+          71,
+          100
+        ],
+        "bias": "neutral_core_plus_high_intensity"
+      },
+      "continuous_behavior": {
+        "use_distance_from_center": true,
+        "scale_trait_density_progressively": true,
+        "scale_glow_intensity_progressively": true,
+        "scale_marking_visibility_progressively": true,
+        "scale_gear_corruption_or_purity_progressively": true,
+        "avoid_background_locking": true,
+        "avoid_forced_wings_or_horns_every_time": true
+      }
+    }
+  },
+  "notes": "Vocabulaire reconstruit sur tags Danbooru reels. Structure d'origine conservee."
+}

@@ -1,0 +1,34 @@
+# Dependances — regenerees par `npm install`
+node_modules/
+
+# Sorties de build — les binaires vont dans les GitHub Releases,
+# jamais dans le depot
+dist/
+build/*.exe
+build/*.blockmap
+out/
+release/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Fichiers systeme
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editeurs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Variables d'environnement (au cas ou)
+.env
+.env.local
+
+# Fichiers temporaires du projet
+project-structure.txt

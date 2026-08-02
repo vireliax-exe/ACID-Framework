@@ -1,0 +1,814 @@
+{
+  "version": "1.0.0",
+  "notes": "Palette + mappings for Monster Girl generator. Designed for Danbooru-style tags. Black is slightly rarer globally but boosted by gothic/cyber themes. Monster slider increases exotic/flashy accents.",
+  "clothes": {
+    "neutrals": [
+      {
+        "text": "white_clothes",
+        "weight": 7
+      },
+      {
+        "text": "off-white_clothes",
+        "weight": 4
+      },
+      {
+        "text": "ivory_clothes",
+        "weight": 4
+      },
+      {
+        "text": "cream_clothes",
+        "weight": 4
+      },
+      {
+        "text": "light_grey_clothes",
+        "weight": 4
+      },
+      {
+        "text": "grey_clothes",
+        "weight": 5
+      },
+      {
+        "text": "dark_grey_clothes",
+        "weight": 4
+      },
+      {
+        "text": "charcoal_clothes",
+        "weight": 4
+      },
+      {
+        "text": "black_clothes",
+        "weight": 3
+      },
+      {
+        "text": "monochrome_clothes",
+        "weight": 2
+      },
+      {
+        "text": "beige_clothes",
+        "weight": 3
+      }
+    ],
+    "naturals": [
+      {
+        "text": "brown_clothes",
+        "weight": 4
+      },
+      {
+        "text": "tan_clothes",
+        "weight": 3
+      },
+      {
+        "text": "camel_clothes",
+        "weight": 2
+      },
+      {
+        "text": "olive_clothes",
+        "weight": 3
+      },
+      {
+        "text": "khaki_clothes",
+        "weight": 2
+      },
+      {
+        "text": "forest_green_clothes",
+        "weight": 3
+      },
+      {
+        "text": "dark_green_clothes",
+        "weight": 3
+      },
+      {
+        "text": "sage_green_clothes",
+        "weight": 2
+      },
+      {
+        "text": "navy_clothes",
+        "weight": 4
+      },
+      {
+        "text": "dark_blue_clothes",
+        "weight": 3
+      },
+      {
+        "text": "blue_clothes",
+        "weight": 3
+      },
+      {
+        "text": "teal_clothes",
+        "weight": 2
+      },
+      {
+        "text": "burgundy_clothes",
+        "weight": 3
+      },
+      {
+        "text": "maroon_clothes",
+        "weight": 2
+      },
+      {
+        "text": "red_clothes",
+        "weight": 3
+      },
+      {
+        "text": "wine_red_clothes",
+        "weight": 2
+      },
+      {
+        "text": "purple_clothes",
+        "weight": 2
+      },
+      {
+        "text": "lavender_clothes",
+        "weight": 1
+      },
+      {
+        "text": "pink_clothes",
+        "weight": 2
+      },
+      {
+        "text": "dusty_pink_clothes",
+        "weight": 2
+      },
+      {
+        "text": "gold_trim",
+        "weight": 2
+      },
+      {
+        "text": "silver_trim",
+        "weight": 2
+      },
+      {
+        "text": "copper_trim",
+        "weight": 1
+      },
+      {
+        "text": "bronze_trim",
+        "weight": 1
+      }
+    ],
+    "flashy": [
+      {
+        "text": "neon_pink",
+        "weight": 4
+      },
+      {
+        "text": "hot_pink_clothes",
+        "weight": 3
+      },
+      {
+        "text": "magenta_clothes",
+        "weight": 3
+      },
+      {
+        "text": "electric_blue",
+        "weight": 4
+      },
+      {
+        "text": "cyan_clothes",
+        "weight": 3
+      },
+      {
+        "text": "glowing_cyan",
+        "weight": 3
+      },
+      {
+        "text": "neon_green",
+        "weight": 3
+      },
+      {
+        "text": "toxic_green",
+        "weight": 3
+      },
+      {
+        "text": "lime_clothes",
+        "weight": 2
+      },
+      {
+        "text": "bright_yellow_clothes",
+        "weight": 2
+      },
+      {
+        "text": "orange_clothes",
+        "weight": 2
+      },
+      {
+        "text": "metallic_purple",
+        "weight": 2
+      },
+      {
+        "text": "holographic_clothes",
+        "weight": 2
+      },
+      {
+        "text": "iridescent_clothes",
+        "weight": 2
+      },
+      {
+        "text": "chrome",
+        "weight": 2
+      },
+      {
+        "text": "chrome_armor",
+        "weight": 1
+      },
+      {
+        "text": "white_armor",
+        "weight": 2
+      },
+      {
+        "text": "black_armor",
+        "weight": 2
+      },
+      {
+        "text": "carbon_fiber",
+        "weight": 1
+      },
+      {
+        "text": "glowing_accents",
+        "weight": 2
+      },
+      {
+        "text": "led_accents",
+        "weight": 1
+      }
+    ],
+    "accents_natural": [
+      {
+        "text": "gold_trim",
+        "weight": 4
+      },
+      {
+        "text": "silver_accents",
+        "weight": 3
+      },
+      {
+        "text": "copper_bracers",
+        "weight": 2
+      },
+      {
+        "text": "bronze_armor",
+        "weight": 2
+      },
+      {
+        "text": "leather_corset",
+        "weight": 2
+      },
+      {
+        "text": "lace_trim",
+        "weight": 2
+      },
+      {
+        "text": "red_ribbon",
+        "weight": 2
+      },
+      {
+        "text": "blue_ribbon",
+        "weight": 1
+      },
+      {
+        "text": "green_ribbon",
+        "weight": 1
+      },
+      {
+        "text": "purple_ribbon",
+        "weight": 1
+      },
+      {
+        "text": "flower_accessory",
+        "weight": 2
+      },
+      {
+        "text": "gemstone_jewelry",
+        "weight": 2
+      }
+    ],
+    "accents_flashy": [
+      {
+        "text": "glowing_accents",
+        "weight": 4
+      },
+      {
+        "text": "neon_accents",
+        "weight": 3
+      },
+      {
+        "text": "holographic_iridescent",
+        "weight": 3
+      },
+      {
+        "text": "iridescent",
+        "weight": 3
+      },
+      {
+        "text": "chrome_silver",
+        "weight": 2
+      },
+      {
+        "text": "reflective_material",
+        "weight": 2
+      },
+      {
+        "text": "luminescent_trim",
+        "weight": 2
+      },
+      {
+        "text": "led_strips",
+        "weight": 2
+      },
+      {
+        "text": "cybernetic_glow",
+        "weight": 2
+      }
+    ],
+    "monster_exotics": [
+      {
+        "text": "iridescent",
+        "weight": 4
+      },
+      {
+        "text": "bioluminescent",
+        "weight": 3
+      },
+      {
+        "text": "glowing",
+        "weight": 3
+      },
+      {
+        "text": "crystalline",
+        "weight": 2
+      },
+      {
+        "text": "metallic",
+        "weight": 2
+      },
+      {
+        "text": "opalescent",
+        "weight": 2
+      },
+      {
+        "text": "prismatic",
+        "weight": 2
+      },
+      {
+        "text": "luminescent",
+        "weight": 2
+      },
+      {
+        "text": "unusual_coloration",
+        "weight": 2
+      }
+    ]
+  },
+  "maps": {
+    "hair": {
+      "black_clothes": [
+        "black_hair"
+      ],
+      "white_clothes": [
+        "white_hair",
+        "silver_hair"
+      ],
+      "grey_clothes": [
+        "grey_hair",
+        "silver_hair"
+      ],
+      "red_clothes": [
+        "red_hair",
+        "auburn_hair"
+      ],
+      "wine_red_clothes": [
+        "auburn_hair",
+        "red_hair"
+      ],
+      "burgundy_clothes": [
+        "auburn_hair",
+        "red_hair"
+      ],
+      "blue_clothes": [
+        "blue_hair"
+      ],
+      "dark_blue_clothes": [
+        "dark_blue_hair",
+        "blue_hair"
+      ],
+      "navy_clothes": [
+        "dark_blue_hair"
+      ],
+      "green_clothes": [
+        "green_hair"
+      ],
+      "forest_green_clothes": [
+        "green_hair",
+        "teal_hair"
+      ],
+      "teal_clothes": [
+        "teal_hair",
+        "blue_hair"
+      ],
+      "purple_clothes": [
+        "purple_hair",
+        "violet_hair"
+      ],
+      "pink_clothes": [
+        "pink_hair",
+        "hot_pink_hair"
+      ],
+      "dusty_pink_clothes": [
+        "pink_hair"
+      ],
+      "orange_clothes": [
+        "orange_hair",
+        "ginger_hair"
+      ],
+      "bright_yellow_clothes": [
+        "blonde_hair"
+      ],
+      "brown_clothes": [
+        "brown_hair",
+        "dark_brown_hair"
+      ],
+      "tan_clothes": [
+        "light_brown_hair",
+        "blonde_hair"
+      ],
+      "neon_pink": [
+        "hot_pink_hair",
+        "pink_hair"
+      ],
+      "electric_blue": [
+        "blue_hair",
+        "cyan_hair"
+      ],
+      "glowing_cyan": [
+        "cyan_hair",
+        "aqua_hair"
+      ],
+      "neon_green": [
+        "green_hair"
+      ],
+      "toxic_green": [
+        "green_hair"
+      ],
+      "holographic_clothes": [
+        "multicolored_hair",
+        "gradient_hair"
+      ],
+      "iridescent_clothes": [
+        "multicolored_hair",
+        "gradient_hair"
+      ],
+      "metallic_purple": [
+        "purple_hair",
+        "violet_hair"
+      ]
+    },
+    "eyes": {
+      "black_clothes": [
+        "grey_eyes",
+        "silver_eyes"
+      ],
+      "white_clothes": [
+        "blue_eyes",
+        "grey_eyes"
+      ],
+      "red_clothes": [
+        "red_eyes",
+        "crimson_eyes",
+        "scarlet_eyes"
+      ],
+      "burgundy_clothes": [
+        "crimson_eyes",
+        "red_eyes"
+      ],
+      "blue_clothes": [
+        "blue_eyes",
+        "light_blue_eyes"
+      ],
+      "navy_clothes": [
+        "dark_blue_eyes"
+      ],
+      "green_clothes": [
+        "green_eyes",
+        "emerald_eyes"
+      ],
+      "teal_clothes": [
+        "aqua_eyes",
+        "cyan_eyes"
+      ],
+      "purple_clothes": [
+        "purple_eyes",
+        "violet_eyes"
+      ],
+      "pink_clothes": [
+        "pink_eyes",
+        "magenta_eyes"
+      ],
+      "orange_clothes": [
+        "amber_eyes",
+        "orange_eyes"
+      ],
+      "bright_yellow_clothes": [
+        "golden_eyes",
+        "yellow_eyes"
+      ],
+      "brown_clothes": [
+        "brown_eyes",
+        "hazel_eyes"
+      ],
+      "electric_blue": [
+        "cyan_eyes",
+        "aqua_eyes"
+      ],
+      "glowing_cyan": [
+        "cyan_eyes",
+        "aqua_eyes"
+      ],
+      "neon_pink": [
+        "magenta_eyes",
+        "pink_eyes"
+      ],
+      "toxic_green": [
+        "green_eyes",
+        "emerald_eyes"
+      ]
+    },
+    "skin": {
+      "white_clothes": [
+        "pale_skin",
+        "fair_skin",
+        "porcelain_skin"
+      ],
+      "ivory_clothes": [
+        "ivory_skin",
+        "fair_skin"
+      ],
+      "cream_clothes": [
+        "peach_skin",
+        "fair_skin"
+      ],
+      "black_clothes": [
+        "tan_skin",
+        "dark_skin"
+      ],
+      "brown_clothes": [
+        "tan_skin",
+        "bronze_skin"
+      ],
+      "gold_trim": [
+        "golden_skin"
+      ],
+      "silver_trim": [
+        "silver_skin"
+      ],
+      "chrome": [
+        "metallic_skin",
+        "chrome"
+      ],
+      "glowing": [
+        "glowing_skin"
+      ],
+      "bioluminescent": [
+        "glowing_skin",
+        "translucent_skin"
+      ]
+    },
+    "fur": {
+      "white_clothes": [
+        "white_fur"
+      ],
+      "black_clothes": [
+        "black_fur"
+      ],
+      "brown_clothes": [
+        "brown_fur"
+      ],
+      "grey_clothes": [
+        "gray_fur",
+        "grey_fur"
+      ],
+      "red_clothes": [
+        "red_fur"
+      ],
+      "blue_clothes": [
+        "blue_fur"
+      ],
+      "green_clothes": [
+        "green_fur"
+      ],
+      "pink_clothes": [
+        "pink_fur"
+      ]
+    },
+    "scales": {
+      "red_clothes": [
+        "red_scales"
+      ],
+      "blue_clothes": [
+        "blue_scales"
+      ],
+      "green_clothes": [
+        "green_scales"
+      ],
+      "gold_trim": [
+        "golden_scales"
+      ],
+      "silver_trim": [
+        "silver_scales"
+      ],
+      "iridescent": [
+        "iridescent_scales"
+      ],
+      "metallic": [
+        "metallic_scales"
+      ]
+    },
+    "feathers": {
+      "white_clothes": [
+        "white_feathers"
+      ],
+      "black_clothes": [
+        "black_feathers"
+      ],
+      "red_clothes": [
+        "red_feathers"
+      ],
+      "blue_clothes": [
+        "blue_feathers"
+      ],
+      "green_clothes": [
+        "green_feathers"
+      ],
+      "pink_clothes": [
+        "pink_feathers"
+      ]
+    }
+  },
+  "themes": {
+    "DARK_GOTHIC": {
+      "clothes": {
+        "neutrals": [
+          {
+            "text": "black_clothes",
+            "weight": 9
+          },
+          {
+            "text": "charcoal_clothes",
+            "weight": 5
+          },
+          {
+            "text": "white_clothes",
+            "weight": 2
+          }
+        ],
+        "naturals": [
+          {
+            "text": "crimson_velvet",
+            "weight": 4
+          },
+          {
+            "text": "wine_red_lace",
+            "weight": 4
+          },
+          {
+            "text": "dark_purple_gown",
+            "weight": 3
+          },
+          {
+            "text": "black_satin",
+            "weight": 3
+          }
+        ],
+        "accents_natural": [
+          {
+            "text": "silver_choker",
+            "weight": 4
+          },
+          {
+            "text": "obsidian_jewelry",
+            "weight": 3
+          },
+          {
+            "text": "blood_red_ribbon",
+            "weight": 3
+          }
+        ]
+      }
+    },
+    "FUTURISTIC_SCI_FI": {
+      "clothes": {
+        "neutrals": [
+          {
+            "text": "matte_black",
+            "weight": 5
+          },
+          {
+            "text": "white_armor",
+            "weight": 4
+          },
+          {
+            "text": "chrome",
+            "weight": 4
+          }
+        ],
+        "flashy": [
+          {
+            "text": "electric_blue",
+            "weight": 4
+          },
+          {
+            "text": "glowing_cyan",
+            "weight": 4
+          },
+          {
+            "text": "neon_pink",
+            "weight": 3
+          },
+          {
+            "text": "neon_green",
+            "weight": 3
+          },
+          {
+            "text": "holographic_clothes",
+            "weight": 3
+          },
+          {
+            "text": "iridescent_clothes",
+            "weight": 2
+          }
+        ],
+        "accents_flashy": [
+          {
+            "text": "glowing_accents",
+            "weight": 5
+          },
+          {
+            "text": "led_accents",
+            "weight": 3
+          },
+          {
+            "text": "holographic_iridescent",
+            "weight": 3
+          }
+        ]
+      }
+    },
+    "HIGH_FANTASY": {
+      "clothes": {
+        "neutrals": [
+          {
+            "text": "ivory_blouse",
+            "weight": 3
+          },
+          {
+            "text": "linen_shirt",
+            "weight": 3
+          },
+          {
+            "text": "white_clothes",
+            "weight": 2
+          }
+        ],
+        "naturals": [
+          {
+            "text": "forest_green_cloak",
+            "weight": 4
+          },
+          {
+            "text": "midnight_blue_robes",
+            "weight": 4
+          },
+          {
+            "text": "royal_purple_gown",
+            "weight": 3
+          },
+          {
+            "text": "crimson_cape",
+            "weight": 3
+          },
+          {
+            "text": "emerald_robes",
+            "weight": 3
+          },
+          {
+            "text": "sapphire_dress",
+            "weight": 3
+          }
+        ],
+        "accents_natural": [
+          {
+            "text": "gold_trim",
+            "weight": 5
+          },
+          {
+            "text": "silver_accents",
+            "weight": 3
+          },
+          {
+            "text": "copper_bracers",
+            "weight": 2
+          }
+        ]
+      }
+    }
+  }
+}

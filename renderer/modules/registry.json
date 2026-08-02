@@ -1,0 +1,28 @@
+{
+  "modules": [
+    {
+      "id": "monstergirl",
+      "name": "Monster Girl Generator",
+      "entry": "monstergirl/index.html",
+      "dataRoot": "monstergirl/data/modules/monstergirl",
+      "version": "1.0.0",
+      "description": "Hybrid creature prompt generator"
+    },
+    {
+      "id": "characterbuilder",
+      "name": "Character Builder",
+      "entry": "Character Builder/index.html",
+      "dataRoot": "Character Builder/Data/Database",
+      "version": "1.0.0",
+      "description": "Character prompt generator"
+    },
+    {
+      "id": "arcaneforge",
+      "name": "Arcane Forge",
+      "entry": "Arcane Forge/index.html",
+      "dataRoot": "Arcane Forge/Data/ArcaneForge",
+      "version": "1.0.0",
+      "description": "Fantasy character prompt generator"
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ACID Framework - Launcher</title>
+  <link rel="icon" type="image/png" href="../assets/acid-favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="splash.css">
+</head>
+<body>
+  <!-- ÉCRAN D'ALLUMAGE CRT -->
+  <div class="crt-boot">
+    <div class="boot-logo-container">
+      <img src="../assets/acid-logo-boot.png" alt="ACID">
+    </div>
+    <div class="boot-text">
+      <div class="boot-line">> SYSTEM BOOT SEQUENCE INITIATED</div>
+      <div class="boot-line">> CRT CALIBRATION... <span class="boot-status">OK</span></div>
+      <div class="boot-line">> COLOR CONVERGENCE... <span class="boot-status">OK</span></div>
+      <div class="boot-line">> BEAM ALIGNMENT... <span class="boot-status">OK</span></div>
+      <div class="boot-line">> LOADING ACID FRAMEWORK v1.0...</div>
+      <div class="boot-progress">
+        <div class="boot-progress-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MENU PRINCIPAL -->
+  <div class="main-menu hidden">
+    <!-- Couches wallpaper -->
+    <div id="wallpaperLayer" class="wallpaper-layer" aria-hidden="true"></div>
+    <div class="wallpaper-dim" aria-hidden="true"></div>
+    <div class="wallpaper-vignette" aria-hidden="true"></div>
+    <div class="wallpaper-crt-reflection" aria-hidden="true"></div>
+
+    <!-- Desktop -->
+    <div class="menu-container">
+      <div class="modules-panel">
+        <div class="panel-header">
+          <div class="panel-kicker">ACID-FW // ILLUSTRIOUS CORE</div>
+          <h2>MODULE REGISTRY</h2>
+          <div class="panel-subtitle">Select a module • Click to inspect</div>
+
+          <div class="panel-header-status" aria-live="polite">
+            <span id="panelStatusText">READY</span>
+            <span class="panel-status-cursor">▋</span>
+          </div>
+        </div>
+
+        <div id="modulesGrid" class="modules-grid"></div>
+      </div>
+    </div>
+
+    <!-- Taskbar -->
+    <div class="taskbar" role="toolbar" aria-label="ACID system bar">
+      <div class="taskbar-left">
+        <button
+          id="systemPanelBtn"
+          class="taskbar-start-btn"
+          type="button"
+          aria-label="Open system panel"
+          title="SYSTEM PANEL"
+        >
+          <span class="taskbar-start-logo-wrap">
+            <img src="../assets/acid-logo-small.png" alt="" class="taskbar-start-logo">
+          </span>
+          <span class="taskbar-start-label">ACID</span>
+        </button>
+      </div>
+
+      <div class="taskbar-center">
+        <div class="taskbar-status-strip" aria-live="polite">
+          <span class="taskbar-strip-item">ACID-FW SHELL</span>
+          <span class="taskbar-strip-sep">//</span>
+          <span id="installedModulesCount" class="taskbar-strip-item">02 MODULES INSTALLED</span>
+          <span class="taskbar-strip-sep">//</span>
+          <span id="taskbarSystemState" class="taskbar-strip-item">READY</span>
+        </div>
+      </div>
+
+      <div class="taskbar-right">
+        <div class="taskbar-tools-wrap">
+          <button
+            id="taskbarToolsBtn"
+            class="taskbar-tools-btn"
+            type="button"
+            aria-label="Open subsystem utilities"
+            title="SUBSYSTEM UTILITIES"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >
+            TOOLS
+          </button>
+
+          <div
+            id="toolsMenu"
+            class="tools-menu hidden"
+            role="menu"
+            aria-label="Subsystem utilities"
+            aria-hidden="true"
+          >
+            <div class="tools-menu-header">
+              <div class="tools-menu-kicker">ACID-FW INTERNAL</div>
+              <div class="tools-menu-title">SUBSYSTEM UTILITIES</div>
+            </div>
+
+            <button
+              id="archiveStampToolBtn"
+              class="tools-menu-item"
+              type="button"
+              role="menuitem"
+            >
+              ARCHIVE STAMP
+            </button>
+          </div>
+        </div>
+
+        <button
+          id="taskbarAudioBtn"
+          class="taskbar-audio-btn"
+          type="button"
+          aria-label="Toggle audio"
+          title="Toggle audio"
+        >
+          <span id="taskbarAudioIcon" class="taskbar-audio-icon">🔊</span>
+        </button>
+
+        <div id="taskbarInfoTicker" class="taskbar-info-ticker" aria-live="polite">
+          SUBJECT ARCHIVE // 000 \\
+        </div>
+      </div>
+    </div>
+
+    <!-- Overlay global -->
+    <div id="menuOverlay" class="menu-overlay hidden" aria-hidden="true"></div>
+
+    <!-- Module details panel -->
+    <div
+      id="moduleDetailsPanel"
+      class="floating-panel module-details-panel hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="moduleDetailsTitle"
+    >
+      <div class="floating-panel-header">
+        <div class="floating-panel-title-block">
+          <div class="floating-panel-kicker">MODULE INSPECTION</div>
+          <h3 id="moduleDetailsTitle">MODULE NAME</h3>
+        </div>
+        <button
+          id="closeModuleDetailsBtn"
+          class="floating-panel-close"
+          type="button"
+          aria-label="Close module details"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div class="floating-panel-body">
+        <div class="module-details-hero">
+          <div class="module-details-icon-wrap">
+            <img
+              id="moduleDetailsIcon"
+              class="module-details-icon"
+              src="../assets/module-charabuilder.png"
+              alt=""
+            >
+          </div>
+
+          <div class="module-details-meta">
+            <div id="moduleDetailsDescription" class="module-details-description">
+              Module description
+            </div>
+            <div id="moduleDetailsBadges" class="module-details-badges"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="floating-panel-footer">
+        <button
+          id="launchModuleFromPanelBtn"
+          class="panel-action-btn primary"
+          type="button"
+        >
+          LAUNCH MODULE
+        </button>
+      </div>
+    </div>
+
+    <!-- System panel -->
+    <div
+      id="systemPanel"
+      class="floating-panel system-panel hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="systemPanelTitle"
+    >
+      <div class="floating-panel-header">
+        <div class="floating-panel-title-block">
+          <div class="floating-panel-kicker">SYSTEM PANEL</div>
+          <h3 id="systemPanelTitle">ACID FRAMEWORK</h3>
+        </div>
+        <button
+          id="closeSystemPanelBtn"
+          class="floating-panel-close"
+          type="button"
+          aria-label="Close system panel"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div class="floating-panel-body">
+        <div class="system-brand">
+          <img src="../assets/acid-logo-small.png" alt="ACID Framework logo" class="system-brand-logo">
+          <div class="system-brand-text">
+            <div class="system-brand-name">ACID-FW // ILLUSTRIOUS CORE</div>
+            <div class="system-brand-subtitle">Synthetic prompt engineering suite</div>
+          </div>
+        </div>
+
+        <div class="system-menu-section">
+          <div class="system-section-label">SOCIAL</div>
+          <div class="system-links">
+
+            <a
+              id="discordLink"
+              class="system-link-btn"
+              href="https://discord.gg/BztNNrVM4r"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Open Discord server"
+              title="Discord"
+            >
+              <img src="../assets/icon-discord.png" class="system-link-icon" alt="">
+            </a>
+
+            <a
+              id="instagramLink"
+              class="system-link-btn"
+              href="https://www.instagram.com/vireliax.exe/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Open Instagram"
+              title="Instagram"
+            >
+              <img src="../assets/icon-instagram.png" class="system-link-icon" alt="">
+            </a>
+
+            <a
+              id="deviantartLink"
+              class="system-link-btn"
+              href="https://www.deviantart.com/vireliax-exe"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Open DeviantArt"
+              title="DeviantArt"
+            >
+              <img src="../assets/icon-deviantart.png" class="system-link-icon" alt="">
+            </a>
+
+            <a
+              id="kofiLink"
+              class="system-link-btn"
+              href="https://ko-fi.com/vireliax"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Open Ko-fi"
+              title="Ko-fi"
+            >
+              <img src="../assets/icon-kofi.png" class="system-link-icon" alt="">
+            </a>
+
+          </div>
+        </div>
+
+        <div class="system-menu-section">
+          <div class="system-section-label">APPEARANCE</div>
+
+          <div class="system-toggle-row">
+            <div class="system-toggle-copy">
+              <div class="system-toggle-label">SKIP BOOT INTRO</div>
+              <div class="system-toggle-help">Launch directly into main menu</div>
+            </div>
+
+            <label class="system-switch" for="skipBootToggle">
+              <input
+                id="skipBootToggle"
+                type="checkbox"
+                aria-label="Skip boot intro on next launches"
+              >
+              <span class="system-switch-slider" aria-hidden="true"></span>
+            </label>
+          </div>
+
+          <div class="system-action-list">
+            <button
+              id="setOutputFolderBtn"
+              class="system-action-btn"
+              type="button"
+            >
+              SET OUTPUT FOLDER
+            </button>
+
+            <button
+              id="changeWallpaperBtn"
+              class="system-action-btn"
+              type="button"
+            >
+              CHANGE WALLPAPER
+            </button>
+
+            <button
+              id="resetWallpaperBtn"
+              class="system-action-btn"
+              type="button"
+            >
+              RESET WALLPAPER
+            </button>
+          </div>
+
+          <input
+            id="wallpaperFileInput"
+            type="file"
+            accept="image/*"
+            hidden
+          >
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTENEUR POUR LE MODULE (CACHÉ AU DÉPART) -->
+  <div id="moduleContainer" class="module-container hidden">
+    <iframe id="moduleFrame" class="module-frame"></iframe>
+  </div>
+
+  <!-- Effets CRT persistants -->
+  <div class="crt-scanlines"></div>
+  <div class="crt-vignette"></div>
+
+  <script src="splash.js"></script>
+</body>
+</html>

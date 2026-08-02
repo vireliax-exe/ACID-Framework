@@ -1,0 +1,3208 @@
+{
+  "schema": "acidfw.arcaneforge.classes.v1",
+  "generated_for": "ACID Framework - Arcane Forge",
+  "version": "2.0.0",
+  "classes": [
+    {
+      "id": "fighter",
+      "label": "Fighter",
+      "category": "martial",
+      "tags": [
+        "martial",
+        "versatile",
+        "frontline",
+        "weapon_user"
+      ],
+      "identity": {
+        "archetypes": [
+          "soldier",
+          "mercenary",
+          "duelist",
+          "veteran",
+          "champion"
+        ],
+        "fantasy_flavor": [
+          "battle_ready",
+          "disciplined",
+          "practical",
+          "hardened"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "athletic",
+          "muscular",
+          "broad_shoulders",
+          "battleworn_body"
+        ],
+        "face_bias": [
+          "strong_jaw",
+          "defined_cheekbones",
+          "serious_expression",
+          "focused_presence"
+        ],
+        "detail_bias": [
+          "scar",
+          "bandages",
+          "dirty",
+          "muscular"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "light_armor",
+          "medium_armor",
+          "heavy_armor",
+          "travel_gear",
+          "military_gear"
+        ],
+        "materials": [
+          "leather",
+          "chainmail",
+          "steel",
+          "iron",
+          "bronze",
+          "worn_cloth"
+        ],
+        "weapon_bias": [
+          "sword",
+          "shield",
+          "spear",
+          "axe",
+          "greatsword",
+          "mace"
+        ],
+        "accessory_bias": [
+          "belt_pouches",
+          "straps",
+          "scabbard",
+          "gauntlets",
+          "cloak",
+          "battle_trophy_light"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "combat_ready",
+          "heroic_stance",
+          "weapon_idle",
+          "guard_pose"
+        ],
+        "secondary_categories": [
+          "walking",
+          "resting",
+          "commanding",
+          "casual_standing"
+        ]
+      },
+      "multiclass_tags": [
+        "martial_core",
+        "armor_friendly",
+        "weapon_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "armor",
+        "helmet",
+        "belt"
+      ]
+    },
+    {
+      "id": "barbarian",
+      "label": "Barbarian",
+      "category": "martial",
+      "tags": [
+        "martial",
+        "brutal",
+        "feral",
+        "frontline"
+      ],
+      "identity": {
+        "archetypes": [
+          "berserker",
+          "raider",
+          "tribal_warrior",
+          "wild_champion",
+          "beast_slayer"
+        ],
+        "fantasy_flavor": [
+          "primal",
+          "ferocious",
+          "rugged",
+          "untamed"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "muscular",
+          "powerful",
+          "hulking",
+          "thick_limbs",
+          "scarred_arms"
+        ],
+        "face_bias": [
+          "heavy_jaw",
+          "rugged_face",
+          "stern_expression",
+          "feral"
+        ],
+        "detail_bias": [
+          "scar",
+          "bandages",
+          "dirty",
+          "muscular"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "fur_gear",
+          "tribal_gear",
+          "light_armor",
+          "strapped_leather",
+          "battle_wrappings"
+        ],
+        "materials": [
+          "fur",
+          "leather",
+          "hide",
+          "bone",
+          "rough_metal",
+          "weathered_cloth"
+        ],
+        "weapon_bias": [
+          "axe",
+          "great_axe",
+          "hammer",
+          "greatsword",
+          "spear",
+          "club"
+        ],
+        "accessory_bias": [
+          "bone_charms",
+          "war_paint",
+          "trophy_necklace",
+          "arm_wraps",
+          "belt_straps"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "aggressive_stance",
+          "combat_ready",
+          "roaring_pose",
+          "weapon_heavy_pose"
+        ],
+        "secondary_categories": [
+          "dominant_pose",
+          "walking",
+          "victory_pose",
+          "seated_rough"
+        ]
+      },
+      "multiclass_tags": [
+        "primal_core",
+        "feral_visuals",
+        "strength_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "muscular",
+        "fur coat",
+        "pauldrons"
+      ]
+    },
+    {
+      "id": "paladin",
+      "label": "Paladin",
+      "category": "holy_martial",
+      "tags": [
+        "martial",
+        "holy",
+        "knightly",
+        "frontline"
+      ],
+      "identity": {
+        "archetypes": [
+          "holy_knight",
+          "oathsworn_guardian",
+          "divine_champion",
+          "crusader",
+          "sacred_warden"
+        ],
+        "fantasy_flavor": [
+          "noble",
+          "radiant",
+          "disciplined",
+          "virtuous"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "athletic",
+          "heroic_proportions",
+          "upright_posture",
+          "commanding_posture"
+        ],
+        "face_bias": [
+          "noble",
+          "regal",
+          "focused",
+          "kind",
+          "strong_jaw"
+        ],
+        "detail_bias": [
+          "glowing",
+          "sparkle",
+          "body markings"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "heavy_armor",
+          "ornate_armor",
+          "holy_armor",
+          "tabard",
+          "ceremonial_armor"
+        ],
+        "materials": [
+          "polished_steel",
+          "silver",
+          "gold_trim",
+          "white_cloth",
+          "engraved_plate"
+        ],
+        "weapon_bias": [
+          "sword",
+          "shield",
+          "hammer",
+          "mace",
+          "spear"
+        ],
+        "accessory_bias": [
+          "holy_symbol",
+          "cloak",
+          "tabard",
+          "purity_seal",
+          "ornate_gauntlets",
+          "prayer_beads"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "heroic_stance",
+          "holy_invocation",
+          "guard_pose",
+          "weapon_upright_pose"
+        ],
+        "secondary_categories": [
+          "kneeling",
+          "commanding",
+          "walking",
+          "calm_ready_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "holy_core",
+        "armor_friendly",
+        "radiant_visuals"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "knight",
+        "tabard",
+        "cape"
+      ]
+    },
+    {
+      "id": "cleric",
+      "label": "Cleric",
+      "category": "holy_caster",
+      "tags": [
+        "caster",
+        "holy",
+        "support",
+        "ritual"
+      ],
+      "identity": {
+        "archetypes": [
+          "priest",
+          "healer",
+          "exorcist",
+          "oracle",
+          "temple_keeper"
+        ],
+        "fantasy_flavor": [
+          "devout",
+          "calm",
+          "sacred",
+          "ceremonial"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "balanced_silhouette",
+          "graceful_posture",
+          "disciplined_body"
+        ],
+        "face_bias": [
+          "gentle",
+          "serene",
+          "kind",
+          "focused"
+        ],
+        "detail_bias": [
+          "glowing",
+          "sparkle",
+          "body markings"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "priest_robes",
+          "holy_vestments",
+          "light_armor",
+          "ceremonial_clothing",
+          "temple_garments"
+        ],
+        "materials": [
+          "linen",
+          "white_cloth",
+          "embroidered_fabric",
+          "silver",
+          "gold_trim",
+          "soft_leather"
+        ],
+        "weapon_bias": [
+          "staff",
+          "mace",
+          "scepter",
+          "book",
+          "holy_focus"
+        ],
+        "accessory_bias": [
+          "holy_symbol",
+          "prayer_beads",
+          "censer",
+          "stole",
+          "hood",
+          "relic"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "prayer_pose",
+          "healing_pose",
+          "holy_invocation",
+          "calm_standing"
+        ],
+        "secondary_categories": [
+          "book_pose",
+          "kneeling",
+          "walking",
+          "ritual_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "holy_core",
+        "ritual_friendly",
+        "support_visuals"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "priest",
+        "cross",
+        "veil"
+      ]
+    },
+    {
+      "id": "ranger",
+      "label": "Ranger",
+      "category": "martial",
+      "tags": [
+        "martial",
+        "wilderness",
+        "ranged",
+        "scout"
+      ],
+      "identity": {
+        "archetypes": [
+          "hunter",
+          "tracker",
+          "beast_warden",
+          "pathfinder",
+          "wilds_scout"
+        ],
+        "fantasy_flavor": [
+          "practical",
+          "outdoors",
+          "watchful",
+          "self_reliant"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "lean",
+          "athletic",
+          "light_footed",
+          "defined_calves"
+        ],
+        "face_bias": [
+          "focused",
+          "serious",
+          "piercing_eyes",
+          "weathered_complexion"
+        ],
+        "detail_bias": [
+          "scar",
+          "bandages",
+          "dirty"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "travel_gear",
+          "light_armor",
+          "cloak",
+          "hunter_gear",
+          "forest_gear"
+        ],
+        "materials": [
+          "leather",
+          "cloth",
+          "fur_trim",
+          "weathered_fabric",
+          "wood",
+          "green_dyed_fabric"
+        ],
+        "weapon_bias": [
+          "bow",
+          "dagger",
+          "short_sword",
+          "spear",
+          "dual_knives"
+        ],
+        "accessory_bias": [
+          "quiver",
+          "belt_pouches",
+          "hood",
+          "gloves",
+          "rope",
+          "small_trophies"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "archery_pose",
+          "scouting_pose",
+          "ready_stance",
+          "stealth_standing"
+        ],
+        "secondary_categories": [
+          "walking",
+          "crouching",
+          "resting_outdoors",
+          "weapon_idle"
+        ]
+      },
+      "multiclass_tags": [
+        "wilderness_core",
+        "light_armor_friendly",
+        "ranged_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "hood",
+        "quiver",
+        "fur coat"
+      ]
+    },
+    {
+      "id": "rogue",
+      "label": "Rogue",
+      "category": "martial",
+      "tags": [
+        "martial",
+        "stealth",
+        "agile",
+        "urban"
+      ],
+      "identity": {
+        "archetypes": [
+          "thief",
+          "assassin",
+          "spy",
+          "scoundrel",
+          "shadowblade"
+        ],
+        "fantasy_flavor": [
+          "cunning",
+          "nimble",
+          "sleek",
+          "dangerous"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "slim",
+          "lean",
+          "wiry",
+          "light_footed",
+          "nimble_body"
+        ],
+        "face_bias": [
+          "sharp",
+          "mischievous",
+          "smug",
+          "predatory",
+          "narrow"
+        ],
+        "detail_bias": [
+          "scar",
+          "bandages",
+          "dirty"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "light_armor",
+          "stealth_gear",
+          "urban_gear",
+          "dark_travel_gear",
+          "fitted_leather"
+        ],
+        "materials": [
+          "leather",
+          "dark_cloth",
+          "soft_fabric",
+          "light_metal",
+          "matte_finish_materials"
+        ],
+        "weapon_bias": [
+          "dagger",
+          "dual_daggers",
+          "short_sword",
+          "throwing_knives",
+          "rapier"
+        ],
+        "accessory_bias": [
+          "hood",
+          "belt_pouches",
+          "straps",
+          "gloves",
+          "lockpicks",
+          "small_hidden_blade"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "stealth_pose",
+          "crouching",
+          "dagger_pose",
+          "casual_leaning"
+        ],
+        "secondary_categories": [
+          "walking",
+          "seductive_pose",
+          "rooftop_pose",
+          "alert_standing"
+        ]
+      },
+      "multiclass_tags": [
+        "stealth_core",
+        "light_gear_friendly",
+        "agility_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "hood",
+        "dagger",
+        "cloak"
+      ]
+    },
+    {
+      "id": "monk",
+      "label": "Monk",
+      "category": "martial",
+      "tags": [
+        "martial",
+        "disciplined",
+        "unarmed",
+        "spiritual"
+      ],
+      "identity": {
+        "archetypes": [
+          "ascetic",
+          "martial_adept",
+          "temple_fighter",
+          "wandering_mystic",
+          "disciplined_master"
+        ],
+        "fantasy_flavor": [
+          "centered",
+          "precise",
+          "disciplined",
+          "elegant"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "toned",
+          "fit",
+          "athletic",
+          "supple",
+          "disciplined_body"
+        ],
+        "face_bias": [
+          "serene",
+          "focused",
+          "stoic",
+          "calm_presence"
+        ],
+        "detail_bias": [
+          "scar",
+          "bandages",
+          "dirty",
+          "muscular"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "martial_robes",
+          "training_wrappings",
+          "simple_clothing",
+          "temple_clothing",
+          "light_travel_wear"
+        ],
+        "materials": [
+          "linen",
+          "cotton",
+          "wrapped_cloth",
+          "simple_leather",
+          "rope_belts"
+        ],
+        "weapon_bias": [
+          "staff",
+          "unarmed",
+          "bracers",
+          "spear_optional",
+          "prayer_beads"
+        ],
+        "accessory_bias": [
+          "arm_wraps",
+          "sash",
+          "beads",
+          "ankle_wraps",
+          "light_cloak"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "martial_stance",
+          "meditation_pose",
+          "balanced_pose",
+          "hand_sign_pose"
+        ],
+        "secondary_categories": [
+          "walking",
+          "kneeling",
+          "calm_standing",
+          "action_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "discipline_core",
+        "light_clothing_friendly",
+        "spiritual_visuals"
+      ],
+      "inject_label": true,
+      "sd_signature": [
+        "monk",
+        "bandages",
+        "barefoot"
+      ]
+    },
+    {
+      "id": "bard",
+      "label": "Bard",
+      "category": "hybrid",
+      "tags": [
+        "hybrid",
+        "social",
+        "performer",
+        "arcane_light"
+      ],
+      "identity": {
+        "archetypes": [
+          "minstrel",
+          "court_performer",
+          "wandering_singer",
+          "storyteller",
+          "charming_duelist"
+        ],
+        "fantasy_flavor": [
+          "charismatic",
+          "ornamental",
+          "expressive",
+          "stylish"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "graceful",
+          "balanced_silhouette",
+          "elegant_posture",
+          "soft_hands"
+        ],
+        "face_bias": [
+          "warm",
+          "playful",
+          "seductive",
+          "confident",
+          "pretty_face"
+        ],
+        "detail_bias": [
+          "freckles",
+          "dirty",
+          "tanlines"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "performer_clothing",
+          "noble_fashion",
+          "light_armor",
+          "travel_finery",
+          "courtly_wear"
+        ],
+        "materials": [
+          "velvet",
+          "silk",
+          "embroidered_fabric",
+          "fine_leather",
+          "jewelled_trim"
+        ],
+        "weapon_bias": [
+          "rapier",
+          "dagger",
+          "instrument",
+          "wand",
+          "lute",
+          "violin"
+        ],
+        "accessory_bias": [
+          "rings",
+          "earrings",
+          "ribbons",
+          "brooch",
+          "instrument_case",
+          "perfume_vial"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "performance_pose",
+          "flourish_pose",
+          "seductive_pose",
+          "casual_confident_pose"
+        ],
+        "secondary_categories": [
+          "seated_pose",
+          "walking",
+          "instrument_pose",
+          "duelist_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "charisma_core",
+        "ornamental_visuals",
+        "hybrid_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "instrument",
+        "vest",
+        "sash"
+      ]
+    },
+    {
+      "id": "wizard",
+      "label": "Wizard",
+      "category": "arcane_caster",
+      "tags": [
+        "caster",
+        "arcane",
+        "scholarly",
+        "ritual"
+      ],
+      "identity": {
+        "archetypes": [
+          "scholar_mage",
+          "ritualist",
+          "court_wizard",
+          "spell_researcher",
+          "arcane_master"
+        ],
+        "fantasy_flavor": [
+          "intellectual",
+          "precise",
+          "mystical",
+          "studious"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "slender",
+          "average",
+          "balanced_proportions",
+          "measured_movement"
+        ],
+        "face_bias": [
+          "focused",
+          "serious",
+          "piercing_eyes",
+          "refined",
+          "stoic"
+        ],
+        "detail_bias": [
+          "veins",
+          "glowing",
+          "body markings"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "mage_robes",
+          "scholar_clothing",
+          "ritual_robes",
+          "layered_arcane_wear",
+          "court_robes"
+        ],
+        "materials": [
+          "layered_cloth",
+          "embroidered_fabric",
+          "velvet",
+          "linen",
+          "arcane_trim"
+        ],
+        "weapon_bias": [
+          "staff",
+          "wand",
+          "tome",
+          "orb",
+          "scroll",
+          "dagger_optional"
+        ],
+        "accessory_bias": [
+          "spellbook",
+          "scroll_case",
+          "belt_pouches",
+          "amulet",
+          "arcane_focus",
+          "rings"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "casting_pose",
+          "book_pose",
+          "ritual_pose",
+          "standing_arcane_pose"
+        ],
+        "secondary_categories": [
+          "seated_pose",
+          "walking",
+          "calm_standing",
+          "gesture_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "arcane_core",
+        "ritual_friendly",
+        "robe_friendly"
+      ],
+      "inject_label": true,
+      "sd_signature": [
+        "wizard",
+        "wizard hat",
+        "staff"
+      ]
+    },
+    {
+      "id": "sorcerer",
+      "label": "Sorcerer",
+      "category": "arcane_caster",
+      "tags": [
+        "caster",
+        "arcane",
+        "innate_magic",
+        "dramatic"
+      ],
+      "identity": {
+        "archetypes": [
+          "bloodline_mage",
+          "wild_talent",
+          "storm_scion",
+          "dragonblood_caster",
+          "born_spellcaster"
+        ],
+        "fantasy_flavor": [
+          "innate",
+          "volatile",
+          "magnetic",
+          "dramatic"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "graceful",
+          "athletic",
+          "elongated_frame",
+          "charged_presence"
+        ],
+        "face_bias": [
+          "intense",
+          "confident",
+          "piercing_eyes",
+          "seductive",
+          "haunted_eyes_optional"
+        ],
+        "detail_bias": [
+          "veins",
+          "glowing",
+          "body markings"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "mage_robes",
+          "elegant_arcane_wear",
+          "fitted_magic_clothing",
+          "ornamental_clothing",
+          "dramatic_layers"
+        ],
+        "materials": [
+          "silk",
+          "soft_cloth",
+          "ornamental_fabric",
+          "gemmed_trim",
+          "light_leather"
+        ],
+        "weapon_bias": [
+          "wand",
+          "staff",
+          "orb",
+          "focus_crystal",
+          "dagger_optional"
+        ],
+        "accessory_bias": [
+          "arcane_focus",
+          "rings",
+          "amulet",
+          "gemstones",
+          "flowing_sash",
+          "spell_jewelry"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "dramatic_casting_pose",
+          "power_surge_pose",
+          "gesture_pose",
+          "confident_standing"
+        ],
+        "secondary_categories": [
+          "seductive_pose",
+          "floating_pose_optional",
+          "walking",
+          "ritual_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "arcane_core",
+        "bloodline_visuals",
+        "charisma_friendly"
+      ],
+      "inject_label": true,
+      "sd_signature": [
+        "sorcerer",
+        "magic circle",
+        "robe"
+      ]
+    },
+    {
+      "id": "warlock",
+      "label": "Warlock",
+      "category": "arcane_dark",
+      "tags": [
+        "caster",
+        "occult",
+        "pact_magic",
+        "dark"
+      ],
+      "identity": {
+        "archetypes": [
+          "pactbound_mage",
+          "hex_caster",
+          "eldritch_disciple",
+          "cursed_scholar",
+          "dark_medium"
+        ],
+        "fantasy_flavor": [
+          "occult",
+          "forbidden",
+          "eerie",
+          "corrupted"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "slim",
+          "lean",
+          "graceful",
+          "haunted_presence"
+        ],
+        "face_bias": [
+          "brooding",
+          "predatory",
+          "haunted",
+          "seductive",
+          "sharp"
+        ],
+        "detail_bias": [
+          "scar",
+          "veins",
+          "burn scar"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "dark_robes",
+          "occult_wear",
+          "ritual_clothing",
+          "fitted_dark_fashion",
+          "ornamental_dark_layers"
+        ],
+        "materials": [
+          "dark_velvet",
+          "black_cloth",
+          "deep_red_fabric",
+          "worn_silk",
+          "leather",
+          "metal_charms"
+        ],
+        "weapon_bias": [
+          "tome",
+          "wand",
+          "staff",
+          "ritual_dagger",
+          "cursed_focus"
+        ],
+        "accessory_bias": [
+          "charms",
+          "chains",
+          "rings",
+          "amulet",
+          "occult_book",
+          "bone_talisman"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "occult_casting_pose",
+          "ritual_pose",
+          "seductive_pose",
+          "brooding_stand"
+        ],
+        "secondary_categories": [
+          "book_pose",
+          "kneeling",
+          "gesture_pose",
+          "commanding_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "occult_core",
+        "dark_visuals",
+        "ritual_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "witch",
+        "grimoire",
+        "dark persona"
+      ]
+    },
+    {
+      "id": "druid",
+      "label": "Druid",
+      "category": "nature_caster",
+      "tags": [
+        "caster",
+        "nature",
+        "ritual",
+        "wild"
+      ],
+      "identity": {
+        "archetypes": [
+          "grove_keeper",
+          "wildspeaker",
+          "beast_shaper",
+          "circle_mystic",
+          "nature_oracle"
+        ],
+        "fantasy_flavor": [
+          "natural",
+          "earthy",
+          "ancient",
+          "organic"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "graceful",
+          "lean",
+          "balanced",
+          "grounded_movement"
+        ],
+        "face_bias": [
+          "serene",
+          "gentle",
+          "mysterious",
+          "nature_touched"
+        ],
+        "detail_bias": [
+          "veins",
+          "glowing",
+          "body markings"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "nature_robes",
+          "wild_clothing",
+          "ritual_wrappings",
+          "cloak",
+          "organic_ornament_wear"
+        ],
+        "materials": [
+          "linen",
+          "wool",
+          "leather",
+          "fur_trim",
+          "vines",
+          "wood",
+          "bone",
+          "leaf_adornments"
+        ],
+        "weapon_bias": [
+          "staff",
+          "sickle",
+          "wand",
+          "nature_focus",
+          "spear_optional"
+        ],
+        "accessory_bias": [
+          "herbs",
+          "charms",
+          "feathers",
+          "bones",
+          "flowers",
+          "wooden_talisman"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "nature_invocation_pose",
+          "ritual_pose",
+          "calm_standing",
+          "hands_raised_pose"
+        ],
+        "secondary_categories": [
+          "walking_outdoors",
+          "kneeling",
+          "animal_companion_pose",
+          "meditative_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "nature_core",
+        "organic_visuals",
+        "ritual_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "antlers",
+        "leaf",
+        "robe"
+      ]
+    },
+    {
+      "id": "necromancer",
+      "label": "Necromancer",
+      "category": "arcane_dark",
+      "tags": [
+        "caster",
+        "death_magic",
+        "dark",
+        "ritual"
+      ],
+      "identity": {
+        "archetypes": [
+          "grave_scholar",
+          "bone_caller",
+          "death_priest",
+          "crypt_mage",
+          "soul_binder"
+        ],
+        "fantasy_flavor": [
+          "grim",
+          "macabre",
+          "forbidden",
+          "cold"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "slender",
+          "gaunt",
+          "long_armed",
+          "haunted_presence"
+        ],
+        "face_bias": [
+          "gaunt",
+          "stoic",
+          "haunted",
+          "brooding",
+          "sunken_cheeks"
+        ],
+        "detail_bias": [
+          "scar",
+          "veins",
+          "burn scar"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "dark_robes",
+          "grave_ritual_wear",
+          "layered_occult_clothing",
+          "ceremonial_darkwear",
+          "bone_adorned_wear"
+        ],
+        "materials": [
+          "black_cloth",
+          "gray_fabric",
+          "worn_velvet",
+          "bone",
+          "silver_darkened",
+          "aged_leather"
+        ],
+        "weapon_bias": [
+          "staff",
+          "tome",
+          "ritual_dagger",
+          "bone_wand",
+          "orb"
+        ],
+        "accessory_bias": [
+          "skull_charm",
+          "bone_beads",
+          "chains",
+          "grave_relic",
+          "ring_set",
+          "occult_book"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "ritual_pose",
+          "summoning_pose",
+          "book_pose",
+          "brooding_stand"
+        ],
+        "secondary_categories": [
+          "seated_pose",
+          "kneeling",
+          "commanding_pose",
+          "gesture_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "death_core",
+        "dark_visuals",
+        "ritual_friendly"
+      ],
+      "inject_label": true,
+      "sd_signature": [
+        "necromancer",
+        "skull",
+        "robe"
+      ]
+    },
+    {
+      "id": "bloodmage",
+      "label": "Blood Mage",
+      "category": "arcane_dark",
+      "tags": [
+        "caster",
+        "forbidden_magic",
+        "sacrificial",
+        "dark"
+      ],
+      "identity": {
+        "archetypes": [
+          "hemomancer",
+          "sacrificial_mage",
+          "crimson_ritualist",
+          "vein_scholar",
+          "blood_adept"
+        ],
+        "fantasy_flavor": [
+          "intense",
+          "volatile",
+          "forbidden",
+          "ritualistic"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "slim",
+          "graceful",
+          "charged_presence",
+          "slightly_asymmetrical_optional"
+        ],
+        "face_bias": [
+          "intense",
+          "haunted",
+          "predatory",
+          "seductive",
+          "piercing_eyes"
+        ],
+        "detail_bias": [
+          "scar",
+          "veins",
+          "burn scar"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "ritual_clothing",
+          "dark_arcane_wear",
+          "fitted_occult_clothing",
+          "ornamental_darkwear"
+        ],
+        "materials": [
+          "deep_red_fabric",
+          "black_cloth",
+          "silk",
+          "leather",
+          "metal_charms"
+        ],
+        "weapon_bias": [
+          "ritual_dagger",
+          "wand",
+          "orb",
+          "blood_focus",
+          "tome"
+        ],
+        "accessory_bias": [
+          "chains",
+          "rings",
+          "blood_vial",
+          "sigil_charm",
+          "amulet",
+          "ritual_sash"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "ritual_pose",
+          "gesture_pose",
+          "power_surge_pose",
+          "seductive_pose"
+        ],
+        "secondary_categories": [
+          "kneeling",
+          "summoning_pose",
+          "standing_cast_pose",
+          "brooding_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "blood_magic_core",
+        "dark_visuals",
+        "ritual_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "blood",
+        "robe",
+        "chain"
+      ]
+    },
+    {
+      "id": "artificer",
+      "label": "Artificer",
+      "category": "hybrid",
+      "tags": [
+        "hybrid",
+        "crafting",
+        "arcane_tech",
+        "inventor"
+      ],
+      "identity": {
+        "archetypes": [
+          "arcane_engineer",
+          "rune_smith",
+          "battle_tinkerer",
+          "alchemical_maker",
+          "gadget_mage"
+        ],
+        "fantasy_flavor": [
+          "inventive",
+          "precise",
+          "mechanical",
+          "resourceful"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "average",
+          "toned",
+          "practical_body",
+          "work_worn_hands"
+        ],
+        "face_bias": [
+          "focused",
+          "smart",
+          "serious",
+          "curious"
+        ],
+        "detail_bias": [
+          "dirty",
+          "apron",
+          "bandages"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "workshop_gear",
+          "light_armor",
+          "utility_clothing",
+          "apron_layered_wear",
+          "arcane_craft_gear"
+        ],
+        "materials": [
+          "leather",
+          "canvas",
+          "sturdy_cloth",
+          "metal_fittings",
+          "bronze",
+          "tool_harness"
+        ],
+        "weapon_bias": [
+          "hammer",
+          "crossbow",
+          "wand",
+          "mechanical_staff",
+          "tool_weapon"
+        ],
+        "accessory_bias": [
+          "goggles",
+          "tool_belt",
+          "satchel",
+          "vials",
+          "gloves",
+          "arcane_devices"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "tool_pose",
+          "crafting_pose",
+          "confident_stand",
+          "holding_device_pose"
+        ],
+        "secondary_categories": [
+          "walking",
+          "gesture_pose",
+          "leaning_pose",
+          "combat_ready"
+        ]
+      },
+      "multiclass_tags": [
+        "utility_core",
+        "gear_heavy_visuals",
+        "hybrid_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "goggles",
+        "overalls",
+        "pouch"
+      ]
+    },
+    {
+      "id": "alchemist",
+      "label": "Alchemist",
+      "category": "hybrid",
+      "tags": [
+        "hybrid",
+        "scholarly",
+        "potion_user",
+        "crafting"
+      ],
+      "identity": {
+        "archetypes": [
+          "potion_maker",
+          "mutagenist",
+          "field_chemist",
+          "elixir_sage",
+          "volatile_brewer"
+        ],
+        "fantasy_flavor": [
+          "curious",
+          "volatile",
+          "clever",
+          "experimental"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "average",
+          "lean",
+          "nimble_hands",
+          "measured_movement"
+        ],
+        "face_bias": [
+          "focused",
+          "curious",
+          "bright",
+          "slightly_tired_optional"
+        ],
+        "detail_bias": [
+          "dirty",
+          "apron",
+          "bandages"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "scholar_clothing",
+          "utility_clothing",
+          "workshop_gear",
+          "field_alchemy_gear"
+        ],
+        "materials": [
+          "canvas",
+          "linen",
+          "leather",
+          "sturdy_cloth",
+          "utility_belts"
+        ],
+        "weapon_bias": [
+          "vials",
+          "dagger",
+          "crossbow_optional",
+          "wand_optional",
+          "bomb_satchel"
+        ],
+        "accessory_bias": [
+          "vials",
+          "satchel",
+          "tool_belt",
+          "gloves",
+          "flask_harness",
+          "mask_optional"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "holding_vial_pose",
+          "mixing_pose",
+          "gesture_pose",
+          "casual_stand"
+        ],
+        "secondary_categories": [
+          "leaning",
+          "walking",
+          "book_pose",
+          "combat_ready"
+        ]
+      },
+      "multiclass_tags": [
+        "utility_core",
+        "scholar_friendly",
+        "crafting_visuals"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "potion",
+        "apron",
+        "glasses"
+      ]
+    },
+    {
+      "id": "assassin",
+      "label": "Assassin",
+      "category": "martial",
+      "tags": [
+        "martial",
+        "stealth",
+        "deadly",
+        "specialist"
+      ],
+      "identity": {
+        "archetypes": [
+          "shadow_killer",
+          "contract_blade",
+          "silent_hunter",
+          "poisoner",
+          "elite_infiltrator"
+        ],
+        "fantasy_flavor": [
+          "cold",
+          "precise",
+          "sleek",
+          "deadly"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "lean",
+          "wiry",
+          "light_footed",
+          "predatory_movement"
+        ],
+        "face_bias": [
+          "sharp",
+          "stoic",
+          "predatory",
+          "cold_expression",
+          "narrow"
+        ],
+        "detail_bias": [
+          "scar",
+          "bandages",
+          "dirty"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "stealth_gear",
+          "dark_fitted_clothing",
+          "light_armor",
+          "hooded_gear"
+        ],
+        "materials": [
+          "dark_cloth",
+          "leather",
+          "soft_fabric",
+          "matte_metal",
+          "wrapped_materials"
+        ],
+        "weapon_bias": [
+          "dagger",
+          "dual_daggers",
+          "poison_blade",
+          "short_sword",
+          "garrote_optional"
+        ],
+        "accessory_bias": [
+          "hood",
+          "gloves",
+          "belt_pouches",
+          "hidden_straps",
+          "small_vials",
+          "mask_optional"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "dagger_pose",
+          "crouching",
+          "stealth_pose",
+          "ambush_pose"
+        ],
+        "secondary_categories": [
+          "leaning_pose",
+          "walking",
+          "standing_alert",
+          "seductive_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "stealth_core",
+        "deadly_visuals",
+        "agility_friendly"
+      ],
+      "inject_label": true,
+      "sd_signature": [
+        "assassin",
+        "mask",
+        "dagger"
+      ]
+    },
+    {
+      "id": "duelist",
+      "label": "Duelist",
+      "category": "martial",
+      "tags": [
+        "martial",
+        "agile",
+        "elegant",
+        "weapon_specialist"
+      ],
+      "identity": {
+        "archetypes": [
+          "fencer",
+          "court_blade",
+          "swashbuckler",
+          "honor_duelist",
+          "flourish_fighter"
+        ],
+        "fantasy_flavor": [
+          "elegant",
+          "precise",
+          "stylish",
+          "confident"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "lean",
+          "athletic",
+          "graceful",
+          "elegant_posture"
+        ],
+        "face_bias": [
+          "confident",
+          "smug",
+          "pretty_face",
+          "focused"
+        ],
+        "detail_bias": [
+          "scar",
+          "bandages",
+          "dirty",
+          "muscular"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "light_armor",
+          "noble_fashion",
+          "court_wear",
+          "fitted_duelist_gear"
+        ],
+        "materials": [
+          "fine_leather",
+          "silk",
+          "embroidered_fabric",
+          "polished_metal",
+          "velvet"
+        ],
+        "weapon_bias": [
+          "rapier",
+          "main_gauche",
+          "dueling_sword",
+          "dagger"
+        ],
+        "accessory_bias": [
+          "cloak",
+          "gloves",
+          "brooch",
+          "belt",
+          "rings",
+          "ornate_scabbard"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "duelist_pose",
+          "flourish_pose",
+          "heroic_stance",
+          "casual_confident_pose"
+        ],
+        "secondary_categories": [
+          "walking",
+          "leaning",
+          "weapon_idle",
+          "seated_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "style_core",
+        "light_armor_friendly",
+        "agility_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "rapier",
+        "vest",
+        "sash"
+      ]
+    },
+    {
+      "id": "knight",
+      "label": "Knight",
+      "category": "martial",
+      "tags": [
+        "martial",
+        "noble",
+        "armored",
+        "frontline"
+      ],
+      "identity": {
+        "archetypes": [
+          "banner_knight",
+          "royal_guard",
+          "cavalier",
+          "house_champion",
+          "oath_blade"
+        ],
+        "fantasy_flavor": [
+          "noble",
+          "disciplined",
+          "imposing",
+          "ceremonial"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "broad",
+          "athletic",
+          "heroic_proportions",
+          "commanding_posture"
+        ],
+        "face_bias": [
+          "regal",
+          "strong_jaw",
+          "serious",
+          "noble"
+        ],
+        "detail_bias": [
+          "scar",
+          "bandages",
+          "dirty",
+          "muscular"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "heavy_armor",
+          "ornate_armor",
+          "tabard",
+          "ceremonial_armor",
+          "noble_travel_armor"
+        ],
+        "materials": [
+          "steel",
+          "polished_plate",
+          "gold_trim",
+          "heraldic_cloth",
+          "chainmail"
+        ],
+        "weapon_bias": [
+          "sword",
+          "shield",
+          "lance",
+          "mace",
+          "greatsword"
+        ],
+        "accessory_bias": [
+          "tabard",
+          "cloak",
+          "house_crest",
+          "gauntlets",
+          "belt",
+          "ornamental_scabbard"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "heroic_stance",
+          "guard_pose",
+          "weapon_upright_pose",
+          "commanding_pose"
+        ],
+        "secondary_categories": [
+          "walking",
+          "kneeling",
+          "mounted_feel_pose",
+          "resting_weapon_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "noble_core",
+        "armor_friendly",
+        "frontline_visuals"
+      ],
+      "inject_label": true,
+      "sd_signature": [
+        "knight",
+        "plate armor",
+        "shoulder armor"
+      ]
+    },
+    {
+      "id": "hexblade",
+      "label": "Hexblade",
+      "category": "arcane_dark",
+      "tags": [
+        "hybrid",
+        "weapon_magic",
+        "dark",
+        "cursed"
+      ],
+      "identity": {
+        "archetypes": [
+          "cursed_swordsman",
+          "shadow_duelist",
+          "pact_blade",
+          "eldritch_fencer",
+          "doom_knight_light"
+        ],
+        "fantasy_flavor": [
+          "dark",
+          "elegant",
+          "cursed",
+          "dangerous"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "lean",
+          "athletic",
+          "graceful",
+          "predatory_posture"
+        ],
+        "face_bias": [
+          "brooding",
+          "sharp",
+          "intense",
+          "seductive",
+          "haunted"
+        ],
+        "detail_bias": [
+          "scar",
+          "veins",
+          "burn scar"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "dark_armor",
+          "fitted_darkwear",
+          "occult_armor",
+          "ornamental_black_gear"
+        ],
+        "materials": [
+          "blackened_metal",
+          "dark_leather",
+          "velvet",
+          "etched_steel",
+          "deep_red_fabric"
+        ],
+        "weapon_bias": [
+          "cursed_sword",
+          "rapier",
+          "dark_blade",
+          "wand_blade_hybrid",
+          "dagger"
+        ],
+        "accessory_bias": [
+          "chains",
+          "rings",
+          "amulet",
+          "cloak",
+          "dark_gauntlets",
+          "sigil_belt"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "weapon_cast_pose",
+          "brooding_stance",
+          "duelist_pose",
+          "commanding_pose"
+        ],
+        "secondary_categories": [
+          "seductive_pose",
+          "walking",
+          "ritual_pose",
+          "guard_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "dark_hybrid_core",
+        "weapon_magic_visuals",
+        "occult_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "dark persona",
+        "armor",
+        "cape"
+      ]
+    },
+    {
+      "id": "summoner",
+      "label": "Summoner",
+      "category": "arcane_caster",
+      "tags": [
+        "caster",
+        "summoning",
+        "ritual",
+        "companion_magic"
+      ],
+      "identity": {
+        "archetypes": [
+          "spirit_caller",
+          "eidolon_binder",
+          "conjurer",
+          "gate_opener",
+          "companion_mage"
+        ],
+        "fantasy_flavor": [
+          "mystical",
+          "ritualistic",
+          "otherworldly",
+          "focused"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "slender",
+          "balanced",
+          "graceful",
+          "gesture_friendly"
+        ],
+        "face_bias": [
+          "focused",
+          "mysterious",
+          "piercing_eyes",
+          "calm"
+        ],
+        "detail_bias": [
+          "veins",
+          "glowing",
+          "body markings"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "ritual_robes",
+          "arcane_robes",
+          "layered_magic_wear",
+          "ornamental_summoner_wear"
+        ],
+        "materials": [
+          "flowing_cloth",
+          "embroidered_fabric",
+          "silk",
+          "rune_trim",
+          "soft_leather"
+        ],
+        "weapon_bias": [
+          "staff",
+          "wand",
+          "orb",
+          "summoning_circle_focus",
+          "tome"
+        ],
+        "accessory_bias": [
+          "sigils",
+          "amulet",
+          "charms",
+          "rings",
+          "summoning_focus",
+          "scrolls"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "summoning_pose",
+          "ritual_pose",
+          "gesture_pose",
+          "hands_raised_pose"
+        ],
+        "secondary_categories": [
+          "book_pose",
+          "kneeling",
+          "calm_standing",
+          "commanding_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "summoning_core",
+        "ritual_friendly",
+        "arcane_visuals"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "magic circle",
+        "scroll",
+        "robe"
+      ]
+    },
+    {
+      "id": "shaman",
+      "label": "Shaman",
+      "category": "nature_caster",
+      "tags": [
+        "caster",
+        "spirit_magic",
+        "tribal",
+        "ritual"
+      ],
+      "identity": {
+        "archetypes": [
+          "spirit_walker",
+          "totem_keeper",
+          "ancestor_voice",
+          "storm_shaman",
+          "bone_oracle"
+        ],
+        "fantasy_flavor": [
+          "tribal",
+          "spiritual",
+          "primal",
+          "mystic"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "grounded_movement",
+          "lean",
+          "weathered_body",
+          "disciplined_body"
+        ],
+        "face_bias": [
+          "mysterious",
+          "serious",
+          "focused",
+          "haunted_optional"
+        ],
+        "detail_bias": [
+          "veins",
+          "glowing",
+          "body markings"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "tribal_gear",
+          "ritual_wear",
+          "nature_clothing",
+          "bone_adorned_clothing"
+        ],
+        "materials": [
+          "fur",
+          "leather",
+          "woven_cloth",
+          "bone",
+          "wood",
+          "feathers"
+        ],
+        "weapon_bias": [
+          "staff",
+          "totem",
+          "spear",
+          "ritual_dagger",
+          "wand"
+        ],
+        "accessory_bias": [
+          "bones",
+          "feathers",
+          "totems",
+          "charms",
+          "beads",
+          "mask_optional"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "ritual_pose",
+          "totem_pose",
+          "chanting_pose",
+          "calm_standing"
+        ],
+        "secondary_categories": [
+          "kneeling",
+          "walking",
+          "summoning_pose",
+          "staff_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "spirit_core",
+        "tribal_visuals",
+        "nature_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "bone",
+        "headband",
+        "robe"
+      ]
+    },
+    {
+      "id": "peasant",
+      "label": "Peasant",
+      "category": "civilian",
+      "tags": [
+        "civilian",
+        "rural",
+        "commoner",
+        "working_class"
+      ],
+      "identity": {
+        "archetypes": [
+          "farmer",
+          "field_worker",
+          "rural_commoner",
+          "village_laborer",
+          "homesteader"
+        ],
+        "fantasy_flavor": [
+          "humble",
+          "practical",
+          "earthy",
+          "hardworking"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "average",
+          "lean",
+          "soft",
+          "weathered_body",
+          "work_worn_hands"
+        ],
+        "face_bias": [
+          "gentle_face",
+          "weathered_complexion",
+          "kind",
+          "tired_eyes_optional"
+        ],
+        "detail_bias": [
+          "freckles",
+          "dirty",
+          "tanlines"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "simple_clothing",
+          "rural_clothing",
+          "work_clothing",
+          "layered_commonwear"
+        ],
+        "materials": [
+          "linen",
+          "wool",
+          "rough_cloth",
+          "patched_fabric",
+          "simple_leather"
+        ],
+        "weapon_bias": [
+          "tool_optional",
+          "pitchfork_optional",
+          "walking_stick_optional"
+        ],
+        "accessory_bias": [
+          "apron_optional",
+          "headscarf_optional",
+          "rope_belt",
+          "basket_optional",
+          "simple_pouch"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "casual_standing",
+          "working_pose",
+          "walking",
+          "resting_pose"
+        ],
+        "secondary_categories": [
+          "carrying_pose",
+          "seated_pose",
+          "looking_away_pose",
+          "hands_on_hips"
+        ]
+      },
+      "multiclass_tags": [
+        "civilian_core",
+        "rural_visuals",
+        "simple_clothing_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "straw hat",
+        "tunic",
+        "dirty"
+      ]
+    },
+    {
+      "id": "villager",
+      "label": "Villager",
+      "category": "civilian",
+      "tags": [
+        "civilian",
+        "commoner",
+        "village",
+        "daily_life"
+      ],
+      "identity": {
+        "archetypes": [
+          "town_resident",
+          "village_local",
+          "daily_commoner",
+          "settlement_dweller",
+          "neighbor"
+        ],
+        "fantasy_flavor": [
+          "grounded",
+          "ordinary",
+          "warm",
+          "practical"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "average",
+          "balanced_silhouette",
+          "soft",
+          "natural_body"
+        ],
+        "face_bias": [
+          "warm",
+          "gentle",
+          "neutral",
+          "friendly"
+        ],
+        "detail_bias": [
+          "freckles",
+          "dirty",
+          "tanlines"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "simple_clothing",
+          "commonwear",
+          "village_clothing",
+          "layered_dailywear"
+        ],
+        "materials": [
+          "linen",
+          "wool",
+          "cotton_like_cloth",
+          "simple_leather"
+        ],
+        "weapon_bias": [],
+        "accessory_bias": [
+          "simple_pouch",
+          "shawl_optional",
+          "belt",
+          "headcloth_optional",
+          "basket_optional"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "casual_standing",
+          "walking",
+          "seated_pose",
+          "daily_life_pose"
+        ],
+        "secondary_categories": [
+          "carrying_pose",
+          "leaning_pose",
+          "talking_pose",
+          "market_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "civilian_core",
+        "daily_life_visuals",
+        "simple_clothing_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "tunic",
+        "belt",
+        "basket"
+      ]
+    },
+    {
+      "id": "cityfolk",
+      "label": "Cityfolk",
+      "category": "civilian",
+      "tags": [
+        "civilian",
+        "urban",
+        "commoner",
+        "street_life"
+      ],
+      "identity": {
+        "archetypes": [
+          "city_resident",
+          "street_dweller",
+          "townsperson",
+          "urban_commoner",
+          "district_local"
+        ],
+        "fantasy_flavor": [
+          "urban",
+          "practical",
+          "lively",
+          "adaptable"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "average",
+          "lean",
+          "balanced",
+          "casual_posture"
+        ],
+        "face_bias": [
+          "neutral",
+          "alert",
+          "streetwise",
+          "expressive"
+        ],
+        "detail_bias": [
+          "freckles",
+          "dirty",
+          "tanlines"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "urban_clothing",
+          "commonwear",
+          "streetwear_fantasy",
+          "layered_dailywear"
+        ],
+        "materials": [
+          "cloth",
+          "wool",
+          "leather",
+          "dyed_fabric",
+          "patched_fabric_optional"
+        ],
+        "weapon_bias": [
+          "small_knife_optional"
+        ],
+        "accessory_bias": [
+          "belt_pouch",
+          "coin_purse",
+          "shawl",
+          "hood_optional",
+          "gloves_optional"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "casual_standing",
+          "walking",
+          "leaning_pose",
+          "market_pose"
+        ],
+        "secondary_categories": [
+          "talking_pose",
+          "crossed_arms_pose",
+          "seated_pose",
+          "watching_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "civilian_core",
+        "urban_visuals",
+        "dailywear_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "coat",
+        "vest",
+        "belt"
+      ]
+    },
+    {
+      "id": "merchant",
+      "label": "Merchant",
+      "category": "civilian",
+      "tags": [
+        "civilian",
+        "trade",
+        "urban",
+        "social"
+      ],
+      "identity": {
+        "archetypes": [
+          "shopkeeper",
+          "traveling_merchant",
+          "market_vendor",
+          "trader",
+          "deal_maker"
+        ],
+        "fantasy_flavor": [
+          "presentable",
+          "practical",
+          "social",
+          "resourceful"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "average",
+          "soft",
+          "balanced_silhouette",
+          "confident_presence"
+        ],
+        "face_bias": [
+          "warm",
+          "confident",
+          "smug_optional",
+          "friendly"
+        ],
+        "detail_bias": [
+          "freckles",
+          "dirty",
+          "tanlines"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "merchant_clothing",
+          "urban_clothing",
+          "traveling_tradewear",
+          "layered_finery_light"
+        ],
+        "materials": [
+          "good_cloth",
+          "wool",
+          "dyed_fabric",
+          "leather",
+          "embroidered_trim_light"
+        ],
+        "weapon_bias": [
+          "dagger_optional"
+        ],
+        "accessory_bias": [
+          "coin_purse",
+          "ledger_optional",
+          "rings_optional",
+          "belt_pouches",
+          "shawl",
+          "trade_goods_optional"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "market_pose",
+          "talking_pose",
+          "casual_confident_pose",
+          "presenting_pose"
+        ],
+        "secondary_categories": [
+          "seated_pose",
+          "walking",
+          "counting_pose",
+          "leaning_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "civilian_core",
+        "trade_visuals",
+        "urban_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "coin",
+        "sack",
+        "coat"
+      ]
+    },
+    {
+      "id": "noble",
+      "label": "Noble",
+      "category": "civilian",
+      "tags": [
+        "civilian",
+        "elite",
+        "courtly",
+        "refined"
+      ],
+      "identity": {
+        "archetypes": [
+          "lord",
+          "lady",
+          "court_noble",
+          "estate_heir",
+          "aristocrat"
+        ],
+        "fantasy_flavor": [
+          "refined",
+          "wealthy",
+          "ornamental",
+          "regal"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "graceful",
+          "balanced_silhouette",
+          "elegant_posture",
+          "royal_bearing"
+        ],
+        "face_bias": [
+          "noble",
+          "regal",
+          "pretty_face",
+          "handsome_face",
+          "composed_expression"
+        ],
+        "detail_bias": [
+          "freckles",
+          "dirty",
+          "tanlines"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "noble_fashion",
+          "court_wear",
+          "ceremonial_clothing",
+          "luxury_travelwear"
+        ],
+        "materials": [
+          "silk",
+          "velvet",
+          "embroidered_fabric",
+          "fine_leather",
+          "gold_trim",
+          "jewelled_trim"
+        ],
+        "weapon_bias": [
+          "ornamental_dagger_optional",
+          "rapier_optional"
+        ],
+        "accessory_bias": [
+          "rings",
+          "earrings",
+          "brooch",
+          "cloak",
+          "gloves",
+          "hairpieces",
+          "amulet"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "elegant_standing",
+          "seated_pose",
+          "commanding_pose",
+          "courtly_pose"
+        ],
+        "secondary_categories": [
+          "walking",
+          "balcony_pose",
+          "fan_pose_optional",
+          "casual_confident_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "elite_core",
+        "luxury_visuals",
+        "ornamental_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "princess",
+        "crown",
+        "jewelry"
+      ]
+    },
+    {
+      "id": "servant",
+      "label": "Servant",
+      "category": "civilian",
+      "tags": [
+        "civilian",
+        "service",
+        "domestic",
+        "working_class"
+      ],
+      "identity": {
+        "archetypes": [
+          "maid",
+          "butler",
+          "attendant",
+          "house_servant",
+          "chamber_worker"
+        ],
+        "fantasy_flavor": [
+          "tidy",
+          "practical",
+          "modest",
+          "disciplined"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "average",
+          "lean",
+          "soft",
+          "disciplined_body"
+        ],
+        "face_bias": [
+          "neutral",
+          "polite",
+          "gentle",
+          "reserved"
+        ],
+        "detail_bias": [
+          "freckles",
+          "dirty",
+          "tanlines"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "service_uniform",
+          "simple_clothing",
+          "domestic_workwear",
+          "tidy_commonwear"
+        ],
+        "materials": [
+          "linen",
+          "cotton_like_cloth",
+          "simple_wool",
+          "apron_fabric"
+        ],
+        "weapon_bias": [],
+        "accessory_bias": [
+          "apron",
+          "headpiece_optional",
+          "small_keys_optional",
+          "gloves_optional",
+          "clean_belt"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "standing_polite",
+          "carrying_pose",
+          "walking",
+          "working_pose"
+        ],
+        "secondary_categories": [
+          "bowing_pose",
+          "seated_pose",
+          "holding_tray_optional",
+          "waiting_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "civilian_core",
+        "domestic_visuals",
+        "uniform_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "maid",
+        "apron"
+      ]
+    },
+    {
+      "id": "innkeeper",
+      "label": "Innkeeper",
+      "category": "civilian",
+      "tags": [
+        "civilian",
+        "hospitality",
+        "tavern",
+        "social"
+      ],
+      "identity": {
+        "archetypes": [
+          "tavern_owner",
+          "host",
+          "alehouse_keeper",
+          "roadside_inn_host",
+          "publican"
+        ],
+        "fantasy_flavor": [
+          "warm",
+          "grounded",
+          "social",
+          "practical"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "average",
+          "soft",
+          "stocky_optional",
+          "confident_presence"
+        ],
+        "face_bias": [
+          "warm",
+          "friendly",
+          "expressive",
+          "kind"
+        ],
+        "detail_bias": [
+          "freckles",
+          "dirty",
+          "tanlines"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "tavern_workwear",
+          "simple_clothing",
+          "apron_layered_wear",
+          "commonwear"
+        ],
+        "materials": [
+          "linen",
+          "wool",
+          "apron_fabric",
+          "simple_leather",
+          "rolled_sleeves_fabric"
+        ],
+        "weapon_bias": [
+          "club_optional",
+          "kitchen_knife_optional"
+        ],
+        "accessory_bias": [
+          "apron",
+          "towel_optional",
+          "belt_pouch",
+          "mug_optional",
+          "keyring_optional"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "casual_standing",
+          "serving_pose",
+          "leaning_pose",
+          "welcoming_pose"
+        ],
+        "secondary_categories": [
+          "seated_pose",
+          "carrying_pose",
+          "wiping_hands_pose",
+          "talking_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "civilian_core",
+        "tavern_visuals",
+        "social_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "apron",
+        "basket",
+        "bandana"
+      ]
+    },
+    {
+      "id": "artisan",
+      "label": "Artisan",
+      "category": "civilian",
+      "tags": [
+        "civilian",
+        "craft",
+        "worker",
+        "skilled"
+      ],
+      "identity": {
+        "archetypes": [
+          "craftsperson",
+          "tailor",
+          "potter",
+          "woodworker",
+          "maker"
+        ],
+        "fantasy_flavor": [
+          "skilled",
+          "focused",
+          "practical",
+          "hands_on"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "average",
+          "toned",
+          "work_worn_hands",
+          "measured_movement"
+        ],
+        "face_bias": [
+          "focused",
+          "serious",
+          "gentle",
+          "calm"
+        ],
+        "detail_bias": [
+          "dirty",
+          "apron",
+          "bandages"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "workshop_gear",
+          "simple_clothing",
+          "craft_clothing",
+          "apron_layered_wear"
+        ],
+        "materials": [
+          "linen",
+          "canvas",
+          "wool",
+          "simple_leather",
+          "sturdy_cloth"
+        ],
+        "weapon_bias": [
+          "tool_optional"
+        ],
+        "accessory_bias": [
+          "apron",
+          "tool_belt",
+          "gloves_optional",
+          "measuring_string_optional",
+          "small_pouch"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "working_pose",
+          "tool_pose",
+          "standing_pose",
+          "seated_work_pose"
+        ],
+        "secondary_categories": [
+          "leaning_pose",
+          "walking",
+          "holding_item_pose",
+          "focused_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "civilian_core",
+        "craft_visuals",
+        "workwear_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "apron",
+        "hammer",
+        "headband"
+      ]
+    },
+    {
+      "id": "scholar",
+      "label": "Scholar",
+      "category": "civilian",
+      "tags": [
+        "civilian",
+        "educated",
+        "bookish",
+        "intellectual"
+      ],
+      "identity": {
+        "archetypes": [
+          "scribe",
+          "historian",
+          "teacher",
+          "librarian",
+          "philosopher"
+        ],
+        "fantasy_flavor": [
+          "studious",
+          "refined",
+          "quiet",
+          "intellectual"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "slender",
+          "average",
+          "balanced",
+          "measured_movement"
+        ],
+        "face_bias": [
+          "focused",
+          "serious",
+          "curious",
+          "tired_eyes_optional"
+        ],
+        "detail_bias": [
+          "dirty",
+          "apron",
+          "bandages"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "scholar_clothing",
+          "simple_robe",
+          "urban_refined_wear",
+          "layered_bookwear"
+        ],
+        "materials": [
+          "linen",
+          "soft_wool",
+          "fine_cloth",
+          "ink_safe_fabric",
+          "simple_leather"
+        ],
+        "weapon_bias": [],
+        "accessory_bias": [
+          "book",
+          "scroll",
+          "spectacles_optional",
+          "ink_vial_optional",
+          "belt_pouch",
+          "writing_tools_optional"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "book_pose",
+          "reading_pose",
+          "seated_pose",
+          "thinking_pose"
+        ],
+        "secondary_categories": [
+          "walking",
+          "holding_scroll_pose",
+          "leaning_pose",
+          "calm_standing"
+        ]
+      },
+      "multiclass_tags": [
+        "civilian_core",
+        "scholar_visuals",
+        "book_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "book",
+        "glasses",
+        "quill"
+      ]
+    },
+    {
+      "id": "guard",
+      "label": "Guard",
+      "category": "civilian",
+      "tags": [
+        "civilian",
+        "security",
+        "urban",
+        "uniformed"
+      ],
+      "identity": {
+        "archetypes": [
+          "city_guard",
+          "gate_guard",
+          "watchman",
+          "patrol_guard",
+          "house_guard"
+        ],
+        "fantasy_flavor": [
+          "functional",
+          "disciplined",
+          "alert",
+          "sturdy"
+        ]
+      },
+      "visual_bias": {
+        "body_bias": [
+          "athletic",
+          "broad",
+          "upright_posture",
+          "alert_presence"
+        ],
+        "face_bias": [
+          "serious",
+          "focused",
+          "stern",
+          "watchful"
+        ],
+        "detail_bias": [
+          "scar",
+          "bandages",
+          "dirty",
+          "muscular"
+        ]
+      },
+      "gear_bias": {
+        "outfit_types": [
+          "guard_uniform",
+          "light_armor",
+          "medium_armor",
+          "city_watch_gear"
+        ],
+        "materials": [
+          "leather",
+          "chainmail_optional",
+          "wool_uniform_cloth",
+          "steel",
+          "tabard_fabric"
+        ],
+        "weapon_bias": [
+          "spear",
+          "sword",
+          "shield",
+          "baton_optional"
+        ],
+        "accessory_bias": [
+          "tabard",
+          "belt",
+          "cloak_optional",
+          "helmet_optional",
+          "badge_or_crest"
+        ]
+      },
+      "pose_bias": {
+        "preferred_categories": [
+          "guard_pose",
+          "standing_alert",
+          "weapon_idle",
+          "patrol_pose"
+        ],
+        "secondary_categories": [
+          "walking",
+          "commanding_pose",
+          "leaning_pose",
+          "casual_watch_pose"
+        ]
+      },
+      "multiclass_tags": [
+        "civilian_core",
+        "uniform_visuals",
+        "light_martial_friendly"
+      ],
+      "inject_label": false,
+      "sd_signature": [
+        "soldier",
+        "military uniform",
+        "helmet"
+      ]
+    }
+  ],
+  "notes": "Signatures composees de tags Danbooru reels. Le label n est injecte que s il existe."
+}

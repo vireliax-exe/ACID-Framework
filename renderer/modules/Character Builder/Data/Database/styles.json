@@ -1,0 +1,622 @@
+{
+  "schema": "acidfw.character_styles.v1",
+  "generated_for": "ACID Framework - Character Generator",
+  "styles": [
+    {
+      "id": "vanilla",
+      "label": "Vanilla",
+      "description": "Neutral style keeping the character close to canonical appearance.",
+      "styleTags": [],
+      "boostTags": [],
+      "banTags": []
+    },
+    {
+      "id": "modern",
+      "label": "Modern",
+      "description": "Contemporary everyday urban fashion.",
+      "styleTags": [
+        "modern",
+        "urban",
+        "casual"
+      ],
+      "boostTags": [
+        "street",
+        "city",
+        "contemporary"
+      ],
+      "banTags": [
+        "medieval",
+        "victorian",
+        "royal_gown"
+      ]
+    },
+    {
+      "id": "casual",
+      "label": "Casual",
+      "description": "Relaxed daily clothing.",
+      "styleTags": [
+        "casual",
+        "daily",
+        "slice_of_life"
+      ],
+      "boostTags": [
+        "comfortable",
+        "simple",
+        "soft"
+      ],
+      "banTags": [
+        "battle_armor",
+        "ceremonial",
+        "royal"
+      ]
+    },
+    {
+      "id": "streetwear",
+      "label": "Streetwear",
+      "description": "Trendy urban street fashion.",
+      "styleTags": [
+        "streetwear",
+        "urban",
+        "fashion"
+      ],
+      "boostTags": [
+        "oversized",
+        "layered",
+        "trendy"
+      ],
+      "banTags": [
+        "royal",
+        "ceremonial",
+        "medieval"
+      ]
+    },
+    {
+      "id": "sportswear",
+      "label": "Sportswear",
+      "description": "Athletic clothing and active outfits.",
+      "styleTags": [
+        "sportswear",
+        "athletic",
+        "sporty"
+      ],
+      "boostTags": [
+        "dynamic",
+        "fitness",
+        "active"
+      ],
+      "banTags": [
+        "gown",
+        "victorian",
+        "ceremonial"
+      ]
+    },
+    {
+      "id": "formal",
+      "label": "Formal",
+      "description": "Elegant refined outfits for ceremonies or luxury settings.",
+      "styleTags": [
+        "formal",
+        "elegant",
+        "luxury"
+      ],
+      "boostTags": [
+        "dress",
+        "polished",
+        "refined"
+      ],
+      "banTags": [
+        "sportswear",
+        "torn_clothes",
+        "battle_damaged"
+      ]
+    },
+    {
+      "id": "business",
+      "label": "Business",
+      "description": "Corporate and office fashion.",
+      "styleTags": [
+        "business",
+        "officewear",
+        "professional"
+      ],
+      "boostTags": [
+        "blazer",
+        "formal",
+        "clean"
+      ],
+      "banTags": [
+        "battle_armor",
+        "fantasy_robe",
+        "sportswear"
+      ]
+    },
+    {
+      "id": "royal",
+      "label": "Royal",
+      "description": "Noble and aristocratic clothing.",
+      "styleTags": [
+        "royal",
+        "noble",
+        "regal"
+      ],
+      "boostTags": [
+        "ornate",
+        "luxury",
+        "ceremonial"
+      ],
+      "banTags": [
+        "sportswear",
+        "casual",
+        "streetwear"
+      ]
+    },
+    {
+      "id": "fantasy",
+      "label": "Fantasy",
+      "description": "Classic high‑fantasy clothing.",
+      "styleTags": [
+        "fantasy",
+        "medieval",
+        "adventurer"
+      ],
+      "boostTags": [
+        "ornate",
+        "fantasy_attire",
+        "magic"
+      ],
+      "banTags": [
+        "cyberpunk",
+        "modern",
+        "sportswear"
+      ]
+    },
+    {
+      "id": "dark_fantasy",
+      "label": "Dark Fantasy",
+      "description": "Gritty dark fantasy aesthetic.",
+      "styleTags": [
+        "dark_fantasy",
+        "grimdark",
+        "medieval"
+      ],
+      "boostTags": [
+        "dark",
+        "battle_worn",
+        "ominous"
+      ],
+      "banTags": [
+        "idol",
+        "cheerful",
+        "pastel"
+      ]
+    },
+    {
+      "id": "mage",
+      "label": "Mage",
+      "description": "Magical robe and arcane clothing styles.",
+      "styleTags": [
+        "mage",
+        "wizard",
+        "arcane"
+      ],
+      "boostTags": [
+        "magic",
+        "runes",
+        "robes"
+      ],
+      "banTags": [
+        "modern",
+        "sportswear"
+      ]
+    },
+    {
+      "id": "knight",
+      "label": "Knight",
+      "description": "Armored warrior aesthetics.",
+      "styleTags": [
+        "knight",
+        "armor",
+        "medieval"
+      ],
+      "boostTags": [
+        "plate_armor",
+        "heroic",
+        "battle_ready"
+      ],
+      "banTags": [
+        "casual",
+        "streetwear"
+      ]
+    },
+    {
+      "id": "sci_fi",
+      "label": "Sci‑Fi",
+      "description": "Clean futuristic science‑fiction clothing.",
+      "styleTags": [
+        "sci_fi",
+        "futuristic",
+        "techwear"
+      ],
+      "boostTags": [
+        "metallic",
+        "sleek",
+        "hightech"
+      ],
+      "banTags": [
+        "victorian",
+        "medieval"
+      ]
+    },
+    {
+      "id": "cyberpunk",
+      "label": "Cyberpunk",
+      "description": "Neon futuristic dystopian style.",
+      "styleTags": [
+        "cyberpunk",
+        "neon",
+        "techwear"
+      ],
+      "boostTags": [
+        "glowing",
+        "neon",
+        "cybernetic"
+      ],
+      "banTags": [
+        "medieval",
+        "royal",
+        "pastoral"
+      ]
+    },
+    {
+      "id": "space",
+      "label": "Space",
+      "description": "Astronaut or space‑exploration aesthetic.",
+      "styleTags": [
+        "space",
+        "astronaut",
+        "sci_fi"
+      ],
+      "boostTags": [
+        "spacesuit",
+        "cosmic",
+        "futuristic"
+      ],
+      "banTags": [
+        "medieval",
+        "streetwear"
+      ]
+    },
+    {
+      "id": "mecha_pilot",
+      "label": "Mecha Pilot",
+      "description": "Pilot suits and sci‑fi military gear.",
+      "styleTags": [
+        "pilot",
+        "mecha",
+        "sci_fi"
+      ],
+      "boostTags": [
+        "cockpit",
+        "pilot_suit",
+        "mechanical"
+      ],
+      "banTags": [
+        "victorian",
+        "gown"
+      ]
+    },
+    {
+      "id": "military",
+      "label": "Military",
+      "description": "Uniforms and tactical gear.",
+      "styleTags": [
+        "military",
+        "uniform",
+        "tactical"
+      ],
+      "boostTags": [
+        "combat",
+        "discipline",
+        "structured"
+      ],
+      "banTags": [
+        "idol",
+        "frilly"
+      ]
+    },
+    {
+      "id": "post_apocalyptic",
+      "label": "Post Apocalyptic",
+      "description": "Survival gear and wasteland aesthetics.",
+      "styleTags": [
+        "post_apocalyptic",
+        "survival",
+        "scavenger"
+      ],
+      "boostTags": [
+        "damaged",
+        "dusty",
+        "rugged"
+      ],
+      "banTags": [
+        "luxury",
+        "royal"
+      ]
+    },
+    {
+      "id": "idol",
+      "label": "Idol",
+      "description": "Pop idol stage outfits.",
+      "styleTags": [
+        "idol",
+        "stage",
+        "performance"
+      ],
+      "boostTags": [
+        "sparkle",
+        "frills",
+        "showy"
+      ],
+      "banTags": [
+        "military",
+        "grimdark"
+      ]
+    },
+    {
+      "id": "magical_girl",
+      "label": "Magical Girl",
+      "description": "Bright magical heroine style.",
+      "styleTags": [
+        "magical_girl",
+        "cute",
+        "sparkle"
+      ],
+      "boostTags": [
+        "ribbon",
+        "transformation",
+        "magic"
+      ],
+      "banTags": [
+        "military",
+        "grimdark"
+      ]
+    },
+    {
+      "id": "school_uniform",
+      "label": "School Uniform",
+      "description": "Anime school aesthetic.",
+      "styleTags": [
+        "school_uniform",
+        "student",
+        "anime"
+      ],
+      "boostTags": [
+        "youth",
+        "daily_life"
+      ],
+      "banTags": [
+        "battle_armor"
+      ]
+    },
+    {
+      "id": "gothic",
+      "label": "Gothic",
+      "description": "Dark elegant gothic fashion.",
+      "styleTags": [
+        "gothic",
+        "dark",
+        "victorian"
+      ],
+      "boostTags": [
+        "lace",
+        "black",
+        "ornate"
+      ],
+      "banTags": [
+        "sportswear",
+        "casual"
+      ]
+    },
+    {
+      "id": "victorian",
+      "label": "Victorian",
+      "description": "Historical Victorian era style.",
+      "styleTags": [
+        "victorian",
+        "historical",
+        "elegant"
+      ],
+      "boostTags": [
+        "lace",
+        "corset",
+        "ornate"
+      ],
+      "banTags": [
+        "cyberpunk",
+        "sportswear"
+      ]
+    },
+    {
+      "id": "steampunk",
+      "label": "Steampunk",
+      "description": "Industrial retro‑futuristic style.",
+      "styleTags": [
+        "steampunk",
+        "gear",
+        "industrial"
+      ],
+      "boostTags": [
+        "brass",
+        "goggles",
+        "mechanical"
+      ],
+      "banTags": [
+        "cyberpunk",
+        "modern"
+      ]
+    },
+    {
+      "id": "horror",
+      "label": "Horror",
+      "description": "Dark unsettling horror vibe.",
+      "styleTags": [
+        "horror",
+        "disturbing",
+        "dark"
+      ],
+      "boostTags": [
+        "eerie",
+        "ominous",
+        "creepy"
+      ],
+      "banTags": [
+        "idol",
+        "sporty"
+      ]
+    },
+    {
+      "id": "occult",
+      "label": "Occult",
+      "description": "Mystic occult ritual aesthetics.",
+      "styleTags": [
+        "occult",
+        "ritual",
+        "dark_magic"
+      ],
+      "boostTags": [
+        "symbols",
+        "mystic",
+        "arcane"
+      ],
+      "banTags": [
+        "sportswear"
+      ]
+    },
+    {
+      "id": "eldritch",
+      "label": "Eldritch",
+      "description": "Cosmic horror aesthetics.",
+      "styleTags": [
+        "eldritch",
+        "cosmic_horror",
+        "aberrant"
+      ],
+      "boostTags": [
+        "tentacles",
+        "void",
+        "anomaly"
+      ],
+      "banTags": [
+        "idol",
+        "cute"
+      ]
+    },
+    {
+      "id": "beach",
+      "label": "Beach",
+      "description": "Summer beach fashion.",
+      "styleTags": [
+        "beach",
+        "summer",
+        "swimwear"
+      ],
+      "boostTags": [
+        "sunlight",
+        "sand",
+        "vacation"
+      ],
+      "banTags": [
+        "armor",
+        "heavy_clothes"
+      ]
+    },
+    {
+      "id": "winter",
+      "label": "Winter",
+      "description": "Cold weather clothing.",
+      "styleTags": [
+        "winter",
+        "coat",
+        "cold"
+      ],
+      "boostTags": [
+        "snow",
+        "scarf",
+        "warm"
+      ],
+      "banTags": [
+        "swimwear"
+      ]
+    },
+    {
+      "id": "retro_80s",
+      "label": "Retro 80s",
+      "description": "Bright retro 80s fashion.",
+      "styleTags": [
+        "retro",
+        "80s",
+        "vintage"
+      ],
+      "boostTags": [
+        "neon_colors",
+        "retro_wave"
+      ],
+      "banTags": [
+        "medieval"
+      ]
+    },
+    {
+      "id": "y2k",
+      "label": "Y2K",
+      "description": "Early 2000s futuristic fashion.",
+      "styleTags": [
+        "y2k",
+        "futuristic",
+        "techwear"
+      ],
+      "boostTags": [
+        "chrome",
+        "sleek",
+        "digital"
+      ],
+      "banTags": [
+        "medieval"
+      ]
+    },
+    {
+      "id": "samurai",
+      "label": "Samurai",
+      "description": "Traditional Japanese warrior clothing.",
+      "styleTags": [
+        "samurai",
+        "kimono",
+        "feudal_japan"
+      ],
+      "boostTags": [
+        "katana",
+        "traditional"
+      ],
+      "banTags": [
+        "cyberpunk"
+      ]
+    },
+    {
+      "id": "ninja",
+      "label": "Ninja",
+      "description": "Stealth assassin clothing.",
+      "styleTags": [
+        "ninja",
+        "stealth",
+        "shinobi"
+      ],
+      "boostTags": [
+        "dark",
+        "silent",
+        "combat"
+      ],
+      "banTags": [
+        "royal_gown"
+      ]
+    }
+  ]
+}

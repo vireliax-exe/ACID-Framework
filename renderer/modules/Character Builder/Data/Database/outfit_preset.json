@@ -1,0 +1,2712 @@
+{
+  "schema": "acidfw/outfit_preset.v16",
+  "type": "full_outfit_presets",
+  "notes": "Preset outfits for ACID Framework character generator. Human fashion only + explicit sexy + fantasy & sci-fi speculative outfits. Gender is now purely implied by clothing (no male/female tags or labels).",
+  "families": [
+    "vanilla",
+    "everyday_casual",
+    "street_urban",
+    "sport_active",
+    "lounge_home",
+    "seasonal",
+    "travel_outdoor",
+    "school_academic",
+    "office_business",
+    "formal_evening",
+    "luxury_designer",
+    "minimal_monochrome",
+    "retro_y2k",
+    "alternative_subculture",
+    "party_festival",
+    "artsy_avantgarde",
+    "performance_stage",
+    "sexy",
+    "fantasy_scifi"
+  ],
+  "outfits": [
+    {
+      "id": "vanilla_signature_default_01",
+      "family": "vanilla",
+      "label": "Signature Default 01",
+      "tags": [
+        "signature_outfit",
+        "default_outfit",
+        "canonical_palette",
+        "character_consistent",
+        "clean_design"
+      ]
+    },
+    {
+      "id": "vanilla_signature_default_02",
+      "family": "vanilla",
+      "label": "Signature Default 02",
+      "tags": [
+        "signature_outfit",
+        "default_outfit",
+        "alternate_variant",
+        "canonical_palette",
+        "character_consistent"
+      ]
+    },
+    {
+      "id": "vanilla_signature_jacket_03",
+      "family": "vanilla",
+      "label": "Signature Jacket Variant",
+      "tags": [
+        "signature_outfit",
+        "default_outfit",
+        "jacket",
+        "layered_clothes",
+        "character_consistent"
+      ]
+    },
+    {
+      "id": "casual_hoodie_jeans_01",
+      "family": "everyday_casual",
+      "label": "Hoodie and Jeans",
+      "tags": [
+        "hoodie",
+        "oversized_hoodie",
+        "denim_jeans",
+        "sneakers",
+        "casual",
+        "cotton",
+        "layered_clothes"
+      ]
+    },
+    {
+      "id": "casual_sweater_skirt_02",
+      "family": "everyday_casual",
+      "label": "Sweater and Skirt",
+      "tags": [
+        "knit_sweater",
+        "pleated_skirt",
+        "tights",
+        "ankle_boots",
+        "casual",
+        "soft_palette"
+      ]
+    },
+    {
+      "id": "casual_cardigan_pants_03",
+      "family": "everyday_casual",
+      "label": "Cardigan and Pants",
+      "tags": [
+        "cardigan",
+        "tank_top",
+        "straight_leg_pants",
+        "low_top_sneakers",
+        "casual",
+        "soft_colors"
+      ]
+    },
+    {
+      "id": "smart_casual_blazer_jeans_01",
+      "family": "everyday_casual",
+      "label": "Blazer and Jeans",
+      "tags": [
+        "blazer",
+        "fitted_top",
+        "dark_jeans",
+        "loafers",
+        "smart_casual",
+        "clean_lines"
+      ]
+    },
+    {
+      "id": "smart_casual_knit_trousers_02",
+      "family": "everyday_casual",
+      "label": "Knit Top and Trousers",
+      "tags": [
+        "fine_knit_top",
+        "tailored_trousers",
+        "belt",
+        "ankle_boots",
+        "smart_casual"
+      ]
+    },
+    {
+      "id": "smart_casual_shirt_skirt_03",
+      "family": "everyday_casual",
+      "label": "Shirt and Midi Skirt",
+      "tags": [
+        "button_up_shirt",
+        "midi_skirt",
+        "belt",
+        "heels",
+        "smart_casual",
+        "elegant"
+      ]
+    },
+    {
+      "id": "streetwear_bomber_cargo_01",
+      "family": "street_urban",
+      "label": "Bomber and Cargo",
+      "tags": [
+        "bomber_jacket",
+        "graphic_tshirt",
+        "cargo_pants",
+        "street_sneakers",
+        "streetwear",
+        "urban"
+      ]
+    },
+    {
+      "id": "streetwear_oversized_baggy_02",
+      "family": "street_urban",
+      "label": "Oversized Street Fit",
+      "tags": [
+        "oversized_tshirt",
+        "baggy_jeans",
+        "high_top_sneakers",
+        "beanie",
+        "streetwear",
+        "urban"
+      ]
+    },
+    {
+      "id": "streetwear_layered_zip_03",
+      "family": "street_urban",
+      "label": "Layered Zip Jacket",
+      "tags": [
+        "zip_jacket",
+        "long_tshirt",
+        "cargo_skirt",
+        "chunky_sneakers",
+        "streetwear",
+        "layered_clothes"
+      ]
+    },
+    {
+      "id": "soft_street_pastel_hoodie_01",
+      "family": "everyday_casual",
+      "label": "Pastel Hoodie Fit",
+      "tags": [
+        "pastel_hoodie",
+        "tennis_skirt",
+        "thighhighs",
+        "sneakers",
+        "soft_street",
+        "cute"
+      ]
+    },
+    {
+      "id": "soft_street_cardigan_shorts_02",
+      "family": "everyday_casual",
+      "label": "Cardigan and Shorts",
+      "tags": [
+        "oversized_cardigan",
+        "crop_top",
+        "shorts",
+        "crew_socks",
+        "sneakers",
+        "soft_street"
+      ]
+    },
+    {
+      "id": "soft_street_sweatset_03",
+      "family": "everyday_casual",
+      "label": "Soft Sweat Set",
+      "tags": [
+        "zip_hoodie",
+        "soft_sweatpants",
+        "low_top_sneakers",
+        "soft_street",
+        "cozy"
+      ]
+    },
+    {
+      "id": "sport_running_01",
+      "family": "sport_active",
+      "label": "Running Outfit",
+      "tags": [
+        "sports_bra",
+        "running_shorts",
+        "running_shoes",
+        "athletic_outfit",
+        "breathable_fabric"
+      ]
+    },
+    {
+      "id": "sport_training_02",
+      "family": "sport_active",
+      "label": "Training Set",
+      "tags": [
+        "athletic_top",
+        "training_leggings",
+        "running_shoes",
+        "sport_outfit",
+        "performance_fabric"
+      ]
+    },
+    {
+      "id": "sport_tracksuit_03",
+      "family": "sport_active",
+      "label": "Tracksuit",
+      "tags": [
+        "track_jacket",
+        "track_pants",
+        "running_shoes",
+        "sport_outfit",
+        "tracksuit"
+      ]
+    },
+    {
+      "id": "athleisure_cropped_jacket_01",
+      "family": "sport_active",
+      "label": "Cropped Jacket Set",
+      "tags": [
+        "cropped_jacket",
+        "sports_top",
+        "flared_leggings",
+        "sneakers",
+        "athleisure"
+      ]
+    },
+    {
+      "id": "athleisure_zip_set_02",
+      "family": "sport_active",
+      "label": "Zip Top and Leggings",
+      "tags": [
+        "zip_top",
+        "high_waist_leggings",
+        "chunky_sneakers",
+        "athleisure",
+        "clean_fit"
+      ]
+    },
+    {
+      "id": "athleisure_hoodie_biker_03",
+      "family": "sport_active",
+      "label": "Hoodie and Biker Shorts",
+      "tags": [
+        "hoodie",
+        "biker_shorts",
+        "crew_socks",
+        "sneakers",
+        "athleisure",
+        "casual"
+      ]
+    },
+    {
+      "id": "loungewear_soft_sweater_01",
+      "family": "lounge_home",
+      "label": "Soft Sweater Set",
+      "tags": [
+        "oversized_sweater",
+        "lounge_pants",
+        "homewear",
+        "comfortable",
+        "soft_fabric"
+      ]
+    },
+    {
+      "id": "loungewear_tee_joggers_02",
+      "family": "lounge_home",
+      "label": "Tee and Joggers",
+      "tags": [
+        "loose_tshirt",
+        "jogger_pants",
+        "homewear",
+        "comfortable"
+      ]
+    },
+    {
+      "id": "loungewear_cardigan_shorts_03",
+      "family": "lounge_home",
+      "label": "Cardigan Lounge Set",
+      "tags": [
+        "soft_cardigan",
+        "camisole",
+        "lounge_shorts",
+        "homewear",
+        "cozy"
+      ]
+    },
+    {
+      "id": "sleepwear_silk_pajama_01",
+      "family": "lounge_home",
+      "label": "Silk Pajamas",
+      "tags": [
+        "silk_pajamas",
+        "sleepwear",
+        "soft_fabric",
+        "comfortable"
+      ]
+    },
+    {
+      "id": "sleepwear_oversized_shirt_02",
+      "family": "lounge_home",
+      "label": "Oversized Sleep Shirt",
+      "tags": [
+        "oversized_shirt",
+        "sleepwear",
+        "bare_legs",
+        "soft_fabric"
+      ]
+    },
+    {
+      "id": "sleepwear_cami_shorts_03",
+      "family": "lounge_home",
+      "label": "Cami and Shorts",
+      "tags": [
+        "camisole",
+        "sleep_shorts",
+        "sleepwear",
+        "light_fabric"
+      ]
+    },
+    {
+      "id": "summer_tshirt_shorts_01",
+      "family": "seasonal",
+      "label": "Tee and Shorts",
+      "tags": [
+        "tshirt",
+        "shorts",
+        "sandals",
+        "summer_outfit",
+        "light_fabric"
+      ]
+    },
+    {
+      "id": "summer_crop_skirt_02",
+      "family": "seasonal",
+      "label": "Crop Top and Skirt",
+      "tags": [
+        "crop_top",
+        "mini_skirt",
+        "sandals",
+        "summer_outfit",
+        "fresh_colors"
+      ]
+    },
+    {
+      "id": "summer_tank_wideleg_03",
+      "family": "seasonal",
+      "label": "Tank and Wide-Leg Pants",
+      "tags": [
+        "tank_top",
+        "wide_leg_pants",
+        "flat_sandals",
+        "summer_outfit",
+        "airy_fabric"
+      ]
+    },
+    {
+      "id": "beachwear_swimsuit_coverup_01",
+      "family": "seasonal",
+      "label": "Swimsuit and Cover-Up",
+      "tags": [
+        "one_piece_swimsuit",
+        "sheer_coverup",
+        "sandals",
+        "beachwear",
+        "summer"
+      ]
+    },
+    {
+      "id": "beachwear_bikini_shirt_02",
+      "family": "seasonal",
+      "label": "Bikini and Open Shirt",
+      "tags": [
+        "bikini",
+        "open_shirt",
+        "shorts",
+        "sandals",
+        "beachwear"
+      ]
+    },
+    {
+      "id": "beachwear_resort_03",
+      "family": "seasonal",
+      "label": "Resort Beach Fit",
+      "tags": [
+        "resort_top",
+        "flowy_skirt",
+        "flat_sandals",
+        "sun_hat",
+        "beachwear"
+      ]
+    },
+    {
+      "id": "winter_long_coat_01",
+      "family": "seasonal",
+      "label": "Long Coat Winter Fit",
+      "tags": [
+        "long_coat",
+        "scarf",
+        "gloves",
+        "boots",
+        "winter_outfit",
+        "layered_clothes"
+      ]
+    },
+    {
+      "id": "winter_knit_skirt_02",
+      "family": "seasonal",
+      "label": "Knit and Skirt Winter Fit",
+      "tags": [
+        "thick_sweater",
+        "wool_skirt",
+        "tights",
+        "winter_boots",
+        "winter_outfit"
+      ]
+    },
+    {
+      "id": "winter_puffer_pants_03",
+      "family": "seasonal",
+      "label": "Puffer Jacket Fit",
+      "tags": [
+        "puffer_jacket",
+        "warm_top",
+        "fitted_pants",
+        "snow_boots",
+        "winter_outfit"
+      ]
+    },
+    {
+      "id": "autumn_knit_pleated_01",
+      "family": "seasonal",
+      "label": "Autumn Knit Look",
+      "tags": [
+        "knit_sweater",
+        "pleated_skirt",
+        "tights",
+        "ankle_boots",
+        "autumn_outfit"
+      ]
+    },
+    {
+      "id": "autumn_jacket_denim_02",
+      "family": "seasonal",
+      "label": "Jacket and Denim",
+      "tags": [
+        "light_jacket",
+        "long_sleeve_top",
+        "denim_jeans",
+        "boots",
+        "autumn_outfit"
+      ]
+    },
+    {
+      "id": "autumn_cardigan_trousers_03",
+      "family": "seasonal",
+      "label": "Cardigan and Trousers",
+      "tags": [
+        "cardigan",
+        "fine_knit_top",
+        "tailored_trousers",
+        "loafers",
+        "autumn_outfit"
+      ]
+    },
+    {
+      "id": "spring_blossom_dress_01",
+      "family": "seasonal",
+      "label": "Light Spring Dress",
+      "tags": [
+        "spring_dress",
+        "light_cardigan",
+        "flats",
+        "spring_outfit",
+        "soft_palette"
+      ]
+    },
+    {
+      "id": "spring_blouse_skirt_02",
+      "family": "seasonal",
+      "label": "Blouse and Skirt",
+      "tags": [
+        "blouse",
+        "midi_skirt",
+        "low_heels",
+        "spring_outfit",
+        "fresh_colors"
+      ]
+    },
+    {
+      "id": "spring_jacket_shorts_03",
+      "family": "seasonal",
+      "label": "Light Jacket and Shorts",
+      "tags": [
+        "light_jacket",
+        "tank_top",
+        "shorts",
+        "sneakers",
+        "spring_outfit"
+      ]
+    },
+    {
+      "id": "rainy_day_trench_01",
+      "family": "seasonal",
+      "label": "Trench Coat Rain Fit",
+      "tags": [
+        "trench_coat",
+        "long_sleeve_top",
+        "slim_pants",
+        "rain_boots",
+        "rainy_day"
+      ]
+    },
+    {
+      "id": "rainy_day_hooded_02",
+      "family": "seasonal",
+      "label": "Hooded Rain Jacket",
+      "tags": [
+        "hooded_rain_jacket",
+        "leggings",
+        "waterproof_boots",
+        "rainy_day",
+        "practical"
+      ]
+    },
+    {
+      "id": "rainy_day_cute_03",
+      "family": "seasonal",
+      "label": "Cute Rainy Day Look",
+      "tags": [
+        "short_trench",
+        "pleated_skirt",
+        "knee_socks",
+        "rain_shoes",
+        "rainy_day"
+      ]
+    },
+    {
+      "id": "travel_backpacker_01",
+      "family": "travel_outdoor",
+      "label": "Backpacker Fit",
+      "tags": [
+        "travel_jacket",
+        "cargo_pants",
+        "boots",
+        "backpack",
+        "travel_outfit"
+      ]
+    },
+    {
+      "id": "travel_airport_02",
+      "family": "travel_outdoor",
+      "label": "Airport Comfort Fit",
+      "tags": [
+        "hoodie",
+        "jogger_pants",
+        "sneakers",
+        "travel_outfit",
+        "comfortable"
+      ]
+    },
+    {
+      "id": "travel_city_03",
+      "family": "travel_outdoor",
+      "label": "City Travel Look",
+      "tags": [
+        "light_coat",
+        "fitted_top",
+        "straight_leg_pants",
+        "ankle_boots",
+        "travel_outfit"
+      ]
+    },
+    {
+      "id": "school_seifuku_01",
+      "family": "school_academic",
+      "label": "Classic School Uniform",
+      "tags": [
+        "school_uniform",
+        "pleated_skirt",
+        "knee_socks",
+        "loafers",
+        "clean_design"
+      ]
+    },
+    {
+      "id": "school_blazer_uniform_02",
+      "family": "school_academic",
+      "label": "Blazer School Fit",
+      "tags": [
+        "school_blazer",
+        "shirt",
+        "pleated_skirt",
+        "loafers",
+        "school_uniform"
+      ]
+    },
+    {
+      "id": "school_sweater_uniform_03",
+      "family": "school_academic",
+      "label": "Sweater School Fit",
+      "tags": [
+        "school_sweater",
+        "shirt",
+        "pleated_skirt",
+        "knee_socks",
+        "school_uniform"
+      ]
+    },
+    {
+      "id": "academic_tweed_01",
+      "family": "school_academic",
+      "label": "Tweed Academic Look",
+      "tags": [
+        "tweed_jacket",
+        "button_up_shirt",
+        "pleated_skirt",
+        "oxford_shoes",
+        "academic_style"
+      ]
+    },
+    {
+      "id": "academic_knit_trousers_02",
+      "family": "school_academic",
+      "label": "Knit and Trousers",
+      "tags": [
+        "fine_knit_top",
+        "tailored_trousers",
+        "oxford_shoes",
+        "academic_style",
+        "bookish"
+      ]
+    },
+    {
+      "id": "academic_cardigan_midiskirt_03",
+      "family": "school_academic",
+      "label": "Cardigan Academic Fit",
+      "tags": [
+        "cardigan",
+        "blouse",
+        "midi_skirt",
+        "loafers",
+        "academic_style"
+      ]
+    },
+    {
+      "id": "uniform_service_01",
+      "family": "school_academic",
+      "label": "Service Uniform",
+      "tags": [
+        "service_uniform",
+        "structured_top",
+        "skirt",
+        "tights",
+        "uniform"
+      ]
+    },
+    {
+      "id": "uniform_reception_02",
+      "family": "school_academic",
+      "label": "Reception Uniform",
+      "tags": [
+        "reception_uniform",
+        "blazer",
+        "pencil_skirt",
+        "heels",
+        "uniform"
+      ]
+    },
+    {
+      "id": "uniform_clean_modern_03",
+      "family": "school_academic",
+      "label": "Clean Modern Uniform",
+      "tags": [
+        "structured_jacket",
+        "tailored_skirt",
+        "low_heels",
+        "uniform",
+        "clean_design"
+      ]
+    },
+    {
+      "id": "office_blouse_pencil_01",
+      "family": "office_business",
+      "label": "Office Blouse and Pencil Skirt",
+      "tags": [
+        "blouse",
+        "pencil_skirt",
+        "heels",
+        "office_wear",
+        "elegant"
+      ]
+    },
+    {
+      "id": "office_blazer_trousers_02",
+      "family": "office_business",
+      "label": "Office Blazer and Trousers",
+      "tags": [
+        "blazer",
+        "tailored_trousers",
+        "heels",
+        "office_wear",
+        "clean_lines"
+      ]
+    },
+    {
+      "id": "office_cardigan_midiskirt_03",
+      "family": "office_business",
+      "label": "Office Cardigan Look",
+      "tags": [
+        "cardigan",
+        "button_up_shirt",
+        "midi_skirt",
+        "loafers",
+        "office_wear"
+      ]
+    },
+    {
+      "id": "business_suit_01",
+      "family": "office_business",
+      "label": "Tailored Suit",
+      "tags": [
+        "tailored_suit",
+        "dress_shirt",
+        "tie",
+        "dress_shoes",
+        "formal"
+      ]
+    },
+    {
+      "id": "business_power_blazer_02",
+      "family": "office_business",
+      "label": "Power Blazer Look",
+      "tags": [
+        "structured_blazer",
+        "fitted_top",
+        "tailored_trousers",
+        "heels",
+        "business"
+      ]
+    },
+    {
+      "id": "business_skirt_set_03",
+      "family": "office_business",
+      "label": "Business Skirt Set",
+      "tags": [
+        "business_jacket",
+        "blouse",
+        "tailored_skirt",
+        "heels",
+        "business"
+      ]
+    },
+    {
+      "id": "formal_evening_gown_01",
+      "family": "formal_evening",
+      "label": "Evening Gown",
+      "tags": [
+        "evening_gown",
+        "silk_dress",
+        "high_heels",
+        "formalwear",
+        "elegant"
+      ]
+    },
+    {
+      "id": "formal_black_dress_02",
+      "family": "formal_evening",
+      "label": "Classic Black Dress",
+      "tags": [
+        "black_dress",
+        "heels",
+        "minimal_jewelry",
+        "formal",
+        "sleek"
+      ]
+    },
+    {
+      "id": "formal_satin_set_03",
+      "family": "formal_evening",
+      "label": "Satin Formal Look",
+      "tags": [
+        "satin_dress",
+        "high_heels",
+        "evening_gloves",
+        "formalwear",
+        "luxurious"
+      ]
+    },
+    {
+      "id": "evening_silk_slit_01",
+      "family": "formal_evening",
+      "label": "Silk Slit Dress",
+      "tags": [
+        "silk_dress",
+        "side_slit",
+        "high_heels",
+        "evening_style",
+        "elegant"
+      ]
+    },
+    {
+      "id": "evening_luxe_jumpsuit_02",
+      "family": "formal_evening",
+      "label": "Luxury Jumpsuit",
+      "tags": [
+        "elegant_jumpsuit",
+        "heels",
+        "statement_earrings",
+        "evening_style"
+      ]
+    },
+    {
+      "id": "evening_long_sleeve_glam_03",
+      "family": "formal_evening",
+      "label": "Long Sleeve Glam",
+      "tags": [
+        "glam_dress",
+        "long_sleeves",
+        "heels",
+        "evening_style",
+        "sleek"
+      ]
+    },
+    {
+      "id": "cocktail_chic_dress_01",
+      "family": "formal_evening",
+      "label": "Cocktail Chic Dress",
+      "tags": [
+        "cocktail_dress",
+        "heels",
+        "bracelet",
+        "cocktail_style",
+        "elegant"
+      ]
+    },
+    {
+      "id": "cocktail_fitted_mini_02",
+      "family": "formal_evening",
+      "label": "Fitted Cocktail Mini",
+      "tags": [
+        "fitted_dress",
+        "mini_dress",
+        "heels",
+        "cocktail_style",
+        "sleek"
+      ]
+    },
+    {
+      "id": "cocktail_offshoulder_03",
+      "family": "formal_evening",
+      "label": "Off-Shoulder Cocktail",
+      "tags": [
+        "off_shoulder_dress",
+        "heels",
+        "small_clutch",
+        "cocktail_style"
+      ]
+    },
+    {
+      "id": "luxury_designer_gown_01",
+      "family": "luxury_designer",
+      "label": "Luxury Designer Gown",
+      "tags": [
+        "designer_dress",
+        "luxury_fabric",
+        "statement_accessories",
+        "high_heels",
+        "runway_style"
+      ]
+    },
+    {
+      "id": "luxury_fur_trim_02",
+      "family": "luxury_designer",
+      "label": "Fur Trim Luxury Look",
+      "tags": [
+        "luxury_coat",
+        "silk_top",
+        "tailored_skirt",
+        "heels",
+        "luxury"
+      ]
+    },
+    {
+      "id": "luxury_monochrome_set_03",
+      "family": "luxury_designer",
+      "label": "Luxury Monochrome Set",
+      "tags": [
+        "structured_jacket",
+        "luxury_top",
+        "tailored_trousers",
+        "heels",
+        "luxury"
+      ]
+    },
+    {
+      "id": "designer_runway_01",
+      "family": "luxury_designer",
+      "label": "Designer Runway Look",
+      "tags": [
+        "couture",
+        "luxury_fabric",
+        "fashion_week",
+        "designer_outfit"
+      ]
+    },
+    {
+      "id": "designer_tailored_02",
+      "family": "luxury_designer",
+      "label": "Tailored Designer Set",
+      "tags": [
+        "designer_jacket",
+        "structured_top",
+        "tailored_skirt",
+        "designer_outfit",
+        "runway_style"
+      ]
+    },
+    {
+      "id": "designer_dress_modern_03",
+      "family": "luxury_designer",
+      "label": "Modern Designer Dress",
+      "tags": [
+        "designer_dress",
+        "heels",
+        "statement_earrings",
+        "designer_outfit"
+      ]
+    },
+    {
+      "id": "minimalist_clean_beige_01",
+      "family": "minimal_monochrome",
+      "label": "Clean Minimal Beige",
+      "tags": [
+        "minimalist",
+        "clean_lines",
+        "knit_top",
+        "straight_leg_pants",
+        "loafers"
+      ]
+    },
+    {
+      "id": "minimalist_black_set_02",
+      "family": "minimal_monochrome",
+      "label": "Minimal Black Set",
+      "tags": [
+        "minimalist",
+        "fitted_top",
+        "tailored_trousers",
+        "ankle_boots",
+        "monochrome_outfit"
+      ]
+    },
+    {
+      "id": "minimalist_skirt_set_03",
+      "family": "minimal_monochrome",
+      "label": "Minimal Skirt Set",
+      "tags": [
+        "minimalist",
+        "structured_top",
+        "midi_skirt",
+        "low_heels",
+        "clean_design"
+      ]
+    },
+    {
+      "id": "monochrome_white_01",
+      "family": "minimal_monochrome",
+      "label": "All White Look",
+      "tags": [
+        "monochrome_outfit",
+        "white_top",
+        "white_skirt",
+        "white_heels",
+        "clean_lines"
+      ]
+    },
+    {
+      "id": "monochrome_black_02",
+      "family": "minimal_monochrome",
+      "label": "All Black Look",
+      "tags": [
+        "monochrome_outfit",
+        "black_top",
+        "black_pants",
+        "black_boots",
+        "sleek"
+      ]
+    },
+    {
+      "id": "monochrome_gray_03",
+      "family": "minimal_monochrome",
+      "label": "Gray Layered Fit",
+      "tags": [
+        "monochrome_outfit",
+        "gray_cardigan",
+        "gray_skirt",
+        "gray_shoes",
+        "layered_clothes"
+      ]
+    },
+    {
+      "id": "retro80s_windbreaker_01",
+      "family": "retro_y2k",
+      "label": "80s Windbreaker Look",
+      "tags": [
+        "windbreaker",
+        "high_waist_pants",
+        "retro_sneakers",
+        "80s_fashion",
+        "bold_colors"
+      ]
+    },
+    {
+      "id": "retro80s_fitness_02",
+      "family": "retro_y2k",
+      "label": "80s Fitness Look",
+      "tags": [
+        "retro_fitness_top",
+        "shorts",
+        "legwarmers",
+        "retro_sneakers",
+        "80s_fashion"
+      ]
+    },
+    {
+      "id": "retro80s_party_03",
+      "family": "retro_y2k",
+      "label": "80s Party Dress",
+      "tags": [
+        "retro_dress",
+        "heels",
+        "bold_accessories",
+        "80s_fashion"
+      ]
+    },
+    {
+      "id": "retro90s_baggy_01",
+      "family": "retro_y2k",
+      "label": "90s Baggy Fit",
+      "tags": [
+        "oversized_jacket",
+        "baggy_jeans",
+        "retro_sneakers",
+        "90s_fashion"
+      ]
+    },
+    {
+      "id": "retro90s_crop_02",
+      "family": "retro_y2k",
+      "label": "90s Crop and Denim",
+      "tags": [
+        "crop_top",
+        "high_waist_jeans",
+        "sneakers",
+        "90s_fashion"
+      ]
+    },
+    {
+      "id": "retro90s_slipdress_03",
+      "family": "retro_y2k",
+      "label": "90s Slip Dress",
+      "tags": [
+        "slip_dress",
+        "choker",
+        "boots",
+        "90s_fashion"
+      ]
+    },
+    {
+      "id": "retro2000s_lowrise_01",
+      "family": "retro_y2k",
+      "label": "2000s Low-Rise Fit",
+      "tags": [
+        "low_rise_jeans",
+        "tank_top",
+        "platform_shoes",
+        "2000s_fashion"
+      ]
+    },
+    {
+      "id": "retro2000s_ziphoodie_02",
+      "family": "retro_y2k",
+      "label": "2000s Zip Hoodie Look",
+      "tags": [
+        "zip_hoodie",
+        "mini_skirt",
+        "legwarmers",
+        "sneakers",
+        "2000s_fashion"
+      ]
+    },
+    {
+      "id": "retro2000s_club_03",
+      "family": "retro_y2k",
+      "label": "2000s Club Look",
+      "tags": [
+        "halter_top",
+        "low_rise_skirt",
+        "heels",
+        "2000s_fashion"
+      ]
+    },
+    {
+      "id": "y2k_pastel_01",
+      "family": "retro_y2k",
+      "label": "Pastel Y2K Fit",
+      "tags": [
+        "crop_top",
+        "low_rise_jeans",
+        "platform_shoes",
+        "y2k_fashion",
+        "pastel_colors"
+      ]
+    },
+    {
+      "id": "y2k_futurist_02",
+      "family": "retro_y2k",
+      "label": "Futurist Y2K Look",
+      "tags": [
+        "shiny_jacket",
+        "mini_skirt",
+        "platform_boots",
+        "y2k_fashion",
+        "glossy_fabric"
+      ]
+    },
+    {
+      "id": "y2k_sporty_03",
+      "family": "retro_y2k",
+      "label": "Sporty Y2K Look",
+      "tags": [
+        "baby_tee",
+        "track_pants",
+        "chunky_sneakers",
+        "y2k_fashion"
+      ]
+    },
+    {
+      "id": "techwear_harness_01",
+      "family": "street_urban",
+      "label": "Harness Techwear Fit",
+      "tags": [
+        "techwear_jacket",
+        "tactical_pants",
+        "utility_straps",
+        "combat_boots",
+        "urban_techwear"
+      ]
+    },
+    {
+      "id": "techwear_cropped_02",
+      "family": "street_urban",
+      "label": "Cropped Techwear Fit",
+      "tags": [
+        "cropped_tech_jacket",
+        "fitted_top",
+        "cargo_skirt",
+        "combat_boots",
+        "techwear"
+      ]
+    },
+    {
+      "id": "techwear_dark_layers_03",
+      "family": "street_urban",
+      "label": "Dark Layered Techwear",
+      "tags": [
+        "hooded_techwear",
+        "layered_top",
+        "utility_pants",
+        "combat_boots",
+        "techwear"
+      ]
+    },
+    {
+      "id": "cyberpunk_neon_01",
+      "family": "street_urban",
+      "label": "Neon Cyberpunk Fit",
+      "tags": [
+        "neon_trim",
+        "futuristic_jacket",
+        "cyberpunk",
+        "hightech_fabric",
+        "urban_future"
+      ]
+    },
+    {
+      "id": "cyberpunk_club_02",
+      "family": "street_urban",
+      "label": "Cyberpunk Club Look",
+      "tags": [
+        "glossy_top",
+        "mini_skirt",
+        "platform_boots",
+        "cyberpunk",
+        "neon_accents"
+      ]
+    },
+    {
+      "id": "cyberpunk_tactical_03",
+      "family": "street_urban",
+      "label": "Tactical Cyberpunk Fit",
+      "tags": [
+        "futuristic_armor_jacket",
+        "utility_pants",
+        "combat_boots",
+        "cyberpunk",
+        "tech_details"
+      ]
+    },
+    {
+      "id": "clubwear_leather_01",
+      "family": "party_festival",
+      "label": "Leather Clubwear",
+      "tags": [
+        "leather_jacket",
+        "mini_skirt",
+        "boots",
+        "clubwear",
+        "nightlife"
+      ]
+    },
+    {
+      "id": "clubwear_bodycon_02",
+      "family": "party_festival",
+      "label": "Bodycon Club Dress",
+      "tags": [
+        "bodycon_dress",
+        "high_heels",
+        "clubwear",
+        "sleek",
+        "nightlife"
+      ]
+    },
+    {
+      "id": "clubwear_mesh_03",
+      "family": "party_festival",
+      "label": "Mesh Club Look",
+      "tags": [
+        "mesh_top",
+        "short_skirt",
+        "heels",
+        "clubwear",
+        "nightlife"
+      ]
+    },
+    {
+      "id": "partywear_glam_01",
+      "family": "party_festival",
+      "label": "Glam Party Dress",
+      "tags": [
+        "party_dress",
+        "heels",
+        "statement_earrings",
+        "partywear",
+        "glamorous"
+      ]
+    },
+    {
+      "id": "partywear_shiny_02",
+      "family": "party_festival",
+      "label": "Shiny Party Look",
+      "tags": [
+        "shiny_top",
+        "mini_skirt",
+        "heels",
+        "partywear"
+      ]
+    },
+    {
+      "id": "partywear_modern_03",
+      "family": "party_festival",
+      "label": "Modern Party Set",
+      "tags": [
+        "sleek_top",
+        "tailored_pants",
+        "heels",
+        "partywear",
+        "elegant"
+      ]
+    },
+    {
+      "id": "festival_boho_shorts_01",
+      "family": "party_festival",
+      "label": "Festival Boho Shorts",
+      "tags": [
+        "boho_top",
+        "shorts",
+        "sandals",
+        "festival_style",
+        "layered_accessories"
+      ]
+    },
+    {
+      "id": "festival_cropped_skirt_02",
+      "family": "party_festival",
+      "label": "Festival Crop and Skirt",
+      "tags": [
+        "cropped_top",
+        "flowy_skirt",
+        "boots",
+        "festival_style",
+        "decorative_accessories"
+      ]
+    },
+    {
+      "id": "festival_sheer_layers_03",
+      "family": "party_festival",
+      "label": "Sheer Festival Layers",
+      "tags": [
+        "sheer_top",
+        "shorts",
+        "knee_boots",
+        "festival_style",
+        "layered_clothes"
+      ]
+    },
+    {
+      "id": "boho_maxi_01",
+      "family": "artsy_avantgarde",
+      "label": "Boho Maxi Dress",
+      "tags": [
+        "bohemian_dress",
+        "maxi_dress",
+        "flat_sandals",
+        "boho",
+        "patterned_fabric"
+      ]
+    },
+    {
+      "id": "boho_blouse_skirt_02",
+      "family": "artsy_avantgarde",
+      "label": "Boho Blouse and Skirt",
+      "tags": [
+        "flowy_blouse",
+        "long_skirt",
+        "sandals",
+        "boho",
+        "earth_tones"
+      ]
+    },
+    {
+      "id": "boho_layered_03",
+      "family": "artsy_avantgarde",
+      "label": "Layered Boho Look",
+      "tags": [
+        "boho_cardigan",
+        "cropped_top",
+        "wide_leg_pants",
+        "sandals",
+        "boho"
+      ]
+    },
+    {
+      "id": "artsy_pattern_mix_01",
+      "family": "artsy_avantgarde",
+      "label": "Pattern Mix Artsy Look",
+      "tags": [
+        "artsy_style",
+        "patterned_blouse",
+        "creative_skirt",
+        "oxford_shoes",
+        "colorful"
+      ]
+    },
+    {
+      "id": "artsy_loose_layers_02",
+      "family": "artsy_avantgarde",
+      "label": "Loose Layered Artsy Fit",
+      "tags": [
+        "oversized_cardigan",
+        "creative_top",
+        "wide_leg_pants",
+        "artsy_style"
+      ]
+    },
+    {
+      "id": "artsy_bohemian_03",
+      "family": "artsy_avantgarde",
+      "label": "Bohemian Artsy Look",
+      "tags": [
+        "bohemian_dress",
+        "patterned_fabric",
+        "flats",
+        "artsy_style"
+      ]
+    },
+    {
+      "id": "avantgarde_asym_01",
+      "family": "artsy_avantgarde",
+      "label": "Asymmetrical Avant-Garde",
+      "tags": [
+        "experimental_design",
+        "asymmetrical_outfit",
+        "runway_style",
+        "avant_garde"
+      ]
+    },
+    {
+      "id": "avantgarde_structured_02",
+      "family": "artsy_avantgarde",
+      "label": "Structured Avant-Garde",
+      "tags": [
+        "structured_jacket",
+        "architectural_skirt",
+        "avant_garde",
+        "runway_style"
+      ]
+    },
+    {
+      "id": "avantgarde_monochrome_03",
+      "family": "artsy_avantgarde",
+      "label": "Monochrome Avant-Garde",
+      "tags": [
+        "avant_garde",
+        "monochrome_outfit",
+        "experimental_design",
+        "statement_shoes"
+      ]
+    },
+    {
+      "id": "idol_stage_frill_01",
+      "family": "performance_stage",
+      "label": "Frilly Idol Stage Outfit",
+      "tags": [
+        "idol_costume",
+        "frilly_skirt",
+        "stage_outfit",
+        "decorative_bow",
+        "cute"
+      ]
+    },
+    {
+      "id": "idol_stage_modern_02",
+      "family": "performance_stage",
+      "label": "Modern Idol Stage Outfit",
+      "tags": [
+        "idol_costume",
+        "cropped_jacket",
+        "short_skirt",
+        "stage_outfit",
+        "sparkle_trim"
+      ]
+    },
+    {
+      "id": "idol_stage_luxe_03",
+      "family": "performance_stage",
+      "label": "Luxury Idol Outfit",
+      "tags": [
+        "idol_costume",
+        "decorative_dress",
+        "stage_outfit",
+        "ornamental_details"
+      ]
+    },
+    {
+      "id": "stage_performance_dress_01",
+      "family": "performance_stage",
+      "label": "Stage Performance Dress",
+      "tags": [
+        "performance_outfit",
+        "decorative_costume",
+        "stage_outfit",
+        "ornamental_trim"
+      ]
+    },
+    {
+      "id": "stage_tailored_02",
+      "family": "performance_stage",
+      "label": "Tailored Stage Look",
+      "tags": [
+        "stage_jacket",
+        "structured_top",
+        "shorts",
+        "stage_outfit"
+      ]
+    },
+    {
+      "id": "stage_glam_03",
+      "family": "performance_stage",
+      "label": "Glam Stage Outfit",
+      "tags": [
+        "glam_costume",
+        "high_heels",
+        "stage_outfit",
+        "sparkling_fabric"
+      ]
+    },
+    {
+      "id": "performer_dance_01",
+      "family": "performance_stage",
+      "label": "Dance Performer Outfit",
+      "tags": [
+        "performance_top",
+        "dance_shorts",
+        "performance_boots",
+        "performer_style"
+      ]
+    },
+    {
+      "id": "performer_concept_02",
+      "family": "performance_stage",
+      "label": "Concept Performer Look",
+      "tags": [
+        "concept_costume",
+        "structured_top",
+        "fitted_bottom",
+        "performer_style"
+      ]
+    },
+    {
+      "id": "performer_fashion_03",
+      "family": "performance_stage",
+      "label": "Fashion Performer Fit",
+      "tags": [
+        "fashion_stage_jacket",
+        "mini_skirt",
+        "boots",
+        "performer_style"
+      ]
+    },
+    {
+      "id": "goth_black_lace_01",
+      "family": "alternative_subculture",
+      "label": "Black Lace Goth",
+      "tags": [
+        "black_dress",
+        "lace_details",
+        "goth_style",
+        "platform_boots",
+        "dark_palette"
+      ]
+    },
+    {
+      "id": "goth_victorian_02",
+      "family": "alternative_subculture",
+      "label": "Victorian Goth Look",
+      "tags": [
+        "victorian_blouse",
+        "long_skirt",
+        "corset_belt",
+        "goth_style",
+        "boots"
+      ]
+    },
+    {
+      "id": "goth_modern_03",
+      "family": "alternative_subculture",
+      "label": "Modern Goth Fit",
+      "tags": [
+        "black_top",
+        "mini_skirt",
+        "thighhighs",
+        "platform_boots",
+        "goth_style"
+      ]
+    },
+    {
+      "id": "softgoth_cardigan_01",
+      "family": "alternative_subculture",
+      "label": "Soft Goth Cardigan Look",
+      "tags": [
+        "black_cardigan",
+        "fitted_top",
+        "pleated_skirt",
+        "ankle_boots",
+        "soft_goth"
+      ]
+    },
+    {
+      "id": "softgoth_lace_skirt_02",
+      "family": "alternative_subculture",
+      "label": "Soft Goth Lace Look",
+      "tags": [
+        "lace_top",
+        "dark_skirt",
+        "tights",
+        "soft_goth"
+      ]
+    },
+    {
+      "id": "softgoth_hoodie_03",
+      "family": "alternative_subculture",
+      "label": "Soft Goth Hoodie Fit",
+      "tags": [
+        "dark_hoodie",
+        "short_skirt",
+        "thighhighs",
+        "boots",
+        "soft_goth"
+      ]
+    },
+    {
+      "id": "punk_ripped_01",
+      "family": "alternative_subculture",
+      "label": "Ripped Punk Fit",
+      "tags": [
+        "leather_jacket",
+        "ripped_top",
+        "plaid_skirt",
+        "combat_boots",
+        "punk_style"
+      ]
+    },
+    {
+      "id": "punk_studded_02",
+      "family": "alternative_subculture",
+      "label": "Studded Punk Look",
+      "tags": [
+        "studded_jacket",
+        "graphic_tshirt",
+        "ripped_jeans",
+        "punk_style",
+        "boots"
+      ]
+    },
+    {
+      "id": "punk_skirt_tights_03",
+      "family": "alternative_subculture",
+      "label": "Punk Skirt and Tights",
+      "tags": [
+        "band_shirt",
+        "short_skirt",
+        "ripped_tights",
+        "combat_boots",
+        "punk_style"
+      ]
+    },
+    {
+      "id": "grunge_flannel_01",
+      "family": "alternative_subculture",
+      "label": "Flannel Grunge Look",
+      "tags": [
+        "flannel_shirt",
+        "band_tshirt",
+        "ripped_jeans",
+        "boots",
+        "grunge"
+      ]
+    },
+    {
+      "id": "grunge_oversized_02",
+      "family": "alternative_subculture",
+      "label": "Oversized Grunge Fit",
+      "tags": [
+        "oversized_sweater",
+        "short_skirt",
+        "tights",
+        "boots",
+        "grunge"
+      ]
+    },
+    {
+      "id": "grunge_layered_03",
+      "family": "alternative_subculture",
+      "label": "Layered Grunge Look",
+      "tags": [
+        "hoodie",
+        "denim_jacket",
+        "ripped_pants",
+        "grunge",
+        "layered_clothes"
+      ]
+    },
+    {
+      "id": "rockchic_leather_01",
+      "family": "alternative_subculture",
+      "label": "Rock Chic Leather Look",
+      "tags": [
+        "leather_jacket",
+        "sleek_top",
+        "skinny_pants",
+        "heels",
+        "rock_chic"
+      ]
+    },
+    {
+      "id": "rockchic_mini_02",
+      "family": "alternative_subculture",
+      "label": "Rock Chic Mini Dress",
+      "tags": [
+        "black_mini_dress",
+        "ankle_boots",
+        "jacket",
+        "rock_chic"
+      ]
+    },
+    {
+      "id": "rockchic_structured_03",
+      "family": "alternative_subculture",
+      "label": "Structured Rock Chic",
+      "tags": [
+        "structured_jacket",
+        "fitted_top",
+        "leather_skirt",
+        "boots",
+        "rock_chic"
+      ]
+    },
+    {
+      "id": "biker_leather_01",
+      "family": "alternative_subculture",
+      "label": "Classic Biker Look",
+      "tags": [
+        "biker_jacket",
+        "fitted_top",
+        "leather_pants",
+        "biker_boots",
+        "biker_style"
+      ]
+    },
+    {
+      "id": "biker_denim_02",
+      "family": "alternative_subculture",
+      "label": "Denim Biker Fit",
+      "tags": [
+        "biker_jacket",
+        "tank_top",
+        "dark_jeans",
+        "boots",
+        "biker_style"
+      ]
+    },
+    {
+      "id": "biker_skirt_03",
+      "family": "alternative_subculture",
+      "label": "Biker Skirt Look",
+      "tags": [
+        "cropped_biker_jacket",
+        "short_skirt",
+        "boots",
+        "biker_style"
+      ]
+    },
+    {
+      "id": "militarystyle_jacket_01",
+      "family": "alternative_subculture",
+      "label": "Military Jacket Outfit",
+      "tags": [
+        "military_jacket",
+        "combat_boots",
+        "utility_belt",
+        "military_style"
+      ]
+    },
+    {
+      "id": "militarystyle_skirt_02",
+      "family": "alternative_subculture",
+      "label": "Military Skirt Set",
+      "tags": [
+        "structured_military_jacket",
+        "short_skirt",
+        "boots",
+        "military_style"
+      ]
+    },
+    {
+      "id": "militarystyle_pants_03",
+      "family": "alternative_subculture",
+      "label": "Military Cargo Set",
+      "tags": [
+        "uniform_jacket",
+        "cargo_pants",
+        "combat_boots",
+        "military_style"
+      ]
+    },
+    {
+      "id": "utility_cargo_01",
+      "family": "travel_outdoor",
+      "label": "Cargo Utility Fit",
+      "tags": [
+        "utility_jacket",
+        "cargo_pants",
+        "boots",
+        "practical",
+        "utility_style"
+      ]
+    },
+    {
+      "id": "utility_skirt_02",
+      "family": "travel_outdoor",
+      "label": "Utility Skirt Fit",
+      "tags": [
+        "utility_vest",
+        "fitted_top",
+        "cargo_skirt",
+        "boots",
+        "utility_style"
+      ]
+    },
+    {
+      "id": "utility_modern_03",
+      "family": "travel_outdoor",
+      "label": "Modern Utility Look",
+      "tags": [
+        "structured_jacket",
+        "utility_pants",
+        "sneakers",
+        "utility_style"
+      ]
+    },
+    {
+      "id": "outdoor_jacket_01",
+      "family": "travel_outdoor",
+      "label": "Outdoor Jacket Fit",
+      "tags": [
+        "outdoor_jacket",
+        "cargo_pants",
+        "hiking_boots",
+        "outdoor_style",
+        "practical"
+      ]
+    },
+    {
+      "id": "outdoor_fleece_02",
+      "family": "travel_outdoor",
+      "label": "Fleece Outdoor Look",
+      "tags": [
+        "fleece_jacket",
+        "leggings",
+        "trail_shoes",
+        "outdoor_style"
+      ]
+    },
+    {
+      "id": "outdoor_layered_03",
+      "family": "travel_outdoor",
+      "label": "Layered Outdoor Fit",
+      "tags": [
+        "layered_jacket",
+        "thermal_top",
+        "cargo_pants",
+        "hiking_boots",
+        "outdoor_style"
+      ]
+    },
+    {
+      "id": "hiking_trail_01",
+      "family": "travel_outdoor",
+      "label": "Trail Hiking Fit",
+      "tags": [
+        "hiking_jacket",
+        "hiking_pants",
+        "hiking_boots",
+        "backpack",
+        "hiking_style"
+      ]
+    },
+    {
+      "id": "hiking_light_02",
+      "family": "travel_outdoor",
+      "label": "Light Hiking Look",
+      "tags": [
+        "light_hiking_top",
+        "shorts",
+        "trail_shoes",
+        "cap",
+        "hiking_style"
+      ]
+    },
+    {
+      "id": "hiking_layered_03",
+      "family": "travel_outdoor",
+      "label": "Layered Hiking Set",
+      "tags": [
+        "windbreaker",
+        "thermal_leggings",
+        "hiking_boots",
+        "hiking_style"
+      ]
+    },
+    {
+      "id": "skiwear_puffer_01",
+      "family": "seasonal",
+      "label": "Ski Puffer Set",
+      "tags": [
+        "ski_jacket",
+        "snow_pants",
+        "snow_boots",
+        "skiwear",
+        "winter_gear"
+      ]
+    },
+    {
+      "id": "skiwear_sleek_02",
+      "family": "seasonal",
+      "label": "Sleek Ski Fit",
+      "tags": [
+        "fitted_ski_jacket",
+        "ski_pants",
+        "snow_boots",
+        "skiwear"
+      ]
+    },
+    {
+      "id": "skiwear_resort_03",
+      "family": "seasonal",
+      "label": "Resort Ski Look",
+      "tags": [
+        "winter_coat",
+        "knit_top",
+        "snow_pants",
+        "snow_boots",
+        "skiwear"
+      ]
+    },
+    {
+      "id": "tennis_classic_01",
+      "family": "sport_active",
+      "label": "Classic Tennis Outfit",
+      "tags": [
+        "tennis_top",
+        "tennis_skirt",
+        "crew_socks",
+        "tennis_shoes",
+        "tennis_outfit"
+      ]
+    },
+    {
+      "id": "tennis_modern_02",
+      "family": "sport_active",
+      "label": "Modern Tennis Fit",
+      "tags": [
+        "sports_top",
+        "pleated_sport_skirt",
+        "tennis_shoes",
+        "tennis_outfit"
+      ]
+    },
+    {
+      "id": "tennis_jacket_03",
+      "family": "sport_active",
+      "label": "Tennis Warm-Up Fit",
+      "tags": [
+        "track_jacket",
+        "tennis_skirt",
+        "tennis_shoes",
+        "tennis_outfit"
+      ]
+    },
+    {
+      "id": "golf_classic_01",
+      "family": "sport_active",
+      "label": "Classic Golf Look",
+      "tags": [
+        "polo_shirt",
+        "golf_skirt",
+        "golf_shoes",
+        "golf_outfit",
+        "clean_design"
+      ]
+    },
+    {
+      "id": "golf_pants_02",
+      "family": "sport_active",
+      "label": "Golf Pants Fit",
+      "tags": [
+        "polo_shirt",
+        "tailored_pants",
+        "golf_shoes",
+        "golf_outfit"
+      ]
+    },
+    {
+      "id": "golf_layered_03",
+      "family": "sport_active",
+      "label": "Layered Golf Fit",
+      "tags": [
+        "knit_vest",
+        "polo_shirt",
+        "golf_skirt",
+        "golf_shoes",
+        "golf_outfit"
+      ]
+    },
+    {
+      "id": "dancewear_rehearsal_01",
+      "family": "sport_active",
+      "label": "Dance Rehearsal Fit",
+      "tags": [
+        "dance_top",
+        "dance_shorts",
+        "legwarmers",
+        "dancewear",
+        "performance_fabric"
+      ]
+    },
+    {
+      "id": "dancewear_studio_02",
+      "family": "sport_active",
+      "label": "Studio Dance Look",
+      "tags": [
+        "sports_top",
+        "leggings",
+        "wrap_top",
+        "dancewear"
+      ]
+    },
+    {
+      "id": "dancewear_stage_03",
+      "family": "sport_active",
+      "label": "Stage Dance Fit",
+      "tags": [
+        "performance_top",
+        "fitted_shorts",
+        "dance_boots",
+        "dancewear"
+      ]
+    },
+    {
+      "id": "balletcore_wrap_01",
+      "family": "sport_active",
+      "label": "Wrap Top Balletcore",
+      "tags": [
+        "wrap_top",
+        "soft_skirt",
+        "legwarmers",
+        "ballet_flats",
+        "balletcore"
+      ]
+    },
+    {
+      "id": "balletcore_bodysuit_02",
+      "family": "sport_active",
+      "label": "Bodysuit Balletcore",
+      "tags": [
+        "bodysuit",
+        "soft_cardigan",
+        "flowy_skirt",
+        "ballet_flats",
+        "balletcore"
+      ]
+    },
+    {
+      "id": "balletcore_pastel_03",
+      "family": "sport_active",
+      "label": "Pastel Balletcore Look",
+      "tags": [
+        "pastel_wrap_top",
+        "mini_skirt",
+        "legwarmers",
+        "balletcore",
+        "soft_palette"
+      ]
+    },
+    {
+      "id": "romantic_flower_dress_01",
+      "family": "artsy_avantgarde",
+      "label": "Romantic Flower Dress",
+      "tags": [
+        "floral_dress",
+        "cardigan",
+        "low_heels",
+        "romantic_style",
+        "soft_palette"
+      ]
+    },
+    {
+      "id": "romantic_blouse_midi_02",
+      "family": "artsy_avantgarde",
+      "label": "Romantic Blouse and Midi Skirt",
+      "tags": [
+        "romantic_blouse",
+        "midi_skirt",
+        "flats",
+        "romantic_style"
+      ]
+    },
+    {
+      "id": "romantic_lace_03",
+      "family": "artsy_avantgarde",
+      "label": "Romantic Lace Look",
+      "tags": [
+        "lace_top",
+        "long_skirt",
+        "low_heels",
+        "romantic_style"
+      ]
+    },
+    {
+      "id": "coquette_bow_dress_01",
+      "family": "artsy_avantgarde",
+      "label": "Bow Dress Coquette Look",
+      "tags": [
+        "bow_details",
+        "short_dress",
+        "knee_socks",
+        "mary_janes",
+        "coquette"
+      ]
+    },
+    {
+      "id": "coquette_cardigan_skirt_02",
+      "family": "artsy_avantgarde",
+      "label": "Cardigan Coquette Fit",
+      "tags": [
+        "soft_cardigan",
+        "camisole",
+        "pleated_skirt",
+        "mary_janes",
+        "coquette"
+      ]
+    },
+    {
+      "id": "coquette_lace_top_03",
+      "family": "artsy_avantgarde",
+      "label": "Lace Top Coquette Look",
+      "tags": [
+        "lace_top",
+        "mini_skirt",
+        "knee_socks",
+        "mary_janes",
+        "coquette"
+      ]
+    },
+    {
+      "id": "vanilla_masc_signature_01",
+      "family": "vanilla",
+      "label": "Signature Default Variant",
+      "tags": [
+        "signature_outfit",
+        "default_outfit",
+        "clean_design",
+        "character_consistent"
+      ]
+    },
+    {
+      "id": "everyday_casual_masc_hoodie_cargo_01",
+      "family": "everyday_casual",
+      "label": "Hoodie & Cargo Pants",
+      "tags": [
+        "hoodie",
+        "cargo_pants",
+        "sneakers",
+        "casual",
+        "oversized"
+      ]
+    },
+    {
+      "id": "street_urban_masc_tech_jacket_01",
+      "family": "street_urban",
+      "label": "Techwear Jacket & Tactical Pants",
+      "tags": [
+        "techwear_jacket",
+        "tactical_pants",
+        "combat_boots",
+        "urban"
+      ]
+    },
+    {
+      "id": "sport_active_masc_tracksuit_01",
+      "family": "sport_active",
+      "label": "Tracksuit",
+      "tags": [
+        "track_jacket",
+        "track_pants",
+        "running_shoes",
+        "athletic"
+      ]
+    },
+    {
+      "id": "lounge_home_masc_tee_joggers_01",
+      "family": "lounge_home",
+      "label": "Tee & Joggers",
+      "tags": [
+        "loose_tshirt",
+        "jogger_pants",
+        "homewear",
+        "comfortable"
+      ]
+    },
+    {
+      "id": "seasonal_masc_winter_puffer_01",
+      "family": "seasonal",
+      "label": "Puffer Jacket & Cargo",
+      "tags": [
+        "puffer_jacket",
+        "cargo_pants",
+        "snow_boots",
+        "winter_outfit"
+      ]
+    },
+    {
+      "id": "travel_outdoor_masc_backpacker_01",
+      "family": "travel_outdoor",
+      "label": "Backpacker Utility",
+      "tags": [
+        "travel_jacket",
+        "cargo_pants",
+        "hiking_boots",
+        "practical"
+      ]
+    },
+    {
+      "id": "school_academic_masc_blazer_01",
+      "family": "school_academic",
+      "label": "Blazer & Trousers School",
+      "tags": [
+        "school_blazer",
+        "shirt",
+        "tailored_trousers",
+        "uniform"
+      ]
+    },
+    {
+      "id": "office_business_masc_power_suit_01",
+      "family": "office_business",
+      "label": "Power Suit",
+      "tags": [
+        "tailored_suit",
+        "dress_shirt",
+        "tie",
+        "business"
+      ]
+    },
+    {
+      "id": "formal_evening_masc_tuxedo_01",
+      "family": "formal_evening",
+      "label": "Classic Tuxedo",
+      "tags": [
+        "tuxedo",
+        "dress_shirt",
+        "bow_tie",
+        "formalwear"
+      ]
+    },
+    {
+      "id": "luxury_designer_masc_suit_01",
+      "family": "luxury_designer",
+      "label": "Luxury Tailored Suit",
+      "tags": [
+        "designer_suit",
+        "luxury_fabric",
+        "dress_shoes",
+        "runway_style"
+      ]
+    },
+    {
+      "id": "minimal_monochrome_masc_black_set_01",
+      "family": "minimal_monochrome",
+      "label": "All Black Minimal",
+      "tags": [
+        "minimalist",
+        "black_top",
+        "tailored_pants",
+        "monochrome_outfit"
+      ]
+    },
+    {
+      "id": "retro_y2k_masc_baggy_01",
+      "family": "retro_y2k",
+      "label": "90s Baggy Fit",
+      "tags": [
+        "oversized_jacket",
+        "baggy_jeans",
+        "retro_sneakers",
+        "90s_fashion"
+      ]
+    },
+    {
+      "id": "alternative_subculture_masc_leather_01",
+      "family": "alternative_subculture",
+      "label": "Leather Biker Jacket",
+      "tags": [
+        "leather_jacket",
+        "dark_jeans",
+        "combat_boots",
+        "punk_style"
+      ]
+    },
+    {
+      "id": "party_festival_masc_shiny_01",
+      "family": "party_festival",
+      "label": "Shiny Club Shirt",
+      "tags": [
+        "shiny_top",
+        "tailored_pants",
+        "nightlife"
+      ]
+    },
+    {
+      "id": "artsy_avantgarde_masc_structured_01",
+      "family": "artsy_avantgarde",
+      "label": "Structured Avant-Garde Jacket",
+      "tags": [
+        "structured_jacket",
+        "wide_leg_pants",
+        "avant_garde"
+      ]
+    },
+    {
+      "id": "performance_stage_masc_glam_01",
+      "family": "performance_stage",
+      "label": "Glam Stage Jacket",
+      "tags": [
+        "stage_jacket",
+        "fitted_pants",
+        "sparkling_fabric",
+        "stage_outfit"
+      ]
+    },
+    {
+      "id": "sexy_full_nude_female_01",
+      "family": "sexy",
+      "label": "Full Nude",
+      "tags": [
+        "nude",
+        "naked_body",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_full_nude_male_01",
+      "family": "sexy",
+      "label": "Full Nude",
+      "tags": [
+        "nude",
+        "naked_body",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_panties_naked_breasts_01",
+      "family": "sexy",
+      "label": "Panties & Naked Breasts",
+      "tags": [
+        "panties",
+        "naked_breasts",
+        "tease",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_bra_naked_pussy_01",
+      "family": "sexy",
+      "label": "Bra & Naked Pussy",
+      "tags": [
+        "bra",
+        "naked_pussy",
+        "tease",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_briefs_naked_chest_01",
+      "family": "sexy",
+      "label": "Briefs & Naked Chest",
+      "tags": [
+        "briefs",
+        "naked_chest",
+        "tease",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_nude_nipple_patch_01",
+      "family": "sexy",
+      "label": "Nude with Nipple Patch",
+      "tags": [
+        "nude",
+        "nipple_patch",
+        "tease",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_nude_minimal_male_01",
+      "family": "sexy",
+      "label": "Nude Minimal Coverage",
+      "tags": [
+        "nude",
+        "minimal_coverage",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_thong_naked_torso_01",
+      "family": "sexy",
+      "label": "Thong & Naked Torso",
+      "tags": [
+        "thong",
+        "naked_torso",
+        "tease",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_sheer_lingerie_tease_01",
+      "family": "sexy",
+      "label": "Sheer Lingerie Tease",
+      "tags": [
+        "sheer_lingerie",
+        "tease",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_open_shirt_naked_01",
+      "family": "sexy",
+      "label": "Open Shirt No Bra",
+      "tags": [
+        "open_shirt",
+        "naked_breasts",
+        "tease",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_micro_skirt_no_panties_01",
+      "family": "sexy",
+      "label": "Micro Skirt No Panties",
+      "tags": [
+        "micro_skirt",
+        "naked_pussy",
+        "tease",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_body_harness_only_01",
+      "family": "sexy",
+      "label": "Body Harness Only",
+      "tags": [
+        "body_harness",
+        "naked",
+        "tease",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_cock_ring_nude_m_01",
+      "family": "sexy",
+      "label": "Cock Ring Nude",
+      "tags": [
+        "cock_ring",
+        "nude",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_pasties_thong_01",
+      "family": "sexy",
+      "label": "Pasties & Thong",
+      "tags": [
+        "pasties",
+        "thong",
+        "tease",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_briefs_bulge_tease_01",
+      "family": "sexy",
+      "label": "Briefs Bulge Tease",
+      "tags": [
+        "briefs",
+        "bulge",
+        "tease",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_sheer_robe_open_01",
+      "family": "sexy",
+      "label": "Sheer Open Robe",
+      "tags": [
+        "sheer_robe",
+        "open",
+        "tease",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_tank_no_pants_m_01",
+      "family": "sexy",
+      "label": "Tank Top No Pants",
+      "tags": [
+        "tank_top",
+        "naked_lower",
+        "tease",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_andro_tape_nude_01",
+      "family": "sexy",
+      "label": "Tape Coverage",
+      "tags": [
+        "tape",
+        "nude",
+        "tease",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_nipple_pasties_only_01",
+      "family": "sexy",
+      "label": "Nipple Pasties Only",
+      "tags": [
+        "pasties",
+        "naked",
+        "tease",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "sexy_male_sock_only_01",
+      "family": "sexy",
+      "label": "Sock Only",
+      "tags": [
+        "sock",
+        "nude",
+        "tease",
+        "sexy",
+        "explicit"
+      ]
+    },
+    {
+      "id": "fantasy_scifi_mage_robe_01",
+      "family": "fantasy_scifi",
+      "label": "Classic Mage Robe",
+      "tags": [
+        "mage_robe",
+        "fantasy",
+        "flowy",
+        "hood",
+        "mystical"
+      ]
+    },
+    {
+      "id": "fantasy_scifi_plate_armor_01",
+      "family": "fantasy_scifi",
+      "label": "Realistic Plate Armor",
+      "tags": [
+        "plate_armor",
+        "fantasy",
+        "realistic",
+        "knight",
+        "heavy"
+      ]
+    },
+    {
+      "id": "fantasy_scifi_anime_armor_01",
+      "family": "fantasy_scifi",
+      "label": "Over-the-Top Anime Armor",
+      "tags": [
+        "anime_armor",
+        "fantasy",
+        "over_the_top",
+        "video_game_style"
+      ]
+    },
+    {
+      "id": "fantasy_scifi_dark_elf_armor_01",
+      "family": "fantasy_scifi",
+      "label": "Dark Elf Leather Armor",
+      "tags": [
+        "leather_armor",
+        "fantasy",
+        "dark_elf"
+      ]
+    },
+    {
+      "id": "fantasy_scifi_warrior_plate_01",
+      "family": "fantasy_scifi",
+      "label": "Warrior Full Plate",
+      "tags": [
+        "plate_armor",
+        "fantasy",
+        "knight",
+        "heavy"
+      ]
+    },
+    {
+      "id": "fantasy_scifi_sorceress_gown_01",
+      "family": "fantasy_scifi",
+      "label": "Sorceress Flowing Gown",
+      "tags": [
+        "sorceress",
+        "fantasy",
+        "flowy_gown",
+        "mystical"
+      ]
+    },
+    {
+      "id": "fantasy_scifi_spacesuit_01",
+      "family": "fantasy_scifi",
+      "label": "Classic Spacesuit",
+      "tags": [
+        "spacesuit",
+        "sci_fi",
+        "astronaut",
+        "futuristic"
+      ]
+    },
+    {
+      "id": "fantasy_scifi_power_armor_01",
+      "family": "fantasy_scifi",
+      "label": "Heavy Power Armor",
+      "tags": [
+        "power_armor",
+        "sci_fi",
+        "mech",
+        "heavy",
+        "futuristic"
+      ]
+    },
+    {
+      "id": "fantasy_scifi_cyber_hardsuit_01",
+      "family": "fantasy_scifi",
+      "label": "Cyberpunk Hardsuit",
+      "tags": [
+        "hardsuit",
+        "sci_fi",
+        "cyberpunk",
+        "neon",
+        "tactical"
+      ]
+    },
+    {
+      "id": "fantasy_scifi_scout_suit_01",
+      "family": "fantasy_scifi",
+      "label": "Scout Spacesuit",
+      "tags": [
+        "spacesuit",
+        "sci_fi",
+        "sleek",
+        "futuristic"
+      ]
+    },
+    {
+      "id": "fantasy_scifi_pilot_exosuit_01",
+      "family": "fantasy_scifi",
+      "label": "Pilot Exosuit",
+      "tags": [
+        "exosuit",
+        "sci_fi",
+        "pilot",
+        "futuristic"
+      ]
+    },
+    {
+      "id": "fantasy_scifi_neon_cyber_samurai_01",
+      "family": "fantasy_scifi",
+      "label": "Neon Cyber Samurai",
+      "tags": [
+        "cyber_samurai",
+        "sci_fi",
+        "neon",
+        "futuristic"
+      ]
+    }
+  ]
+}

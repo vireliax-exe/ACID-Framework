@@ -1,0 +1,3610 @@
+{
+  "schema": "acidfw.arcaneforge.races.v2",
+  "generated_for": "ACID Framework - Arcane Forge",
+  "version": "2.4.1",
+  "races": [
+    {
+      "id": "human",
+      "label": "Human",
+      "category": "common",
+      "body_plan": "standard",
+      "tags": [
+        "humanoid",
+        "baseline",
+        "versatile"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "very_short",
+          "short",
+          "average",
+          "tall",
+          "very_tall"
+        ],
+        "build": [
+          "slim",
+          "lean",
+          "average",
+          "athletic",
+          "curvy",
+          "muscular",
+          "heavyset",
+          "stocky"
+        ],
+        "chest": [
+          "flat",
+          "small",
+          "medium",
+          "large",
+          "very_large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "human_rounded"
+        ],
+        "eye_shapes": [
+          "tareme",
+          "tsurime",
+          "half-closed eyes"
+        ],
+        "hair_lengths": [
+          "shaved",
+          "short",
+          "medium",
+          "long",
+          "very_long"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "pale skin",
+          "olive dark skin",
+          "dark skin",
+          "very dark skin",
+          "deep dark skin"
+        ],
+        "skin_textures": [
+          "smooth",
+          "smooth",
+          "freckles",
+          "tanlines",
+          "scar",
+          "dirty",
+          "shiny skin"
+        ],
+        "hair_colors": [
+          "black",
+          "brown",
+          "red",
+          "blonde",
+          "grey",
+          "white"
+        ],
+        "eye_colors": [
+          "brown eyes",
+          "soft brown eyes",
+          "green eyes",
+          "blue eyes",
+          "grey eyes",
+          "yellow eyes"
+        ],
+        "markings": [
+          "none",
+          "freckles",
+          "mole",
+          "scar",
+          "tattoo"
+        ]
+      },
+      "special_traits": {
+        "horns": [],
+        "tails": [],
+        "wings": [],
+        "appendages": [],
+        "surface_traits": []
+      },
+      "mixing_rules": {
+        "dominance": [
+          "face_structure",
+          "baseline_skin",
+          "baseline_proportions"
+        ],
+        "blend_strength": 0.5,
+        "allow_full_hybridization": true
+      },
+      "sd_morphology": {
+        "face_override": false,
+        "hair_override": null,
+        "head_tags": [],
+        "body_tags": [],
+        "limb_tags": [],
+        "appendage_tags": [],
+        "eye_tags": [],
+        "emphasis_tags": [],
+        "suppress_pools": []
+      },
+      "inject_label": false
+    },
+    {
+      "id": "elf",
+      "label": "Elf",
+      "category": "common",
+      "body_plan": "standard",
+      "tags": [
+        "humanoid",
+        "graceful",
+        "pointed_ears",
+        "refined"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "average",
+          "tall",
+          "very_tall"
+        ],
+        "build": [
+          "slim",
+          "lean",
+          "graceful",
+          "athletic"
+        ],
+        "chest": [
+          "flat",
+          "small",
+          "medium",
+          "large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "fine_pointed",
+          "long_pointed",
+          "noble_pointed"
+        ],
+        "eye_shapes": [
+          "tareme",
+          "tsurime"
+        ],
+        "hair_lengths": [
+          "medium",
+          "long",
+          "very_long"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "pale skin",
+          "ivory pale skin",
+          "olive dark skin",
+          "warm pale skin"
+        ],
+        "skin_textures": [
+          "smooth",
+          "smooth",
+          "shiny skin",
+          "freckles",
+          "body markings",
+          "sparkle"
+        ],
+        "hair_colors": [
+          "black",
+          "brown",
+          "blonde",
+          "white",
+          "grey",
+          "orange"
+        ],
+        "eye_colors": [
+          "green eyes",
+          "blue eyes",
+          "silver eyes",
+          "bright yellow eyes",
+          "yellow eyes",
+          "purple eyes",
+          "grey eyes"
+        ],
+        "markings": [
+          "none",
+          "facial mark",
+          "tattoo",
+          "freckles"
+        ]
+      },
+      "special_traits": {
+        "horns": [],
+        "tails": [],
+        "wings": [],
+        "appendages": [],
+        "surface_traits": [
+          "optional_faint_glow"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "ears",
+          "face_refinement",
+          "hair_quality"
+        ],
+        "blend_strength": 0.68,
+        "allow_full_hybridization": true
+      },
+      "sd_morphology": {
+        "face_override": false,
+        "hair_override": null,
+        "head_tags": [
+          "elf",
+          "pointy ears"
+        ],
+        "body_tags": [],
+        "limb_tags": [],
+        "appendage_tags": [],
+        "eye_tags": [],
+        "emphasis_tags": [
+          "(pointy ears:1.2)"
+        ],
+        "suppress_pools": []
+      },
+      "inject_label": true
+    },
+    {
+      "id": "dwarf",
+      "label": "Dwarf",
+      "category": "common",
+      "body_plan": "standard",
+      "tags": [
+        "humanoid",
+        "stocky",
+        "sturdy",
+        "earthy"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "very_short",
+          "short",
+          "below_average"
+        ],
+        "build": [
+          "stocky",
+          "broad",
+          "muscular",
+          "heavyset",
+          "compact"
+        ],
+        "chest": [
+          "small",
+          "medium",
+          "large",
+          "very_large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "short_rounded",
+          "subtle_pointed",
+          "human_rounded"
+        ],
+        "eye_shapes": [
+          "tareme",
+          "half-closed eyes",
+          "tsurime"
+        ],
+        "hair_lengths": [
+          "short",
+          "medium",
+          "long",
+          "very_long"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "pale skin",
+          "ruddy pale skin",
+          "dark skin"
+        ],
+        "skin_textures": [
+          "smooth",
+          "dirty",
+          "scar",
+          "bandages",
+          "freckles",
+          "burn scar"
+        ],
+        "hair_colors": [
+          "black",
+          "brown",
+          "red",
+          "orange",
+          "grey",
+          "white"
+        ],
+        "eye_colors": [
+          "brown eyes",
+          "soft brown eyes",
+          "green eyes",
+          "grey eyes",
+          "yellow eyes"
+        ],
+        "markings": [
+          "none",
+          "scar",
+          "dirty face",
+          "tattoo",
+          "freckles"
+        ]
+      },
+      "special_traits": {
+        "horns": [],
+        "tails": [],
+        "wings": [],
+        "appendages": [],
+        "surface_traits": [
+          "optional_beard_braids",
+          "optional_heavy_brows"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "height",
+          "build",
+          "face_width"
+        ],
+        "blend_strength": 0.74,
+        "allow_full_hybridization": true
+      },
+      "sd_morphology": {
+        "face_override": false,
+        "hair_override": null,
+        "head_tags": [
+          "stubble"
+        ],
+        "body_tags": [
+          "shortstack",
+          "wide hips",
+          "thick thighs",
+          "plump",
+          "muscular"
+        ],
+        "limb_tags": [],
+        "appendage_tags": [],
+        "eye_tags": [],
+        "emphasis_tags": [
+          "(shortstack:1.3)",
+          "(wide hips:1.1)"
+        ],
+        "suppress_pools": []
+      },
+      "inject_label": true
+    },
+    {
+      "id": "orc",
+      "label": "Orc",
+      "category": "expanded",
+      "body_plan": "standard",
+      "tags": [
+        "humanoid",
+        "powerful",
+        "feral",
+        "tusks_optional"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "average",
+          "tall",
+          "very_tall"
+        ],
+        "build": [
+          "athletic",
+          "muscular",
+          "broad",
+          "heavyset",
+          "powerful"
+        ],
+        "chest": [
+          "small",
+          "medium",
+          "large",
+          "very_large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "pointed",
+          "torn_pointed",
+          "short_pointed"
+        ],
+        "eye_shapes": [
+          "tsurime",
+          "half-closed eyes"
+        ],
+        "hair_lengths": [
+          "shaved",
+          "short",
+          "medium",
+          "long"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "green skin",
+          "olive green skin",
+          "ashen green skin",
+          "ashen grey skin",
+          "dark skin",
+          "very dark skin",
+          "dusky green skin"
+        ],
+        "skin_textures": [
+          "smooth",
+          "scar",
+          "dirty",
+          "bandages",
+          "burn scar",
+          "body markings"
+        ],
+        "hair_colors": [
+          "black",
+          "brown",
+          "grey",
+          "white"
+        ],
+        "eye_colors": [
+          "yellow eyes",
+          "brown eyes",
+          "dark brown eyes",
+          "grey eyes"
+        ],
+        "markings": [
+          "none",
+          "scar",
+          "war paint",
+          "tribal tattoo",
+          "dirt",
+          "blood on face"
+        ]
+      },
+      "special_traits": {
+        "horns": [],
+        "tails": [],
+        "wings": [],
+        "appendages": [],
+        "surface_traits": [
+          "optional_small_tusks",
+          "optional_heavy_brow",
+          "optional_fangs"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "skin_tone",
+          "build",
+          "jaw",
+          "tusks"
+        ],
+        "blend_strength": 0.82,
+        "allow_full_hybridization": true
+      },
+      "sd_morphology": {
+        "face_override": true,
+        "hair_override": null,
+        "head_tags": [
+          "orc",
+          "tusks",
+          "fangs",
+          "pointy ears"
+        ],
+        "body_tags": [
+          "green skin",
+          "muscular female"
+        ],
+        "limb_tags": [],
+        "appendage_tags": [],
+        "eye_tags": [],
+        "emphasis_tags": [
+          "(orc:1.2)",
+          "(tusks:1.2)",
+          "(green skin:1.2)"
+        ],
+        "suppress_pools": [
+          "eyelashes"
+        ]
+      },
+      "inject_label": true
+    },
+    {
+      "id": "halfling",
+      "label": "Halfling",
+      "category": "expanded",
+      "body_plan": "standard",
+      "tags": [
+        "humanoid",
+        "small",
+        "warm",
+        "nimble"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "very_short",
+          "short"
+        ],
+        "build": [
+          "slim",
+          "lean",
+          "average",
+          "soft",
+          "curvy"
+        ],
+        "chest": [
+          "flat",
+          "small",
+          "medium",
+          "large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "human_rounded",
+          "small_rounded"
+        ],
+        "eye_shapes": [
+          "tareme"
+        ],
+        "hair_lengths": [
+          "short",
+          "medium",
+          "long"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "pale skin",
+          "dark skin"
+        ],
+        "skin_textures": [
+          "smooth",
+          "smooth",
+          "freckles",
+          "tanlines",
+          "dirty"
+        ],
+        "hair_colors": [
+          "black",
+          "brown",
+          "red",
+          "blonde",
+          "grey"
+        ],
+        "eye_colors": [
+          "brown eyes",
+          "soft brown eyes",
+          "green eyes",
+          "blue eyes",
+          "yellow eyes"
+        ],
+        "markings": [
+          "none",
+          "freckles",
+          "scar",
+          "mole"
+        ]
+      },
+      "special_traits": {
+        "horns": [],
+        "tails": [],
+        "wings": [],
+        "appendages": [],
+        "surface_traits": [
+          "optional_barefoot_feel"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "height",
+          "soft_features",
+          "roundness"
+        ],
+        "blend_strength": 0.63,
+        "allow_full_hybridization": true
+      },
+      "sd_morphology": {
+        "face_override": false,
+        "hair_override": null,
+        "head_tags": [],
+        "body_tags": [
+          "petite",
+          "shortstack",
+          "curvy"
+        ],
+        "limb_tags": [],
+        "appendage_tags": [],
+        "eye_tags": [],
+        "emphasis_tags": [
+          "(shortstack:1.3)",
+          "(petite:1.2)"
+        ],
+        "suppress_pools": []
+      },
+      "inject_label": true
+    },
+    {
+      "id": "gnome",
+      "label": "Gnome",
+      "category": "expanded",
+      "body_plan": "standard",
+      "tags": [
+        "humanoid",
+        "small",
+        "clever",
+        "quirky"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "very_short",
+          "short"
+        ],
+        "build": [
+          "slim",
+          "lean",
+          "average",
+          "compact"
+        ],
+        "chest": [
+          "flat",
+          "small",
+          "medium",
+          "large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "small_pointed",
+          "subtle_pointed",
+          "human_rounded"
+        ],
+        "eye_shapes": [
+          "tareme",
+          "wide-eyed"
+        ],
+        "hair_lengths": [
+          "short",
+          "medium",
+          "long"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "pale skin",
+          "pink skin",
+          "dark skin"
+        ],
+        "skin_textures": [
+          "smooth",
+          "smooth",
+          "freckles",
+          "dirty",
+          "body markings"
+        ],
+        "hair_colors": [
+          "black",
+          "brown",
+          "red",
+          "blonde",
+          "white",
+          "pink",
+          "blue"
+        ],
+        "eye_colors": [
+          "brown eyes",
+          "soft brown eyes",
+          "green eyes",
+          "blue eyes",
+          "purple eyes",
+          "yellow eyes"
+        ],
+        "markings": [
+          "none",
+          "freckles",
+          "small tattoo",
+          "ink smudge",
+          "mole"
+        ]
+      },
+      "special_traits": {
+        "horns": [],
+        "tails": [],
+        "wings": [],
+        "appendages": [],
+        "surface_traits": [
+          "optional_bushy_brows"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "height",
+          "eye_brightness",
+          "quirky_palette"
+        ],
+        "blend_strength": 0.62,
+        "allow_full_hybridization": true
+      },
+      "sd_morphology": {
+        "face_override": false,
+        "hair_override": null,
+        "head_tags": [
+          "pointy ears"
+        ],
+        "body_tags": [
+          "petite",
+          "shortstack",
+          "curvy"
+        ],
+        "limb_tags": [],
+        "appendage_tags": [],
+        "eye_tags": [],
+        "emphasis_tags": [
+          "(shortstack:1.3)",
+          "(pointy ears:1.2)"
+        ],
+        "suppress_pools": []
+      },
+      "inject_label": false
+    },
+    {
+      "id": "tiefling",
+      "label": "Tiefling",
+      "category": "expanded",
+      "body_plan": "standard",
+      "tags": [
+        "humanoid",
+        "infernal",
+        "horned",
+        "tailed"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "average",
+          "tall",
+          "very_tall"
+        ],
+        "build": [
+          "slim",
+          "lean",
+          "athletic",
+          "curvy",
+          "graceful"
+        ],
+        "chest": [
+          "flat",
+          "small",
+          "medium",
+          "large",
+          "very_large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "human_rounded",
+          "slight_pointed",
+          "fine_pointed"
+        ],
+        "eye_shapes": [
+          "tareme",
+          "tsurime",
+          "glowing eyes"
+        ],
+        "hair_lengths": [
+          "short",
+          "medium",
+          "long",
+          "very_long"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "red skin",
+          "deep red skin",
+          "purple skin",
+          "soft purple skin",
+          "ashen blue skin",
+          "ashen grey skin",
+          "dusky pink skin"
+        ],
+        "skin_textures": [
+          "smooth",
+          "body markings",
+          "veins",
+          "glowing",
+          "scar"
+        ],
+        "hair_colors": [
+          "black",
+          "white",
+          "grey",
+          "red",
+          "purple",
+          "brown"
+        ],
+        "eye_colors": [
+          "bright yellow eyes",
+          "yellow eyes",
+          "red eyes",
+          "white eyes",
+          "purple eyes",
+          "glowing orange eyes",
+          "glowing pink eyes"
+        ],
+        "markings": [
+          "none",
+          "infernal markings",
+          "arcane tattoo",
+          "scar",
+          "body markings"
+        ]
+      },
+      "special_traits": {
+        "horns": [
+          "curved_ram",
+          "short_spikes",
+          "swept_back",
+          "gazelle_curve",
+          "asymmetrical",
+          "crown_horns"
+        ],
+        "tails": [
+          "thin_spade_tail",
+          "long_whip_tail",
+          "barbed_tail",
+          "smooth_devil_tail"
+        ],
+        "wings": [],
+        "appendages": [],
+        "surface_traits": [
+          "optional_fanged_canines",
+          "optional_glowing_veins",
+          "optional_clawed_nails"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "horns",
+          "tail",
+          "skin_palette",
+          "eyes"
+        ],
+        "blend_strength": 0.86,
+        "allow_full_hybridization": true
+      },
+      "sd_morphology": {
+        "face_override": false,
+        "hair_override": null,
+        "head_tags": [
+          "demon girl",
+          "demon horns"
+        ],
+        "body_tags": [],
+        "limb_tags": [],
+        "appendage_tags": [
+          "demon tail"
+        ],
+        "eye_tags": [
+          "slit pupils"
+        ],
+        "emphasis_tags": [
+          "(demon girl:1.2)",
+          "(demon horns:1.3)",
+          "(demon tail:1.2)"
+        ],
+        "suppress_pools": []
+      },
+      "inject_label": true
+    },
+    {
+      "id": "aasimar",
+      "label": "Aasimar",
+      "category": "expanded",
+      "body_plan": "standard",
+      "tags": [
+        "humanoid",
+        "celestial",
+        "radiant",
+        "ethereal"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "average",
+          "tall",
+          "very_tall"
+        ],
+        "build": [
+          "slim",
+          "graceful",
+          "athletic",
+          "balanced"
+        ],
+        "chest": [
+          "flat",
+          "small",
+          "medium",
+          "large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "human_rounded",
+          "fine_pointed"
+        ],
+        "eye_shapes": [
+          "tareme",
+          "glowing eyes"
+        ],
+        "hair_lengths": [
+          "medium",
+          "long",
+          "very_long"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "pale skin",
+          "ivory pale skin",
+          "warm pale skin",
+          "bronze dark skin",
+          "soft pale skin"
+        ],
+        "skin_textures": [
+          "smooth",
+          "shiny skin",
+          "glowing",
+          "sparkle",
+          "body markings"
+        ],
+        "hair_colors": [
+          "blonde",
+          "white",
+          "grey",
+          "brown"
+        ],
+        "eye_colors": [
+          "bright yellow eyes",
+          "silver eyes",
+          "blue eyes",
+          "white eyes",
+          "soft purple eyes",
+          "glowing white eyes"
+        ],
+        "markings": [
+          "none",
+          "radiant markings",
+          "glowing",
+          "body markings"
+        ]
+      },
+      "special_traits": {
+        "horns": [],
+        "tails": [],
+        "wings": [
+          "soft_feathered_wings",
+          "large_feathered_wings"
+        ],
+        "appendages": [],
+        "surface_traits": [
+          "optional_halo",
+          "optional_glowing_veins",
+          "optional_radiant_particles"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "glow",
+          "eye_luminosity",
+          "divine_surface_traits"
+        ],
+        "blend_strength": 0.78,
+        "allow_full_hybridization": true
+      },
+      "sd_morphology": {
+        "face_override": false,
+        "hair_override": null,
+        "head_tags": [
+          "angel",
+          "halo"
+        ],
+        "body_tags": [],
+        "limb_tags": [],
+        "appendage_tags": [
+          "feathered wings"
+        ],
+        "eye_tags": [
+          "glowing eyes"
+        ],
+        "emphasis_tags": [
+          "(halo:1.2)",
+          "(feathered wings:1.2)"
+        ],
+        "suppress_pools": []
+      },
+      "inject_label": false
+    },
+    {
+      "id": "goblin",
+      "label": "Goblin",
+      "category": "expanded",
+      "body_plan": "standard",
+      "tags": [
+        "humanoid",
+        "small",
+        "mischievous",
+        "feral"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "very_short",
+          "short"
+        ],
+        "build": [
+          "slim",
+          "wiry",
+          "lean",
+          "compact"
+        ],
+        "chest": [
+          "flat",
+          "small",
+          "medium"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "large_pointed",
+          "long_pointed",
+          "batlike"
+        ],
+        "eye_shapes": [
+          "tareme",
+          "tsurime",
+          "jitome"
+        ],
+        "hair_lengths": [
+          "bald",
+          "short",
+          "medium",
+          "messy_long"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "green skin",
+          "bright green skin",
+          "olive dark skin",
+          "ashen green skin",
+          "olive green skin",
+          "dusky green skin"
+        ],
+        "skin_textures": [
+          "smooth",
+          "dirty",
+          "scar",
+          "bandages",
+          "freckles"
+        ],
+        "hair_colors": [
+          "black",
+          "brown",
+          "blonde",
+          "grey",
+          "white"
+        ],
+        "eye_colors": [
+          "yellow eyes",
+          "brown eyes",
+          "dark brown eyes",
+          "orange eyes"
+        ],
+        "markings": [
+          "none",
+          "dirt",
+          "scar",
+          "war paint",
+          "dirty"
+        ]
+      },
+      "special_traits": {
+        "horns": [],
+        "tails": [],
+        "wings": [],
+        "appendages": [],
+        "surface_traits": [
+          "optional_sharp_teeth",
+          "optional_long_nails"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "ears",
+          "height",
+          "eye_mischief",
+          "sharpness"
+        ],
+        "blend_strength": 0.79,
+        "allow_full_hybridization": true
+      },
+      "sd_morphology": {
+        "face_override": true,
+        "hair_override": null,
+        "head_tags": [
+          "goblin",
+          "pointy ears",
+          "fangs"
+        ],
+        "body_tags": [
+          "green skin",
+          "petite",
+          "shortstack",
+          "curvy"
+        ],
+        "limb_tags": [],
+        "appendage_tags": [],
+        "eye_tags": [],
+        "emphasis_tags": [
+          "(goblin:1.2)",
+          "(green skin:1.2)",
+          "(shortstack:1.2)"
+        ],
+        "suppress_pools": []
+      },
+      "inject_label": true
+    },
+    {
+      "id": "hobgoblin",
+      "label": "Hobgoblin",
+      "category": "expanded",
+      "body_plan": "standard",
+      "tags": [
+        "humanoid",
+        "martial",
+        "goblinoid",
+        "disciplined"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "average",
+          "tall"
+        ],
+        "build": [
+          "lean",
+          "athletic",
+          "muscular",
+          "broad"
+        ],
+        "chest": [
+          "small",
+          "medium",
+          "large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "pointed",
+          "short_pointed",
+          "large_pointed"
+        ],
+        "eye_shapes": [
+          "tsurime",
+          "jitome",
+          "half-closed eyes"
+        ],
+        "hair_lengths": [
+          "shaved",
+          "short",
+          "medium",
+          "long"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "ruddy dark skin",
+          "deep red skin",
+          "red skin",
+          "orange skin",
+          "bright orange skin",
+          "yellow skin",
+          "warm yellow skin",
+          "dark skin"
+        ],
+        "skin_textures": [
+          "smooth",
+          "scar",
+          "dirty",
+          "bandages",
+          "body markings"
+        ],
+        "hair_colors": [
+          "black",
+          "brown",
+          "grey"
+        ],
+        "eye_colors": [
+          "yellow eyes",
+          "brown eyes",
+          "dark brown eyes"
+        ],
+        "markings": [
+          "none",
+          "scar",
+          "war paint",
+          "facial mark",
+          "dirt"
+        ]
+      },
+      "special_traits": {
+        "horns": [],
+        "tails": [],
+        "wings": [],
+        "appendages": [],
+        "surface_traits": [
+          "optional_sharp_teeth",
+          "optional_heavy_brow"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "skin_palette",
+          "militant_features",
+          "ears"
+        ],
+        "blend_strength": 0.76,
+        "allow_full_hybridization": true
+      },
+      "sd_morphology": {
+        "face_override": true,
+        "hair_override": null,
+        "head_tags": [
+          "orc",
+          "tusks",
+          "fangs",
+          "pointy ears"
+        ],
+        "body_tags": [
+          "muscular female"
+        ],
+        "limb_tags": [],
+        "appendage_tags": [],
+        "eye_tags": [],
+        "emphasis_tags": [
+          "(orc:1.2)",
+          "(tusks:1.1)"
+        ],
+        "suppress_pools": []
+      },
+      "inject_label": false
+    },
+    {
+      "id": "dragonborn",
+      "label": "Dragonborn",
+      "category": "expanded",
+      "body_plan": "draconic_humanoid",
+      "tags": [
+        "draconic",
+        "scaled",
+        "powerful",
+        "nonhuman"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "tall",
+          "very_tall"
+        ],
+        "build": [
+          "athletic",
+          "muscular",
+          "broad",
+          "powerful"
+        ],
+        "chest": [
+          "flat",
+          "small",
+          "medium",
+          "large",
+          "very_large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "none_external, head crests",
+          "backswept spines",
+          "jaw frills, neck spines"
+        ],
+        "eye_shapes": [
+          "slit pupils, yellow eyes",
+          "slit pupils, glowing orange eyes",
+          "slit pupils, tsurime"
+        ],
+        "hair_lengths": [
+          "(no hair:1.4), backswept head crests, scalp spines",
+          "(no hair:1.4), dorsal neck ridge, crown spines",
+          "(no hair:1.4), jaw crest, skull ridges"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "red scales",
+          "black scales",
+          "green scales",
+          "blue scales",
+          "bronze scales",
+          "white scales",
+          "gold scales"
+        ],
+        "skin_textures": [
+          "smooth",
+          "smooth",
+          "shiny skin",
+          "scar",
+          "body markings"
+        ],
+        "hair_colors": [],
+        "eye_colors": [
+          "bright yellow eyes",
+          "yellow eyes",
+          "red eyes",
+          "green eyes",
+          "blue eyes",
+          "white eyes",
+          "glowing orange eyes"
+        ],
+        "markings": [
+          "none",
+          "scales",
+          "ritual paint on scales",
+          "burn marks on scales",
+          "scar across scales"
+        ]
+      },
+      "special_traits": {
+        "horns": [
+          "dragon_horns_short",
+          "dragon_horns_swept",
+          "crown_horns",
+          "back_swept_spines"
+        ],
+        "tails": [
+          "thick_dragon_tail",
+          "long_scaled_tail",
+          "spined_tail"
+        ],
+        "wings": [
+          "draconic_wings",
+          "large_draconic_wings"
+        ],
+        "appendages": [],
+        "surface_traits": [
+          "neck_spines",
+          "jaw_spines",
+          "optional_smoke_breath_feel"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "scales",
+          "face_structure",
+          "tail",
+          "horns"
+        ],
+        "blend_strength": 0.95,
+        "allow_full_hybridization": true
+      },
+      "sd_morphology": {
+        "face_override": true,
+        "hair_override": "bald",
+        "head_tags": [
+          "dragon girl",
+          "dragon horns",
+          "snout",
+          "sharp teeth"
+        ],
+        "body_tags": [
+          "scales",
+          "colored skin"
+        ],
+        "limb_tags": [
+          "claws"
+        ],
+        "appendage_tags": [
+          "dragon tail"
+        ],
+        "eye_tags": [
+          "slit pupils"
+        ],
+        "emphasis_tags": [
+          "(dragon girl:1.3)",
+          "(dragon horns:1.3)",
+          "(scales:1.2)",
+          "(snout:1.2)"
+        ],
+        "suppress_pools": [
+          "lip_shapes",
+          "nose_shapes",
+          "hair_styles_long",
+          "hair_styles_medium",
+          "hair_styles_short",
+          "facial_hair"
+        ]
+      },
+      "inject_label": false
+    },
+    {
+      "id": "lizardfolk",
+      "label": "Lizardfolk",
+      "category": "expanded",
+      "body_plan": "reptilian_humanoid",
+      "tags": [
+        "reptilian",
+        "scaled",
+        "primal",
+        "nonhuman"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "average",
+          "tall",
+          "very_tall"
+        ],
+        "build": [
+          "lean",
+          "athletic",
+          "wiry",
+          "muscular"
+        ],
+        "chest": [
+          "flat",
+          "small",
+          "medium",
+          "large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "none_external, head scales",
+          "small neck fin"
+        ],
+        "eye_shapes": [
+          "slit pupils, yellow eyes",
+          "slit pupils, tsurime"
+        ],
+        "hair_lengths": [
+          "(no hair:1.3), neck frill, short head crest",
+          "(no hair:1.3), dorsal ridge scales",
+          "(no hair:1.3), jaw scales, neck spines"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "green scales",
+          "olive scales",
+          "brown scales",
+          "pale scales",
+          "grey scales",
+          "teal scales"
+        ],
+        "skin_textures": [
+          "smooth",
+          "smooth",
+          "shiny skin",
+          "scar",
+          "dirty"
+        ],
+        "hair_colors": [],
+        "eye_colors": [
+          "yellow eyes",
+          "green eyes",
+          "orange eyes",
+          "red eyes"
+        ],
+        "markings": [
+          "none",
+          "scales",
+          "scar",
+          "tribal paint",
+          "mud smear on scales"
+        ]
+      },
+      "special_traits": {
+        "horns": [
+          "small_reptile_horns",
+          "ridge_horns"
+        ],
+        "tails": [
+          "lizard_tail",
+          "thick_lizard_tail",
+          "spined_lizard_tail"
+        ],
+        "wings": [],
+        "appendages": [],
+        "surface_traits": [
+          "neck_frill_optional",
+          "jaw_spines_optional"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "scales",
+          "tail",
+          "eye_shape",
+          "snout"
+        ],
+        "blend_strength": 0.9,
+        "allow_full_hybridization": true
+      },
+      "sd_morphology": {
+        "face_override": true,
+        "hair_override": "bald",
+        "head_tags": [
+          "lizard girl",
+          "snout",
+          "sharp teeth"
+        ],
+        "body_tags": [
+          "scales",
+          "colored skin"
+        ],
+        "limb_tags": [
+          "claws"
+        ],
+        "appendage_tags": [
+          "tail"
+        ],
+        "eye_tags": [
+          "slit pupils"
+        ],
+        "emphasis_tags": [
+          "(lizard girl:1.3)",
+          "(scales:1.3)",
+          "(snout:1.2)"
+        ],
+        "suppress_pools": [
+          "lip_shapes",
+          "nose_shapes",
+          "hair_styles_long",
+          "hair_styles_medium",
+          "facial_hair"
+        ]
+      },
+      "inject_label": false
+    },
+    {
+      "id": "tabaxi",
+      "label": "Tabaxi",
+      "category": "expanded",
+      "body_plan": "feline_humanoid",
+      "tags": [
+        "feline",
+        "agile",
+        "furred",
+        "hybrid"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "average",
+          "tall"
+        ],
+        "build": [
+          "slim",
+          "lean",
+          "athletic",
+          "graceful"
+        ],
+        "chest": [
+          "flat",
+          "small",
+          "medium",
+          "large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "cat_ears",
+          "large_cat_ears"
+        ],
+        "eye_shapes": [
+          "slit pupils",
+          "tareme",
+          "tsurime"
+        ],
+        "hair_lengths": [
+          "short",
+          "medium",
+          "long",
+          "mane_like"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "pale body fur",
+          "golden body fur",
+          "brown body fur",
+          "dark body fur",
+          "grey body fur"
+        ],
+        "skin_textures": [
+          "smooth",
+          "smooth",
+          "animal print",
+          "scar",
+          "dirty"
+        ],
+        "hair_colors": [
+          "black",
+          "brown",
+          "golden",
+          "white",
+          "grey",
+          "orange"
+        ],
+        "eye_colors": [
+          "green eyes",
+          "bright yellow eyes",
+          "yellow eyes",
+          "blue eyes"
+        ],
+        "markings": [
+          "none",
+          "animal print",
+          "feline spots",
+          "scar",
+          "facial mark"
+        ]
+      },
+      "special_traits": {
+        "horns": [],
+        "tails": [
+          "cat_tail_short",
+          "cat_tail_long",
+          "fluffy_cat_tail"
+        ],
+        "wings": [],
+        "appendages": [],
+        "surface_traits": [
+          "cat_ears",
+          "feline_fangs_optional",
+          "pawlike_hands_optional"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "ears",
+          "tail",
+          "fur_pattern",
+          "eyes"
+        ],
+        "blend_strength": 0.88,
+        "allow_full_hybridization": true
+      },
+      "sd_morphology": {
+        "face_override": true,
+        "hair_override": null,
+        "head_tags": [
+          "cat girl",
+          "cat ears",
+          "animal nose",
+          "whiskers",
+          "fangs"
+        ],
+        "body_tags": [
+          "body fur"
+        ],
+        "limb_tags": [
+          "claws"
+        ],
+        "appendage_tags": [
+          "cat tail"
+        ],
+        "eye_tags": [
+          "slit pupils"
+        ],
+        "emphasis_tags": [
+          "(cat girl:1.2)",
+          "(cat ears:1.2)",
+          "(cat tail:1.2)"
+        ],
+        "suppress_pools": []
+      },
+      "inject_label": false
+    },
+    {
+      "id": "dryad",
+      "label": "Dryad",
+      "category": "exotic",
+      "body_plan": "plant_humanoid",
+      "tags": [
+        "nature",
+        "plantlike",
+        "mystical",
+        "nonhuman"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "average",
+          "tall",
+          "very_tall"
+        ],
+        "build": [
+          "slim",
+          "willowy",
+          "graceful",
+          "curvy"
+        ],
+        "chest": [
+          "flat",
+          "small",
+          "medium",
+          "large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "leaflike",
+          "fine_pointed",
+          "petal_tipped"
+        ],
+        "eye_shapes": [
+          "tareme",
+          "glowing eyes"
+        ],
+        "hair_lengths": [
+          "long leaf hair, vine adorned, flower woven",
+          "very long vine mass hair, flower blooms in hair",
+          "short wild leaf hair, twig adorned",
+          "flowing petal adorned hair, nature spirit hair"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "bronze dark skin",
+          "mossy green skin",
+          "bright green skin",
+          "warm dark skin",
+          "soft pale skin",
+          "soft pink skin"
+        ],
+        "skin_textures": [
+          "smooth",
+          "moss",
+          "leaf",
+          "petals",
+          "vines",
+          "body markings"
+        ],
+        "hair_colors": [
+          "green",
+          "pink",
+          "brown",
+          "orange",
+          "white"
+        ],
+        "eye_colors": [
+          "green eyes",
+          "bright yellow eyes",
+          "yellow eyes",
+          "glowing green eyes",
+          "soft pink eyes",
+          "soft orange eyes"
+        ],
+        "markings": [
+          "none",
+          "vine markings",
+          "facial mark",
+          "body markings",
+          "glowing"
+        ]
+      },
+      "special_traits": {
+        "horns": [
+          "branch_antlers",
+          "small_twigs",
+          "flowering_branches"
+        ],
+        "tails": [
+          "vine_tail",
+          "leafy_tail"
+        ],
+        "wings": [],
+        "appendages": [],
+        "surface_traits": [
+          "leaf_hair",
+          "flower_growth",
+          "bark_arms_optional",
+          "moss_shoulders_optional"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "skin_texture",
+          "hair_nature_traits",
+          "branch_traits"
+        ],
+        "blend_strength": 0.91,
+        "allow_full_hybridization": true
+      },
+      "sd_morphology": {
+        "face_override": false,
+        "hair_override": null,
+        "head_tags": [
+          "plant girl",
+          "flower on head",
+          "leaf"
+        ],
+        "body_tags": [
+          "green skin",
+          "vines"
+        ],
+        "limb_tags": [],
+        "appendage_tags": [],
+        "eye_tags": [],
+        "emphasis_tags": [
+          "(plant girl:1.3)",
+          "(leaf:1.2)",
+          "(vines:1.2)"
+        ],
+        "suppress_pools": []
+      },
+      "inject_label": false
+    },
+    {
+      "id": "kitsune",
+      "label": "Kitsune",
+      "category": "exotic",
+      "body_plan": "fox_humanoid",
+      "tags": [
+        "spiritual",
+        "foxlike",
+        "elegant",
+        "hybrid"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "short",
+          "average",
+          "tall"
+        ],
+        "build": [
+          "slim",
+          "graceful",
+          "curvy",
+          "athletic"
+        ],
+        "chest": [
+          "flat",
+          "small",
+          "medium",
+          "large",
+          "very_large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "fox_ears",
+          "fine_pointed",
+          "large_fox_ears"
+        ],
+        "eye_shapes": [
+          "tareme",
+          "tsurime",
+          "jitome"
+        ],
+        "hair_lengths": [
+          "medium",
+          "long",
+          "very_long"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "pale skin",
+          "warm pale skin",
+          "warm yellow skin",
+          "dark skin",
+          "warm dark skin"
+        ],
+        "skin_textures": [
+          "smooth",
+          "smooth",
+          "animal print",
+          "shiny skin",
+          "sparkle"
+        ],
+        "hair_colors": [
+          "white",
+          "grey",
+          "black",
+          "brown",
+          "blonde",
+          "red",
+          "orange"
+        ],
+        "eye_colors": [
+          "bright yellow eyes",
+          "yellow eyes",
+          "red eyes",
+          "brown eyes",
+          "green eyes",
+          "orange eyes"
+        ],
+        "markings": [
+          "none",
+          "cheek markings",
+          "spiritual markings",
+          "faint freckles",
+          "animal print"
+        ]
+      },
+      "special_traits": {
+        "horns": [],
+        "tails": [
+          "single_fox_tail",
+          "double_fox_tail",
+          "multiple_fox_tails",
+          "fluffy_fox_tail"
+        ],
+        "wings": [],
+        "appendages": [],
+        "surface_traits": [
+          "fox_ears",
+          "faint_fur_arms_optional",
+          "optional_spiritual_glow"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "ears",
+          "tail",
+          "fox_palette",
+          "mischievous_eyes"
+        ],
+        "blend_strength": 0.87,
+        "allow_full_hybridization": true
+      },
+      "sd_morphology": {
+        "face_override": false,
+        "hair_override": null,
+        "head_tags": [
+          "fox girl",
+          "fox ears"
+        ],
+        "body_tags": [],
+        "limb_tags": [],
+        "appendage_tags": [
+          "fox tail",
+          "multiple tails"
+        ],
+        "eye_tags": [],
+        "emphasis_tags": [
+          "(fox girl:1.2)",
+          "(fox ears:1.2)",
+          "(fox tail:1.2)"
+        ],
+        "suppress_pools": []
+      },
+      "inject_label": true
+    },
+    {
+      "id": "harpy",
+      "label": "Harpy",
+      "category": "exotic",
+      "body_plan": "avian_humanoid",
+      "tags": [
+        "avian",
+        "winged",
+        "wild",
+        "hybrid"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "average",
+          "tall"
+        ],
+        "build": [
+          "slim",
+          "athletic",
+          "wiry",
+          "graceful"
+        ],
+        "chest": [
+          "flat",
+          "small",
+          "medium",
+          "large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "small_feathered",
+          "avian_side_feathers"
+        ],
+        "eye_shapes": [
+          "tsurime",
+          "wide-eyed",
+          "tsurime, orange eyes"
+        ],
+        "hair_lengths": [
+          "short feathered hair",
+          "medium wild feathered hair",
+          "long feathered locks"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "pale skin",
+          "dark skin",
+          "olive dark skin",
+          "ashen grey skin",
+          "warm dark skin"
+        ],
+        "skin_textures": [
+          "smooth",
+          "smooth",
+          "feathers",
+          "body markings",
+          "dirty"
+        ],
+        "hair_colors": [
+          "black",
+          "brown",
+          "white",
+          "golden",
+          "red",
+          "grey"
+        ],
+        "eye_colors": [
+          "bright yellow eyes",
+          "yellow eyes",
+          "brown eyes",
+          "grey eyes",
+          "green eyes"
+        ],
+        "markings": [
+          "none",
+          "feather markings",
+          "scar",
+          "war paint",
+          "body markings"
+        ]
+      },
+      "special_traits": {
+        "horns": [],
+        "tails": [
+          "feather_tail",
+          "short_avian_tail"
+        ],
+        "wings": [
+          "avian_wings_black",
+          "avian_wings_brown",
+          "avian_wings_white",
+          "avian_wings_mottled",
+          "avian_wings_golden"
+        ],
+        "appendages": [],
+        "surface_traits": [
+          "taloned_hands_optional",
+          "bird_legs_optional",
+          "feathered_shoulders"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "wings",
+          "feathering",
+          "avian_eyes"
+        ],
+        "blend_strength": 0.93,
+        "allow_full_hybridization": true
+      },
+      "sd_morphology": {
+        "face_override": false,
+        "hair_override": null,
+        "head_tags": [
+          "harpy",
+          "feathers"
+        ],
+        "body_tags": [],
+        "limb_tags": [
+          "winged arms",
+          "talons",
+          "bird legs"
+        ],
+        "appendage_tags": [
+          "feathered wings",
+          "bird tail"
+        ],
+        "eye_tags": [],
+        "emphasis_tags": [
+          "(harpy:1.3)",
+          "(winged arms:1.3)",
+          "(bird legs:1.2)"
+        ],
+        "suppress_pools": []
+      },
+      "inject_label": true
+    },
+    {
+      "id": "centaur",
+      "label": "Centaur",
+      "category": "exotic",
+      "body_plan": "centaur",
+      "tags": [
+        "hybrid",
+        "equine",
+        "large_frame",
+        "nonhuman"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "tall",
+          "very_tall"
+        ],
+        "build": [
+          "athletic",
+          "muscular",
+          "broad",
+          "powerful"
+        ],
+        "chest": [
+          "flat",
+          "small",
+          "medium",
+          "large",
+          "very_large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "horse_ears",
+          "subtle_pointed",
+          "human_rounded"
+        ],
+        "eye_shapes": [
+          "tareme",
+          "jitome",
+          "tsurime"
+        ],
+        "hair_lengths": [
+          "long",
+          "very_long",
+          "mane_heavy"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "pale skin",
+          "dark skin",
+          "olive dark skin",
+          "bronze dark skin"
+        ],
+        "skin_textures": [
+          "smooth",
+          "dirty",
+          "scar",
+          "tanlines",
+          "bandages"
+        ],
+        "hair_colors": [
+          "black",
+          "brown",
+          "blonde",
+          "white",
+          "grey",
+          "red"
+        ],
+        "eye_colors": [
+          "brown eyes",
+          "soft brown eyes",
+          "green eyes",
+          "blue eyes",
+          "yellow eyes",
+          "grey eyes"
+        ],
+        "markings": [
+          "none",
+          "freckles",
+          "scar",
+          "war paint",
+          "facial mark"
+        ]
+      },
+      "special_traits": {
+        "horns": [],
+        "tails": [
+          "horse_tail_black",
+          "horse_tail_brown",
+          "horse_tail_white",
+          "horse_tail_chestnut"
+        ],
+        "wings": [],
+        "appendages": [
+          "equine_lower_body",
+          "hoofed_legs"
+        ],
+        "surface_traits": [
+          "mane_variants",
+          "coat_patterns_optional"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "body_plan",
+          "equine_lower_body",
+          "tail",
+          "hooves"
+        ],
+        "blend_strength": 1.0,
+        "allow_full_hybridization": false
+      },
+      "sd_morphology": {
+        "face_override": false,
+        "hair_override": null,
+        "head_tags": [
+          "centaur",
+          "horse ears"
+        ],
+        "body_tags": [
+          "taur"
+        ],
+        "limb_tags": [],
+        "appendage_tags": [
+          "horse tail"
+        ],
+        "eye_tags": [],
+        "emphasis_tags": [
+          "(centaur:1.4)",
+          "(taur:1.3)"
+        ],
+        "suppress_pools": []
+      },
+      "inject_label": true
+    },
+    {
+      "id": "lamia",
+      "label": "Lamia",
+      "category": "exotic",
+      "body_plan": "lamia",
+      "tags": [
+        "hybrid",
+        "serpentine",
+        "sensual",
+        "nonhuman"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "average",
+          "tall",
+          "very_tall"
+        ],
+        "build": [
+          "slim",
+          "curvy",
+          "graceful",
+          "lean"
+        ],
+        "chest": [
+          "small",
+          "medium",
+          "large",
+          "very_large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "human_rounded",
+          "slight_pointed"
+        ],
+        "eye_shapes": [
+          "slit pupils",
+          "slit pupils, tsurime",
+          "slit pupils, glowing eyes"
+        ],
+        "hair_lengths": [
+          "medium",
+          "long",
+          "very_long"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "pale skin",
+          "olive dark skin",
+          "dark skin",
+          "ashen grey skin",
+          "warm yellow skin",
+          "bronze dark skin"
+        ],
+        "skin_textures": [
+          "smooth",
+          "shiny skin",
+          "body markings",
+          "sparkle"
+        ],
+        "hair_colors": [
+          "black",
+          "brown",
+          "white",
+          "red",
+          "green"
+        ],
+        "eye_colors": [
+          "bright yellow eyes",
+          "green eyes",
+          "yellow eyes",
+          "red eyes",
+          "purple eyes",
+          "orange eyes"
+        ],
+        "markings": [
+          "none",
+          "scales",
+          "tattoo",
+          "scar",
+          "body markings"
+        ]
+      },
+      "special_traits": {
+        "horns": [],
+        "tails": [
+          "serpent_tail_green",
+          "serpent_tail_black",
+          "serpent_tail_red",
+          "serpent_tail_gold",
+          "serpent_tail_white"
+        ],
+        "wings": [],
+        "appendages": [
+          "full_serpentine_lower_body"
+        ],
+        "surface_traits": [
+          "forked_tongue_optional",
+          "snake_pupils",
+          "neck_scales_optional"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "body_plan",
+          "tail",
+          "scales",
+          "eyes"
+        ],
+        "blend_strength": 1.0,
+        "allow_full_hybridization": false
+      },
+      "sd_morphology": {
+        "face_override": false,
+        "hair_override": null,
+        "head_tags": [
+          "lamia"
+        ],
+        "body_tags": [
+          "scales"
+        ],
+        "limb_tags": [],
+        "appendage_tags": [
+          "snake tail"
+        ],
+        "eye_tags": [
+          "slit pupils"
+        ],
+        "emphasis_tags": [
+          "(lamia:1.4)",
+          "(snake tail:1.3)",
+          "(monster girl:1.1)"
+        ],
+        "suppress_pools": []
+      },
+      "inject_label": true
+    },
+    {
+      "id": "merfolk",
+      "label": "Merfolk",
+      "category": "exotic",
+      "body_plan": "merfolk",
+      "tags": [
+        "aquatic",
+        "hybrid",
+        "elegant",
+        "nonhuman"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "average",
+          "tall"
+        ],
+        "build": [
+          "slim",
+          "graceful",
+          "curvy",
+          "lean"
+        ],
+        "chest": [
+          "small",
+          "medium",
+          "large",
+          "very_large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "fin_ears",
+          "small_fin",
+          "slight_pointed"
+        ],
+        "eye_shapes": [
+          "wide-eyed, glowing eyes",
+          "tareme, glowing eyes",
+          "tareme, aqua eyes"
+        ],
+        "hair_lengths": [
+          "long",
+          "very_long",
+          "flowing_mass"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "soft green skin",
+          "pale blue skin",
+          "ivory pale skin",
+          "cool blue skin",
+          "warm pink skin"
+        ],
+        "skin_textures": [
+          "smooth",
+          "wet",
+          "shiny skin",
+          "sparkle",
+          "body markings"
+        ],
+        "hair_colors": [
+          "black",
+          "green",
+          "aqua",
+          "blue",
+          "grey",
+          "white",
+          "red"
+        ],
+        "eye_colors": [
+          "blue eyes",
+          "green eyes",
+          "bright yellow eyes",
+          "deep aqua eyes",
+          "purple eyes",
+          "glowing aqua eyes"
+        ],
+        "markings": [
+          "none",
+          "scales",
+          "sparkle",
+          "facial mark",
+          "scar"
+        ]
+      },
+      "special_traits": {
+        "horns": [],
+        "tails": [
+          "mer_tail_blue",
+          "mer_tail_green",
+          "mer_tail_gold",
+          "mer_tail_black",
+          "mer_tail_white"
+        ],
+        "wings": [],
+        "appendages": [
+          "aquatic_lower_body"
+        ],
+        "surface_traits": [
+          "gill_marks_optional",
+          "fin_forearms_optional",
+          "pearlescent_sheen"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "body_plan",
+          "tail",
+          "aquatic_surface_traits",
+          "ears"
+        ],
+        "blend_strength": 0.98,
+        "allow_full_hybridization": false
+      },
+      "sd_morphology": {
+        "face_override": false,
+        "hair_override": null,
+        "head_tags": [
+          "mermaid",
+          "head fins"
+        ],
+        "body_tags": [
+          "scales",
+          "fins"
+        ],
+        "limb_tags": [],
+        "appendage_tags": [
+          "fish tail"
+        ],
+        "eye_tags": [],
+        "emphasis_tags": [
+          "(mermaid:1.3)",
+          "(fish tail:1.3)",
+          "(head fins:1.2)"
+        ],
+        "suppress_pools": []
+      },
+      "inject_label": true
+    },
+    {
+      "id": "satyr",
+      "label": "Satyr",
+      "category": "exotic",
+      "body_plan": "satyr",
+      "tags": [
+        "hybrid",
+        "caprine",
+        "wild",
+        "playful"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "short",
+          "average",
+          "tall"
+        ],
+        "build": [
+          "lean",
+          "athletic",
+          "wiry",
+          "curvy"
+        ],
+        "chest": [
+          "flat",
+          "small",
+          "medium",
+          "large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "goat_ears",
+          "pointed",
+          "rounded_human"
+        ],
+        "eye_shapes": [
+          "tareme",
+          "jitome",
+          "tsurime"
+        ],
+        "hair_lengths": [
+          "short",
+          "medium",
+          "long",
+          "wild_long"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "pale skin",
+          "olive dark skin",
+          "dark skin",
+          "bronze dark skin"
+        ],
+        "skin_textures": [
+          "smooth",
+          "dirty",
+          "freckles",
+          "scar",
+          "tanlines"
+        ],
+        "hair_colors": [
+          "black",
+          "brown",
+          "red",
+          "golden",
+          "white"
+        ],
+        "eye_colors": [
+          "bright yellow eyes",
+          "yellow eyes",
+          "brown eyes",
+          "green eyes"
+        ],
+        "markings": [
+          "none",
+          "freckles",
+          "scar",
+          "facial mark",
+          "wine stain smudge"
+        ]
+      },
+      "special_traits": {
+        "horns": [
+          "goat_horns_short",
+          "goat_horns_curved",
+          "ram_horns",
+          "asymmetrical_goat_horns"
+        ],
+        "tails": [
+          "short_goat_tail"
+        ],
+        "wings": [],
+        "appendages": [
+          "goat_legs",
+          "hooves"
+        ],
+        "surface_traits": [
+          "faint_fur_legs",
+          "optional_beard",
+          "wild_body_hair_optional"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "horns",
+          "legs",
+          "hooves",
+          "eyes"
+        ],
+        "blend_strength": 0.95,
+        "allow_full_hybridization": false
+      },
+      "sd_morphology": {
+        "face_override": false,
+        "hair_override": null,
+        "head_tags": [
+          "goat horns",
+          "animal ears"
+        ],
+        "body_tags": [],
+        "limb_tags": [
+          "hooves"
+        ],
+        "appendage_tags": [],
+        "eye_tags": [],
+        "emphasis_tags": [
+          "(goat horns:1.3)",
+          "(hooves:1.2)"
+        ],
+        "suppress_pools": []
+      },
+      "inject_label": false
+    },
+    {
+      "id": "minotaur",
+      "label": "Minotaur",
+      "category": "exotic",
+      "body_plan": "taurine_humanoid",
+      "tags": [
+        "bovine",
+        "powerful",
+        "horned",
+        "nonhuman"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "tall",
+          "very_tall"
+        ],
+        "build": [
+          "muscular",
+          "broad",
+          "heavyset",
+          "powerful"
+        ],
+        "chest": [
+          "small",
+          "medium",
+          "large",
+          "very_large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "bovine_ears",
+          "large_bovine_ears"
+        ],
+        "eye_shapes": [
+          "half-closed eyes, black eyes",
+          "tsurime, black eyes",
+          "half-closed eyes"
+        ],
+        "hair_lengths": [
+          "short fur mane",
+          "medium rough mane",
+          "thick long wild mane, shaggy"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "brown body fur",
+          "dark brown body fur",
+          "black body fur",
+          "white body fur",
+          "mottled body fur"
+        ],
+        "skin_textures": [
+          "smooth",
+          "animal print",
+          "scar",
+          "dirty",
+          "bandages"
+        ],
+        "hair_colors": [
+          "black",
+          "brown",
+          "white",
+          "grey"
+        ],
+        "eye_colors": [
+          "brown eyes",
+          "yellow eyes",
+          "dark brown eyes"
+        ],
+        "markings": [
+          "none",
+          "scar",
+          "war paint",
+          "blood on face",
+          "body markings"
+        ]
+      },
+      "special_traits": {
+        "horns": [
+          "bull_horns_forward",
+          "bull_horns_upward",
+          "ram_like_heavy",
+          "broken_horn"
+        ],
+        "tails": [
+          "bovine_tail"
+        ],
+        "wings": [],
+        "appendages": [],
+        "surface_traits": [
+          "furred_neck",
+          "heavy_brow",
+          "optional_nose_ring"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "horns",
+          "muzzle",
+          "fur",
+          "build"
+        ],
+        "blend_strength": 0.96,
+        "allow_full_hybridization": true
+      },
+      "sd_morphology": {
+        "face_override": true,
+        "hair_override": null,
+        "head_tags": [
+          "cow girl",
+          "cow horns",
+          "cow ears",
+          "animal nose",
+          "snout"
+        ],
+        "body_tags": [
+          "body fur",
+          "muscular female"
+        ],
+        "limb_tags": [],
+        "appendage_tags": [
+          "cow tail"
+        ],
+        "eye_tags": [],
+        "emphasis_tags": [
+          "(cow girl:1.3)",
+          "(cow horns:1.3)",
+          "(snout:1.2)"
+        ],
+        "suppress_pools": [
+          "lip_shapes",
+          "nose_shapes"
+        ]
+      },
+      "inject_label": true
+    },
+    {
+      "id": "faun",
+      "label": "Faun",
+      "category": "exotic",
+      "body_plan": "faun",
+      "tags": [
+        "caprine",
+        "forest",
+        "light_hybrid",
+        "playful"
+      ],
+      "anatomy_bias": {
+        "height": [
+          "short",
+          "average",
+          "tall"
+        ],
+        "build": [
+          "slim",
+          "athletic",
+          "lean",
+          "graceful"
+        ],
+        "chest": [
+          "flat",
+          "small",
+          "medium",
+          "large"
+        ],
+        "face_shapes": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "ear_types": [
+          "goat_ears",
+          "slight_pointed",
+          "leaflike"
+        ],
+        "eye_shapes": [
+          "tareme",
+          "jitome"
+        ],
+        "hair_lengths": [
+          "medium",
+          "long",
+          "wild_long"
+        ],
+        "face_structure_female": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular female",
+          "mature female",
+          "milf",
+          "old woman"
+        ],
+        "face_structure_male": [
+          "",
+          "plump",
+          "fat",
+          "skinny",
+          "toned",
+          "muscular",
+          "mature male",
+          "old man"
+        ]
+      },
+      "appearance_pools": {
+        "skin_colors": [
+          "pale skin",
+          "olive dark skin",
+          "dark skin",
+          "bronze dark skin",
+          "warm dark skin"
+        ],
+        "skin_textures": [
+          "smooth",
+          "smooth",
+          "freckles",
+          "dirty",
+          "tanlines"
+        ],
+        "hair_colors": [
+          "brown",
+          "black",
+          "red",
+          "golden",
+          "white"
+        ],
+        "eye_colors": [
+          "green eyes",
+          "bright yellow eyes",
+          "yellow eyes",
+          "brown eyes",
+          "soft brown eyes"
+        ],
+        "markings": [
+          "none",
+          "freckles",
+          "vines",
+          "scar",
+          "forest paint"
+        ]
+      },
+      "special_traits": {
+        "horns": [
+          "small_goat_horns",
+          "ram_curls",
+          "twig_horns_optional"
+        ],
+        "tails": [
+          "short_goat_tail"
+        ],
+        "wings": [],
+        "appendages": [
+          "digitigrade_goat_legs",
+          "hooves"
+        ],
+        "surface_traits": [
+          "faint_leg_fur",
+          "forest_leaf_accessory_optional"
+        ]
+      },
+      "mixing_rules": {
+        "dominance": [
+          "legs",
+          "horns",
+          "eyes",
+          "forest_traits"
+        ],
+        "blend_strength": 0.9,
+        "allow_full_hybridization": false
+      },
+      "sd_morphology": {
+        "face_override": false,
+        "hair_override": null,
+        "head_tags": [
+          "goat horns",
+          "animal ears"
+        ],
+        "body_tags": [],
+        "limb_tags": [
+          "hooves"
+        ],
+        "appendage_tags": [],
+        "eye_tags": [],
+        "emphasis_tags": [
+          "(goat horns:1.2)",
+          "(hooves:1.2)"
+        ],
+        "suppress_pools": []
+      },
+      "inject_label": false
+    }
+  ],
+  "notes": "Morphologies reconstruites sur tags Danbooru reels. face_shapes remplace par caractere de visage."
+}

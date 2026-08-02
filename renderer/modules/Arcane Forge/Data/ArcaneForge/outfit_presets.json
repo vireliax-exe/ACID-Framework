@@ -1,0 +1,6012 @@
+{
+  "schema": "acidfw.arcaneforge.outfit_presets.v2",
+  "generated_for": "ACID Framework - Arcane Forge",
+  "version": "2.0.0",
+  "notes": "Fields: coverage (high/medium/low/none), tone (color palette hints), gender_bias (any/female/male), class_bias (list or ['any']), suggestivity_level (0-100, minimum slider value to include this preset in fashion engine).",
+  "outfit_presets": {
+    "armor_realistic": {
+      "padded": [
+        {
+          "id": "gambeson_basic",
+          "label": "Basic Gambeson",
+          "tags": [
+            "gambeson",
+            "quilted_armor",
+            "padded_jacket",
+            "historical_armor",
+            "practical",
+            "linen_outer"
+          ],
+          "coverage": "high",
+          "tone": [
+            "earthy",
+            "worn"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "gambeson_reinforced",
+          "label": "Reinforced Gambeson",
+          "tags": [
+            "heavy_gambeson",
+            "double_layered_padding",
+            "reinforced_quilted",
+            "battle_worn",
+            "protective"
+          ],
+          "coverage": "high",
+          "tone": [
+            "worn",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "padded_arming_coat",
+          "label": "Arming Coat",
+          "tags": [
+            "arming_coat",
+            "padded_coat",
+            "undershirt_armor",
+            "practical",
+            "layered_protection",
+            "linen"
+          ],
+          "coverage": "high",
+          "tone": [
+            "neutral",
+            "worn"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "paladin",
+            "knight"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "padded_brigandine_light",
+          "label": "Light Padded Brigandine",
+          "tags": [
+            "light_brigandine",
+            "studded_padding",
+            "hybrid_protection",
+            "medium_armor",
+            "riveted"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "neutral",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "rogue",
+            "ranger"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "mail": [
+        {
+          "id": "mail_shirt",
+          "label": "Mail Shirt",
+          "tags": [
+            "mail_shirt",
+            "chainmail",
+            "metal_links",
+            "historical_armor",
+            "rattling_metal"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "cold",
+            "metallic"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "mail_hauberk",
+          "label": "Chainmail Hauberk",
+          "tags": [
+            "hauberk",
+            "full_chainmail",
+            "long_mail_coat",
+            "metal_rings",
+            "historical"
+          ],
+          "coverage": "high",
+          "tone": [
+            "cold",
+            "metallic"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "paladin",
+            "knight"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "mail_coif_set",
+          "label": "Mail with Coif",
+          "tags": [
+            "chainmail_suit",
+            "coif_included",
+            "full_head_mail",
+            "battle_worn",
+            "historical_armor"
+          ],
+          "coverage": "high",
+          "tone": [
+            "cold",
+            "metallic"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "knight"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "mail_bikini_light",
+          "label": "Mail Bikini Armor",
+          "tags": [
+            "chainmail_bikini",
+            "fantasy_mail",
+            "revealing_mail",
+            "metal_rings",
+            "sexy_armor"
+          ],
+          "coverage": "low",
+          "tone": [
+            "metallic",
+            "cold"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "fighter",
+            "rogue"
+          ],
+          "suggestivity_level": 25
+        }
+      ],
+      "scale": [
+        {
+          "id": "scale_cuirass",
+          "label": "Scale Cuirass",
+          "tags": [
+            "scale_armor",
+            "metal_scales",
+            "cuirass",
+            "historical_fantasy",
+            "overlapping_plates"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "metallic"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "scale_full_set",
+          "label": "Full Scale Armor",
+          "tags": [
+            "scale_armor_full",
+            "overlapping_metal_scales",
+            "fantasy_armor",
+            "protective",
+            "historical"
+          ],
+          "coverage": "high",
+          "tone": [
+            "metallic",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "paladin",
+            "ranger"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "scale_bikini",
+          "label": "Scale Bikini Armor",
+          "tags": [
+            "scale_bikini",
+            "minimal_scale_armor",
+            "revealing_armor",
+            "overlapping_scales"
+          ],
+          "coverage": "low",
+          "tone": [
+            "metallic"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "fighter",
+            "ranger"
+          ],
+          "suggestivity_level": 30
+        },
+        {
+          "id": "half_scale_leather",
+          "label": "Scale-Leather Hybrid",
+          "tags": [
+            "leather_and_scale",
+            "hybrid_armor",
+            "practical_protection",
+            "mercenary_look"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "worn",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "ranger",
+            "rogue",
+            "fighter"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "lamellar": [
+        {
+          "id": "lamellar_harness",
+          "label": "Lamellar Harness",
+          "tags": [
+            "lamellar_armor",
+            "laced_plates",
+            "historical_armor",
+            "segmented_protection",
+            "stiff_plates"
+          ],
+          "coverage": "high",
+          "tone": [
+            "metallic"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "lamellar_light",
+          "label": "Light Lamellar",
+          "tags": [
+            "light_lamellar",
+            "partial_laced_plates",
+            "flexible_armor",
+            "eastern_armor"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "metallic",
+            "cold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "monk",
+            "fighter",
+            "ranger"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "lamellar_ceremonial",
+          "label": "Ceremonial Lamellar",
+          "tags": [
+            "ceremonial_lamellar",
+            "ornate_laced_plates",
+            "parade_armor",
+            "formal_protection"
+          ],
+          "coverage": "high",
+          "tone": [
+            "gold",
+            "ceremonial"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "paladin",
+            "knight"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "lamellar_exotic",
+          "label": "Exotic Lamellar Mix",
+          "tags": [
+            "exotic_lamellar",
+            "mixed_material_plates",
+            "fantasy_east_west",
+            "hybrid_protection"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "dark",
+            "metallic"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "rogue"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "brigandine": [
+        {
+          "id": "brigandine_jack",
+          "label": "Brigandine Jack",
+          "tags": [
+            "brigandine",
+            "studded_jack",
+            "layered_armor",
+            "historical",
+            "riveted_plates"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "dark",
+            "worn"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "brigandine_heavy",
+          "label": "Heavy Brigandine",
+          "tags": [
+            "heavy_brigandine",
+            "full_coverage_rivets",
+            "battle_hardened",
+            "thick_plates"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "worn",
+            "metallic"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "knight"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "brigandine_ranger",
+          "label": "Ranger Brigandine",
+          "tags": [
+            "ranger_brigandine",
+            "light_studded",
+            "forest_worn",
+            "practical_armor",
+            "earth_tones"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "earthy",
+            "worn"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "ranger",
+            "rogue"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "brigandine_city_guard",
+          "label": "City Guard Brigandine",
+          "tags": [
+            "city_guard_brigandine",
+            "uniform_studded",
+            "tabard_over_brigandine",
+            "civic_armor"
+          ],
+          "coverage": "high",
+          "tone": [
+            "cold",
+            "neutral"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "guard",
+            "fighter"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "plate": [
+        {
+          "id": "half_plate_armor",
+          "label": "Half Plate Armor",
+          "tags": [
+            "half_plate",
+            "partial_plate",
+            "plate_and_mail",
+            "knightly_armor",
+            "mixed_protection"
+          ],
+          "coverage": "high",
+          "tone": [
+            "metallic",
+            "cold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "full_plate",
+          "label": "Full Plate Armor",
+          "tags": [
+            "full_plate_armor",
+            "complete_plate",
+            "heavy_knight_armor",
+            "battle_worn",
+            "imposing"
+          ],
+          "coverage": "high",
+          "tone": [
+            "metallic",
+            "cold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "knight",
+            "paladin",
+            "fighter"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "plate_tournament",
+          "label": "Tournament Plate",
+          "tags": [
+            "tournament_armor",
+            "ornate_plate",
+            "parade_plate",
+            "polished_metal",
+            "ceremonial"
+          ],
+          "coverage": "high",
+          "tone": [
+            "metallic",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "knight",
+            "paladin"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "plate_damaged",
+          "label": "Battle-Damaged Plate",
+          "tags": [
+            "damaged_plate",
+            "dented_armor",
+            "battle_scarred_plate",
+            "worn_metal",
+            "war_torn"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "worn"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "knight",
+            "barbarian"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "guard": [
+        {
+          "id": "city_watch_armor",
+          "label": "City Watch Armor",
+          "tags": [
+            "city_watch",
+            "guard_uniform",
+            "tabard",
+            "light_mail",
+            "functional",
+            "civic_uniform"
+          ],
+          "coverage": "high",
+          "tone": [
+            "neutral"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "palace_guard",
+          "label": "Palace Guard Armor",
+          "tags": [
+            "palace_guard",
+            "ornate_guard_armor",
+            "formal_protection",
+            "ceremonial_mail"
+          ],
+          "coverage": "high",
+          "tone": [
+            "gold",
+            "neutral"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "guard",
+            "knight"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "dungeon_warden",
+          "label": "Dungeon Warden Gear",
+          "tags": [
+            "dungeon_warden",
+            "heavy_leather",
+            "reinforced_gear",
+            "dark_dungeonwear",
+            "chains"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "worn"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "guard",
+            "fighter"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "militia_armor",
+          "label": "Militia Armor",
+          "tags": [
+            "militia_armor",
+            "patchwork_guard",
+            "rough_protection",
+            "peasant_militia"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "worn",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "guard",
+            "fighter",
+            "peasant"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "mercenary": [
+        {
+          "id": "mercenary_mixed_armor",
+          "label": "Mercenary Mixed Armor",
+          "tags": [
+            "mixed_armor",
+            "patchwork_armor",
+            "leather_and_metal",
+            "battleworn",
+            "mercenary"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "worn"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "mercenary_light",
+          "label": "Light Mercenary Kit",
+          "tags": [
+            "light_mercenary",
+            "leather_base",
+            "partial_mail",
+            "practical",
+            "mobile"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "worn",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "rogue",
+            "ranger",
+            "fighter"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "sellsword_gear",
+          "label": "Sellsword Gear",
+          "tags": [
+            "sellsword_armor",
+            "weathered_metal",
+            "functional_protection",
+            "road_worn",
+            "blade_nicks"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "worn",
+            "metallic"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "duelist",
+            "rogue"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "bounty_hunter_kit",
+          "label": "Bounty Hunter Kit",
+          "tags": [
+            "bounty_hunter_armor",
+            "hooded_reinforced",
+            "dark_functional",
+            "straps_and_pouches"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "dark",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "rogue",
+            "ranger",
+            "assassin"
+          ],
+          "suggestivity_level": 0
+        }
+      ]
+    },
+    "armor_fantasy": {
+      "dragon": [
+        {
+          "id": "dragonbone_armor",
+          "label": "Dragonbone Armor",
+          "tags": [
+            "dragonbone_armor",
+            "bone_plating",
+            "spiked_armor",
+            "epic_fantasy",
+            "ornate",
+            "fearsome"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "bone"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "dragonscale_set",
+          "label": "Dragonscale Set",
+          "tags": [
+            "dragon_scale_armor",
+            "iridescent_scales",
+            "epic_protection",
+            "color_shifting",
+            "ancient_dragon"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "paladin",
+            "barbarian"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "wyrmhide_armor",
+          "label": "Wyrmhide Armor",
+          "tags": [
+            "wyrmhide",
+            "dragon_leather",
+            "tough_hide",
+            "exotic_protection",
+            "worn_scales"
+          ],
+          "coverage": "high",
+          "tone": [
+            "earthy",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "ranger",
+            "fighter",
+            "barbarian"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "dragon_partial",
+          "label": "Dragon Fragment Armor",
+          "tags": [
+            "partial_dragon_armor",
+            "dragon_scale_shoulder",
+            "one_piece_dragon",
+            "fantasy_mix"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "barbarian",
+            "fighter",
+            "ranger"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "celestial": [
+        {
+          "id": "celestial_armor",
+          "label": "Celestial Armor",
+          "tags": [
+            "celestial_armor",
+            "holy_armor",
+            "gold_trim",
+            "radiant_plate",
+            "angelic",
+            "divine_protection"
+          ],
+          "coverage": "high",
+          "tone": [
+            "gold",
+            "white"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "angelic_plate",
+          "label": "Angelic Plate",
+          "tags": [
+            "angelic_armor",
+            "feather_trim",
+            "radiant_white",
+            "divine_plate",
+            "heavenly"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "paladin",
+            "cleric"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "herald_armor",
+          "label": "Herald of Light Armor",
+          "tags": [
+            "herald_armor",
+            "shining_plate",
+            "sacred_symbols",
+            "holy_warrior",
+            "celestial"
+          ],
+          "coverage": "high",
+          "tone": [
+            "gold",
+            "white"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "paladin",
+            "cleric",
+            "knight"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "celestial_light",
+          "label": "Celestial Light Armor",
+          "tags": [
+            "celestial_light_armor",
+            "ethereal_protection",
+            "flowing_divine",
+            "minimal_holy_armor"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "white",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "cleric",
+            "paladin"
+          ],
+          "suggestivity_level": 15
+        }
+      ],
+      "infernal": [
+        {
+          "id": "demonic_plate",
+          "label": "Demonic Plate",
+          "tags": [
+            "demonic_armor",
+            "spikes",
+            "dark_metal",
+            "corruption",
+            "infernal_plate",
+            "sinister"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "red"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "hellforged_set",
+          "label": "Hellforged Set",
+          "tags": [
+            "hellforged_armor",
+            "lava_cracked_metal",
+            "infernal_runes",
+            "demonic_protection"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "red"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "warlock",
+            "hexblade",
+            "fighter"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "tiefling_battle_armor",
+          "label": "Tiefling Battle Armor",
+          "tags": [
+            "tiefling_armor",
+            "curved_spikes",
+            "dark_metal",
+            "infernal_style",
+            "demon_born"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "red"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "warlock",
+            "hexblade",
+            "paladin"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "infernal_robes_plated",
+          "label": "Infernal Robe-Plate",
+          "tags": [
+            "infernal_plate_robe",
+            "dark_hybrid",
+            "demonic_fabric_armor",
+            "sinister_drape"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "dark",
+            "red"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "warlock",
+            "hexblade",
+            "necromancer"
+          ],
+          "suggestivity_level": 10
+        }
+      ],
+      "arcane": [
+        {
+          "id": "arcane_construct_armor",
+          "label": "Arcane Construct Armor",
+          "tags": [
+            "arcane_construct",
+            "floating_armor",
+            "magic_plate",
+            "runes",
+            "energy_fields"
+          ],
+          "coverage": "variable",
+          "tone": [
+            "purple",
+            "blue"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "runebound_armor",
+          "label": "Runebound Armor",
+          "tags": [
+            "runebound_plate",
+            "glowing_runes",
+            "enchanted_armor",
+            "arcane_protection",
+            "magical_metal"
+          ],
+          "coverage": "high",
+          "tone": [
+            "purple",
+            "blue"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "wizard",
+            "sorcerer",
+            "artificer"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "spellforged_vest",
+          "label": "Spellforged Vest",
+          "tags": [
+            "spellforged_vest",
+            "arcane_reinforced",
+            "light_magic_armor",
+            "rune_leather"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "blue",
+            "purple"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "wizard",
+            "sorcerer",
+            "bard"
+          ],
+          "suggestivity_level": 10
+        },
+        {
+          "id": "arcane_plate_robes",
+          "label": "Arcane Plate Robe",
+          "tags": [
+            "arcane_plate_robe",
+            "half_armor_robe",
+            "magical_hybrid",
+            "scholar_warrior"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "purple",
+            "blue"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "wizard",
+            "sorcerer",
+            "warlock"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "nature": [
+        {
+          "id": "living_wood_armor",
+          "label": "Living Wood Armor",
+          "tags": [
+            "living_wood_armor",
+            "bark_plating",
+            "vine_bound_armor",
+            "druidic_armor",
+            "organic"
+          ],
+          "coverage": "high",
+          "tone": [
+            "green",
+            "brown"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "thornweave_armor",
+          "label": "Thornweave Armor",
+          "tags": [
+            "thornweave",
+            "thorn_armor",
+            "living_bramble",
+            "druid_protection",
+            "nature_spirit"
+          ],
+          "coverage": "high",
+          "tone": [
+            "green",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "druid",
+            "ranger",
+            "shaman"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "mossgrown_armor",
+          "label": "Mossgrown Armor",
+          "tags": [
+            "moss_armor",
+            "overgrown_plate",
+            "nature_reclaimed",
+            "forest_guardian"
+          ],
+          "coverage": "high",
+          "tone": [
+            "green",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "druid",
+            "ranger"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "leaf_bark_light",
+          "label": "Leaf and Bark Light",
+          "tags": [
+            "leaf_armor",
+            "bark_strips",
+            "minimal_nature_armor",
+            "light_druidic"
+          ],
+          "coverage": "low",
+          "tone": [
+            "green",
+            "brown"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "druid",
+            "ranger",
+            "shaman"
+          ],
+          "suggestivity_level": 20
+        }
+      ],
+      "frost": [
+        {
+          "id": "frostbound_armor",
+          "label": "Frostbound Armor",
+          "tags": [
+            "frost_armor",
+            "ice_trim",
+            "pale_metal",
+            "winter_knight",
+            "frozen_plate"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "blue"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "glacial_plate",
+          "label": "Glacial Plate",
+          "tags": [
+            "glacial_armor",
+            "solid_ice_plates",
+            "frozen_warrior",
+            "pale_blue_metal"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "blue"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "paladin",
+            "knight"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "snowstalker_armor",
+          "label": "Snowstalker Armor",
+          "tags": [
+            "snowstalker",
+            "white_leather",
+            "frost_runes",
+            "arctic_ranger",
+            "cold_weather"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "white",
+            "gray"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "ranger",
+            "rogue"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "frozen_robe_armor",
+          "label": "Frozen Robe Armor",
+          "tags": [
+            "frozen_robe",
+            "ice_threaded_fabric",
+            "frost_mage_armor",
+            "cold_magic"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "white",
+            "blue"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "wizard",
+            "sorcerer"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "bone": [
+        {
+          "id": "bone_shaman_armor",
+          "label": "Bone Shaman Armor",
+          "tags": [
+            "bone_armor",
+            "ritual_bones",
+            "tribal_armor",
+            "shamanic_plating",
+            "skull_decor"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "bone",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "necromancer_plate",
+          "label": "Necromancer Plate",
+          "tags": [
+            "necromancer_armor",
+            "bone_and_dark_metal",
+            "death_knight_plate",
+            "skull_motifs"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "bone"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "necromancer",
+            "warlock",
+            "hexblade"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "skeleton_robes",
+          "label": "Skeleton Robe Set",
+          "tags": [
+            "skeleton_themed_robes",
+            "bone_trim",
+            "death_magic_fabric",
+            "dark_undead"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "dark",
+            "bone"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "necromancer",
+            "warlock"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "lich_regalia",
+          "label": "Lich Regalia",
+          "tags": [
+            "lich_armor",
+            "phylactery_visible",
+            "undead_plate",
+            "ancient_dark_armor"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "purple",
+            "bone"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "necromancer",
+            "warlock",
+            "wizard"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "crystal": [
+        {
+          "id": "crystal_knight_armor",
+          "label": "Crystal Knight Armor",
+          "tags": [
+            "crystal_armor",
+            "faceted_plate",
+            "gemmed_metal",
+            "magical_knight",
+            "refracting"
+          ],
+          "coverage": "high",
+          "tone": [
+            "blue",
+            "purple"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "gem_encrusted_plate",
+          "label": "Gem-Encrusted Plate",
+          "tags": [
+            "gem_plate",
+            "embedded_gemstones",
+            "ornate_armor",
+            "jeweled_protection"
+          ],
+          "coverage": "high",
+          "tone": [
+            "gold",
+            "blue"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "paladin",
+            "knight",
+            "noble"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "crystal_mage_set",
+          "label": "Crystal Mage Set",
+          "tags": [
+            "crystal_mage",
+            "faceted_robes",
+            "gem_infused_cloth",
+            "arcane_gemwear"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "blue",
+            "purple"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "wizard",
+            "sorcerer"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "amethyst_archer",
+          "label": "Amethyst Archer Set",
+          "tags": [
+            "amethyst_armor",
+            "purple_gem_leather",
+            "crystal_ranger",
+            "gem_bow_set"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "purple"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "ranger"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "abyssal": [
+        {
+          "id": "abyssal_warplate",
+          "label": "Abyssal Warplate",
+          "tags": [
+            "abyssal_armor",
+            "void_touched_plate",
+            "dark_metal",
+            "eldritch_warplate",
+            "tentacle_motifs"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "purple"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "void_robe_armor",
+          "label": "Void Robe Armor",
+          "tags": [
+            "void_armor",
+            "abyssal_robes",
+            "dark_energy",
+            "warlock_plate_robe",
+            "eldritch"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "dark",
+            "purple"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "warlock",
+            "hexblade",
+            "necromancer"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "deep_one_armor",
+          "label": "Deep One Armor",
+          "tags": [
+            "deep_one_plate",
+            "sea_creature_chitin",
+            "abyssal_ocean",
+            "dark_aquatic_armor"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "blue"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "warlock",
+            "fighter"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "shadow_plate",
+          "label": "Shadow Plate",
+          "tags": [
+            "shadow_armor",
+            "darkness_infused",
+            "void_touched",
+            "barely_visible_plate"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "rogue",
+            "assassin",
+            "warlock"
+          ],
+          "suggestivity_level": 0
+        }
+      ]
+    },
+    "civilian_common": {
+      "peasant": [
+        {
+          "id": "field_worker_clothes",
+          "label": "Field Worker Clothes",
+          "tags": [
+            "field_worker",
+            "rough_linen",
+            "patched_pants",
+            "rural_commonwear",
+            "dirty"
+          ],
+          "coverage": "high",
+          "tone": [
+            "earthy",
+            "worn"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "harvest_clothes",
+          "label": "Harvest Clothes",
+          "tags": [
+            "harvest_wear",
+            "apron_over_linen",
+            "rural_festival",
+            "simple_folk",
+            "seasonal"
+          ],
+          "coverage": "high",
+          "tone": [
+            "earthy",
+            "warm"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "peasant",
+            "villager"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "poor_rags",
+          "label": "Worn Poor Rags",
+          "tags": [
+            "poor_rags",
+            "tattered_cloth",
+            "poverty_wear",
+            "threadbare",
+            "worn_out"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "worn",
+            "gray"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "farmhand_work",
+          "label": "Farmhand Workwear",
+          "tags": [
+            "farmhand_clothes",
+            "rolled_sleeves_shirt",
+            "sturdy_pants",
+            "work_boots",
+            "practical_rural"
+          ],
+          "coverage": "high",
+          "tone": [
+            "earthy",
+            "worn"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "peasant",
+            "artisan"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "rural_festive",
+          "label": "Rural Festival Clothes",
+          "tags": [
+            "folk_festival",
+            "embroidered_simple",
+            "celebration_peasant",
+            "flower_trim"
+          ],
+          "coverage": "high",
+          "tone": [
+            "warm",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "peasant",
+            "villager",
+            "bard"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "villager": [
+        {
+          "id": "village_dailywear",
+          "label": "Village Dailywear",
+          "tags": [
+            "village_clothes",
+            "simple_layers",
+            "commonwear",
+            "daily_fantasy",
+            "linen_wool"
+          ],
+          "coverage": "high",
+          "tone": [
+            "neutral",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "village_elder_robes",
+          "label": "Village Elder Robes",
+          "tags": [
+            "elder_robes",
+            "dignified_simple",
+            "village_wise",
+            "wool_layers",
+            "respected_common"
+          ],
+          "coverage": "high",
+          "tone": [
+            "neutral",
+            "warm"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "villager",
+            "scholar",
+            "cleric"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "town_merchant_basic",
+          "label": "Town Merchant Basic",
+          "tags": [
+            "town_merchant",
+            "practical_layers",
+            "belt_pouch",
+            "neat_commonwear"
+          ],
+          "coverage": "high",
+          "tone": [
+            "neutral"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "merchant",
+            "villager",
+            "cityfolk"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "village_healer",
+          "label": "Village Healer Clothes",
+          "tags": [
+            "healer_wrap",
+            "herb_pouches",
+            "practical_caring",
+            "gentle_colors",
+            "linen"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "cleric",
+            "druid",
+            "villager"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "village_militia",
+          "label": "Village Militia",
+          "tags": [
+            "village_militia_wear",
+            "reinforced_commoner",
+            "makeshift_protection",
+            "band_armband"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "worn",
+            "neutral"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "guard",
+            "peasant",
+            "villager"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "worker": [
+        {
+          "id": "artisan_work_clothes",
+          "label": "Artisan Work Clothes",
+          "tags": [
+            "artisan_clothing",
+            "rolled_sleeves",
+            "apron",
+            "workwear",
+            "practical",
+            "trade_tools"
+          ],
+          "coverage": "high",
+          "tone": [
+            "earthy",
+            "worn"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "blacksmith_apron",
+          "label": "Blacksmith Apron",
+          "tags": [
+            "blacksmith_apron",
+            "heavy_leather",
+            "forge_protection",
+            "burns_on_cloth",
+            "soot_marked"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "worn"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "artisan",
+            "artificer"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "carpenter_wear",
+          "label": "Carpenter Wear",
+          "tags": [
+            "carpenter_clothes",
+            "sawdust_covered",
+            "practical_belt",
+            "tools_hanging",
+            "work_gloves"
+          ],
+          "coverage": "high",
+          "tone": [
+            "earthy",
+            "warm"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "artisan"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "dockworker_clothes",
+          "label": "Dockworker Clothes",
+          "tags": [
+            "dock_worker",
+            "rough_canvas",
+            "rolled_pants",
+            "sea_salt_worn",
+            "rope_belt"
+          ],
+          "coverage": "high",
+          "tone": [
+            "worn",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "artisan",
+            "sailor"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "alchemist_lab_coat",
+          "label": "Alchemist Lab Coat",
+          "tags": [
+            "alchemist_coat",
+            "stained_fabric",
+            "vials_on_belt",
+            "protective_apron",
+            "lab_wear"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "stained"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "alchemist",
+            "artificer"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "tavern": [
+        {
+          "id": "tavern_server_wear",
+          "label": "Tavern Server Wear",
+          "tags": [
+            "tavern_uniform",
+            "apron",
+            "rolled_sleeves",
+            "hospitality",
+            "practical_common"
+          ],
+          "coverage": "high",
+          "tone": [
+            "warm",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "tavern_wench_classic",
+          "label": "Tavern Wench Classic",
+          "tags": [
+            "tavern_wench",
+            "laced_bodice",
+            "full_skirt",
+            "apron",
+            "warm_serving_wear"
+          ],
+          "coverage": "high",
+          "tone": [
+            "earthy",
+            "warm"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "servant",
+            "innkeeper",
+            "villager"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "innkeeper_formal",
+          "label": "Innkeeper Formal",
+          "tags": [
+            "innkeeper_formal",
+            "neat_vest",
+            "tidy_apron",
+            "respectable_common",
+            "well_kept"
+          ],
+          "coverage": "high",
+          "tone": [
+            "neutral",
+            "warm"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "innkeeper",
+            "merchant"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "barmaid_casual",
+          "label": "Barmaid Casual",
+          "tags": [
+            "barmaid_casual",
+            "simple_dress",
+            "loose_sleeves",
+            "practical_serving",
+            "tavern_wear"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "warm"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "servant",
+            "innkeeper"
+          ],
+          "suggestivity_level": 10
+        },
+        {
+          "id": "barman_apron",
+          "label": "Barman Apron",
+          "tags": [
+            "barman_apron",
+            "strong_arms",
+            "simple_shirt",
+            "rolled_sleeves",
+            "tavern_staff"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "earthy"
+          ],
+          "gender_bias": "male",
+          "class_bias": [
+            "innkeeper",
+            "servant"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "traveler": [
+        {
+          "id": "road_traveler_clothes",
+          "label": "Road Traveler Clothes",
+          "tags": [
+            "traveler_clothing",
+            "cloak",
+            "boots",
+            "layered_roadwear",
+            "belt_pouch",
+            "road_worn"
+          ],
+          "coverage": "high",
+          "tone": [
+            "earthy",
+            "worn"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "weathered_wanderer",
+          "label": "Weathered Wanderer",
+          "tags": [
+            "wanderer_clothes",
+            "patched_cloak",
+            "road_dirt",
+            "travel_worn",
+            "many_pockets"
+          ],
+          "coverage": "high",
+          "tone": [
+            "worn",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "ranger",
+            "rogue",
+            "bard"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "merchant_road_set",
+          "label": "Merchant Road Set",
+          "tags": [
+            "merchant_travel",
+            "quality_but_practical",
+            "safe_pockets",
+            "road_cloak",
+            "belt_pouch"
+          ],
+          "coverage": "high",
+          "tone": [
+            "neutral",
+            "warm"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "merchant",
+            "bard"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "pilgrim_robes",
+          "label": "Pilgrim Robes",
+          "tags": [
+            "pilgrim_clothing",
+            "simple_holy",
+            "walking_staff",
+            "devotion_wear",
+            "humble_robes"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "neutral"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "cleric",
+            "monk",
+            "paladin"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "artisan": [
+        {
+          "id": "tailor_workwear",
+          "label": "Tailor Workwear",
+          "tags": [
+            "tailor_clothing",
+            "fabric_rolls",
+            "work_apron",
+            "craftwear",
+            "measuring_tape"
+          ],
+          "coverage": "high",
+          "tone": [
+            "neutral",
+            "warm"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "jeweler_fine",
+          "label": "Jeweler Fine Wear",
+          "tags": [
+            "jeweler_clothes",
+            "neat_work_apron",
+            "loupe_accessory",
+            "fine_crafts",
+            "clean_hands"
+          ],
+          "coverage": "high",
+          "tone": [
+            "neutral"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "artisan",
+            "merchant"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "mason_sturdy",
+          "label": "Mason Sturdy Wear",
+          "tags": [
+            "mason_clothes",
+            "heavy_canvas",
+            "dust_covered",
+            "leather_gloves",
+            "sturdy_build"
+          ],
+          "coverage": "high",
+          "tone": [
+            "gray",
+            "worn"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "artisan"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "herbalist_robes",
+          "label": "Herbalist Robes",
+          "tags": [
+            "herbalist_robes",
+            "herb_pouches",
+            "nature_practical",
+            "gathering_attire",
+            "earthy_colors"
+          ],
+          "coverage": "high",
+          "tone": [
+            "green",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "druid",
+            "alchemist",
+            "artisan"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "scholar_plain": [
+        {
+          "id": "scribe_plain_robes",
+          "label": "Scribe Plain Robes",
+          "tags": [
+            "scribe_robes",
+            "plain_layers",
+            "ink_stained",
+            "bookish_attire",
+            "quill_case"
+          ],
+          "coverage": "high",
+          "tone": [
+            "neutral",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "university_robes",
+          "label": "University Robes",
+          "tags": [
+            "academic_robes",
+            "plain_scholarly",
+            "ink_marked",
+            "study_wear",
+            "parchment_stained"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "neutral"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "scholar",
+            "wizard",
+            "artificer"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "librarian_layers",
+          "label": "Librarian Layers",
+          "tags": [
+            "librarian_clothes",
+            "dusty_layers",
+            "book_clasps",
+            "reading_glasses_optional",
+            "careful_dresser"
+          ],
+          "coverage": "high",
+          "tone": [
+            "neutral",
+            "warm"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "scholar",
+            "wizard"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "field_researcher",
+          "label": "Field Researcher Wear",
+          "tags": [
+            "field_researcher",
+            "practical_scholar",
+            "note_pads",
+            "ink_satchel",
+            "adventuring_academic"
+          ],
+          "coverage": "high",
+          "tone": [
+            "earthy",
+            "neutral"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "scholar",
+            "ranger",
+            "artificer"
+          ],
+          "suggestivity_level": 0
+        }
+      ]
+    },
+    "civilian_elite": {
+      "noble": [
+        {
+          "id": "noble_house_attire",
+          "label": "Noble House Attire",
+          "tags": [
+            "noble_clothing",
+            "velvet",
+            "embroidered",
+            "luxury_fabric",
+            "courtly",
+            "house_sigil"
+          ],
+          "coverage": "high",
+          "tone": [
+            "gold",
+            "deep"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "traveling_noble",
+          "label": "Traveling Noble Wear",
+          "tags": [
+            "noble_travel",
+            "fine_riding_clothes",
+            "quality_cloak",
+            "noble_but_practical"
+          ],
+          "coverage": "high",
+          "tone": [
+            "neutral",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "noble",
+            "merchant"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "young_noble",
+          "label": "Young Noble Casual",
+          "tags": [
+            "young_noble",
+            "fashionable_casual",
+            "house_colors",
+            "quality_linen",
+            "relaxed_luxury"
+          ],
+          "coverage": "high",
+          "tone": [
+            "warm",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "noble",
+            "bard"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "noble_formal_gown",
+          "label": "Noble Formal Gown",
+          "tags": [
+            "noble_formal_gown",
+            "full_skirt",
+            "bodice",
+            "house_colors",
+            "court_occasion"
+          ],
+          "coverage": "high",
+          "tone": [
+            "deep",
+            "gold"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "noble",
+            "court"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "noble_doublet",
+          "label": "Noble Doublet",
+          "tags": [
+            "noble_doublet",
+            "embroidered_doublet",
+            "hose_trousers",
+            "house_crest",
+            "formal_male"
+          ],
+          "coverage": "high",
+          "tone": [
+            "deep",
+            "gold"
+          ],
+          "gender_bias": "male",
+          "class_bias": [
+            "noble",
+            "knight"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "noble_mourning",
+          "label": "Noble Mourning Attire",
+          "tags": [
+            "noble_mourning",
+            "black_silk",
+            "restrained_mourning",
+            "grief_finery",
+            "somber_elegant"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "black"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "noble"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "court": [
+        {
+          "id": "court_presentation_wear",
+          "label": "Court Presentation Wear",
+          "tags": [
+            "courtwear",
+            "ornate_layers",
+            "silk",
+            "brocade",
+            "formal",
+            "court_occasion"
+          ],
+          "coverage": "high",
+          "tone": [
+            "gold",
+            "deep"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "court_jester",
+          "label": "Court Jester Attire",
+          "tags": [
+            "jester_outfit",
+            "motley_colors",
+            "bells",
+            "court_entertainer",
+            "playful_formal"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "bright",
+            "warm"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "bard"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "court_wizard",
+          "label": "Court Wizard Robes",
+          "tags": [
+            "court_wizard_robes",
+            "formal_arcane",
+            "royal_appointment",
+            "dignified_spellcaster"
+          ],
+          "coverage": "high",
+          "tone": [
+            "purple",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "wizard",
+            "sorcerer"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "court_champion",
+          "label": "Court Champion Wear",
+          "tags": [
+            "court_champion",
+            "decorative_half_plate",
+            "ceremonial_armor",
+            "tournament_ready"
+          ],
+          "coverage": "high",
+          "tone": [
+            "gold",
+            "metallic"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "knight",
+            "paladin"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "court_spy",
+          "label": "Court Spy Attire",
+          "tags": [
+            "court_spy",
+            "fine_but_functional",
+            "hidden_daggers",
+            "elegant_assassin",
+            "subtle_dark"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "neutral"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "rogue",
+            "assassin",
+            "bard"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "merchant_luxury": [
+        {
+          "id": "wealthy_merchant_finery",
+          "label": "Wealthy Merchant Finery",
+          "tags": [
+            "merchant_finery",
+            "quality_fabric",
+            "rings",
+            "urban_luxury",
+            "successful_trader"
+          ],
+          "coverage": "high",
+          "tone": [
+            "gold",
+            "warm"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "spice_trader_exotic",
+          "label": "Spice Trader Exotic",
+          "tags": [
+            "spice_trader",
+            "eastern_influenced",
+            "exotic_fabrics",
+            "trade_route_wealth"
+          ],
+          "coverage": "high",
+          "tone": [
+            "warm",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "merchant"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "sea_merchant_captain",
+          "label": "Sea Merchant Captain",
+          "tags": [
+            "sea_merchant",
+            "captain_quality",
+            "nautical_luxury",
+            "trade_wealth"
+          ],
+          "coverage": "high",
+          "tone": [
+            "neutral",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "merchant",
+            "sailor"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "gem_trader",
+          "label": "Gem Trader Attire",
+          "tags": [
+            "gem_trader",
+            "many_rings",
+            "display_wealth",
+            "urban_opulence",
+            "fine_suit"
+          ],
+          "coverage": "high",
+          "tone": [
+            "gold",
+            "neutral"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "merchant",
+            "noble"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "ceremonial": [
+        {
+          "id": "ceremonial_white_gold",
+          "label": "Ceremonial White and Gold",
+          "tags": [
+            "ceremonial_clothing",
+            "white_and_gold",
+            "formal_regalia",
+            "ornamental",
+            "holy_occasion"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "high_priest_vestment",
+          "label": "High Priest Vestment",
+          "tags": [
+            "high_priest_robes",
+            "religious_ceremony",
+            "ornate_holy",
+            "sacred_vestments"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "cleric",
+            "paladin"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "coronation_robe",
+          "label": "Coronation Robe",
+          "tags": [
+            "coronation_robe",
+            "royal_ceremony",
+            "fur_trim",
+            "crown_occasion",
+            "royal_formal"
+          ],
+          "coverage": "high",
+          "tone": [
+            "gold",
+            "deep"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "noble",
+            "paladin",
+            "cleric"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "ritual_circle_robes",
+          "label": "Ritual Circle Robes",
+          "tags": [
+            "ritual_robes",
+            "ceremonial_circle",
+            "formal_magic",
+            "group_ceremony",
+            "arcane_ceremony"
+          ],
+          "coverage": "high",
+          "tone": [
+            "purple",
+            "white"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "wizard",
+            "cleric",
+            "warlock"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "aristocratic_travel": [
+        {
+          "id": "noble_travel_cloak_set",
+          "label": "Noble Travel Cloak Set",
+          "tags": [
+            "noble_travelwear",
+            "fine_cloak",
+            "tailored_layers",
+            "boots",
+            "gloves",
+            "quality_road"
+          ],
+          "coverage": "high",
+          "tone": [
+            "neutral",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "ambassador_wear",
+          "label": "Ambassador Wear",
+          "tags": [
+            "ambassador_attire",
+            "formal_diplomatic",
+            "neutral_colors",
+            "quality_fabric",
+            "medallion"
+          ],
+          "coverage": "high",
+          "tone": [
+            "neutral",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "noble",
+            "bard",
+            "merchant"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "exile_noble",
+          "label": "Exile Noble Wear",
+          "tags": [
+            "exiled_noble",
+            "fine_but_worn",
+            "reduced_circumstances",
+            "quality_faded",
+            "dignified_poverty"
+          ],
+          "coverage": "high",
+          "tone": [
+            "worn",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "noble",
+            "rogue"
+          ],
+          "suggestivity_level": 0
+        }
+      ]
+    },
+    "cultural_outfits": {
+      "japanese": [
+        {
+          "id": "samurai_armor",
+          "label": "Samurai Armor",
+          "tags": [
+            "samurai_armor",
+            "lamellar",
+            "kabuto",
+            "japanese_armor",
+            "ronin",
+            "full_set"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "metallic"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "shinobi_suit",
+          "label": "Shinobi Suit",
+          "tags": [
+            "shinobi_gi",
+            "ninja_outfit",
+            "dark_cloth",
+            "masked",
+            "stealth_wear"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "rogue",
+            "assassin",
+            "monk"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "miko_robes",
+          "label": "Miko Shrine Robes",
+          "tags": [
+            "miko_robes",
+            "white_haori",
+            "red_hakama",
+            "shinto_shrine",
+            "spiritual_wear"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "red"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "cleric",
+            "shaman",
+            "monk"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "ronin_travel",
+          "label": "Ronin Travel Wear",
+          "tags": [
+            "ronin_clothes",
+            "road_worn_kimono",
+            "weathered_samurai",
+            "masterless_warrior"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "worn",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "rogue",
+            "duelist"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "geisha_fantasy",
+          "label": "Fantasy Geisha Attire",
+          "tags": [
+            "fantasy_geisha",
+            "ornate_kimono",
+            "hair_ornaments",
+            "white_face_paint",
+            "elegant_performer"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "red",
+            "gold"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "bard",
+            "noble"
+          ],
+          "suggestivity_level": 15
+        },
+        {
+          "id": "sumo_wrap",
+          "label": "Sumo Ritual Wrap",
+          "tags": [
+            "sumo_mawashi",
+            "ritual_wrestling_wrap",
+            "minimal_combat_wear",
+            "ceremonial"
+          ],
+          "coverage": "low",
+          "tone": [
+            "white",
+            "gold"
+          ],
+          "gender_bias": "male",
+          "class_bias": [
+            "monk",
+            "fighter",
+            "barbarian"
+          ],
+          "suggestivity_level": 25
+        }
+      ],
+      "chinese_inspired": [
+        {
+          "id": "hanfu_fantasy",
+          "label": "Hanfu Fantasy",
+          "tags": [
+            "hanfu_inspired",
+            "flowing_layers",
+            "long_sleeves",
+            "ornamental_sash",
+            "eastern_court"
+          ],
+          "coverage": "high",
+          "tone": [
+            "warm",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "wuxia_warrior",
+          "label": "Wuxia Warrior Robes",
+          "tags": [
+            "wuxia_robes",
+            "flowing_combat_wear",
+            "martial_arts_fabric",
+            "sash_bound",
+            "elegant_fighter"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "white",
+            "blue"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "monk",
+            "fighter",
+            "rogue"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "imperial_guard",
+          "label": "Imperial Guard Armor",
+          "tags": [
+            "imperial_guard",
+            "chinese_plate",
+            "red_lacquer",
+            "dragon_motifs",
+            "palace_guard"
+          ],
+          "coverage": "high",
+          "tone": [
+            "red",
+            "gold",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "guard",
+            "fighter",
+            "knight"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "court_noble_chinese",
+          "label": "Eastern Court Noble",
+          "tags": [
+            "eastern_court",
+            "ornate_hanfu",
+            "noble_embroidery",
+            "rank_symbols",
+            "formal_eastern"
+          ],
+          "coverage": "high",
+          "tone": [
+            "gold",
+            "deep"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "noble",
+            "merchant",
+            "bard"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "desert": [
+        {
+          "id": "desert_nomad_wraps",
+          "label": "Desert Nomad Wraps",
+          "tags": [
+            "desert_clothing",
+            "head_wrap",
+            "loose_fabric",
+            "sand_worn",
+            "nomad",
+            "sun_protection"
+          ],
+          "coverage": "high",
+          "tone": [
+            "earthy",
+            "warm"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "desert_warrior",
+          "label": "Desert Warrior Gear",
+          "tags": [
+            "desert_warrior",
+            "lightweight_armor",
+            "sand_worn_protection",
+            "scimitar_ready",
+            "arid_combat"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "earthy",
+            "worn"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "ranger",
+            "barbarian"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "desert_dancer",
+          "label": "Desert Dancer Costume",
+          "tags": [
+            "desert_dancer",
+            "coin_veil",
+            "flowing_silks",
+            "hip_scarves",
+            "dance_costume"
+          ],
+          "coverage": "low",
+          "tone": [
+            "warm",
+            "gold"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "bard"
+          ],
+          "suggestivity_level": 30
+        },
+        {
+          "id": "bedouin_robes",
+          "label": "Bedouin Robes",
+          "tags": [
+            "bedouin_robes",
+            "flowing_layers",
+            "face_wrap",
+            "desert_dignity",
+            "nomad_noble"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "merchant",
+            "noble",
+            "ranger"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "egyptian_fantasy": [
+        {
+          "id": "pharaonic_regalia",
+          "label": "Pharaonic Regalia",
+          "tags": [
+            "egyptian_regalia",
+            "gold",
+            "linen",
+            "ornate_collar",
+            "ancient_fantasy",
+            "nemes_headdress"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "gold",
+            "white"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "temple_priestess",
+          "label": "Temple Priestess",
+          "tags": [
+            "temple_priestess",
+            "white_linen",
+            "gold_collar",
+            "sacred_oils",
+            "ceremonial"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "white",
+            "gold"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "cleric",
+            "paladin"
+          ],
+          "suggestivity_level": 15
+        },
+        {
+          "id": "pharaoh_warrior",
+          "label": "Pharaoh Warrior",
+          "tags": [
+            "pharaoh_armor",
+            "golden_plate",
+            "khopesh_ready",
+            "divine_warrior",
+            "desert_king"
+          ],
+          "coverage": "high",
+          "tone": [
+            "gold",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "paladin",
+            "fighter",
+            "knight"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "desert_mage",
+          "label": "Desert Sand Mage",
+          "tags": [
+            "sand_mage",
+            "wrapped_robes",
+            "arcane_desert",
+            "minimal_hieroglyphics",
+            "ancient_magic"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "gold",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "wizard",
+            "sorcerer",
+            "warlock"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "greco_roman_fantasy": [
+        {
+          "id": "hoplite_fantasy_armor",
+          "label": "Hoplite Fantasy Armor",
+          "tags": [
+            "hoplite_armor",
+            "bronze_plate",
+            "crested_helmet",
+            "greek_fantasy",
+            "phalanx"
+          ],
+          "coverage": "high",
+          "tone": [
+            "bronze",
+            "red"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "spartan_warrior",
+          "label": "Spartan Warrior",
+          "tags": [
+            "spartan_armor",
+            "red_cloak",
+            "bronze_plate",
+            "minimal_armor",
+            "warrior_discipline"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "red",
+            "bronze"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "barbarian",
+            "monk"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "roman_senator",
+          "label": "Roman Senator Toga",
+          "tags": [
+            "roman_toga",
+            "purple_stripe",
+            "patrician_wear",
+            "political_formal",
+            "dignified"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "purple"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "noble",
+            "scholar",
+            "bard"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "vestal_robes",
+          "label": "Vestal Priest Robes",
+          "tags": [
+            "vestal_robes",
+            "sacred_white",
+            "flame_keeper",
+            "religious_roman",
+            "ceremonial_priestess"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "cleric",
+            "paladin"
+          ],
+          "suggestivity_level": 10
+        }
+      ],
+      "nordic": [
+        {
+          "id": "nordic_armor",
+          "label": "Nordic Armor",
+          "tags": [
+            "viking_armor",
+            "fur_trim",
+            "leather",
+            "nordic",
+            "weathered_metal",
+            "horn_optional"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "worn"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "shieldmaiden",
+          "label": "Shieldmaiden Armor",
+          "tags": [
+            "shieldmaiden",
+            "norse_female_warrior",
+            "chain_and_leather",
+            "valkyrie_style"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "metallic",
+            "worn"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "fighter",
+            "barbarian",
+            "paladin"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "berserker_furs",
+          "label": "Berserker Furs",
+          "tags": [
+            "berserker",
+            "animal_hide",
+            "bear_pelt",
+            "half_naked_warrior",
+            "ritual_war_paint"
+          ],
+          "coverage": "low",
+          "tone": [
+            "dark",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "barbarian",
+            "fighter"
+          ],
+          "suggestivity_level": 20
+        },
+        {
+          "id": "völva_robes",
+          "label": "Völva Seer Robes",
+          "tags": [
+            "völva_robes",
+            "norse_seer",
+            "rune_marked",
+            "staff_companion",
+            "mystic_nordic"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "blue"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "shaman",
+            "druid",
+            "wizard"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "mesoamerican": [
+        {
+          "id": "aztec_warrior",
+          "label": "Aztec Eagle Warrior",
+          "tags": [
+            "aztec_armor",
+            "feathers",
+            "gold",
+            "ritual",
+            "obsidian_weapon",
+            "eagle_headdress"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "gold",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "jaguar_warrior",
+          "label": "Jaguar Warrior",
+          "tags": [
+            "jaguar_suit",
+            "spotted_hide",
+            "mesoamerican_warrior",
+            "ritual_combat_wear"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "earthy",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "barbarian",
+            "ranger"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "tlaloc_priest",
+          "label": "Rain God Priest",
+          "tags": [
+            "rain_priest",
+            "blue_painted",
+            "ritual_headdress",
+            "mesoamerican_ceremony",
+            "jade_jewelry"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "blue",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "cleric",
+            "shaman"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "quetzal_dancer",
+          "label": "Quetzal Dancer",
+          "tags": [
+            "quetzal_dancer",
+            "feather_costume",
+            "ceremonial_dance",
+            "bright_feathers",
+            "ritual"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "bright",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "bard",
+            "shaman"
+          ],
+          "suggestivity_level": 15
+        }
+      ],
+      "celtic": [
+        {
+          "id": "celtic_druid_wear",
+          "label": "Celtic Druid Wear",
+          "tags": [
+            "celtic_druid",
+            "wool_cloak",
+            "torc",
+            "forest_robes",
+            "nature_symbols",
+            "woad"
+          ],
+          "coverage": "high",
+          "tone": [
+            "green",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "celtic_warrior",
+          "label": "Celtic Warrior",
+          "tags": [
+            "celtic_warrior",
+            "blue_woad_paint",
+            "iron_armor",
+            "plaid_cloak",
+            "fierce_barbarian"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "blue",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "barbarian",
+            "fighter",
+            "druid"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "bard_of_the_moors",
+          "label": "Bard of the Moors",
+          "tags": [
+            "celtic_bard",
+            "harp_or_pipes",
+            "colorful_cloak",
+            "traveler_performer",
+            "knot_patterns"
+          ],
+          "coverage": "high",
+          "tone": [
+            "earthy",
+            "warm"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "bard"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "celtic_queen",
+          "label": "Celtic Queen Attire",
+          "tags": [
+            "celtic_queen",
+            "torcs_and_gold",
+            "command_presence",
+            "regal_warrior_woman",
+            "iron_age_queen"
+          ],
+          "coverage": "high",
+          "tone": [
+            "gold",
+            "earthy"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "noble",
+            "paladin",
+            "barbarian"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "slavic_pagan": [
+        {
+          "id": "slavic_ritual_layers",
+          "label": "Slavic Ritual Layers",
+          "tags": [
+            "slavic_ritual",
+            "embroidered_layers",
+            "folk_pagan",
+            "amulets",
+            "vyshyvanka"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "red"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "witch_of_the_forest",
+          "label": "Forest Witch Wear",
+          "tags": [
+            "leshy_witch",
+            "mushroom_crown",
+            "forest_spirit_clothes",
+            "slavic_dark_magic"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "druid",
+            "warlock",
+            "shaman"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "bylina_hero",
+          "label": "Bylina Hero Armor",
+          "tags": [
+            "bylina_armor",
+            "russian_plate",
+            "orthodox_cross",
+            "eastern_warrior",
+            "folk_hero"
+          ],
+          "coverage": "high",
+          "tone": [
+            "gold",
+            "metallic"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "paladin",
+            "fighter",
+            "knight"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "slavic_village_girl",
+          "label": "Slavic Village Festive",
+          "tags": [
+            "slavic_festive",
+            "kokoshnik",
+            "embroidered_dress",
+            "folk_festival",
+            "village_beauty"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "red"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "villager",
+            "bard"
+          ],
+          "suggestivity_level": 10
+        }
+      ],
+      "islander": [
+        {
+          "id": "islander_ceremonial_wear",
+          "label": "Islander Ceremonial Wear",
+          "tags": [
+            "islander_ceremonial",
+            "shell_jewelry",
+            "woven_fabric",
+            "tropical_fantasy",
+            "lei"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "warm",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "sea_warrior",
+          "label": "Sea Warrior",
+          "tags": [
+            "sea_warrior",
+            "shark_tooth_armor",
+            "wave_tattoos",
+            "coral_jewelry",
+            "island_fighter"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "earthy",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "barbarian",
+            "ranger"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "tiki_shaman",
+          "label": "Tiki Shaman Robes",
+          "tags": [
+            "tiki_shaman",
+            "carved_mask",
+            "ritual_robes",
+            "island_spirit",
+            "primitive_divine"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "earthy",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "shaman",
+            "druid",
+            "cleric"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "hula_ritual",
+          "label": "Hula Ritual Dance Wear",
+          "tags": [
+            "hula_ritual",
+            "grass_skirt",
+            "flower_lei",
+            "sacred_movement",
+            "island_dance"
+          ],
+          "coverage": "low",
+          "tone": [
+            "warm",
+            "green"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "bard",
+            "shaman"
+          ],
+          "suggestivity_level": 20
+        }
+      ]
+    },
+    "ritual_outfits": {
+      "holy": [
+        {
+          "id": "temple_ceremony_robes",
+          "label": "Temple Ceremony Robes",
+          "tags": [
+            "temple_robes",
+            "ceremonial_white",
+            "gold_trim",
+            "sacred_layers",
+            "holy_vestment"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "high_cleric_formal",
+          "label": "High Cleric Formal",
+          "tags": [
+            "high_cleric_formal",
+            "layers_of_holy_cloth",
+            "bishop_attire",
+            "sacred_authority"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "cleric",
+            "paladin"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "sunpriest_robes",
+          "label": "Sunpriest Robes",
+          "tags": [
+            "sun_priest",
+            "radiant_yellow_gold",
+            "dawn_ceremony",
+            "solar_holy_symbol",
+            "rising_sun"
+          ],
+          "coverage": "high",
+          "tone": [
+            "gold",
+            "white"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "cleric",
+            "paladin"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "inquisitor_vestment",
+          "label": "Inquisitor Vestment",
+          "tags": [
+            "inquisitor",
+            "dark_holy",
+            "austere_vestment",
+            "truth_seeker",
+            "stern_clergy"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "white"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "paladin",
+            "cleric"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "acolyte_simple",
+          "label": "Acolyte Simple Robes",
+          "tags": [
+            "acolyte_robes",
+            "initiate_holy",
+            "simple_cloth",
+            "service_wear",
+            "humble_faith"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "neutral"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "cleric",
+            "monk"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "healing_sister",
+          "label": "Healing Order Robes",
+          "tags": [
+            "healer_robes",
+            "white_with_red_cross",
+            "mercy_order",
+            "combat_medic_robes"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "red"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "cleric",
+            "paladin"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "occult": [
+        {
+          "id": "occult_ritual_robes",
+          "label": "Occult Ritual Robes",
+          "tags": [
+            "occult_robes",
+            "dark_layers",
+            "sigils",
+            "ritual_clothing",
+            "velvet_optional"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "purple"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "blood_mage_vestment",
+          "label": "Blood Mage Vestment",
+          "tags": [
+            "blood_mage_robes",
+            "red_stained",
+            "dark_ritual",
+            "crimson_fabric",
+            "power_veins"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "red"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "bloodmage",
+            "warlock",
+            "necromancer"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "summoner_circle_robe",
+          "label": "Summoner Circle Robe",
+          "tags": [
+            "summoner_robes",
+            "ritual_circle",
+            "glowing_sigils",
+            "pentagram_border",
+            "arcane_invocation"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "purple"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "summoner",
+            "warlock",
+            "wizard"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "dark_cultist",
+          "label": "Dark Cultist Robes",
+          "tags": [
+            "cultist_robes",
+            "hood_shadowed",
+            "sinister_simple",
+            "order_of_shadows",
+            "plain_dark"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "warlock",
+            "necromancer"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "coven_witch_robes",
+          "label": "Coven Witch Robes",
+          "tags": [
+            "witch_coven",
+            "layered_dark_fabric",
+            "star_and_moon_trim",
+            "potion_stained",
+            "familiar_companion"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "purple"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "warlock",
+            "druid",
+            "shaman"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "nature": [
+        {
+          "id": "grove_ritual_garments",
+          "label": "Grove Ritual Garments",
+          "tags": [
+            "grove_ritual",
+            "leaf_adornments",
+            "vine_woven",
+            "nature_ceremony",
+            "flower_crown"
+          ],
+          "coverage": "high",
+          "tone": [
+            "green",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "wildshaper_robes",
+          "label": "Wildshaper Robes",
+          "tags": [
+            "wildshaper",
+            "animal_pelt_trim",
+            "nature_magic",
+            "transformation_ready",
+            "bark_buttons"
+          ],
+          "coverage": "high",
+          "tone": [
+            "earthy",
+            "green"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "druid",
+            "ranger",
+            "shaman"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "harvest_celebration",
+          "label": "Harvest Celebration Ritual",
+          "tags": [
+            "harvest_ritual",
+            "autumn_colors",
+            "sheaf_crown",
+            "fertility_ceremony",
+            "village_sacred"
+          ],
+          "coverage": "high",
+          "tone": [
+            "warm",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "druid",
+            "cleric",
+            "shaman"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "spring_ritual",
+          "label": "Spring Rite Garb",
+          "tags": [
+            "spring_ritual",
+            "flower_crown",
+            "white_linen",
+            "rebirth_ceremony",
+            "new_growth"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "white",
+            "green"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "druid",
+            "cleric"
+          ],
+          "suggestivity_level": 10
+        }
+      ],
+      "tribal": [
+        {
+          "id": "bone_mask_ritual_wear",
+          "label": "Bone Mask Ritual Wear",
+          "tags": [
+            "bone_mask_ritual",
+            "feathers",
+            "body_wrappings",
+            "tribal_ceremonial",
+            "shaman_call"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "bone",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "war_paint_ceremony",
+          "label": "War Paint Ceremony",
+          "tags": [
+            "war_paint",
+            "body_markings",
+            "pre_battle_ritual",
+            "tribal_marks",
+            "warrior_blessing"
+          ],
+          "coverage": "low",
+          "tone": [
+            "dark",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "barbarian",
+            "shaman",
+            "fighter"
+          ],
+          "suggestivity_level": 25
+        },
+        {
+          "id": "ancestor_speaking",
+          "label": "Ancestor Speaking Robes",
+          "tags": [
+            "ancestor_ritual",
+            "spirit_communication",
+            "ash_gray_fabric",
+            "bone_decorations"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "gray",
+            "bone"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "shaman",
+            "druid",
+            "cleric"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "totemic_full",
+          "label": "Totemic Full Costume",
+          "tags": [
+            "totem_costume",
+            "full_animal_spirit",
+            "shaman_transformation",
+            "ritual_full_body",
+            "sacred_beast"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "earthy",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "shaman",
+            "druid",
+            "barbarian"
+          ],
+          "suggestivity_level": 0
+        }
+      ]
+    },
+    "pirate_outfits": {
+      "captain": [
+        {
+          "id": "pirate_captain_coat",
+          "label": "Pirate Captain Coat",
+          "tags": [
+            "pirate_captain",
+            "long_coat",
+            "belt",
+            "boots",
+            "tricorn_hat",
+            "sea_worn",
+            "commanding"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "worn"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "corsair_lady",
+          "label": "Corsair Lady Captain",
+          "tags": [
+            "corsair_captain",
+            "revealing_coat",
+            "feminine_pirate",
+            "bold_dress_and_coat",
+            "sea_queen"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "dark",
+            "warm"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "rogue",
+            "fighter",
+            "bard"
+          ],
+          "suggestivity_level": 20
+        },
+        {
+          "id": "admiral_formal",
+          "label": "Admiral Formal",
+          "tags": [
+            "pirate_admiral",
+            "elaborate_coat",
+            "gold_epaulettes",
+            "formal_sea",
+            "naval_prestige"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "noble",
+            "merchant"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "dread_captain",
+          "label": "Dread Pirate Captain",
+          "tags": [
+            "dread_pirate",
+            "feared_captain",
+            "dramatic_coat",
+            "skull_motifs",
+            "dark_naval"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "rogue",
+            "fighter",
+            "warlock"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "sailor": [
+        {
+          "id": "rogue_sailor_wear",
+          "label": "Rogue Sailor Wear",
+          "tags": [
+            "pirate_clothing",
+            "loose_shirt",
+            "sash",
+            "boots",
+            "rolled_sleeves",
+            "sea_salt"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "worn",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "deckhand_practical",
+          "label": "Deckhand Practical",
+          "tags": [
+            "deckhand",
+            "canvas_pants",
+            "rope_belt",
+            "weathered_shirt",
+            "barefoot_option"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "worn",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "sailor",
+            "rogue"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "sea_raider",
+          "label": "Sea Raider Gear",
+          "tags": [
+            "sea_raider",
+            "light_armor_pirate",
+            "boarding_axes",
+            "aggressive",
+            "quick_strike"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "worn",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "fighter",
+            "barbarian",
+            "rogue"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "quartermaster",
+          "label": "Quartermaster Wear",
+          "tags": [
+            "quartermaster_clothes",
+            "practical_officer",
+            "organized_pouches",
+            "sea_veteran"
+          ],
+          "coverage": "high",
+          "tone": [
+            "worn",
+            "neutral"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "merchant",
+            "rogue",
+            "fighter"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "sea_witch": [
+        {
+          "id": "sea_witch_garb",
+          "label": "Sea Witch Garb",
+          "tags": [
+            "sea_witch",
+            "flowing_dark_fabric",
+            "shell_jewelry",
+            "wet_look",
+            "wave_motifs"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "dark",
+            "blue"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "siren_court",
+          "label": "Siren Court Robes",
+          "tags": [
+            "siren_robes",
+            "aquatic_fantasy",
+            "flowing_blue_green",
+            "hypnotic",
+            "sea_enchantress"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "blue",
+            "green"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "warlock",
+            "bard",
+            "sorcerer"
+          ],
+          "suggestivity_level": 25
+        },
+        {
+          "id": "kraken_cultist",
+          "label": "Kraken Cultist Robes",
+          "tags": [
+            "kraken_cult",
+            "deep_dark_robes",
+            "tentacle_motifs",
+            "abyssal_sea",
+            "dark_devotion"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "blue"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "warlock",
+            "cleric"
+          ],
+          "suggestivity_level": 0
+        }
+      ]
+    },
+    "steampunk_outfits": {
+      "engineer": [
+        {
+          "id": "steampunk_engineer",
+          "label": "Steampunk Engineer",
+          "tags": [
+            "steampunk",
+            "goggles",
+            "leather_straps",
+            "gear_mechanisms",
+            "tool_belt",
+            "practical"
+          ],
+          "coverage": "high",
+          "tone": [
+            "brown",
+            "metallic"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "master_tinker",
+          "label": "Master Tinker",
+          "tags": [
+            "master_tinker",
+            "elaborate_gadgets",
+            "many_pockets",
+            "precision_tools",
+            "inventor_look"
+          ],
+          "coverage": "high",
+          "tone": [
+            "brown",
+            "metallic"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "artificer",
+            "alchemist"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "coal_stoker",
+          "label": "Coal Stoker Wear",
+          "tags": [
+            "coal_stoker",
+            "soot_covered",
+            "heavy_canvas",
+            "work_goggles",
+            "industrial"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "worn"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "artisan",
+            "artificer"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "aristocrat": [
+        {
+          "id": "steampunk_aristocrat",
+          "label": "Steampunk Aristocrat",
+          "tags": [
+            "steampunk_fashion",
+            "corset_or_tailcoat",
+            "top_hat",
+            "ornate_gears",
+            "elegant_steam"
+          ],
+          "coverage": "high",
+          "tone": [
+            "brown",
+            "gold"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "steam_countess",
+          "label": "Steam Countess",
+          "tags": [
+            "steam_countess",
+            "bustle_dress",
+            "clockwork_jewelry",
+            "mechanical_parasol",
+            "elegant_industrial"
+          ],
+          "coverage": "high",
+          "tone": [
+            "warm",
+            "gold"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "noble",
+            "merchant",
+            "bard"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "gentleman_inventor",
+          "label": "Gentleman Inventor",
+          "tags": [
+            "gentleman_inventor",
+            "fine_coat",
+            "mechanical_monocle",
+            "gloves",
+            "top_hat",
+            "brass"
+          ],
+          "coverage": "high",
+          "tone": [
+            "brown",
+            "gold"
+          ],
+          "gender_bias": "male",
+          "class_bias": [
+            "artificer",
+            "noble",
+            "scholar"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "adventurer": [
+        {
+          "id": "steampunk_adventurer",
+          "label": "Steampunk Adventurer",
+          "tags": [
+            "steampunk_adventurer",
+            "travel_gear",
+            "leather_harness",
+            "gadget_belt",
+            "explorer"
+          ],
+          "coverage": "high",
+          "tone": [
+            "brown",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "airship_pilot",
+          "label": "Airship Pilot",
+          "tags": [
+            "airship_pilot",
+            "goggles",
+            "flight_jacket",
+            "altitude_gear",
+            "sky_adventurer"
+          ],
+          "coverage": "high",
+          "tone": [
+            "brown",
+            "worn"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "ranger",
+            "rogue",
+            "artificer"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "steam_ranger",
+          "label": "Steam Ranger",
+          "tags": [
+            "steam_ranger",
+            "practical_steampunk",
+            "wilderness_gadgets",
+            "mechanical_bow",
+            "nature_and_tech"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "brown",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "ranger",
+            "artificer"
+          ],
+          "suggestivity_level": 0
+        }
+      ]
+    },
+    "gothic_outfits": {
+      "noble": [
+        {
+          "id": "gothic_noble",
+          "label": "Gothic Noble",
+          "tags": [
+            "gothic_fashion",
+            "black_velvet",
+            "lace",
+            "dark_elegance",
+            "ornate",
+            "aristocratic_dark"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "purple"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "vampire_lord",
+          "label": "Vampire Lord Attire",
+          "tags": [
+            "vampire_lord",
+            "deep_crimson_cravat",
+            "black_coat",
+            "fanged_nobility",
+            "undead_elegance"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "red"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "warlock",
+            "noble",
+            "necromancer"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "gothic_bride",
+          "label": "Gothic Bride",
+          "tags": [
+            "gothic_bride",
+            "black_wedding_gown",
+            "dark_veil",
+            "funeral_wedding",
+            "dramatic_dark"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "white"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "noble",
+            "cleric",
+            "warlock"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "dark_count",
+          "label": "Dark Count Formal",
+          "tags": [
+            "dark_count",
+            "black_doublet",
+            "silver_chain",
+            "aristocratic_menace",
+            "refined_evil"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "silver"
+          ],
+          "gender_bias": "male",
+          "class_bias": [
+            "noble",
+            "warlock",
+            "necromancer"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "mourning": [
+        {
+          "id": "mourning_garb",
+          "label": "Mourning Garb",
+          "tags": [
+            "mourning_clothes",
+            "black_veil",
+            "somber_layers",
+            "dark_formalwear",
+            "grief_expression"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "widow_mourning",
+          "label": "Widow Mourning Wear",
+          "tags": [
+            "widow_mourning",
+            "full_black",
+            "face_veil",
+            "tragic_finery",
+            "grief_stage"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "noble",
+            "cleric"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "death_priest",
+          "label": "Death Priest Robes",
+          "tags": [
+            "death_priest",
+            "black_robes",
+            "white_bone_trim",
+            "psychopomp",
+            "death_god_servant"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "white"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "cleric",
+            "warlock",
+            "necromancer"
+          ],
+          "suggestivity_level": 0
+        }
+      ],
+      "occult": [
+        {
+          "id": "dark_priestess",
+          "label": "Dark Priestess",
+          "tags": [
+            "dark_robe",
+            "ritual_clothing",
+            "occult",
+            "lace_and_sigils",
+            "forbidden_faith"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "purple"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "witch_queen",
+          "label": "Witch Queen Robes",
+          "tags": [
+            "witch_queen",
+            "elaborate_dark_robe",
+            "blood_moon_symbols",
+            "powerful_occult"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "red",
+            "purple"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "warlock",
+            "wizard",
+            "necromancer"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "gothic_alchemist",
+          "label": "Gothic Alchemist",
+          "tags": [
+            "gothic_alchemist",
+            "vials_and_runes",
+            "dark_practical",
+            "sinister_science",
+            "occult_lab"
+          ],
+          "coverage": "high",
+          "tone": [
+            "dark",
+            "brown"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "alchemist",
+            "warlock",
+            "artificer"
+          ],
+          "suggestivity_level": 0
+        }
+      ]
+    },
+    "tribal_outfits": {
+      "primal_fur": [
+        {
+          "id": "primal_fur_harness",
+          "label": "Primal Fur Harness",
+          "tags": [
+            "fur_harness",
+            "primitive_armor",
+            "tribal_straps",
+            "wild",
+            "animal_pelt"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "earthy",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "bear_clan_warrior",
+          "label": "Bear Clan Warrior",
+          "tags": [
+            "bear_clan",
+            "bear_pelt_cloak",
+            "painted_face",
+            "primitive_warrior",
+            "totem_bear"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "dark",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "barbarian",
+            "shaman",
+            "fighter"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "winter_shaman",
+          "label": "Winter Shaman Furs",
+          "tags": [
+            "winter_shaman",
+            "heavy_furs",
+            "spirit_bones",
+            "cold_magic",
+            "northern_seer"
+          ],
+          "coverage": "high",
+          "tone": [
+            "white",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "shaman",
+            "druid"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "primal_female",
+          "label": "Primal Huntress",
+          "tags": [
+            "primal_huntress",
+            "fur_bikini",
+            "body_paint",
+            "wild_woman",
+            "nature_born"
+          ],
+          "coverage": "low",
+          "tone": [
+            "earthy",
+            "dark"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "barbarian",
+            "ranger"
+          ],
+          "suggestivity_level": 35
+        }
+      ],
+      "jungle_tribal": [
+        {
+          "id": "jungle_warrior_wear",
+          "label": "Jungle Warrior Wear",
+          "tags": [
+            "jungle_tribal",
+            "feathered_straps",
+            "woven_cloth",
+            "minimal_armor",
+            "battle_ready"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "earthy",
+            "green"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "amazon_warrior",
+          "label": "Amazon Warrior",
+          "tags": [
+            "amazon_armor",
+            "minimal_plate",
+            "jungle_fighter",
+            "fierce_woman",
+            "war_cry"
+          ],
+          "coverage": "low",
+          "tone": [
+            "earthy",
+            "green"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "fighter",
+            "barbarian",
+            "ranger"
+          ],
+          "suggestivity_level": 25
+        },
+        {
+          "id": "jungle_shaman",
+          "label": "Jungle Shaman",
+          "tags": [
+            "jungle_shaman",
+            "plant_decorated",
+            "bone_staff",
+            "tribal_ritual",
+            "poison_pouches"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "green",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "shaman",
+            "druid"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "jungle_scout",
+          "label": "Jungle Scout",
+          "tags": [
+            "jungle_scout",
+            "camouflage_leaf",
+            "light_straps",
+            "minimal_but_functional",
+            "hunter"
+          ],
+          "coverage": "low",
+          "tone": [
+            "green",
+            "earthy"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "ranger",
+            "rogue"
+          ],
+          "suggestivity_level": 15
+        }
+      ],
+      "bone_ritual": [
+        {
+          "id": "bone_ritual_wrappings",
+          "label": "Bone Ritual Wrappings",
+          "tags": [
+            "bone_wrappings",
+            "ritual_bones",
+            "dark_tribal",
+            "body_wraps",
+            "necromantic_tribal"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "bone",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "death_caller",
+          "label": "Death Caller Robes",
+          "tags": [
+            "death_caller",
+            "bone_necklace",
+            "skull_crown",
+            "tribal_necromancer",
+            "spirit_speaker"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "bone",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "shaman",
+            "necromancer",
+            "warlock"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "bone_dancer",
+          "label": "Bone Dancer Ritual",
+          "tags": [
+            "bone_dancer",
+            "rattling_bones",
+            "ritual_dance_wear",
+            "spirit_invocation",
+            "tribal_ceremony"
+          ],
+          "coverage": "low",
+          "tone": [
+            "bone",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "shaman",
+            "bard"
+          ],
+          "suggestivity_level": 15
+        }
+      ],
+      "feathered": [
+        {
+          "id": "feather_cape_harness",
+          "label": "Feather Cape Harness",
+          "tags": [
+            "feather_cape",
+            "tribal_harness",
+            "bird_motifs",
+            "ceremonial_wildwear"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "earthy",
+            "bright"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 0
+        },
+        {
+          "id": "phoenix_dancer",
+          "label": "Phoenix Dancer Costume",
+          "tags": [
+            "phoenix_dancer",
+            "fire_feathers",
+            "ritual_dancer",
+            "flame_colors",
+            "sacred_bird"
+          ],
+          "coverage": "low",
+          "tone": [
+            "red",
+            "gold",
+            "warm"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "bard",
+            "shaman"
+          ],
+          "suggestivity_level": 20
+        },
+        {
+          "id": "thunder_bird_chief",
+          "label": "Thunderbird Chief",
+          "tags": [
+            "thunderbird_warrior",
+            "eagle_headdress",
+            "chief_armor",
+            "great_feathers",
+            "tribal_leader"
+          ],
+          "coverage": "high",
+          "tone": [
+            "earthy",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "shaman",
+            "barbarian",
+            "fighter"
+          ],
+          "suggestivity_level": 0
+        }
+      ]
+    },
+    "sexy_fantasy": {
+      "bikini_armor": [
+        {
+          "id": "chainmail_bikini",
+          "label": "Chainmail Bikini",
+          "tags": [
+            "chainmail_bikini",
+            "fantasy_bikini_armor",
+            "revealing_armor",
+            "metal_rings"
+          ],
+          "coverage": "low",
+          "tone": [
+            "metallic",
+            "cold"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 40
+        },
+        {
+          "id": "scale_bikini_armor",
+          "label": "Scale Bikini Armor",
+          "tags": [
+            "scale_bikini_armor",
+            "overlapping_scales",
+            "fantasy_protection",
+            "minimal_coverage"
+          ],
+          "coverage": "low",
+          "tone": [
+            "metallic"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 40
+        },
+        {
+          "id": "leather_bikini_armor",
+          "label": "Leather Bikini Armor",
+          "tags": [
+            "leather_bikini_armor",
+            "minimal_leather",
+            "barely_protection",
+            "fantasy_warrior"
+          ],
+          "coverage": "low",
+          "tone": [
+            "dark",
+            "earthy"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 40
+        },
+        {
+          "id": "enchanted_ribbon_armor",
+          "label": "Enchanted Ribbon Armor",
+          "tags": [
+            "magic_ribbon_armor",
+            "floating_cloth",
+            "arcane_protection",
+            "minimal_glowing"
+          ],
+          "coverage": "low",
+          "tone": [
+            "purple",
+            "blue"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "sorcerer",
+            "wizard",
+            "warlock"
+          ],
+          "suggestivity_level": 45
+        },
+        {
+          "id": "celestial_bikini",
+          "label": "Celestial Bikini Armor",
+          "tags": [
+            "celestial_bikini",
+            "holy_minimal",
+            "divine_barely_there",
+            "angelic_protection"
+          ],
+          "coverage": "low",
+          "tone": [
+            "white",
+            "gold"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "paladin",
+            "cleric"
+          ],
+          "suggestivity_level": 45
+        }
+      ],
+      "revealing_armor": [
+        {
+          "id": "revealing_armor_set",
+          "label": "Revealing Armor Set",
+          "tags": [
+            "revealing_armor",
+            "fantasy_plate",
+            "minimal_protection",
+            "stylized_armor",
+            "sexy_warrior"
+          ],
+          "coverage": "low",
+          "tone": [
+            "metallic"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 35
+        },
+        {
+          "id": "cutout_plate",
+          "label": "Cutout Plate Armor",
+          "tags": [
+            "cutout_plate",
+            "strategic_holes",
+            "fantasy_plate",
+            "revealing_metal",
+            "decorative_armor"
+          ],
+          "coverage": "low",
+          "tone": [
+            "metallic"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 40
+        },
+        {
+          "id": "open_back_armor",
+          "label": "Open Back Armor",
+          "tags": [
+            "open_back_plate",
+            "bare_back",
+            "fantasy_protection",
+            "revealing_rear"
+          ],
+          "coverage": "low",
+          "tone": [
+            "metallic"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 35
+        },
+        {
+          "id": "thong_plate",
+          "label": "Thong Plate Armor",
+          "tags": [
+            "thong_plate",
+            "minimal_lower_armor",
+            "barely_protected",
+            "seductive_warrior"
+          ],
+          "coverage": "low",
+          "tone": [
+            "metallic"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 50
+        }
+      ],
+      "dancer": [
+        {
+          "id": "fantasy_dancer_outfit",
+          "label": "Fantasy Dancer Outfit",
+          "tags": [
+            "belly_dancer",
+            "jewelry",
+            "flowing_silk",
+            "revealing",
+            "dance_costume",
+            "coins"
+          ],
+          "coverage": "low",
+          "tone": [
+            "warm",
+            "gold"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "bard"
+          ],
+          "suggestivity_level": 35
+        },
+        {
+          "id": "fire_dancer",
+          "label": "Fire Dancer Outfit",
+          "tags": [
+            "fire_dancer",
+            "flame_colors",
+            "revealing_dance",
+            "heat_resistant_minimal",
+            "fire_performer"
+          ],
+          "coverage": "low",
+          "tone": [
+            "red",
+            "gold",
+            "warm"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "bard",
+            "sorcerer"
+          ],
+          "suggestivity_level": 40
+        },
+        {
+          "id": "shadow_dancer",
+          "label": "Shadow Dancer",
+          "tags": [
+            "shadow_dancer",
+            "dark_silk",
+            "barely_there",
+            "mysterious_performer",
+            "smoke_and_veils"
+          ],
+          "coverage": "low",
+          "tone": [
+            "dark",
+            "purple"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "bard",
+            "rogue"
+          ],
+          "suggestivity_level": 40
+        },
+        {
+          "id": "celestial_dancer",
+          "label": "Celestial Dancer",
+          "tags": [
+            "celestial_dancer",
+            "divine_silk",
+            "floating_veils",
+            "holy_performance",
+            "angelic_minimal"
+          ],
+          "coverage": "low",
+          "tone": [
+            "white",
+            "gold"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "bard",
+            "cleric"
+          ],
+          "suggestivity_level": 40
+        }
+      ],
+      "courtesan": [
+        {
+          "id": "fantasy_courtesan_attire",
+          "label": "Fantasy Courtesan Attire",
+          "tags": [
+            "courtesan_clothing",
+            "luxury_fabric",
+            "revealing_layers",
+            "ornamental_jewelry",
+            "high_end"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "warm",
+            "gold"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 35
+        },
+        {
+          "id": "elven_courtesan",
+          "label": "Elven Courtesan",
+          "tags": [
+            "elven_courtesan",
+            "sheer_silk",
+            "nature_jewelry",
+            "elegant_barely_there",
+            "elven_seduction"
+          ],
+          "coverage": "low",
+          "tone": [
+            "green",
+            "gold"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "noble",
+            "bard"
+          ],
+          "suggestivity_level": 45
+        },
+        {
+          "id": "dark_courtesan",
+          "label": "Dark Courtesan",
+          "tags": [
+            "dark_courtesan",
+            "black_lace",
+            "revealing_dark",
+            "seduction_in_shadow",
+            "elite_company"
+          ],
+          "coverage": "low",
+          "tone": [
+            "dark",
+            "purple"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "warlock",
+            "rogue"
+          ],
+          "suggestivity_level": 45
+        },
+        {
+          "id": "noble_escort",
+          "label": "Noble Escort Finery",
+          "tags": [
+            "noble_escort",
+            "expensive_revealing",
+            "jeweled",
+            "high_society_seduction",
+            "formal_sensual"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "gold",
+            "warm"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 35
+        }
+      ],
+      "seductive_ritual": [
+        {
+          "id": "seductive_ritual_veil",
+          "label": "Seductive Ritual Veil",
+          "tags": [
+            "ritual_veil_outfit",
+            "sheer_layers",
+            "sigils",
+            "bare_skin_displayed",
+            "sacred_and_sensual"
+          ],
+          "coverage": "low",
+          "tone": [
+            "purple",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 45
+        },
+        {
+          "id": "succubus_garb",
+          "label": "Succubus Garb",
+          "tags": [
+            "succubus_outfit",
+            "infernal_barely_there",
+            "dark_lace",
+            "demonic_seduction",
+            "wing_harness"
+          ],
+          "coverage": "low",
+          "tone": [
+            "dark",
+            "red"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "warlock",
+            "sorcerer"
+          ],
+          "suggestivity_level": 50
+        },
+        {
+          "id": "dark_ritual_barely",
+          "label": "Dark Ritual Bare",
+          "tags": [
+            "dark_ritual_minimal",
+            "occult_body_paint",
+            "sigil_covered_skin",
+            "ritual_offering"
+          ],
+          "coverage": "low",
+          "tone": [
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "warlock",
+            "necromancer"
+          ],
+          "suggestivity_level": 55
+        }
+      ],
+      "demon_court": [
+        {
+          "id": "demon_noble_regalia",
+          "label": "Demon Noble Regalia",
+          "tags": [
+            "demon_court",
+            "ornate_dark",
+            "luxury_dark_fabric",
+            "infernal",
+            "revealing_noble"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "dark",
+            "red"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 30
+        },
+        {
+          "id": "archdemon_consort",
+          "label": "Archdemon Consort",
+          "tags": [
+            "archdemon_consort",
+            "dark_luxury",
+            "revealing_infernal",
+            "power_and_seduction",
+            "hell_court"
+          ],
+          "coverage": "low",
+          "tone": [
+            "dark",
+            "red",
+            "gold"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "warlock",
+            "noble"
+          ],
+          "suggestivity_level": 45
+        },
+        {
+          "id": "devil_dandy",
+          "label": "Devil Dandy Suit",
+          "tags": [
+            "devil_dandy",
+            "elegant_dark_suit",
+            "horns_integrated",
+            "suave_infernal",
+            "seductive_male"
+          ],
+          "coverage": "medium",
+          "tone": [
+            "dark",
+            "red"
+          ],
+          "gender_bias": "male",
+          "class_bias": [
+            "warlock",
+            "noble"
+          ],
+          "suggestivity_level": 20
+        }
+      ]
+    },
+    "underwear": {
+      "basic": [
+        {
+          "id": "simple_underwear",
+          "label": "Simple Underwear",
+          "tags": [
+            "underwear",
+            "basic_lingerie",
+            "simple_bra",
+            "simple_briefs",
+            "plain_cotton"
+          ],
+          "coverage": "low",
+          "tone": [
+            "white",
+            "neutral"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 50
+        },
+        {
+          "id": "basic_boxer",
+          "label": "Basic Boxer",
+          "tags": [
+            "boxer_shorts",
+            "basic_underwear",
+            "simple_male_underwear",
+            "loose_briefs"
+          ],
+          "coverage": "low",
+          "tone": [
+            "neutral"
+          ],
+          "gender_bias": "male",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 50
+        },
+        {
+          "id": "simple_panties",
+          "label": "Simple Panties",
+          "tags": [
+            "simple_panties",
+            "basic_underwear_bottom",
+            "cotton_briefs",
+            "plain_bikini_bottom"
+          ],
+          "coverage": "low",
+          "tone": [
+            "white",
+            "neutral"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 55
+        },
+        {
+          "id": "sports_underwear",
+          "label": "Sports Underwear",
+          "tags": [
+            "sports_bra_and_shorts",
+            "athletic_underwear",
+            "practical_minimal",
+            "fitted_workout"
+          ],
+          "coverage": "low",
+          "tone": [
+            "neutral",
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 45
+        },
+        {
+          "id": "just_top",
+          "label": "Bra Top Only",
+          "tags": [
+            "bra_only",
+            "top_only",
+            "no_bottom",
+            "underwear_top",
+            "lingerie_half"
+          ],
+          "coverage": "low",
+          "tone": [
+            "neutral"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 60
+        },
+        {
+          "id": "just_bottom",
+          "label": "Bottom Only",
+          "tags": [
+            "panties_only",
+            "bottom_only",
+            "no_top",
+            "underwear_bottom",
+            "bare_chested"
+          ],
+          "coverage": "low",
+          "tone": [
+            "neutral"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 65
+        }
+      ],
+      "ornamental": [
+        {
+          "id": "fantasy_lingerie",
+          "label": "Fantasy Lingerie",
+          "tags": [
+            "fantasy_lingerie",
+            "lace",
+            "ornamental_underwear",
+            "decorative_straps",
+            "elaborate"
+          ],
+          "coverage": "low",
+          "tone": [
+            "dark",
+            "purple"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 55
+        },
+        {
+          "id": "silk_set",
+          "label": "Silk Lingerie Set",
+          "tags": [
+            "silk_lingerie",
+            "smooth_fabric",
+            "elegant_underwear",
+            "luxurious_minimal"
+          ],
+          "coverage": "low",
+          "tone": [
+            "warm",
+            "gold"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 55
+        },
+        {
+          "id": "gold_chain_set",
+          "label": "Gold Chain Lingerie",
+          "tags": [
+            "gold_chain_lingerie",
+            "metal_jewelry_underwear",
+            "dancer_minimal",
+            "coin_and_chain"
+          ],
+          "coverage": "low",
+          "tone": [
+            "gold"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 60
+        },
+        {
+          "id": "straps_set",
+          "label": "Strap Harness Set",
+          "tags": [
+            "strap_harness",
+            "decorative_straps_underwear",
+            "bondage_light",
+            "ornate_minimal"
+          ],
+          "coverage": "low",
+          "tone": [
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 60
+        }
+      ],
+      "bridal": [
+        {
+          "id": "bridal_lingerie_light",
+          "label": "Bridal Lingerie Light",
+          "tags": [
+            "bridal_lingerie",
+            "white_lace",
+            "ornamental_underwear",
+            "soft_ribbons",
+            "wedding_intimate"
+          ],
+          "coverage": "low",
+          "tone": [
+            "white"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 55
+        },
+        {
+          "id": "bridal_full",
+          "label": "Bridal Full Set",
+          "tags": [
+            "bridal_set",
+            "white_corset",
+            "garter",
+            "stockings",
+            "wedding_intimate_full"
+          ],
+          "coverage": "low",
+          "tone": [
+            "white"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 55
+        },
+        {
+          "id": "dark_bridal",
+          "label": "Dark Bridal Lingerie",
+          "tags": [
+            "dark_bridal",
+            "black_lace",
+            "gothic_wedding_intimate",
+            "dark_romance"
+          ],
+          "coverage": "low",
+          "tone": [
+            "dark"
+          ],
+          "gender_bias": "female",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 55
+        }
+      ],
+      "occult": [
+        {
+          "id": "lace_occult_lingerie",
+          "label": "Lace Occult Lingerie",
+          "tags": [
+            "occult_lingerie",
+            "lace",
+            "sigils",
+            "decorative_straps",
+            "dark_fantasy"
+          ],
+          "coverage": "low",
+          "tone": [
+            "dark",
+            "purple"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 60
+        },
+        {
+          "id": "ritual_body_wrap",
+          "label": "Ritual Body Wrap",
+          "tags": [
+            "ritual_wrap",
+            "minimal_cloth",
+            "sigil_printed",
+            "arcane_underdress"
+          ],
+          "coverage": "low",
+          "tone": [
+            "dark"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 60
+        },
+        {
+          "id": "blood_ritual_wrap",
+          "label": "Blood Ritual Wrap",
+          "tags": [
+            "blood_ritual_minimal",
+            "dark_red",
+            "sacrificial_wrap",
+            "occult_intimate"
+          ],
+          "coverage": "low",
+          "tone": [
+            "dark",
+            "red"
+          ],
+          "gender_bias": "any",
+          "class_bias": [
+            "bloodmage",
+            "warlock",
+            "necromancer"
+          ],
+          "suggestivity_level": 65
+        }
+      ]
+    },
+    "nude": {
+      "none": [
+        {
+          "id": "nude",
+          "label": "Nude",
+          "tags": [
+            "nude",
+            "no_clothing",
+            "bare_body",
+            "naked",
+            "fully_nude"
+          ],
+          "coverage": "none",
+          "tone": [],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 85
+        },
+        {
+          "id": "body_paint_only",
+          "label": "Body Paint Only",
+          "tags": [
+            "body_paint",
+            "painted_patterns",
+            "no_real_clothing",
+            "art_body_paint"
+          ],
+          "coverage": "none",
+          "tone": [],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 80
+        },
+        {
+          "id": "strategically_covered",
+          "label": "Strategically Covered",
+          "tags": [
+            "barely_covered",
+            "strategic_fabric",
+            "just_covered",
+            "minimal_cloth_strips"
+          ],
+          "coverage": "none",
+          "tone": [],
+          "gender_bias": "any",
+          "class_bias": [
+            "any"
+          ],
+          "suggestivity_level": 75
+        }
+      ]
+    }
+  }
+}

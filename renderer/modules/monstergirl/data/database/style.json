@@ -1,0 +1,53 @@
+{
+  "version": "1.1",
+  "format": "acidfw_style_db",
+
+  "expressions": [
+    { "text": "neutral_expression", "nsfwThreshold": 0, "weight": 10 },
+    { "text": "gentle_smile", "nsfwThreshold": 0, "weight": 8 },
+    { "text": "playful_smile", "nsfwThreshold": 5, "weight": 6 },
+    { "text": "smirk", "nsfwThreshold": 10, "weight": 5 },
+    { "text": "blush", "nsfwThreshold": 10, "weight": 6 },
+    { "text": "shy_expression", "nsfwThreshold": 5, "weight": 6 },
+    { "text": "confident_expression", "nsfwThreshold": 5, "weight": 5 },
+    { "text": "seductive_look", "nsfwThreshold": 30, "weight": 3 },
+    { "text": "half-lidded_eyes", "nsfwThreshold": 25, "weight": 3 },
+    { "text": "surprised_expression", "nsfwThreshold": 0, "weight": 3 }
+  ],
+
+  "quality": [
+    { "text": "high_quality", "nsfwThreshold": 0, "weight": 10 },
+    { "text": "high_detail", "nsfwThreshold": 0, "weight": 9 },
+    { "text": "sharp_linework", "nsfwThreshold": 0, "weight": 6 },
+    { "text": "clean_anime_shading", "nsfwThreshold": 0, "weight": 6 },
+    { "text": "detailed_eyes", "nsfwThreshold": 0, "weight": 7 }
+  ],
+
+  "materials": [
+    { "text": "realistic_fabric_texture", "nsfwThreshold": 0, "weight": 5 },
+    { "text": "subsurface_scattering", "nsfwThreshold": 0, "weight": 4 },
+    { "text": "skin_detail", "nsfwThreshold": 10, "weight": 4 },
+    { "text": "glossy_highlights", "nsfwThreshold": 0, "weight": 3 }
+  ],
+
+  "render_mood": [
+    { "text": "cozy_atmosphere", "nsfwThreshold": 0, "weight": 5 },
+    { "text": "cinematic_atmosphere", "nsfwThreshold": 0, "weight": 5 },
+    { "text": "dreamy_atmosphere", "nsfwThreshold": 0, "weight": 4 }
+  ],
+
+  "post_fx": [
+    { "text": "film_grain", "nsfwThreshold": 0, "weight": 4 },
+    { "text": "subtle_chromatic_aberration", "nsfwThreshold": 0, "weight": 2 },
+    { "text": "soft_vignette", "nsfwThreshold": 0, "weight": 3 }
+  ],
+
+  "pose_camera": [
+    { "text": "full_body, eye_level", "nsfwThreshold": 0, "weight": 6 },
+    { "text": "upper_body, eye_level", "nsfwThreshold": 0, "weight": 6 },
+    { "text": "cowboy_shot, eye_level", "nsfwThreshold": 0, "weight": 5 },
+    { "text": "close-up, eye_level", "nsfwThreshold": 0, "weight": 4 },
+    { "text": "full_body, low_angle", "nsfwThreshold": 10, "weight": 3 },
+    { "text": "upper_body, high_angle", "nsfwThreshold": 5, "weight": 3 }
+  ]
+}

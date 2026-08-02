@@ -1,0 +1,3864 @@
+{
+  "schema": "acidfw/pose_action.v11",
+  "type": "pose_action_selector",
+  "notes": "Ultra-complete pose/action database for ACID Framework human character generator. Built for family filtering and random selection. This version covers SFW to extreme with all kinks.",
+  "rating_modes": [
+    "sfw",
+    "ecchi",
+    "nsfw",
+    "extreme"
+  ],
+  "families": [
+    "idle",
+    "standing",
+    "walking",
+    "running",
+    "jumping",
+    "sitting",
+    "kneeling",
+    "crouching",
+    "squatting",
+    "laying",
+    "leaning",
+    "bending",
+    "twisting",
+    "reaching",
+    "dancing",
+    "fighting",
+    "combat_weapon",
+    "parkour",
+    "floating",
+    "posing",
+    "interaction",
+    "dramatic",
+    "cinematic",
+    "special",
+    "crawling",
+    "hanging",
+    "swimming",
+    "flying",
+    "riding",
+    "climbing"
+  ],
+  "moods_library": [
+    "idle",
+    "neutral",
+    "calm",
+    "relaxed",
+    "casual",
+    "natural",
+    "at_ease",
+    "resting",
+    "quiet",
+    "soft",
+    "cute",
+    "playful",
+    "adorable",
+    "shy",
+    "bashful",
+    "sweet",
+    "gentle",
+    "cheerful",
+    "lighthearted",
+    "friendly",
+    "welcoming",
+    "inviting",
+    "talking",
+    "explaining",
+    "presenting",
+    "performing",
+    "expressive",
+    "happy",
+    "joyful",
+    "excited",
+    "surprised",
+    "embarrassed",
+    "annoyed",
+    "angry",
+    "determined",
+    "focused",
+    "serious",
+    "sad",
+    "melancholic",
+    "tired",
+    "sleepy",
+    "dreamy",
+    "confident",
+    "cool",
+    "stylish",
+    "fashionable",
+    "elegant",
+    "composed",
+    "self_assured",
+    "dominant_presence",
+    "heroic",
+    "leaderlike",
+    "energetic",
+    "dynamic",
+    "athletic",
+    "fast_motion",
+    "agile",
+    "balanced",
+    "powerful",
+    "explosive",
+    "impactful",
+    "high_energy",
+    "combat_ready",
+    "battle_ready",
+    "aggressive",
+    "defensive",
+    "attacking",
+    "guarding",
+    "alert",
+    "tense",
+    "threatening",
+    "dramatic",
+    "epic",
+    "intense",
+    "mysterious",
+    "cinematic",
+    "dark",
+    "suspenseful",
+    "imposing",
+    "powerful_presence",
+    "flirty",
+    "teasing",
+    "playful_tease",
+    "alluring",
+    "sensual",
+    "tempting",
+    "seductive_expression",
+    "ahegao",
+    "arousal",
+    "excessive_arousal",
+    "post_orgasm",
+    "provocative_pose",
+    "blissful",
+    "ecstatic",
+    "trembling",
+    "mindbroken",
+    "humiliated",
+    "degraded",
+    "submissive",
+    "dominant",
+    "masochistic",
+    "sadistic",
+    "painful",
+    "bloodlust",
+    "possessed",
+    "lifeless",
+    "zombie_like",
+    "weightless_arousal",
+    "drowning_tease",
+    "suspended_bliss",
+    "lactating_mood",
+    "inflating_arousal",
+    "vore_aroused"
+  ],
+  "entries": [
+    {
+      "id": "idle_standing_neutral",
+      "family": "idle",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 3,
+      "tags": ["standing", "neutral_pose", "arms_at_sides"],
+      "moods": ["idle", "neutral", "natural"]
+    },
+    {
+      "id": "idle_standing_relaxed",
+      "family": "idle",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 3,
+      "tags": ["standing", "relaxed_pose", "loose_posture"],
+      "moods": ["idle", "relaxed", "calm", "blissful"]
+    },
+    {
+      "id": "idle_shifted_weight",
+      "family": "idle",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["standing", "weight_shift", "casual_pose"],
+      "moods": ["idle", "casual", "at_ease"]
+    },
+    {
+      "id": "idle_hands_behind_back",
+      "family": "idle",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["standing", "hands_behind_back", "upright_posture"],
+      "moods": ["idle", "soft", "quiet"]
+    },
+    {
+      "id": "idle_looking_away",
+      "family": "idle",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["standing", "looking_away", "neutral_pose"],
+      "moods": ["idle", "calm", "quiet"]
+    },
+    {
+      "id": "idle_head_tilt",
+      "family": "idle",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["standing", "head_tilt", "subtle_expression"],
+      "moods": ["idle", "cute", "gentle"]
+    },
+    {
+      "id": "standing_hands_on_hips",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["standing", "hands_on_hips", "confident_pose"],
+      "moods": ["confident", "cool"]
+    },
+    {
+      "id": "standing_hands_in_pockets",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["standing", "hands_in_pockets", "casual_pose"],
+      "moods": ["casual", "cool", "relaxed"]
+    },
+    {
+      "id": "standing_crossed_arms",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["standing", "crossed_arms", "serious_pose"],
+      "moods": ["serious", "composed"]
+    },
+    {
+      "id": "standing_one_hand_on_hip",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["standing", "one_hand_on_hip", "fashion_pose"],
+      "moods": ["confident", "stylish"]
+    },
+    {
+      "id": "standing_peace_sign",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["standing", "peace_sign", "smile"],
+      "moods": ["cute", "playful", "cheerful", "blissful"]
+    },
+    {
+      "id": "standing_waving",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["standing", "waving", "open_posture"],
+      "moods": ["friendly", "welcoming"]
+    },
+    {
+      "id": "standing_salute",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["standing", "salute", "upright_posture"],
+      "moods": ["serious", "leaderlike"]
+    },
+    {
+      "id": "standing_over_shoulder",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["standing", "looking_back", "over_shoulder"],
+      "moods": ["cool", "stylish"]
+    },
+    {
+      "id": "standing_pointing_forward",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["standing", "pointing", "assertive_pose"],
+      "moods": ["assertive", "confident"]
+    },
+    {
+      "id": "standing_shy_hands_together",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["standing", "hands_together", "shy_pose"],
+      "moods": ["shy", "bashful", "soft", "submissive"]
+    },
+    {
+      "id": "standing_formal_posture",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["standing", "formal_pose", "straight_posture"],
+      "moods": ["elegant", "composed"]
+    },
+    {
+      "id": "standing_hair_flip",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["standing", "hair_flip", "body_emphasis"],
+      "moods": ["flirty", "confident", "alluring"]
+    },
+    {
+      "id": "standing_hip_pop",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["standing", "hip_pop", "curved_posture", "teasing_pose"],
+      "moods": ["teasing", "flirty", "provocative_pose"]
+    },
+    {
+      "id": "standing_shirt_pull_tease",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["standing", "shirt_pull", "teasing_pose"],
+      "moods": ["playful_tease", "flirty"]
+    },
+    {
+      "id": "standing_skirt_hold_tease",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["standing", "holding_skirt", "teasing_pose"],
+      "moods": ["teasing", "cute"]
+    },
+    {
+      "id": "standing_self_hug_sensual",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["standing", "self_hug", "body_emphasis"],
+      "moods": ["sensual", "alluring"]
+    },
+    {
+      "id": "walking_forward",
+      "family": "walking",
+      "base_pose": "walking",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["walking", "forward", "casual_stride"],
+      "moods": ["casual", "natural"]
+    },
+    {
+      "id": "walking_towards_viewer",
+      "family": "walking",
+      "base_pose": "walking",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["walking", "towards_viewer", "confident_stride"],
+      "moods": ["confident", "cool"]
+    },
+    {
+      "id": "walking_side_view",
+      "family": "walking",
+      "base_pose": "walking",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["walking", "side_view"],
+      "moods": ["neutral", "natural"]
+    },
+    {
+      "id": "walking_looking_back",
+      "family": "walking",
+      "base_pose": "walking",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["walking", "looking_back", "over_shoulder"],
+      "moods": ["cool", "mysterious"]
+    },
+    {
+      "id": "walking_holding_bag",
+      "family": "walking",
+      "base_pose": "walking",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["walking", "holding_bag", "casual_pose"],
+      "moods": ["casual", "friendly"]
+    },
+    {
+      "id": "walking_hair_flow",
+      "family": "walking",
+      "base_pose": "walking",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["walking", "hair_flow", "hip_sway"],
+      "moods": ["sensual", "alluring"]
+    },
+    {
+      "id": "walking_skirt_sway",
+      "family": "walking",
+      "base_pose": "walking",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["walking", "skirt_sway", "teasing_pose"],
+      "moods": ["teasing", "playful_tease"]
+    },
+    {
+      "id": "running_forward",
+      "family": "running",
+      "base_pose": "running",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["running", "forward", "dynamic_pose"],
+      "moods": ["energetic", "fast_motion", "dynamic"]
+    },
+    {
+      "id": "running_towards_viewer",
+      "family": "running",
+      "base_pose": "running",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["running", "towards_viewer", "dynamic_pose"],
+      "moods": ["high_energy", "determined"]
+    },
+    {
+      "id": "running_side_view",
+      "family": "running",
+      "base_pose": "running",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["running", "side_view", "fast_motion"],
+      "moods": ["dynamic", "athletic"]
+    },
+    {
+      "id": "running_panicked",
+      "family": "running",
+      "base_pose": "running",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["running", "arms_up", "panicked_pose"],
+      "moods": ["surprised", "tense", "urgent"]
+    },
+    {
+      "id": "running_low_sprint",
+      "family": "running",
+      "base_pose": "running",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["running", "low_sprint", "athletic_pose"],
+      "moods": ["athletic", "focused", "fast_motion"]
+    },
+    {
+      "id": "running_hair_stream",
+      "family": "running",
+      "base_pose": "running",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["running", "hair_streaming", "body_emphasis"],
+      "moods": ["alluring", "dynamic"]
+    },
+    {
+      "id": "jumping_happy",
+      "family": "jumping",
+      "base_pose": "jumping",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["jumping", "arms_up", "smile"],
+      "moods": ["happy", "joyful", "energetic", "blissful"]
+    },
+    {
+      "id": "jumping_action_pose",
+      "family": "jumping",
+      "base_pose": "jumping",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["jumping", "midair", "dynamic_pose"],
+      "moods": ["dynamic", "high_energy"]
+    },
+    {
+      "id": "jumping_twirl",
+      "family": "jumping",
+      "base_pose": "jumping",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["jumping", "twirling", "midair"],
+      "moods": ["playful", "lighthearted"]
+    },
+    {
+      "id": "jumping_fist_up",
+      "family": "jumping",
+      "base_pose": "jumping",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["jumping", "fist_up", "victory_pose"],
+      "moods": ["excited", "heroic"]
+    },
+    {
+      "id": "jumping_skirt_flip",
+      "family": "jumping",
+      "base_pose": "jumping",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["jumping", "skirt_flip", "teasing_pose"],
+      "moods": ["teasing", "playful_tease"]
+    },
+    {
+      "id": "sitting_relaxed",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["sitting", "relaxed_pose"],
+      "moods": ["calm", "relaxed", "blissful"]
+    },
+    {
+      "id": "sitting_crossed_legs",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["sitting", "crossed_legs", "elegant_pose"],
+      "moods": ["elegant", "composed"]
+    },
+    {
+      "id": "sitting_seiza",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["seiza", "straight_posture"],
+      "moods": ["formal", "calm"]
+    },
+    {
+      "id": "sitting_on_chair",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["sitting_on_chair", "upright_posture"],
+      "moods": ["neutral", "composed"]
+    },
+    {
+      "id": "sitting_on_edge",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["sitting_on_edge", "hands_on_lap"],
+      "moods": ["soft", "quiet"]
+    },
+    {
+      "id": "sitting_sideways",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["sitting", "sideways_pose", "looking_at_viewer"],
+      "moods": ["cool", "stylish"]
+    },
+    {
+      "id": "sitting_legs_to_side",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["sitting", "legs_to_the_side", "elegant_pose"],
+      "moods": ["elegant", "soft"]
+    },
+    {
+      "id": "sitting_hugging_knees",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["sitting", "hugging_knees"],
+      "moods": ["cute", "shy", "soft", "submissive"]
+    },
+    {
+      "id": "sitting_with_book",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["sitting", "holding_book", "reading"],
+      "moods": ["calm", "quiet", "focused"]
+    },
+    {
+      "id": "sitting_drinking",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["sitting", "holding_drink", "casual_pose"],
+      "moods": ["casual", "relaxed"]
+    },
+    {
+      "id": "sitting_laptop_work",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["sitting", "using_laptop", "focused_pose"],
+      "moods": ["focused", "quiet"]
+    },
+    {
+      "id": "sitting_listening",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["sitting", "head_rest_on_hand", "listening_pose"],
+      "moods": ["attentive", "soft"]
+    },
+    {
+      "id": "sitting_skirt_lift_tease",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["sitting", "skirt_lift", "teasing_pose"],
+      "moods": ["teasing", "playful_tease"]
+    },
+    {
+      "id": "sitting_leg_spread_tease",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["sitting", "legs_apart", "suggestive_pose"],
+      "moods": ["suggestive", "provocative_pose"]
+    },
+    {
+      "id": "sitting_shirt_unbutton_tease",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["sitting", "unbuttoning_shirt", "teasing_pose"],
+      "moods": ["flirty", "teasing"]
+    },
+    {
+      "id": "sitting_lingerie_model_pose",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["sitting", "lingerie_pose", "looking_at_viewer"],
+      "moods": ["sensual", "alluring"]
+    },
+    {
+      "id": "kneeling_prayer",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["kneeling", "hands_together", "prayer_pose"],
+      "moods": ["soft", "calm", "quiet"]
+    },
+    {
+      "id": "kneeling_upright",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["kneeling", "upright_posture"],
+      "moods": ["formal", "composed"]
+    },
+    {
+      "id": "kneeling_one_knee_up",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["kneeling", "one_knee_up", "casual_pose"],
+      "moods": ["cool", "casual"]
+    },
+    {
+      "id": "kneeling_reaching_out",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["kneeling", "reaching_out"],
+      "moods": ["gentle", "inviting"]
+    },
+    {
+      "id": "kneeling_shy",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["kneeling", "hands_between_thighs", "shy_pose", "suggestive_pose"],
+      "moods": ["shy", "suggestive", "bashful", "submissive"]
+    },
+    {
+      "id": "kneeling_lingerie_pose",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["kneeling", "lingerie_pose", "looking_at_viewer"],
+      "moods": ["sensual", "alluring"]
+    },
+    {
+      "id": "kneeling_butt_up_tease",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["kneeling", "butt_up", "teasing_pose"],
+      "moods": ["teasing", "provocative_pose"]
+    },
+    {
+      "id": "crouching_ready",
+      "family": "crouching",
+      "base_pose": "crouching",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["crouching", "ready_pose"],
+      "moods": ["alert", "focused"]
+    },
+    {
+      "id": "crouching_peace_sign",
+      "family": "crouching",
+      "base_pose": "crouching",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["crouching", "peace_sign", "smile"],
+      "moods": ["playful", "cute"]
+    },
+    {
+      "id": "crouching_ground_touch",
+      "family": "crouching",
+      "base_pose": "crouching",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["crouching", "touching_ground", "dynamic_pose"],
+      "moods": ["focused", "dynamic"]
+    },
+    {
+      "id": "crouching_stealth",
+      "family": "crouching",
+      "base_pose": "crouching",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["crouching", "stealth_pose", "low_profile"],
+      "moods": ["alert", "tense", "focused"]
+    },
+    {
+      "id": "crouching_skirt_tease",
+      "family": "crouching",
+      "base_pose": "crouching",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["crouching", "skirt_tease", "suggestive_pose"],
+      "moods": ["teasing", "provocative_pose"]
+    },
+    {
+      "id": "squatting_relaxed",
+      "family": "squatting",
+      "base_pose": "squatting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["squatting", "relaxed_pose"],
+      "moods": ["casual", "cool"]
+    },
+    {
+      "id": "squatting_arms_on_knees",
+      "family": "squatting",
+      "base_pose": "squatting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["squatting", "arms_on_knees"],
+      "moods": ["cool", "composed"]
+    },
+    {
+      "id": "squatting_tease",
+      "family": "squatting",
+      "base_pose": "squatting",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["squatting", "suggestive_pose", "looking_at_viewer"],
+      "moods": ["teasing", "alluring"]
+    },
+    {
+      "id": "laying_on_back_relaxed",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["lying", "on_back", "relaxed_pose"],
+      "moods": ["calm", "relaxed", "blissful"]
+    },
+    {
+      "id": "laying_on_side_relaxed",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["lying", "on_side", "relaxed_pose"],
+      "moods": ["soft", "calm"]
+    },
+    {
+      "id": "laying_stomach_feet_up",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["lying", "on_stomach", "feet_up", "cute_pose"],
+      "moods": ["cute", "playful"]
+    },
+    {
+      "id": "laying_reading",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["lying", "on_stomach", "reading_book"],
+      "moods": ["calm", "quiet", "soft"]
+    },
+    {
+      "id": "laying_with_pillow",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["lying", "hugging_pillow", "bed_pose"],
+      "moods": ["sleepy", "soft", "cute"]
+    },
+    {
+      "id": "laying_side_looking_viewer",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["lying", "on_side", "looking_at_viewer", "suggestive_pose"],
+      "moods": ["sensual", "alluring"]
+    },
+    {
+      "id": "laying_back_arch_tease",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["lying", "arched_back", "teasing_pose"],
+      "moods": ["sensual", "teasing"]
+    },
+    {
+      "id": "laying_bed_tease",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["lying", "bed_pose", "suggestive_pose"],
+      "moods": ["playful_tease", "alluring"]
+    },
+    {
+      "id": "leaning_wall_relaxed",
+      "family": "leaning",
+      "base_pose": "leaning",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["leaning_against_wall", "relaxed_pose"],
+      "moods": ["cool", "relaxed"]
+    },
+    {
+      "id": "leaning_table",
+      "family": "leaning",
+      "base_pose": "leaning",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["leaning_on_table", "casual_pose"],
+      "moods": ["casual", "at_ease"]
+    },
+    {
+      "id": "leaning_railing",
+      "family": "leaning",
+      "base_pose": "leaning",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["leaning_on_railing", "looking_away"],
+      "moods": ["thoughtful", "calm"]
+    },
+    {
+      "id": "leaning_forward_smile",
+      "family": "leaning",
+      "base_pose": "leaning",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["leaning_forward", "smile", "suggestive_pose"],
+      "moods": ["flirty", "teasing"]
+    },
+    {
+      "id": "leaning_cleavage_tease",
+      "family": "leaning",
+      "base_pose": "leaning",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["leaning_forward", "body_emphasis", "teasing_pose"],
+      "moods": ["teasing", "alluring", "sensual"]
+    },
+    {
+      "id": "bending_pickup",
+      "family": "bending",
+      "base_pose": "bending",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["bending_over", "picking_up_object"],
+      "moods": ["natural", "casual"]
+    },
+    {
+      "id": "bending_forward_hands_on_knees",
+      "family": "bending",
+      "base_pose": "bending",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["bending_forward", "hands_on_knees"],
+      "moods": ["tired", "casual"]
+    },
+    {
+      "id": "bending_stretch",
+      "family": "bending",
+      "base_pose": "bending",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["bending_forward", "stretching"],
+      "moods": ["athletic", "natural"]
+    },
+    {
+      "id": "bending_torso_twist_tease",
+      "family": "bending",
+      "base_pose": "bending",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["bending_forward", "twisted_torso", "suggestive_pose"],
+      "moods": ["sensual", "teasing"]
+    },
+    {
+      "id": "twisting_over_shoulder",
+      "family": "twisting",
+      "base_pose": "twisting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["twisted_torso", "over_shoulder", "looking_back"],
+      "moods": ["cool", "stylish"]
+    },
+    {
+      "id": "twisting_dress_flow",
+      "family": "twisting",
+      "base_pose": "twisting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["twisting", "flowing_clothes", "dynamic_pose"],
+      "moods": ["elegant", "dynamic"]
+    },
+    {
+      "id": "twisting_dance_turn",
+      "family": "twisting",
+      "base_pose": "twisting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["twisting", "dance_turn", "dynamic_pose"],
+      "moods": ["playful", "energetic"]
+    },
+    {
+      "id": "twisting_body_tease",
+      "family": "twisting",
+      "base_pose": "twisting",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["twisted_torso", "body_emphasis", "teasing_pose"],
+      "moods": ["sensual", "alluring"]
+    },
+    {
+      "id": "reaching_out_hand",
+      "family": "reaching",
+      "base_pose": "reaching",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["reaching_out", "open_hand"],
+      "moods": ["gentle", "inviting"]
+    },
+    {
+      "id": "reaching_up",
+      "family": "reaching",
+      "base_pose": "reaching",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["reaching_up", "stretching"],
+      "moods": ["active", "natural"]
+    },
+    {
+      "id": "reaching_towards_viewer",
+      "family": "reaching",
+      "base_pose": "reaching",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["reaching_towards_viewer", "foreshortening"],
+      "moods": ["dramatic", "cinematic"]
+    },
+    {
+      "id": "reaching_for_object",
+      "family": "reaching",
+      "base_pose": "reaching",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["reaching", "grabbing_object"],
+      "moods": ["focused", "natural"]
+    },
+    {
+      "id": "reaching_bed_tease",
+      "family": "reaching",
+      "base_pose": "reaching",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["reaching_towards_viewer", "bed_pose", "suggestive_pose"],
+      "moods": ["teasing", "alluring"]
+    },
+    {
+      "id": "dancing_spin",
+      "family": "dancing",
+      "base_pose": "dancing",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["dancing", "spin", "dynamic_pose"],
+      "moods": ["joyful", "energetic", "dynamic"]
+    },
+    {
+      "id": "dancing_arms_up",
+      "family": "dancing",
+      "base_pose": "dancing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["dancing", "arms_up", "smile"],
+      "moods": ["happy", "lighthearted"]
+    },
+    {
+      "id": "dancing_idol_pose",
+      "family": "dancing",
+      "base_pose": "dancing",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["dancing", "idol_pose", "stage_pose"],
+      "moods": ["cute", "performing", "energetic"]
+    },
+    {
+      "id": "dancing_ballet_turn",
+      "family": "dancing",
+      "base_pose": "dancing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["dancing", "ballet_turn", "balanced_pose"],
+      "moods": ["elegant", "graceful", "composed"]
+    },
+    {
+      "id": "dancing_hip_sway",
+      "family": "dancing",
+      "base_pose": "dancing",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["dancing", "hip_sway", "suggestive_pose"],
+      "moods": ["sensual", "alluring", "teasing"]
+    },
+    {
+      "id": "dancing_stage_tease",
+      "family": "dancing",
+      "base_pose": "dancing",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["dancing", "stage_pose", "body_emphasis"],
+      "moods": ["performing", "flirty", "provocative_pose"]
+    },
+    {
+      "id": "fighting_guard",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["fighting_stance", "guard_pose"],
+      "moods": ["combat_ready", "focused", "alert"]
+    },
+    {
+      "id": "fighting_punch",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["fighting_stance", "punch", "dynamic_pose"],
+      "moods": ["aggressive", "dynamic", "impactful"]
+    },
+    {
+      "id": "fighting_kick",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["kick", "action_pose", "dynamic_pose"],
+      "moods": ["explosive", "athletic", "impactful"]
+    },
+    {
+      "id": "fighting_low_guard",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["fighting_stance", "low_guard", "balanced_pose"],
+      "moods": ["focused", "tense"]
+    },
+    {
+      "id": "fighting_block",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["blocking_pose", "defensive_stance"],
+      "moods": ["defensive", "alert"]
+    },
+    {
+      "id": "fighting_dash_start",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["dash_start", "combat_pose", "low_posture"],
+      "moods": ["aggressive", "fast_motion"]
+    },
+    {
+      "id": "fighting_backstep",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["backstep", "guard_pose", "dynamic_pose"],
+      "moods": ["defensive", "alert", "dynamic"]
+    },
+    {
+      "id": "combat_sword_guard",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["sword_guard", "weapon_ready_pose", "combat_pose"],
+      "moods": ["combat_ready", "focused", "heroic"]
+    },
+    {
+      "id": "combat_sword_attack",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["sword_attack", "combat_pose", "dynamic_pose"],
+      "moods": ["attacking", "aggressive", "intense"]
+    },
+    {
+      "id": "combat_sword_overhead_strike",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["sword_overhead_strike", "dynamic_pose"],
+      "moods": ["explosive", "impactful", "aggressive"]
+    },
+    {
+      "id": "combat_dual_sword_pose",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["dual_wield", "sword_pose", "combat_pose"],
+      "moods": ["battle_ready", "heroic", "stylish"]
+    },
+    {
+      "id": "combat_knife_guard",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["knife_ready", "combat_stance", "guard_pose"],
+      "moods": ["alert", "dangerous", "focused"]
+    },
+    {
+      "id": "combat_knife_attack",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["knife_attack", "dynamic_pose", "close_combat"],
+      "moods": ["aggressive", "intense", "fast_motion"]
+    },
+    {
+      "id": "combat_dagger_reverse_grip",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["dagger_reverse_grip", "combat_pose"],
+      "moods": ["tense", "threatening", "focused"]
+    },
+    {
+      "id": "combat_spear_ready",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["spear_ready", "combat_pose", "long_weapon_stance"],
+      "moods": ["battle_ready", "serious"]
+    },
+    {
+      "id": "combat_spear_thrust",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["spear_thrust", "dynamic_pose"],
+      "moods": ["attacking", "impactful", "focused"]
+    },
+    {
+      "id": "combat_staff_guard",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["staff_guard", "combat_pose", "balanced_pose"],
+      "moods": ["focused", "composed", "battle_ready"]
+    },
+    {
+      "id": "combat_staff_swing",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["staff_swing", "dynamic_pose"],
+      "moods": ["dynamic", "explosive", "aggressive"]
+    },
+    {
+      "id": "combat_gun_aiming",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["gun_aiming", "combat_pose", "focused_pose"],
+      "moods": ["focused", "tense", "alert"]
+    },
+    {
+      "id": "combat_shotgun_ready",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["shotgun_ready", "weapon_ready_pose"],
+      "moods": ["threatening", "battle_ready", "serious"]
+    },
+    {
+      "id": "combat_reload_pose",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["reloading_weapon", "combat_pose"],
+      "moods": ["focused", "intense"]
+    },
+    {
+      "id": "combat_bow_draw",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["bow_draw", "archery_pose", "focused_pose"],
+      "moods": ["focused", "calm", "precise"]
+    },
+    {
+      "id": "combat_crossbow_aim",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["crossbow_aim", "weapon_pose"],
+      "moods": ["alert", "focused", "serious"]
+    },
+    {
+      "id": "parkour_wall_run",
+      "family": "parkour",
+      "base_pose": "running",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["parkour", "wall_run", "dynamic_pose"],
+      "moods": ["athletic", "dynamic", "high_energy"]
+    },
+    {
+      "id": "parkour_wall_jump",
+      "family": "parkour",
+      "base_pose": "jumping",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["wall_jump", "parkour", "midair"],
+      "moods": ["dynamic", "athletic", "explosive"]
+    },
+    {
+      "id": "parkour_vault",
+      "family": "parkour",
+      "base_pose": "jumping",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["vaulting", "parkour", "dynamic_pose"],
+      "moods": ["agile", "fast_motion", "dynamic"]
+    },
+    {
+      "id": "parkour_landing",
+      "family": "parkour",
+      "base_pose": "crouching",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["parkour_landing", "low_pose", "impact_pose"],
+      "moods": ["athletic", "focused", "impactful"]
+    },
+    {
+      "id": "parkour_rooftop_balance",
+      "family": "parkour",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["rooftop_balance", "edge_pose", "balanced_pose"],
+      "moods": ["cool", "agile", "cinematic"]
+    },
+    {
+      "id": "floating_relaxed",
+      "family": "floating",
+      "base_pose": "floating",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["floating", "relaxed_pose"],
+      "moods": ["dreamy", "soft", "calm", "weightless_arousal"]
+    },
+    {
+      "id": "floating_reaching",
+      "family": "floating",
+      "base_pose": "floating",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["floating", "reaching_out", "weightless"],
+      "moods": ["ethereal", "dreamy", "gentle"]
+    },
+    {
+      "id": "floating_spread_arms",
+      "family": "floating",
+      "base_pose": "floating",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["floating", "arms_spread", "weightless_pose"],
+      "moods": ["dramatic", "cinematic", "epic"]
+    },
+    {
+      "id": "floating_arch_body",
+      "family": "floating",
+      "base_pose": "floating",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["floating", "arched_back", "suggestive_pose"],
+      "moods": ["sensual", "dreamy", "alluring"]
+    },
+    {
+      "id": "posing_model_stance",
+      "family": "posing",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["model_pose", "standing", "fashion_pose"],
+      "moods": ["stylish", "confident", "fashionable"]
+    },
+    {
+      "id": "posing_hand_near_face",
+      "family": "posing",
+      "base_pose": "posing",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["hand_near_face", "fashion_pose"],
+      "moods": ["elegant", "stylish"]
+    },
+    {
+      "id": "posing_shy_turn",
+      "family": "posing",
+      "base_pose": "posing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["turned_body", "shy_pose"],
+      "moods": ["shy", "cute", "soft", "submissive"]
+    },
+    {
+      "id": "posing_peace_and_wink",
+      "family": "posing",
+      "base_pose": "posing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["peace_sign", "wink", "idol_pose"],
+      "moods": ["cute", "playful", "performing"]
+    },
+    {
+      "id": "posing_runway_walk_pose",
+      "family": "posing",
+      "base_pose": "walking",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["runway_pose", "fashion_pose", "confident_stride"],
+      "moods": ["fashionable", "self_assured", "stylish"]
+    },
+    {
+      "id": "posing_back_view_turn",
+      "family": "posing",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["back_view", "looking_back", "fashion_pose"],
+      "moods": ["cool", "stylish", "mysterious"]
+    },
+    {
+      "id": "posing_bedroom_tease",
+      "family": "posing",
+      "base_pose": "posing",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["lingerie_pose", "hand_on_hip", "teasing_pose"],
+      "moods": ["flirty", "teasing", "alluring"]
+    },
+    {
+      "id": "posing_bra_adjust_tease",
+      "family": "posing",
+      "base_pose": "posing",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["adjusting_clothes", "suggestive_pose"],
+      "moods": ["teasing", "provocative_pose"]
+    },
+    {
+      "id": "posing_over_shoulder_flirty",
+      "family": "posing",
+      "base_pose": "standing",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["over_shoulder", "looking_back", "teasing_pose"],
+      "moods": ["flirty", "alluring"]
+    },
+    {
+      "id": "interaction_holding_phone",
+      "family": "interaction",
+      "base_pose": "interaction",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["holding_phone", "looking_at_phone"],
+      "moods": ["casual", "focused"]
+    },
+    {
+      "id": "interaction_holding_coffee",
+      "family": "interaction",
+      "base_pose": "interaction",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["holding_coffee", "casual_pose"],
+      "moods": ["casual", "relaxed"]
+    },
+    {
+      "id": "interaction_using_laptop",
+      "family": "interaction",
+      "base_pose": "interaction",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["using_laptop", "focused_pose"],
+      "moods": ["focused", "quiet"]
+    },
+    {
+      "id": "interaction_holding_microphone",
+      "family": "interaction",
+      "base_pose": "interaction",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["holding_microphone", "stage_pose"],
+      "moods": ["performing", "energetic", "expressive"]
+    },
+    {
+      "id": "interaction_holding_umbrella",
+      "family": "interaction",
+      "base_pose": "interaction",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["holding_umbrella", "standing"],
+      "moods": ["calm", "cinematic"]
+    },
+    {
+      "id": "interaction_holding_book",
+      "family": "interaction",
+      "base_pose": "interaction",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["holding_book", "reading_pose"],
+      "moods": ["quiet", "soft", "focused"]
+    },
+    {
+      "id": "interaction_phone_selfie",
+      "family": "interaction",
+      "base_pose": "interaction",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["taking_selfie", "phone_pose"],
+      "moods": ["playful", "cute", "cheerful"]
+    },
+    {
+      "id": "interaction_holding_headphones",
+      "family": "interaction",
+      "base_pose": "interaction",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["holding_headphones", "casual_pose"],
+      "moods": ["cool", "casual"]
+    },
+    {
+      "id": "interaction_holding_sheet_tease",
+      "family": "interaction",
+      "base_pose": "interaction",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["holding_sheet", "bed_pose", "teasing_pose"],
+      "moods": ["teasing", "soft", "alluring"]
+    },
+    {
+      "id": "dramatic_hand_on_chest",
+      "family": "dramatic",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["hand_on_chest", "dramatic_pose"],
+      "moods": ["dramatic", "emotional", "intense"]
+    },
+    {
+      "id": "dramatic_reaching_forward",
+      "family": "dramatic",
+      "base_pose": "reaching",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["reaching_forward", "dramatic_pose", "foreshortening"],
+      "moods": ["dramatic", "cinematic", "intense"]
+    },
+    {
+      "id": "dramatic_looking_up",
+      "family": "dramatic",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["looking_up", "dramatic_pose"],
+      "moods": ["epic", "hopeful", "cinematic"]
+    },
+    {
+      "id": "dramatic_falling_back",
+      "family": "dramatic",
+      "base_pose": "special",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["falling_back", "dynamic_pose"],
+      "moods": ["dramatic", "intense", "suspenseful"]
+    },
+    {
+      "id": "dramatic_clutching_arm",
+      "family": "dramatic",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["clutching_arm", "injured_pose"],
+      "moods": ["serious", "tense", "dramatic"]
+    },
+    {
+      "id": "cinematic_backlit_stand",
+      "family": "cinematic",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["standing", "cinematic_pose", "hero_shot"],
+      "moods": ["cinematic", "heroic", "imposing"]
+    },
+    {
+      "id": "cinematic_slow_walk",
+      "family": "cinematic",
+      "base_pose": "walking",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["walking", "slow_stride", "cinematic_pose"],
+      "moods": ["cinematic", "cool", "self_assured"]
+    },
+    {
+      "id": "cinematic_turn_to_camera",
+      "family": "cinematic",
+      "base_pose": "twisting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["turning_to_camera", "over_shoulder", "cinematic_pose"],
+      "moods": ["cinematic", "mysterious", "stylish"]
+    },
+    {
+      "id": "cinematic_low_angle_pose",
+      "family": "cinematic",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["standing", "hero_pose", "low_angle_composition"],
+      "moods": ["heroic", "epic", "powerful_presence"]
+    },
+    {
+      "id": "cinematic_high_angle_vulnerability",
+      "family": "cinematic",
+      "base_pose": "laying",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["lying", "cinematic_pose", "vulnerable_pose"],
+      "moods": ["dramatic", "sad", "melancholic"]
+    },
+    {
+      "id": "special_stretching",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["stretching", "arms_up"],
+      "moods": ["fresh", "casual", "natural"]
+    },
+    {
+      "id": "special_yawning",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["yawning", "sleepy_pose"],
+      "moods": ["sleepy", "tired", "soft"]
+    },
+    {
+      "id": "special_waking_up",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["morning_stretch", "bed_pose"],
+      "moods": ["sleepy", "soft", "natural"]
+    },
+    {
+      "id": "special_after_bath_towel_pose",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["towel_pose", "wet_hair", "suggestive_pose"],
+      "moods": ["teasing", "soft", "alluring"]
+    },
+    {
+      "id": "special_mirror_check_pose",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["mirror_pose", "checking_appearance"],
+      "moods": ["stylish", "composed"]
+    },
+    {
+      "id": "special_phone_call_pose",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["phone_call_pose", "listening_pose"],
+      "moods": ["focused", "casual"]
+    },
+    {
+      "id": "standing_nude_full_display",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["standing", "nude", "full_body_display", "explicit"],
+      "moods": ["sensual", "provocative_pose", "alluring"]
+    },
+    {
+      "id": "standing_pussy_spread",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["standing", "pussy_spread", "explicit"],
+      "moods": ["arousal", "provocative_pose", "seductive_expression"]
+    },
+    {
+      "id": "standing_armpit_focus",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["standing", "armpit_exposed", "armpit_kink"],
+      "moods": ["sensual", "teasing", "provocative_pose"]
+    },
+    {
+      "id": "standing_foot_tease",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["standing", "one_leg_up", "foot_display", "foot_kink"],
+      "moods": ["sensual", "playful_tease", "provocative_pose"]
+    },
+    {
+      "id": "standing_nipple_play",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["standing", "nipple_pinching", "breast_focus"],
+      "moods": ["arousal", "sensual", "ahegao", "trembling"]
+    },
+    {
+      "id": "standing_spit_tease",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["standing", "spitting", "mouth_open", "spit_kink"],
+      "moods": ["provocative_pose", "seductive_expression", "arousal"]
+    },
+    {
+      "id": "standing_dildo_standing",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["standing", "dildo_insertion", "masturbation"],
+      "moods": ["arousal", "excessive_arousal", "ahegao", "ecstatic"]
+    },
+    {
+      "id": "sitting_legs_spread_explicit",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["sitting", "legs_spread_wide", "pussy_exposed"],
+      "moods": ["provocative_pose", "arousal", "sensual"]
+    },
+    {
+      "id": "sitting_deep_fingering",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["sitting", "fingering_deep", "masturbation"],
+      "moods": ["ahegao", "arousal", "excessive_arousal", "mindbroken"]
+    },
+    {
+      "id": "sitting_vibrator_clit",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["sitting", "vibrator_on_clit", "toy_play"],
+      "moods": ["arousal", "provocative_pose", "seductive_expression"]
+    },
+    {
+      "id": "sitting_anal_finger",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["sitting", "anal_fingering", "explicit"],
+      "moods": ["arousal", "provocative_pose", "sensual"]
+    },
+    {
+      "id": "laying_on_back_legs_up",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["lying", "on_back", "legs_up", "pussy_display"],
+      "moods": ["arousal", "provocative_pose", "sensual"]
+    },
+    {
+      "id": "laying_squirting_pose",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["lying", "on_back", "squirting", "fluids"],
+      "moods": ["excessive_arousal", "ahegao", "post_orgasm", "ecstatic"]
+    },
+    {
+      "id": "laying_creampie_dripping",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["lying", "on_back", "cum_dripping", "post_creampie"],
+      "moods": ["post_orgasm", "arousal", "sensual", "blissful"]
+    },
+    {
+      "id": "laying_ahegao_tongue_out",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["lying", "ahegao_face", "tongue_out"],
+      "moods": ["ahegao", "excessive_arousal", "arousal", "mindbroken"]
+    },
+    {
+      "id": "laying_foot_worship_self",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["lying", "foot_in_mouth", "foot_kink"],
+      "moods": ["sensual", "provocative_pose"]
+    },
+    {
+      "id": "kneeling_ass_up_doggy",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["kneeling", "ass_up", "doggy_implied"],
+      "moods": ["provocative_pose", "arousal", "sensual", "submissive"]
+    },
+    {
+      "id": "kneeling_oral_implied_open",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["kneeling", "mouth_open_wide", "oral_pose"],
+      "moods": ["seductive_expression", "arousal"]
+    },
+    {
+      "id": "kneeling_armpit_lick_pose",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["kneeling", "armpit_lick", "armpit_kink"],
+      "moods": ["sensual", "provocative_pose"]
+    },
+    {
+      "id": "crouching_pussy_spread_low",
+      "family": "crouching",
+      "base_pose": "crouching",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["crouching", "pussy_spread", "low_explicit"],
+      "moods": ["provocative_pose", "arousal"]
+    },
+    {
+      "id": "squatting_deep_spread",
+      "family": "squatting",
+      "base_pose": "squatting",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["squatting", "deep_spread", "pussy_anal_display"],
+      "moods": ["provocative_pose", "arousal", "sensual"]
+    },
+    {
+      "id": "squatting_pissing_uro",
+      "family": "squatting",
+      "base_pose": "squatting",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["squatting", "urine_stream", "pissing", "uro_kink"],
+      "moods": ["excessive_arousal", "provocative_pose", "dark"]
+    },
+    {
+      "id": "bending_over_doggy",
+      "family": "bending",
+      "base_pose": "bending",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["bending_over", "ass_up", "doggy_implied"],
+      "moods": ["provocative_pose", "arousal"]
+    },
+    {
+      "id": "twisting_ass_view",
+      "family": "twisting",
+      "base_pose": "twisting",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["twisting", "ass_focus", "over_shoulder_explicit"],
+      "moods": ["sensual", "provocative_pose"]
+    },
+    {
+      "id": "reaching_towards_viewer_nude",
+      "family": "reaching",
+      "base_pose": "reaching",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["reaching", "nude", "foreshortening_explicit"],
+      "moods": ["seductive_expression", "arousal"]
+    },
+    {
+      "id": "dancing_nude_hip_grind",
+      "family": "dancing",
+      "base_pose": "dancing",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["dancing", "hip_grind", "body_emphasis"],
+      "moods": ["sensual", "arousal", "provocative_pose"]
+    },
+    {
+      "id": "fighting_nude_guard_explicit",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["fighting_stance", "nude", "guard_pose"],
+      "moods": ["arousal", "provocative_pose", "intense"]
+    },
+    {
+      "id": "posing_nude_armpit_and_foot",
+      "family": "posing",
+      "base_pose": "posing",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["posing", "armpit_exposed", "foot_display", "combined_kink"],
+      "moods": ["sensual", "provocative_pose"]
+    },
+    {
+      "id": "posing_spread_eagle_nude",
+      "family": "posing",
+      "base_pose": "posing",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["posing", "spread_eagle", "full_exposure"],
+      "moods": ["provocative_pose", "arousal"]
+    },
+    {
+      "id": "posing_cum_on_body",
+      "family": "posing",
+      "base_pose": "posing",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["posing", "cum_on_body", "post_orgasm"],
+      "moods": ["post_orgasm", "arousal", "sensual", "blissful"]
+    },
+    {
+      "id": "interaction_dildo_deep",
+      "family": "interaction",
+      "base_pose": "interaction",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["interaction", "dildo_deep", "masturbation"],
+      "moods": ["arousal", "ahegao", "excessive_arousal", "trembling"]
+    },
+    {
+      "id": "interaction_vibrator_anal",
+      "family": "interaction",
+      "base_pose": "interaction",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["interaction", "vibrator_anal", "toy_play"],
+      "moods": ["arousal", "provocative_pose"]
+    },
+    {
+      "id": "dramatic_choking_self",
+      "family": "dramatic",
+      "base_pose": "standing",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["choking", "hand_on_neck", "bdsm"],
+      "moods": ["excessive_arousal", "intense", "dark", "masochistic"]
+    },
+    {
+      "id": "cinematic_nude_low_angle",
+      "family": "cinematic",
+      "base_pose": "standing",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["standing", "low_angle", "full_nude_display"],
+      "moods": ["provocative_pose", "cinematic", "arousal"]
+    },
+    {
+      "id": "special_post_orgasm_shake",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["special", "post_orgasm_tremble", "fluids"],
+      "moods": ["post_orgasm", "excessive_arousal", "ahegao", "trembling"]
+    },
+    {
+      "id": "special_inflation_belly",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["special", "belly_inflation", "inflation_kink"],
+      "moods": ["excessive_arousal", "provocative_pose", "dark", "inflating_arousal"]
+    },
+    {
+      "id": "special_tentacle_wrap",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["special", "tentacle_penetration", "fantasy_kink"],
+      "moods": ["excessive_arousal", "dark", "intense"]
+    },
+    {
+      "id": "special_scat_play",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["special", "scat", "defecating_pose", "scat_kink"],
+      "moods": ["excessive_arousal", "dark", "provocative_pose"]
+    },
+    {
+      "id": "special_vomit_play",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["special", "vomit", "face_mess", "vomit_kink"],
+      "moods": ["excessive_arousal", "dark"]
+    },
+    {
+      "id": "special_cutting_gore",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["special", "blood_cut", "gore_wound"],
+      "moods": ["dark", "intense", "excessive_arousal", "painful"]
+    },
+    {
+      "id": "kneeling_full_rope_bondage",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["kneeling", "rope_bondage_full", "bdsm"],
+      "moods": ["excessive_arousal", "provocative_pose", "intense", "submissive"]
+    },
+    {
+      "id": "kneeling_fisting_vaginal",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["kneeling", "fisting_vaginal", "extreme_kink"],
+      "moods": ["excessive_arousal", "ahegao", "dark", "mindbroken"]
+    },
+    {
+      "id": "kneeling_fisting_anal",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["kneeling", "fisting_anal", "extreme_kink"],
+      "moods": ["excessive_arousal", "dark"]
+    },
+    {
+      "id": "laying_spread_eagle_chained",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["lying", "spread_eagle", "chains_bdsm"],
+      "moods": ["excessive_arousal", "intense", "dark", "submissive"]
+    },
+    {
+      "id": "laying_heavy_spanking_marks",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["lying", "spanking_marks", "bdsm"],
+      "moods": ["dark", "excessive_arousal", "masochistic"]
+    },
+    {
+      "id": "standing_wall_chained_up",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["standing", "chained_to_wall", "bdsm"],
+      "moods": ["intense", "excessive_arousal", "dark", "submissive"]
+    },
+    {
+      "id": "sitting_uro_on_self",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["sitting", "pissing_on_body", "uro_kink"],
+      "moods": ["dark", "excessive_arousal"]
+    },
+    {
+      "id": "laying_bloody_gore_orgasm",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["lying", "blood_gore", "post_orgasm"],
+      "moods": ["dark", "excessive_arousal", "intense", "painful"]
+    },
+    {
+      "id": "floating_tentacle_suspension",
+      "family": "floating",
+      "base_pose": "floating",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["floating", "tentacle_suspension", "bdsm_fantasy"],
+      "moods": ["dark", "excessive_arousal", "suspended_bliss"]
+    },
+    {
+      "id": "posing_extreme_ahegao_gore",
+      "family": "posing",
+      "base_pose": "posing",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["posing", "ahegao_extreme", "blood_marks"],
+      "moods": ["ahegao", "dark", "excessive_arousal", "mindbroken"]
+    },
+    {
+      "id": "special_vore_belly_bulge",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["special", "vore", "belly_bulge", "swallowed"],
+      "moods": ["excessive_arousal", "dark", "provocative_pose", "vore_aroused"]
+    },
+    {
+      "id": "laying_vore_swallowing",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["lying", "vore_oral", "mouth_stretched", "belly_expanding"],
+      "moods": ["dark", "excessive_arousal", "intense", "vore_aroused"]
+    },
+    {
+      "id": "kneeling_vore_unbirth",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["kneeling", "unbirth", "vaginal_swallow", "belly_bulge"],
+      "moods": ["dark", "excessive_arousal", "vore_aroused"]
+    },
+    {
+      "id": "standing_hyper_pregnancy",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["standing", "hyper_pregnant", "massive_belly"],
+      "moods": ["provocative_pose", "excessive_arousal", "dark", "inflating_arousal"]
+    },
+    {
+      "id": "sitting_hyper_pregnant_spread",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["sitting", "hyper_pregnancy", "belly_resting", "legs_spread"],
+      "moods": ["excessive_arousal", "provocative_pose", "inflating_arousal"]
+    },
+    {
+      "id": "laying_hyper_pregnant_on_back",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["lying", "hyper_pregnant", "belly_up", "massive_belly"],
+      "moods": ["dark", "excessive_arousal", "inflating_arousal"]
+    },
+    {
+      "id": "posing_hyper_pregnant_model",
+      "family": "posing",
+      "base_pose": "posing",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["posing", "hyper_pregnancy", "belly_display"],
+      "moods": ["provocative_pose", "excessive_arousal", "inflating_arousal"]
+    },
+    {
+      "id": "special_cum_inflation_belly",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["special", "cum_inflation", "belly_expanded"],
+      "moods": ["excessive_arousal", "post_orgasm", "dark", "inflating_arousal"]
+    },
+    {
+      "id": "laying_air_inflation",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["lying", "air_inflation", "body_swollen"],
+      "moods": ["excessive_arousal", "dark", "inflating_arousal"]
+    },
+    {
+      "id": "squatting_water_inflation",
+      "family": "squatting",
+      "base_pose": "squatting",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["squatting", "water_inflation", "belly_huge"],
+      "moods": ["provocative_pose", "excessive_arousal", "inflating_arousal"]
+    },
+    {
+      "id": "standing_lactation_milking",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["standing", "lactation", "milking_breasts", "milk_squirting"],
+      "moods": ["sensual", "excessive_arousal", "provocative_pose", "lactating_mood"]
+    },
+    {
+      "id": "kneeling_self_lactation",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["kneeling", "lactation", "breast_squeezing", "milk_flow"],
+      "moods": ["arousal", "excessive_arousal", "lactating_mood"]
+    },
+    {
+      "id": "laying_hyper_breasts",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["lying", "hyper_breasts", "massive_chest"],
+      "moods": ["provocative_pose", "excessive_arousal"]
+    },
+    {
+      "id": "posing_hyper_ass",
+      "family": "posing",
+      "base_pose": "posing",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["posing", "hyper_ass", "massive_butt"],
+      "moods": ["provocative_pose", "excessive_arousal"]
+    },
+    {
+      "id": "special_oviposition_eggs",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["special", "oviposition", "egg_laying", "belly_eggs"],
+      "moods": ["dark", "excessive_arousal"]
+    },
+    {
+      "id": "laying_tentacle_oviposition",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["lying", "tentacle_oviposition", "eggs_inside"],
+      "moods": ["dark", "excessive_arousal", "intense"]
+    },
+    {
+      "id": "kneeling_pet_play_extreme",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["kneeling", "pet_play", "collar_heavy", "on_all_fours"],
+      "moods": ["provocative_pose", "dark", "submissive", "humiliated"]
+    },
+    {
+      "id": "standing_snuff_strangulation",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["standing", "snuff", "strangulation_dead", "body_limps"],
+      "moods": ["dark", "intense", "lifeless"]
+    },
+    {
+      "id": "laying_gore_dismembered",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["lying", "gore_dismember", "cut_limbs", "blood_pool"],
+      "moods": ["dark", "excessive_arousal", "painful"]
+    },
+    {
+      "id": "special_necro_pose",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["special", "necro", "lifeless_body", "post_death"],
+      "moods": ["dark", "intense", "lifeless"]
+    },
+    {
+      "id": "floating_hyper_inflation",
+      "family": "floating",
+      "base_pose": "floating",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["floating", "hyper_inflation", "body_balloon"],
+      "moods": ["dark", "excessive_arousal", "inflating_arousal"]
+    },
+    {
+      "id": "dramatic_vore_final",
+      "family": "dramatic",
+      "base_pose": "special",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["dramatic", "vore_digest", "belly_dissolving"],
+      "moods": ["dark", "intense", "vore_aroused"]
+    },
+    {
+      "id": "cinematic_hyper_pregnant_epic",
+      "family": "cinematic",
+      "base_pose": "standing",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["standing", "hyper_pregnant", "epic_belly"],
+      "moods": ["cinematic", "dark", "excessive_arousal", "inflating_arousal"]
+    },
+    {
+      "id": "posing_lactation_fountain",
+      "family": "posing",
+      "base_pose": "posing",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["posing", "lactation", "milk_spray"],
+      "moods": ["provocative_pose", "excessive_arousal", "lactating_mood"]
+    },
+    {
+      "id": "sitting_inflation_pop_risk",
+      "family": "sitting",
+      "base_pose": "sitting",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["sitting", "inflation_overload", "belly_about_to_pop"],
+      "moods": ["dark", "excessive_arousal", "inflating_arousal"]
+    },
+    {
+      "id": "kneeling_breast_expansion",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["kneeling", "breast_expansion", "hyper_growth"],
+      "moods": ["excessive_arousal", "provocative_pose", "inflating_arousal"]
+    },
+    {
+      "id": "laying_gore_cutting_self",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["lying", "self_cutting", "blood_play"],
+      "moods": ["dark", "intense", "painful"]
+    },
+    {
+      "id": "standing_egg_laying_pose",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["standing", "oviposition", "egg_dropping"],
+      "moods": ["provocative_pose", "excessive_arousal"]
+    },
+    {
+      "id": "special_vore_multiple",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["special", "multi_vore", "multiple_bulges"],
+      "moods": ["dark", "excessive_arousal", "vore_aroused"]
+    },
+    {
+      "id": "dancing_hyper_pregnant_sway",
+      "family": "dancing",
+      "base_pose": "dancing",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["dancing", "hyper_pregnant", "belly_sway"],
+      "moods": ["provocative_pose", "excessive_arousal", "inflating_arousal"]
+    },
+    {
+      "id": "idle_nude_sensual_stand",
+      "family": "idle",
+      "base_pose": "standing",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["idle", "nude", "sensual_stand", "body_display"],
+      "moods": ["sensual", "alluring", "arousal"]
+    },
+    {
+      "id": "idle_nude_self_touch",
+      "family": "idle",
+      "base_pose": "standing",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["idle", "nude", "self_touch", "light_masturbation"],
+      "moods": ["arousal", "provocative_pose", "seductive_expression"]
+    },
+    {
+      "id": "walking_nude_sensual_stride",
+      "family": "walking",
+      "base_pose": "walking",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["walking", "nude", "sensual_stride", "hip_sway"],
+      "moods": ["sensual", "alluring", "arousal"]
+    },
+    {
+      "id": "walking_nude_pussy_flash",
+      "family": "walking",
+      "base_pose": "walking",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["walking", "nude", "legs_spread_stride", "explicit"],
+      "moods": ["provocative_pose", "teasing", "arousal"]
+    },
+    {
+      "id": "walking_nude_ahegao",
+      "family": "walking",
+      "base_pose": "walking",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["walking", "nude", "ahegao_walk", "tongue_out"],
+      "moods": ["ahegao", "excessive_arousal", "arousal", "mindbroken"]
+    },
+    {
+      "id": "running_nude_dynamic",
+      "family": "running",
+      "base_pose": "running",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["running", "nude", "dynamic_run", "breasts_bounce"],
+      "moods": ["arousal", "dynamic", "high_energy"]
+    },
+    {
+      "id": "running_nude_sprint_spread",
+      "family": "running",
+      "base_pose": "running",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["running", "nude", "sprint_legs_spread", "explicit"],
+      "moods": ["provocative_pose", "fast_motion", "arousal"]
+    },
+    {
+      "id": "jumping_nude_spread_midair",
+      "family": "jumping",
+      "base_pose": "jumping",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["jumping", "nude", "midair_spread", "pussy_display"],
+      "moods": ["provocative_pose", "high_energy", "arousal"]
+    },
+    {
+      "id": "jumping_nude_ahegao_jump",
+      "family": "jumping",
+      "base_pose": "jumping",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["jumping", "nude", "ahegao_midair"],
+      "moods": ["ahegao", "excessive_arousal", "dynamic", "mindbroken"]
+    },
+    {
+      "id": "parkour_nude_wall_run",
+      "family": "parkour",
+      "base_pose": "running",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["parkour", "nude", "wall_run_explicit", "body_stretch"],
+      "moods": ["athletic", "arousal", "dynamic"]
+    },
+    {
+      "id": "parkour_nude_vault_spread",
+      "family": "parkour",
+      "base_pose": "jumping",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["parkour", "nude", "vault_spread", "explicit"],
+      "moods": ["agile", "provocative_pose", "arousal"]
+    },
+    {
+      "id": "parkour_nude_inflation_run",
+      "family": "parkour",
+      "base_pose": "running",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["parkour", "nude", "inflation_belly_run", "hyper_inflation"],
+      "moods": ["excessive_arousal", "dark", "dynamic", "inflating_arousal"]
+    },
+    {
+      "id": "leaning_nude_wall_arch",
+      "family": "leaning",
+      "base_pose": "leaning",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["leaning", "nude", "wall_arch", "body_emphasis"],
+      "moods": ["sensual", "provocative_pose", "arousal"]
+    },
+    {
+      "id": "leaning_nude_deep_bend",
+      "family": "leaning",
+      "base_pose": "leaning",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["leaning", "nude", "deep_bend_explicit"],
+      "moods": ["teasing", "arousal", "provocative_pose"]
+    },
+    {
+      "id": "bending_nude_ass_up",
+      "family": "bending",
+      "base_pose": "bending",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["bending", "nude", "ass_up_bend", "doggy_implied"],
+      "moods": ["provocative_pose", "arousal"]
+    },
+    {
+      "id": "twisting_nude_over_shoulder",
+      "family": "twisting",
+      "base_pose": "twisting",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["twisting", "nude", "ass_focus_twist"],
+      "moods": ["sensual", "provocative_pose", "arousal"]
+    },
+    {
+      "id": "reaching_nude_explicit",
+      "family": "reaching",
+      "base_pose": "reaching",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["reaching", "nude", "foreshortening_pussy"],
+      "moods": ["seductive_expression", "arousal"]
+    },
+    {
+      "id": "fighting_nude_guard_aroused",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["fighting", "nude", "guard_pose_aroused"],
+      "moods": ["arousal", "combat_ready", "provocative_pose"]
+    },
+    {
+      "id": "fighting_nude_punch_ahegao",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["fighting", "nude", "punch_ahegao"],
+      "moods": ["ahegao", "aggressive", "excessive_arousal", "mindbroken"]
+    },
+    {
+      "id": "combat_weapon_nude_sword_guard",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["combat", "nude", "sword_guard_explicit"],
+      "moods": ["arousal", "battle_ready", "provocative_pose"]
+    },
+    {
+      "id": "combat_weapon_nude_knife_attack",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["combat", "nude", "knife_attack_aroused"],
+      "moods": ["aggressive", "arousal", "intense"]
+    },
+    {
+      "id": "dramatic_nude_falling_aroused",
+      "family": "dramatic",
+      "base_pose": "special",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["dramatic", "nude", "falling_aroused"],
+      "moods": ["dramatic", "arousal", "intense"]
+    },
+    {
+      "id": "dramatic_nude_choking_self_dynamic",
+      "family": "dramatic",
+      "base_pose": "standing",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["dramatic", "choking", "nude_dynamic"],
+      "moods": ["excessive_arousal", "dark", "intense", "masochistic"]
+    },
+    {
+      "id": "cinematic_nude_hero_shot",
+      "family": "cinematic",
+      "base_pose": "standing",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["cinematic", "nude", "hero_shot_explicit"],
+      "moods": ["cinematic", "provocative_pose", "arousal"]
+    },
+    {
+      "id": "floating_nude_weightless_spread",
+      "family": "floating",
+      "base_pose": "floating",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["floating", "nude", "weightless_spread"],
+      "moods": ["dreamy", "provocative_pose", "arousal", "weightless_arousal"]
+    },
+    {
+      "id": "interaction_nude_phone_tease",
+      "family": "interaction",
+      "base_pose": "interaction",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["interaction", "nude", "phone_tease_masturbate"],
+      "moods": ["arousal", "provocative_pose"]
+    },
+    {
+      "id": "special_nude_stretching_explicit",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["special", "nude", "stretching_explicit"],
+      "moods": ["sensual", "arousal", "natural"]
+    },
+    {
+      "id": "special_nude_yawning_aroused",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["special", "nude", "yawning_aroused"],
+      "moods": ["arousal", "sleepy", "provocative_pose"]
+    },
+    {
+      "id": "leaning_nude_chained_wall",
+      "family": "leaning",
+      "base_pose": "leaning",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["leaning", "chained_wall", "bdsm"],
+      "moods": ["excessive_arousal", "dark", "intense", "submissive"]
+    },
+    {
+      "id": "bending_nude_fisting_pose",
+      "family": "bending",
+      "base_pose": "bending",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["bending", "fisting_bend", "extreme_kink"],
+      "moods": ["excessive_arousal", "provocative_pose", "dark", "masochistic"]
+    },
+    {
+      "id": "twisting_nude_vore_bulge",
+      "family": "twisting",
+      "base_pose": "twisting",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["twisting", "vore_bulge_twist"],
+      "moods": ["dark", "excessive_arousal", "vore_aroused"]
+    },
+    {
+      "id": "reaching_nude_tentacle_pull",
+      "family": "reaching",
+      "base_pose": "reaching",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["reaching", "tentacle_pull", "fantasy_kink"],
+      "moods": ["dark", "excessive_arousal", "intense"]
+    },
+    {
+      "id": "fighting_nude_fisting_guard",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["fighting", "nude", "fisting_guard"],
+      "moods": ["excessive_arousal", "combat_ready", "dark"]
+    },
+    {
+      "id": "combat_weapon_nude_sword_choke",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["combat", "nude", "sword_choke"],
+      "moods": ["dark", "intense", "excessive_arousal", "masochistic"]
+    },
+    {
+      "id": "parkour_nude_tentacle_land",
+      "family": "parkour",
+      "base_pose": "crouching",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["parkour", "nude", "tentacle_landing"],
+      "moods": ["dark", "excessive_arousal"]
+    },
+    {
+      "id": "running_nude_uro_sprint",
+      "family": "running",
+      "base_pose": "running",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["running", "nude", "uro_stream"],
+      "moods": ["dark", "excessive_arousal", "fast_motion"]
+    },
+    {
+      "id": "jumping_nude_scat_drop",
+      "family": "jumping",
+      "base_pose": "jumping",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["jumping", "nude", "scat_drop"],
+      "moods": ["dark", "excessive_arousal"]
+    },
+    {
+      "id": "walking_nude_hyper_pregnant",
+      "family": "walking",
+      "base_pose": "walking",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["walking", "nude", "hyper_pregnant_stride"],
+      "moods": ["excessive_arousal", "provocative_pose", "dark", "inflating_arousal"]
+    },
+    {
+      "id": "dancing_nude_lactation_sway",
+      "family": "dancing",
+      "base_pose": "dancing",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["dancing", "nude", "lactation_sway"],
+      "moods": ["excessive_arousal", "provocative_pose", "lactating_mood"]
+    },
+    {
+      "id": "posing_nude_hyper_inflation",
+      "family": "posing",
+      "base_pose": "posing",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["posing", "nude", "hyper_inflation_pose"],
+      "moods": ["excessive_arousal", "dark", "inflating_arousal"]
+    },
+    {
+      "id": "floating_nude_oviposition",
+      "family": "floating",
+      "base_pose": "floating",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["floating", "nude", "oviposition_weightless"],
+      "moods": ["dark", "excessive_arousal"]
+    },
+    {
+      "id": "special_nude_necro_float",
+      "family": "special",
+      "base_pose": "special",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["special", "nude", "necro_float"],
+      "moods": ["dark", "intense", "lifeless"]
+    },
+    {
+      "id": "interaction_nude_vore_phone",
+      "family": "interaction",
+      "base_pose": "interaction",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["interaction", "nude", "vore_while_phone"],
+      "moods": ["dark", "excessive_arousal", "vore_aroused"]
+    },
+    {
+      "id": "dramatic_nude_snuff_fall",
+      "family": "dramatic",
+      "base_pose": "special",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["dramatic", "nude", "snuff_fall"],
+      "moods": ["dark", "intense", "lifeless"]
+    },
+    {
+      "id": "cinematic_nude_gore_hero",
+      "family": "cinematic",
+      "base_pose": "standing",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["cinematic", "nude", "gore_hero_shot"],
+      "moods": ["dark", "cinematic", "excessive_arousal", "bloodlust"]
+    },
+    {
+      "id": "crawling_nude_pet_play",
+      "family": "crawling",
+      "base_pose": "crawling",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["crawling", "nude", "on_all_fours", "pet_play"],
+      "moods": ["provocative_pose", "arousal", "sensual", "submissive", "humiliated"]
+    },
+    {
+      "id": "crawling_nude_doggy_low",
+      "family": "crawling",
+      "base_pose": "crawling",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["crawling", "nude", "ass_up_crawl", "doggy_implied"],
+      "moods": ["provocative_pose", "arousal", "submissive"]
+    },
+    {
+      "id": "crawling_nude_armpit_tease",
+      "family": "crawling",
+      "base_pose": "crawling",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["crawling", "nude", "armpit_exposed_crawl"],
+      "moods": ["sensual", "teasing", "arousal"]
+    },
+    {
+      "id": "crawling_nude_foot_worship",
+      "family": "crawling",
+      "base_pose": "crawling",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["crawling", "nude", "foot_in_mouth_crawl"],
+      "moods": ["provocative_pose", "arousal"]
+    },
+    {
+      "id": "crawling_nude_uro_stream",
+      "family": "crawling",
+      "base_pose": "crawling",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["crawling", "nude", "uro_while_crawling"],
+      "moods": ["dark", "excessive_arousal"]
+    },
+    {
+      "id": "crawling_nude_scat_trail",
+      "family": "crawling",
+      "base_pose": "crawling",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["crawling", "nude", "scat_trail"],
+      "moods": ["dark", "excessive_arousal"]
+    },
+    {
+      "id": "crawling_nude_vore_belly",
+      "family": "crawling",
+      "base_pose": "crawling",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["crawling", "nude", "vore_belly_crawl"],
+      "moods": ["dark", "excessive_arousal", "vore_aroused"]
+    },
+    {
+      "id": "crawling_nude_tentacle_drag",
+      "family": "crawling",
+      "base_pose": "crawling",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["crawling", "nude", "tentacle_dragged"],
+      "moods": ["dark", "intense"]
+    },
+    {
+      "id": "crawling_nude_hyper_pregnant",
+      "family": "crawling",
+      "base_pose": "crawling",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["crawling", "nude", "hyper_pregnant_crawl"],
+      "moods": ["provocative_pose", "excessive_arousal", "inflating_arousal"]
+    },
+    {
+      "id": "crawling_nude_lactation_drip",
+      "family": "crawling",
+      "base_pose": "crawling",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["crawling", "nude", "lactation_drip"],
+      "moods": ["excessive_arousal", "provocative_pose", "lactating_mood"]
+    },
+    {
+      "id": "hanging_nude_suspended",
+      "family": "hanging",
+      "base_pose": "hanging",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["hanging", "nude", "suspended_pose"],
+      "moods": ["provocative_pose", "arousal", "sensual", "suspended_bliss"]
+    },
+    {
+      "id": "hanging_nude_spread_eagle",
+      "family": "hanging",
+      "base_pose": "hanging",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["hanging", "nude", "spread_eagle_hang"],
+      "moods": ["arousal", "provocative_pose"]
+    },
+    {
+      "id": "hanging_nude_rope_bondage",
+      "family": "hanging",
+      "base_pose": "hanging",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["hanging", "nude", "rope_suspension"],
+      "moods": ["excessive_arousal", "dark", "intense", "submissive"]
+    },
+    {
+      "id": "hanging_nude_choking",
+      "family": "hanging",
+      "base_pose": "hanging",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["hanging", "nude", "choking_suspension"],
+      "moods": ["dark", "excessive_arousal", "masochistic"]
+    },
+    {
+      "id": "hanging_nude_tentacle_suspension",
+      "family": "hanging",
+      "base_pose": "hanging",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["hanging", "nude", "tentacle_hang"],
+      "moods": ["dark", "excessive_arousal", "intense", "suspended_bliss"]
+    },
+    {
+      "id": "hanging_nude_inflation",
+      "family": "hanging",
+      "base_pose": "hanging",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["hanging", "nude", "inflation_suspended"],
+      "moods": ["dark", "excessive_arousal", "inflating_arousal"]
+    },
+    {
+      "id": "hanging_nude_hyper_pregnant",
+      "family": "hanging",
+      "base_pose": "hanging",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["hanging", "nude", "hyper_pregnant_hang"],
+      "moods": ["provocative_pose", "excessive_arousal", "inflating_arousal"]
+    },
+    {
+      "id": "hanging_nude_necro_pose",
+      "family": "hanging",
+      "base_pose": "hanging",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["hanging", "nude", "necro_hang"],
+      "moods": ["dark", "intense", "lifeless"]
+    },
+    {
+      "id": "swimming_nude_sensual_float",
+      "family": "swimming",
+      "base_pose": "swimming",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["swimming", "nude", "sensual_float"],
+      "moods": ["dreamy", "sensual", "arousal", "weightless_arousal"]
+    },
+    {
+      "id": "swimming_nude_underwater_spread",
+      "family": "swimming",
+      "base_pose": "swimming",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["swimming", "nude", "underwater_spread"],
+      "moods": ["provocative_pose", "arousal"]
+    },
+    {
+      "id": "swimming_nude_ahegao_drown",
+      "family": "swimming",
+      "base_pose": "swimming",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["swimming", "nude", "ahegao_underwater"],
+      "moods": ["ahegao", "arousal", "drowning_tease"]
+    },
+    {
+      "id": "swimming_nude_lactation_bubbles",
+      "family": "swimming",
+      "base_pose": "swimming",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["swimming", "nude", "lactation_bubbles"],
+      "moods": ["excessive_arousal", "provocative_pose", "lactating_mood"]
+    },
+    {
+      "id": "swimming_nude_uro_water",
+      "family": "swimming",
+      "base_pose": "swimming",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["swimming", "nude", "uro_in_water"],
+      "moods": ["dark", "excessive_arousal"]
+    },
+    {
+      "id": "swimming_nude_tentacle_drown",
+      "family": "swimming",
+      "base_pose": "swimming",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["swimming", "nude", "tentacle_drown"],
+      "moods": ["dark", "intense", "drowning_tease"]
+    },
+    {
+      "id": "swimming_nude_hyper_inflation",
+      "family": "swimming",
+      "base_pose": "swimming",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["swimming", "nude", "inflation_float"],
+      "moods": ["dark", "excessive_arousal", "inflating_arousal"]
+    },
+    {
+      "id": "swimming_nude_oviposition",
+      "family": "swimming",
+      "base_pose": "swimming",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["swimming", "nude", "oviposition_water"],
+      "moods": ["dark", "excessive_arousal"]
+    },
+    {
+      "id": "swimming_nude_vore_belly",
+      "family": "swimming",
+      "base_pose": "swimming",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["swimming", "nude", "vore_float"],
+      "moods": ["dark", "excessive_arousal", "vore_aroused"]
+    },
+    {
+      "id": "crawling_nude_fisting",
+      "family": "crawling",
+      "base_pose": "crawling",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["crawling", "nude", "fisting_crawl"],
+      "moods": ["excessive_arousal", "dark", "masochistic"]
+    },
+    {
+      "id": "hanging_nude_fisting_suspension",
+      "family": "hanging",
+      "base_pose": "hanging",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["hanging", "nude", "fisting_suspension"],
+      "moods": ["excessive_arousal", "dark", "masochistic"]
+    },
+    {
+      "id": "swimming_nude_snuff_drown",
+      "family": "swimming",
+      "base_pose": "swimming",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["swimming", "nude", "snuff_drown"],
+      "moods": ["dark", "intense", "lifeless"]
+    },
+        {
+      "id": "fighting_superhero_pose",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["fighting", "superhero_stance", "heroic_pose"],
+      "moods": ["heroic", "dominant_presence", "battle_ready"]
+    },
+    {
+      "id": "fighting_energy_beam_charge",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["fighting", "energy_beam_charge", "superhero_move"],
+      "moods": ["intense", "epic", "high_energy"]
+    },
+    {
+      "id": "fighting_kamehameha",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["fighting", "kamehameha_pose", "energy_blast"],
+      "moods": ["epic", "explosive", "intense"]
+    },
+    {
+      "id": "fighting_fireball_throw",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["fighting", "fireball_cast", "fantasy_magic"],
+      "moods": ["aggressive", "dynamic", "epic"]
+    },
+    {
+      "id": "fighting_ice_spell",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["fighting", "ice_cast", "fantasy_magic"],
+      "moods": ["focused", "intense", "epic"]
+    },
+    {
+      "id": "fighting_shield_bash",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["fighting", "shield_bash", "medieval"],
+      "moods": ["aggressive", "defensive", "impactful"]
+    },
+    {
+      "id": "fighting_axe_swing",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["fighting", "axe_swing", "medieval"],
+      "moods": ["aggressive", "explosive", "dynamic"]
+    },
+    {
+      "id": "fighting_rifle_aim",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["fighting", "rifle_aim", "modern"],
+      "moods": ["focused", "alert", "tense"]
+    },
+    {
+      "id": "fighting_shotgun_pump",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["fighting", "shotgun_pump", "modern"],
+      "moods": ["aggressive", "intense"]
+    },
+    {
+      "id": "fighting_laser_gun_aim",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["fighting", "laser_gun_aim", "sci_fi"],
+      "moods": ["focused", "battle_ready", "intense"]
+    },
+    {
+      "id": "fighting_plasma_blast",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["fighting", "plasma_blast", "futuristic"],
+      "moods": ["explosive", "high_energy", "epic"]
+    },
+    {
+      "id": "fighting_super_punch",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["fighting", "super_punch", "superhero_move"],
+      "moods": ["aggressive", "impactful", "heroic"]
+    },
+    {
+      "id": "fighting_heroic_landing",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["fighting", "heroic_landing", "superhero"],
+      "moods": ["heroic", "powerful_presence", "epic"]
+    },
+    {
+      "id": "fighting_magic_staff_swing",
+      "family": "fighting",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["fighting", "magic_staff_swing", "fantasy"],
+      "moods": ["dynamic", "epic", "intense"]
+    },
+
+    {
+      "id": "combat_weapon_medieval_sword_slash",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["sword_slash", "medieval", "combat_pose"],
+      "moods": ["aggressive", "dynamic", "impactful"]
+    },
+    {
+      "id": "combat_weapon_bow_draw",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["bow_draw", "medieval", "archery_pose"],
+      "moods": ["focused", "battle_ready", "precise"]
+    },
+    {
+      "id": "combat_weapon_axe_chop",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["axe_chop", "medieval"],
+      "moods": ["explosive", "aggressive", "impactful"]
+    },
+    {
+      "id": "combat_weapon_modern_rifle_aim",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["rifle_aim", "modern_gun"],
+      "moods": ["focused", "alert", "tense"]
+    },
+    {
+      "id": "combat_weapon_shotgun_ready",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["shotgun_ready", "modern"],
+      "moods": ["threatening", "battle_ready"]
+    },
+    {
+      "id": "combat_weapon_laser_sword",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["laser_sword", "sci_fi", "energy_blade"],
+      "moods": ["heroic", "dynamic", "intense"]
+    },
+    {
+      "id": "combat_weapon_plasma_rifle",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["plasma_rifle", "futuristic"],
+      "moods": ["focused", "battle_ready"]
+    },
+    {
+      "id": "combat_weapon_energy_blade_slash",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["energy_blade_slash", "sci_fi"],
+      "moods": ["aggressive", "explosive", "dynamic"]
+    },
+    {
+      "id": "combat_weapon_magic_staff_thrust",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["magic_staff_thrust", "fantasy"],
+      "moods": ["epic", "intense"]
+    },
+    {
+      "id": "combat_weapon_energy_beam_fire",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["energy_beam_fire", "superhero_move"],
+      "moods": ["epic", "explosive", "high_energy"]
+    },
+    {
+      "id": "combat_weapon_kamehameha_charge",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["kamehameha_charge", "superhero"],
+      "moods": ["epic", "intense", "explosive"]
+    },
+    {
+      "id": "combat_weapon_superhero_flying_punch",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["flying_punch", "superhero_move"],
+      "moods": ["heroic", "dynamic", "impactful"]
+    },
+    {
+      "id": "combat_weapon_plasma_sword_guard",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["plasma_sword_guard", "sci_fi"],
+      "moods": ["combat_ready", "focused", "heroic"]
+    },
+    {
+      "id": "combat_weapon_fantasy_bow_energy",
+      "family": "combat_weapon",
+      "base_pose": "fighting",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["energy_bow_draw", "fantasy"],
+      "moods": ["focused", "epic"]
+    },
+        {
+      "id": "flying_heroic_glide",
+      "family": "flying",
+      "base_pose": "flying",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["flying", "heroic_glide", "arms_spread"],
+      "moods": ["heroic", "epic", "dynamic"]
+    },
+    {
+      "id": "flying_superman_pose",
+      "family": "flying",
+      "base_pose": "flying",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["flying", "superman_flight", "one_arm_forward"],
+      "moods": ["heroic", "powerful_presence", "epic"]
+    },
+    {
+      "id": "flying_energy_flight",
+      "family": "flying",
+      "base_pose": "flying",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["flying", "energy_flight", "aura_around_body"],
+      "moods": ["epic", "high_energy", "intense"]
+    },
+    {
+      "id": "flying_wings_spread",
+      "family": "flying",
+      "base_pose": "flying",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["flying", "wings_spread", "fantasy"],
+      "moods": ["heroic", "epic"]
+    },
+    {
+      "id": "flying_jetpack_hover",
+      "family": "flying",
+      "base_pose": "flying",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["flying", "jetpack_hover", "sci_fi"],
+      "moods": ["dynamic", "battle_ready"]
+    },
+    {
+      "id": "flying_kamehameha_midair",
+      "family": "flying",
+      "base_pose": "flying",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["flying", "kamehameha_midair"],
+      "moods": ["epic", "explosive", "intense"]
+    },
+    {
+      "id": "flying_magic_hover",
+      "family": "flying",
+      "base_pose": "flying",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["flying", "magic_hover", "fantasy"],
+      "moods": ["epic", "mysterious"]
+    },
+
+    {
+      "id": "riding_horse_gallop",
+      "family": "riding",
+      "base_pose": "riding",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["riding", "horse_gallop", "medieval"],
+      "moods": ["dynamic", "athletic", "energetic"]
+    },
+    {
+      "id": "riding_motorcycle_lean",
+      "family": "riding",
+      "base_pose": "riding",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["riding", "motorcycle_lean", "modern"],
+      "moods": ["cool", "dynamic", "fast_motion"]
+    },
+    {
+      "id": "riding_dragon_flight",
+      "family": "riding",
+      "base_pose": "riding",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["riding", "dragon_mount", "fantasy"],
+      "moods": ["epic", "heroic"]
+    },
+    {
+      "id": "riding_hoverbike",
+      "family": "riding",
+      "base_pose": "riding",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["riding", "hoverbike", "sci_fi"],
+      "moods": ["cool", "dynamic"]
+    },
+    {
+      "id": "riding_mecha_pilot",
+      "family": "riding",
+      "base_pose": "riding",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["riding", "mecha_cockpit", "futuristic"],
+      "moods": ["focused", "battle_ready"]
+    },
+
+    {
+      "id": "climbing_wall_vertical",
+      "family": "climbing",
+      "base_pose": "climbing",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["climbing", "wall_vertical", "parkour_style"],
+      "moods": ["athletic", "focused", "dynamic"]
+    },
+    {
+      "id": "climbing_rope_up",
+      "family": "climbing",
+      "base_pose": "climbing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["climbing", "rope_climb"],
+      "moods": ["athletic", "determined"]
+    },
+    {
+      "id": "climbing_ledge_grab",
+      "family": "climbing",
+      "base_pose": "climbing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["climbing", "ledge_grab"],
+      "moods": ["tense", "focused"]
+    },
+    {
+      "id": "climbing_ice_axe",
+      "family": "climbing",
+      "base_pose": "climbing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["climbing", "ice_axe", "fantasy_medieval"],
+      "moods": ["athletic", "determined"]
+    },
+    {
+      "id": "climbing_superhero_wall",
+      "family": "climbing",
+      "base_pose": "climbing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["climbing", "superhero_wall_run"],
+      "moods": ["heroic", "dynamic", "epic"]
+    },
+        {
+      "id": "flying_nude_sensual_glide",
+      "family": "flying",
+      "base_pose": "flying",
+      "rating_group": "ecchi",
+      "weight": 2,
+      "tags": ["flying", "nude", "sensual_glide"],
+      "moods": ["sensual", "alluring", "provocative_pose"]
+    },
+    {
+      "id": "flying_nude_legs_spread",
+      "family": "flying",
+      "base_pose": "flying",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["flying", "nude", "legs_spread_midair"],
+      "moods": ["provocative_pose", "teasing"]
+    },
+    {
+      "id": "flying_nude_arch_back",
+      "family": "flying",
+      "base_pose": "flying",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["flying", "nude", "arched_back"],
+      "moods": ["sensual", "alluring"]
+    },
+    {
+      "id": "flying_nude_ahegao_hover",
+      "family": "flying",
+      "base_pose": "flying",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["flying", "nude", "ahegao_hover"],
+      "moods": ["ahegao", "arousal", "excessive_arousal"]
+    },
+    {
+      "id": "flying_nude_masturbating",
+      "family": "flying",
+      "base_pose": "flying",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["flying", "nude", "masturbating_midair"],
+      "moods": ["arousal", "provocative_pose", "trembling"]
+    },
+    {
+      "id": "flying_nude_spread_explicit",
+      "family": "flying",
+      "base_pose": "flying",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["flying", "nude", "legs_spread_explicit"],
+      "moods": ["provocative_pose", "arousal"]
+    },
+    {
+      "id": "flying_nude_tentacle_wrap",
+      "family": "flying",
+      "base_pose": "flying",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["flying", "nude", "tentacle_wrap"],
+      "moods": ["excessive_arousal", "dark", "suspended_bliss"]
+    },
+    {
+      "id": "flying_nude_inflation_float",
+      "family": "flying",
+      "base_pose": "flying",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["flying", "nude", "inflation_midair"],
+      "moods": ["excessive_arousal", "inflating_arousal", "dark"]
+    },
+    {
+      "id": "flying_nude_hyper_pregnant",
+      "family": "flying",
+      "base_pose": "flying",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["flying", "nude", "hyper_pregnant_flight"],
+      "moods": ["provocative_pose", "excessive_arousal", "inflating_arousal"]
+    },
+
+    {
+      "id": "riding_nude_sensual_mount",
+      "family": "riding",
+      "base_pose": "riding",
+      "rating_group": "ecchi",
+      "weight": 2,
+      "tags": ["riding", "nude", "sensual_mount"],
+      "moods": ["sensual", "alluring", "provocative_pose"]
+    },
+    {
+      "id": "riding_nude_hip_grind",
+      "family": "riding",
+      "base_pose": "riding",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["riding", "nude", "hip_grind_mount"],
+      "moods": ["teasing", "sensual"]
+    },
+    {
+      "id": "riding_nude_spread",
+      "family": "riding",
+      "base_pose": "riding",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["riding", "nude", "legs_spread_on_mount"],
+      "moods": ["provocative_pose", "arousal"]
+    },
+    {
+      "id": "riding_nude_masturbating",
+      "family": "riding",
+      "base_pose": "riding",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["riding", "nude", "masturbating_on_mount"],
+      "moods": ["arousal", "excessive_arousal"]
+    },
+    {
+      "id": "riding_nude_doggy_mount",
+      "family": "riding",
+      "base_pose": "riding",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["riding", "nude", "doggy_on_mount"],
+      "moods": ["provocative_pose", "arousal"]
+    },
+    {
+      "id": "riding_nude_tentacle_mount",
+      "family": "riding",
+      "base_pose": "riding",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["riding", "nude", "tentacle_mount"],
+      "moods": ["dark", "excessive_arousal"]
+    },
+    {
+      "id": "riding_nude_uro_on_mount",
+      "family": "riding",
+      "base_pose": "riding",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["riding", "nude", "uro_on_mount"],
+      "moods": ["dark", "excessive_arousal"]
+    },
+
+    {
+      "id": "climbing_nude_wall_tease",
+      "family": "climbing",
+      "base_pose": "climbing",
+      "rating_group": "ecchi",
+      "weight": 2,
+      "tags": ["climbing", "nude", "wall_tease"],
+      "moods": ["sensual", "provocative_pose"]
+    },
+    {
+      "id": "climbing_nude_ass_up",
+      "family": "climbing",
+      "base_pose": "climbing",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["climbing", "nude", "ass_up_climb"],
+      "moods": ["teasing", "provocative_pose"]
+    },
+    {
+      "id": "climbing_nude_spread_vertical",
+      "family": "climbing",
+      "base_pose": "climbing",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["climbing", "nude", "vertical_spread"],
+      "moods": ["provocative_pose", "arousal"]
+    },
+    {
+      "id": "climbing_nude_masturbating",
+      "family": "climbing",
+      "base_pose": "climbing",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["climbing", "nude", "masturbating_on_wall"],
+      "moods": ["arousal", "trembling"]
+    },
+    {
+      "id": "climbing_nude_fisting_wall",
+      "family": "climbing",
+      "base_pose": "climbing",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["climbing", "nude", "fisting_vertical"],
+      "moods": ["excessive_arousal", "dark", "masochistic"]
+    },
+    {
+      "id": "climbing_nude_chained_wall",
+      "family": "climbing",
+      "base_pose": "climbing",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["climbing", "nude", "chained_climb"],
+      "moods": ["submissive", "excessive_arousal", "dark"]
+    },
+        {
+      "id": "standing_futa_bulge_visible",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 2,
+      "tags": ["standing", "futa", "visible_bulge"],
+      "moods": ["confident", "cool", "dominant"]
+    },
+    {
+      "id": "standing_futa_erection_tease",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "ecchi",
+      "weight": 2,
+      "tags": ["standing", "futa", "erection_tease"],
+      "moods": ["flirty", "provocative_pose", "alluring"]
+    },
+    {
+      "id": "posing_futa_display",
+      "family": "posing",
+      "base_pose": "posing",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["posing", "futa", "full_display"],
+      "moods": ["arousal", "provocative_pose"]
+    },
+    {
+      "id": "standing_corrupted_angel",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["standing", "corruption", "fallen_angel"],
+      "moods": ["mysterious", "dark"]
+    },
+    {
+      "id": "posing_fallen_expression",
+      "family": "posing",
+      "base_pose": "posing",
+      "rating_group": "ecchi",
+      "weight": 2,
+      "tags": ["posing", "corruption", "fallen_pose"],
+      "moods": ["teasing", "provocative_pose", "submissive"]
+    },
+    {
+      "id": "laying_corrupted_bliss",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["lying", "corruption", "mindbroken_expression"],
+      "moods": ["mindbroken", "excessive_arousal"]
+    },
+    {
+      "id": "standing_demon_horns",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["standing", "monster_transformation", "demon_horns"],
+      "moods": ["mysterious", "dark"]
+    },
+    {
+      "id": "posing_succubus_wings",
+      "family": "posing",
+      "base_pose": "posing",
+      "rating_group": "ecchi",
+      "weight": 2,
+      "tags": ["posing", "monster_transformation", "succubus_wings"],
+      "moods": ["alluring", "provocative_pose"]
+    },
+    {
+      "id": "kneeling_tail_sway",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["kneeling", "monster_transformation", "tail_sway"],
+      "moods": ["sensual", "arousal"]
+    },
+    {
+      "id": "standing_pregnant_belly",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["standing", "breeding", "pregnant_belly"],
+      "moods": ["provocative_pose", "sensual"]
+    },
+    {
+      "id": "laying_impregnation_pose",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["lying", "breeding", "creampie_drip"],
+      "moods": ["post_orgasm", "arousal"]
+    },
+    {
+      "id": "posing_exhibitionist_look",
+      "family": "posing",
+      "base_pose": "posing",
+      "rating_group": "nsfw",
+      "weight": 2,
+      "tags": ["posing", "exhibitionism", "looking_at_viewer"],
+      "moods": ["humiliated", "provocative_pose"]
+    },
+    {
+      "id": "kneeling_deepthroat_pose",
+      "family": "kneeling",
+      "base_pose": "kneeling",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["kneeling", "deepthroat", "throat_bulge"],
+      "moods": ["ahegao", "arousal"]
+    },
+    {
+      "id": "standing_hair_pull_self",
+      "family": "standing",
+      "base_pose": "standing",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["standing", "hair_pull", "slap_pose"],
+      "moods": ["masochistic", "intense"]
+    },
+    {
+      "id": "laying_hypnotized_spiral",
+      "family": "laying",
+      "base_pose": "laying",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["lying", "hypnosis", "spiral_eyes"],
+      "moods": ["mindbroken", "submissive"]
+    },
+    {
+      "id": "flying_futa_energy_beam",
+      "family": "flying",
+      "base_pose": "flying",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["flying", "futa", "energy_beam"],
+      "moods": ["dominant", "provocative_pose"]
+    },
+    {
+      "id": "riding_corrupted_mount",
+      "family": "riding",
+      "base_pose": "riding",
+      "rating_group": "nsfw",
+      "weight": 1,
+      "tags": ["riding", "corruption", "fallen_on_mount"],
+      "moods": ["mindbroken", "submissive"]
+    },
+    {
+      "id": "climbing_monster_horns",
+      "family": "climbing",
+      "base_pose": "climbing",
+      "rating_group": "sfw",
+      "weight": 1,
+      "tags": ["climbing", "monster_transformation", "horns"],
+      "moods": ["mysterious", "dark"]
+    },
+    {
+      "id": "flying_hypnosis_float",
+      "family": "flying",
+      "base_pose": "flying",
+      "rating_group": "extreme",
+      "weight": 1,
+      "tags": ["flying", "hypnosis", "mind_control"],
+      "moods": ["mindbroken", "submissive"]
+    },
+    {
+      "id": "riding_futa_bulge",
+      "family": "riding",
+      "base_pose": "riding",
+      "rating_group": "ecchi",
+      "weight": 1,
+      "tags": ["riding", "futa", "visible_bulge"],
+      "moods": ["provocative_pose", "dominant"]
+    }
+  ]
+}
