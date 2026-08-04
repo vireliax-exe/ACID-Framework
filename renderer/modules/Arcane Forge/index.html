@@ -77,6 +77,11 @@
 
         <!-- RANDOM BUILD + DARK BUILD — anchored at bottom of Forge Deck -->
         <div class="forge-deck-actions">
+          <div class="deck-preset-row">
+            <label class="deck-preset-label" for="deckPresetSelect">QUALITY PRESET</label>
+            <select id="deckPresetSelect" class="acid-select deck-preset-select"></select>
+          </div>
+
           <button class="random-build-deck-btn" id="randomBuildButton" type="button">
             <span class="rbd-icon">⚄</span>
             <span class="rbd-label">RANDOM BUILD</span>
@@ -524,36 +529,70 @@ No equipment configured yet.
 
                 <div id="poseManualPanel" class="subpanel">
   <div class="mini-status" style="margin-bottom:12px;">
-    Verrouille ce qui compte, laisse le reste sur « aléatoire ».
-    Les menus n'affichent que ce qu'autorisent les ratings cochés.
+    Lock what matters, leave the rest on random.
+    Menus only list what the active ratings allow.
   </div>
- 
-  <label class="field-label" for="lockAnchor">ANCRE (POSITION)</label>
-  <select id="lockAnchor" class="acid-select" data-lock-family="anchor">
-    <option value="">— Aléatoire —</option>
-  </select>
- 
-  <label class="field-label" for="lockViewH">VUE HORIZONTALE</label>
-  <select id="lockViewH" class="acid-select" data-lock-family="view_horizontal">
-    <option value="">— Aléatoire —</option>
-  </select>
- 
-  <label class="field-label" for="lockViewV">VUE VERTICALE / ANGLE</label>
-  <select id="lockViewV" class="acid-select" data-lock-family="view_vertical">
-    <option value="">— Aléatoire —</option>
-  </select>
- 
-  <label class="field-label" for="lockAction">ACTION</label>
-  <select id="lockAction" class="acid-select" data-lock-family="action">
-    <option value="">— Aléatoire —</option>
-  </select>
- 
-  <label class="field-label" for="lockFluids">FLUIDES</label>
-  <select id="lockFluids" class="acid-select" data-lock-family="fluids">
-    <option value="">— Aléatoire —</option>
-  </select>
-</div>
 
+  <label class="field-label" for="lockActivity">ACTIVITY</label>
+  <select id="lockActivity" class="acid-select">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockAnchor">ANCHOR (POSITION)</label>
+  <select id="lockAnchor" class="acid-select" data-lock-family="anchor">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockViewH">HORIZONTAL VIEW</label>
+  <select id="lockViewH" class="acid-select" data-lock-family="view_horizontal">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockViewV">VERTICAL VIEW / ANGLE</label>
+  <select id="lockViewV" class="acid-select" data-lock-family="view_vertical">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockFraming">FRAMING</label>
+  <select id="lockFraming" class="acid-select" data-lock-family="framing">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockExpression">EXPRESSION</label>
+  <select id="lockExpression" class="acid-select" data-lock-family="expression">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockFluids">FLUIDS</label>
+  <select id="lockFluids" class="acid-select" data-lock-family="fluids">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockUndress">UNDRESS</label>
+  <select id="lockUndress" class="acid-select" data-lock-family="undress">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockCensor">CENSORING</label>
+  <select id="lockCensor" class="acid-select" data-lock-family="censor">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockExplicit">EXPLICIT ACT</label>
+  <select id="lockExplicit" class="acid-select" data-lock-family="explicit">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockRestraint">RESTRAINT</label>
+  <select id="lockRestraint" class="acid-select" data-lock-family="restraint">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockGore">BODY DAMAGE</label>
+  <select id="lockGore" class="acid-select" data-lock-family="gore">
+    <option value="">— Random —</option>
+  </select>
+                </div>
               </div>
 
               <!-- RIGHT: Background -->

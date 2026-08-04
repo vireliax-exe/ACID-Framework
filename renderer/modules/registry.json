@@ -21,7 +21,7 @@
       "name": "Arcane Forge",
       "entry": "Arcane Forge/index.html",
       "dataRoot": "Arcane Forge/Data/ArcaneForge",
-      "version": "1.0.0",
+      "version": "3.0.0",
       "description": "Fantasy character prompt generator"
     }
   ]

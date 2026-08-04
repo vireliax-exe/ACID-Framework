@@ -87,6 +87,11 @@ const state = {
     includeRaceTags: true,
     qualityPreset: "illustrious_default",
     customPresets: {},          // { id: [tags] } — persiste dans localStorage
+    promptLocks: {},            // familles verrouillees pour REGENERATE
+    lastCompoTags: [],          // tags de cadrage : rattaches a la pose
+    lastAlignTags: [],          // effets d'alignement : rattaches a l'apparence
+    lastBlockCats: [],          // categorie de chaque bloc reellement emis
+    promptRolls: {},            // tirages memorises faits au build
     embedEnabled: true,
     embedInput: "",
     savedEmbeds: [],
@@ -115,6 +120,7 @@ const DATA_PATHS = {
   outfitPresets:    `${DATA_ROOT}/outfit_presets.json`,
   weapons:          `${DATA_ROOT}/weapon_items.json`,
   actions:            `${DATA_ROOT}/actions.json`,
+  scenes:             `${DATA_ROOT}/scenes.json`,
   backgrounds:      `${DATA_ROOT}/backgrounds.json`,
   bgAffords:        `${DATA_ROOT}/backgrounds_affordances.json`,
   alignmentEffects: `${DATA_ROOT}/alignment_effects.json`,
@@ -354,7 +360,10 @@ window.addEventListener("DOMContentLoaded", async () => {
   wirePoseLockSelects();
   wireAgeBracket();
   loadCustomPresets();
+  loadQualityPreset();
   rebuildPresetSelect();
+  syncPresetSelects();
+  wireDeckPreset();
   renderCustomPresetList();
   wireQualityManager();
   wireCardTabs();
@@ -390,6 +399,10 @@ async function loadAllData() {
       else if (key === "outfitPresets")   state.data.outfitPresets = d.outfit_presets || {};
       else if (key === "weapons")         state.data.weapons = d.weapons_items || {};
       else if (key === "actions")           state.data.actions = d.families || {};
+      else if (key === "scenes") {
+        state.data.scenes = d.families || {};
+        state.data.anchorGroups = d.vocabulary?.anchor_groups || {};
+      }
       else if (key === "backgrounds")     state.data.backgrounds = d.backgrounds || {};
       else if (key === "bgAffords")       state.data.bgAffords = d.affordances || {};
       else if (key === "alignmentEffects") state.data.alignmentEffects = d.alignment_effects || null;
@@ -1295,7 +1308,16 @@ function generateFashionOutfit(suggestivity) {
 
   for (const [slot, piece] of Object.entries(chosen)) {
     if (!piece) continue;
-    (piece.tags || []).forEach(t => tags.push(t.replace(/_/g, " ")));
+    /* Certaines pieces s'expriment differemment selon le genre : la
+       poitrine nue se dit `breasts out` pour une femme, `topless male`
+       pour un homme. */
+    const _pieceTags = (piece.tags && piece.tags.length)
+      ? piece.tags
+      : (piece.tags_by_gender
+          ? (piece.tags_by_gender[state.ui.gender]
+             || piece.tags_by_gender.any || [])
+          : []);
+    _pieceTags.forEach(t => tags.push(t.replace(/_/g, " ")));
   }
 
   // Deduplicate and return synthetic outfit object
@@ -1335,16 +1357,19 @@ const RATING_LEVEL = { sfw: 0, ecchi: 1, nsfw: 2, extreme: 3 };
 /* L'ordre place les familles NSFW en fin de composition : elles se
    greffent sur une pose deja construite. "undress"/"gore" et
    "restraint" (bondage) sont des etats ; "explicit" est l'acte. */
+/* L'acte explicite et la contention sont places TOT : ils occupent le
+   corps et ajoutent leurs propres tags (spread legs, bras lies...). Les
+   familles de membres doivent donc etre tirees APRES eux, sinon elles
+   posent des tags qui entrent en conflit. */
 const COMPOSE_ORDER = [
-  "anchor", "anchor_variant", "pose", "arms", "gesture",
-  "legs", "torso", "head", "gaze", "expression",
+  "anchor", "pose", "explicit", "restraint",
+  "arms", "gesture", "legs", "torso", "head", "gaze", "expression", "sfx",
   "view_horizontal", "view_vertical", "framing", "action",
-  "restraint", "explicit", "undress", "fluids", "gore",
+  "undress", "fluids", "censor", "gore",
 ];
 
 const FAMILY_CHANCE = {
   anchor:          1.00,
-  anchor_variant:  1.00,
   pose:            0.12,
   arms:            0.75,
   gesture:         0.30,
@@ -1364,6 +1389,11 @@ const FAMILY_CHANCE = {
   gore:            0.00,
   restraint:       0.25,
   explicit:        0.70,
+  // Censure : uniquement en registre ecchi, quand une nudite ou un acte
+  // est present. La regle de presence est appliquee plus bas.
+  censor:          0.35,
+  // Grammaire visuelle anime : accompagne l'expression.
+  sfx:             0.40,
 };
 
 /* Tags injectes selon le mode de representation du partenaire choisi. */
@@ -1401,6 +1431,65 @@ const GORE_TAGS = new Set([
 ]);
 function isGore(tag) { return GORE_TAGS.has(tag); }
 
+/* ── SLOTS CORPORELS ────────────────────────────────────────────────
+   Chaque tag declare ce qu'il occupe (uses/occupies). Le moteur refuse
+   un tag dont un slot est deja pris. `one_arm` peut sortir deux fois
+   (deux bras), `both_arms` une seule et bloque `one_arm`. */
+const SLOT_CAPACITY = { one_arm: 2, both_arms: 1, one_leg: 2, both_legs: 1,
+                        mouth: 1, eyes: 1, smile: 1, brows: 1 };
+const SLOT_CONFLICT = {
+  both_arms: ["one_arm", "both_arms"],
+  one_arm:   ["both_arms"],
+  both_legs: ["one_leg", "both_legs"],
+  one_leg:   ["both_legs"],
+  mouth: ["mouth"], eyes: ["eyes"], smile: ["smile"], brows: ["brows"],
+};
+
+/* Index global tag -> slots. Sert aux tags ajoutes hors tirage
+   (add_tags d'un role, forced_tags d'un acte) : eux aussi occupent le
+   corps et doivent reserver leurs slots, sinon on obtient par exemple
+   'spread legs' par-dessus 'legs crossed'. */
+let _SLOT_INDEX = null;
+function slotIndex(db) {
+  if (_SLOT_INDEX) return _SLOT_INDEX;
+  _SLOT_INDEX = {};
+  for (const fam of Object.values(db || {})) {
+    for (const raw of (fam.entries || [])) {
+      if (typeof raw === "string") continue;
+      const u = (raw.uses || []).concat(raw.occupies || []);
+      if (u.length) _SLOT_INDEX[raw.tag] = u;
+    }
+  }
+  return _SLOT_INDEX;
+}
+
+function reserveTagSlots(tag, ctx, db) {
+  const sl = slotIndex(db)[tag];
+  if (!sl) return;
+  sl.forEach(s => { ctx.usedSlots[s] = (ctx.usedSlots[s] || 0) + 1; });
+}
+
+function slotsOf(entry) {
+  const a = Array.isArray(entry.uses) ? entry.uses : [];
+  const b = Array.isArray(entry.occupies) ? entry.occupies : [];
+  return a.concat(b);
+}
+
+function slotsFree(entry, used) {
+  for (const sl of slotsOf(entry)) {
+    const cap = SLOT_CAPACITY[sl] ?? 1;
+    if ((used[sl] || 0) >= cap) return false;
+    for (const other of (SLOT_CONFLICT[sl] || [])) {
+      if (other !== sl && (used[other] || 0) > 0) return false;
+    }
+  }
+  return true;
+}
+
+function takeSlots(entry, used) {
+  for (const sl of slotsOf(entry)) used[sl] = (used[sl] || 0) + 1;
+}
+
 function readEntry(raw, defaults) {
   const base = {
     tech_tier: null,
@@ -1415,6 +1504,17 @@ function readEntry(raw, defaults) {
     forced_tags: null,
     needs_covered: null,
     requires_anatomy: null,
+    // Champs du schema v3
+    uses: [],            // slots corporels occupes par ce tag
+    occupies: [],        // idem, nom utilise par expression / pose
+    mood: null,          // registres emotionnels compatibles
+    needs_target: null,  // "viewer" | "faceless"
+    needs_act: false,    // ne sort qu'avec un acte explicite
+    level: null,         // gore : surface | limb | fatal
+    blocks: [],          // slots rendus inutilisables
+    prop: null,          // categorie d'objet
+    escape: false,       // parentheses a echapper a l'injection
+    raw: false,          // ne pas convertir les underscores
     ...(defaults || {}),
   };
   if (typeof raw === "string") return { ...base, tag: raw };
@@ -1438,6 +1538,18 @@ function passesTechCoherency(tier, ctx) {
 function entryAllowed(entry, ctx) {
   if ((RATING_LEVEL[entry.rating] ?? 0) > ctx.maxRating) return false;
   if (entry.multi && ctx.solo) return false;
+
+  // Un tag qui exige un partenaire ne sort que si la scene en a un.
+  if (entry.needs_target) {
+    if (entry.needs_target === "faceless" && !ctx.hasPartner) return false;
+    if (entry.needs_target === "viewer"   && !ctx.povMode)    return false;
+  }
+  // Fluides de consequence : uniquement avec un acte.
+  if (entry.needs_act && !ctx.hasExplicit) return false;
+  // Registre emotionnel impose par l'activite.
+  if (entry.mood && ctx.mood && !entry.mood.includes(ctx.mood)) return false;
+  // Slots deja occupes.
+  if (ctx.usedSlots && !slotsFree(entry, ctx.usedSlots)) return false;
   if (entry.tech_tier !== null && entry.tech_tier !== undefined) {
     if (!passesTechCoherency(entry.tech_tier, ctx)) return false;
   }
@@ -1500,6 +1612,12 @@ function sameSubject(a, b) {
 
 /* Choisit UN mode de representation du partenaire parmi ceux que
    l'acte autorise, en respectant les affordances du decor. */
+/* Met a jour les drapeaux de contexte selon le mode de partenaire retenu. */
+function notePartnerMode(mode, ctx) {
+  if (mode === "faceless") ctx.hasPartner = true;
+  if (mode === "pov")      ctx.povMode = true;
+}
+
 function resolvePartnerMode(entry, ctx) {
   let modes = entry.partner_modes || [];
   if (!modes.length) return [];   // acte sans partenaire (nudite, etc.)
@@ -1512,6 +1630,7 @@ function resolvePartnerMode(entry, ctx) {
   if (!modes.length) return [];
 
   const chosen = modes[Math.floor(Math.random() * modes.length)];
+  notePartnerMode(chosen, ctx);
   return PARTNER_MODE_TAGS[chosen] || [];
 }
 
@@ -1547,6 +1666,117 @@ function applyRole(entry, ctx) {
 /* ────────────────────────────────────────────────────────────────
    FONCTION PRINCIPALE — renvoie { id, label, tags }
    ──────────────────────────────────────────────────────────────── */
+/* ══════════════════════════════════════════════════════════════════
+   MOTEUR ORIENTE ACTIVITE
+
+   L'ancien moteur tirait chaque famille independamment : rien ne disait
+   ce que le personnage FAISAIT, d'ou des combinaisons coherentes sur le
+   plan physique mais vides de sens.
+
+   Ici on choisit d'abord une ACTIVITE (scenes.json). Elle impose les
+   ancres possibles, les membres occupes, le registre emotionnel, la
+   representation de la cible et l'objet requis. Le reste s'accorde.
+   ══════════════════════════════════════════════════════════════════ */
+
+/* Resout un nom de groupe d'ancres en liste d'ancres reelles. */
+function expandAnchors(list) {
+  const groups = state.data.anchorGroups || {};
+  const out = [];
+  (list || []).forEach(a => {
+    if (groups[a]) groups[a].forEach(x => { if (!out.includes(x)) out.push(x); });
+    else if (!out.includes(a)) out.push(a);
+  });
+  return out;
+}
+
+/* Choisit une activite compatible avec le rating et le decor. */
+function pickActivity(opts) {
+  const db = state.data.scenes;
+  if (!db) return null;
+  const maxRating = opts.maxRating ?? 0;
+  const affords = opts.affords || [];
+
+  const pool = [];
+  for (const [famName, fam] of Object.entries(db)) {
+    for (const act of (fam.activities || [])) {
+      const rating = act.rating || fam.rating || "sfw";
+      if ((RATING_LEVEL[rating] ?? 0) > maxRating) continue;
+      if (act.needs && !act.needs.some(x => affords.includes(x))) continue;
+      pool.push({ ...act, family: famName, rating });
+    }
+  }
+  if (!pool.length) return null;
+
+  // En mode nsfw/extreme on privilegie fortement les activites du niveau
+  // demande : la plupart des activites etant sfw, un dark build tomberait
+  // sinon presque toujours sur une scene anodine.
+  if (maxRating >= 2) {
+    const strong = pool.filter(a => (RATING_LEVEL[a.rating] ?? 0) >= 2);
+    if (strong.length && Math.random() < 0.85)
+      return strong[Math.floor(Math.random() * strong.length)];
+  } else if (maxRating === 1) {
+    const ecchi = pool.filter(a => (RATING_LEVEL[a.rating] ?? 0) === 1);
+    if (ecchi.length && Math.random() < 0.35)
+      return ecchi[Math.floor(Math.random() * ecchi.length)];
+  }
+  return pool[Math.floor(Math.random() * pool.length)];
+}
+
+/* Point d'entree : compose une scene complete a partir d'une activite. */
+function composeScene(opts = {}) {
+  /* Une activite verrouillee manuellement court-circuite le tirage. */
+  if (opts.forcedActivity) {
+    const forced = findActivity(opts.forcedActivity);
+    if (forced) {
+      const safeF = { ...opts };
+      if (safeF.ageBracket && safeF.ageBracket !== "adult") safeF.maxRating = 0;
+      const rating = forced.rating
+        || (state.data.scenes[forced.family] || {}).rating || "sfw";
+      // Une activite au-dessus du plafond de rating est ignoree.
+      if ((RATING_LEVEL[rating] ?? 0) <= (safeF.maxRating ?? 0)) {
+        const p = composePose({
+          ...safeF,
+          activity:     forced,
+          mood:         (forced.mood && forced.mood.length)
+                          ? forced.mood[Math.floor(Math.random() * forced.mood.length)]
+                          : null,
+          anchorPool:   expandAnchors(forced.anchors),
+          preOccupied:  forced.occupies || [],
+          requiredProp: forced.requires_prop || null,
+          allowsGore:   Boolean(forced.allows_gore),
+        });
+        if (p) { p.activity = forced.id; p.activityFamily = forced.family; return p; }
+      }
+    }
+  }
+
+  /* Le verrou d'age doit s'appliquer AVANT le choix de l'activite :
+     sinon une activite nsfw serait retenue, et ses propres tags
+     entreraient dans la scene avant que composePose n'abaisse le
+     plafond de rating. */
+  const safe = { ...opts };
+  if (safe.ageBracket && safe.ageBracket !== "adult") safe.maxRating = 0;
+
+  const act = pickActivity(safe);
+  if (!act) return composePose(opts);      // pas de scenes.json : ancien moteur
+
+  const pose = composePose({
+    ...safe,
+    activity:     act,
+    mood:         (act.mood && act.mood.length)
+                    ? act.mood[Math.floor(Math.random() * act.mood.length)]
+                    : null,
+    anchorPool:   expandAnchors(act.anchors),
+    preOccupied:  act.occupies || [],
+    requiredProp: act.requires_prop || null,
+    allowsGore:   Boolean(act.allows_gore),
+  });
+  if (!pose) return null;
+  pose.activity = act.id;
+  pose.activityFamily = act.family;
+  return pose;
+}
+
 function composePose(opts = {}) {
   const db = state.data.actions;
   if (!db || !Object.keys(db).length) {
@@ -1565,7 +1795,61 @@ function composePose(opts = {}) {
     nsfwMode:   (opts.maxRating ?? 0) >= 2,
     coveredSlots: opts.coveredSlots || [],
     anatomy: opts.anatomy || ["breasts", "vagina", "penis"],
+    // ── Schema v3 ──
+    usedSlots:   {},              // slots corporels deja pris
+    hasPartner:  false,           // un partenaire faceless est present
+    povMode:     false,           // la scene est en vue subjective
+    hasExplicit: false,           // un acte explicite a ete tire
+    hasBareSkin: false,           // nudite ou acte : autorise la censure
+    mood:        opts.mood || null,
+    // ── Contraintes venues de l'activite ──
+    activity:     opts.activity || null,
+    anchorPool:   opts.anchorPool || null,     // ancres autorisees
+    requiredProp: opts.requiredProp || null,   // categorie d'objet imposee
+    allowsGore:   Boolean(opts.allowsGore),    // leve l'exclusion gore/acte
   };
+
+  // Les membres que l'activite mobilise sont pris avant toute composition :
+  // le moteur ne posera rien par-dessus.
+  (opts.preOccupied || []).forEach(sl => {
+    ctx.usedSlots[sl] = (ctx.usedSlots[sl] || 0) + 1;
+  });
+
+  /* Tags propres a l'activite. Deux precautions :
+     - ils sont soumis au plafond de rating comme n'importe quel tag
+       (l'activite "wounded" est sfw mais son tag `injury` est extreme) ;
+     - ils occupent leurs slots, sinon le moteur poserait des tags de
+       membres par-dessus. */
+  const _tagRating = {}, _tagFamily = {};
+  for (const [fname, fam] of Object.entries(db || {})) {
+    for (const raw of (fam.entries || [])) {
+      const tg = (typeof raw === "string") ? raw : raw.tag;
+      _tagFamily[tg] = fname;
+      if (typeof raw !== "string") _tagRating[tg] = raw.rating || "sfw";
+    }
+  }
+  const activityTags = [];
+  if (opts.activity && opts.activity.tags) {
+    for (const t of opts.activity.tags) {
+      if ((RATING_LEVEL[_tagRating[t] || "sfw"] ?? 0) > ctx.maxRating) continue;
+      // Un verrou "aucun" sur une famille vaut aussi pour les tags que
+      // l'activite apporte : sinon 'toy use' reintroduirait un tag
+      // explicit alors que l'utilisateur a demande de ne pas en avoir.
+      if (ctx.locks[_tagFamily[t]] === "__none__") continue;
+      activityTags.push(t);
+      reserveTagSlots(t, ctx, db);
+    }
+  }
+
+  // Cible : la representation du partenaire est decidee ici, une fois.
+  if (opts.activity) {
+    const tg = opts.activity.targets && opts.activity.targets.length
+      ? opts.activity.targets[Math.floor(Math.random() * opts.activity.targets.length)]
+      : "none";
+    ctx.targetMode = tg;
+    if (tg === "viewer")   { ctx.povMode = true;    activityTags.push("pov"); }
+    if (tg === "faceless") { ctx.hasPartner = true; activityTags.push("faceless male"); }
+  }
 
   const YOUNG_LOCKED_FAMILIES = ["explicit", "undress", "fluids",
                                  "restraint", "gore"];
@@ -1654,20 +1938,47 @@ function composePose(opts = {}) {
     // Sujet jeune : ces familles ne sont jamais atteintes.
     if (ctx.youngSubject && YOUNG_LOCKED_FAMILIES.includes(famName)) continue;
 
+    // Verrou explicite sur "aucun" : la famille est sautee.
+    if (ctx.locks[famName] === "__none__") continue;
+
     // Un seul acte explicite par image : evite les combinaisons absurdes.
     if (famName === "explicit" && hasExplicit) continue;
 
+    // Une pose iconique (t-pose, fighting stance...) ne cohabite pas avec
+    // un acte : elle definit deja tout le corps.
+    if (famName === "pose" && (hasExplicit || ctx.locks.explicit)) continue;
+
+    // ── Censure ──
+    // Elle sert a suggerer au lieu de montrer : c'est un registre ecchi.
+    // Deux conditions :
+    //   1. il faut quelque chose a censurer (sinon 'pointless censoring')
+    //   2. jamais en mode extreme, ou l'on montre tout — censurer y serait
+    //      contradictoire.
+    if (famName === "censor") {
+      if (!ctx.hasBareSkin) continue;
+      if (ctx.maxRating >= 3) continue;
+    }
+
     const chance = chanceTable[famName] ?? 0.5;
     const mandatory =
-      Boolean(ctx.locks[famName]) ||
-      famName === "anchor" ||
-      (famName === "anchor_variant" &&
-       (fam.required_for || []).includes(ctx.anchor));
+      (Boolean(ctx.locks[famName]) && ctx.locks[famName] !== "__none__") ||
+      famName === "anchor";
     if (!mandatory && Math.random() > chance) continue;
 
     let pool = fam.entries
       .map(raw => readEntry(raw, fam.defaults))
       .filter(e => entryAllowed(e, ctx));
+
+    // L'activite restreint les ancres possibles.
+    if (famName === "anchor" && ctx.anchorPool) {
+      const restricted = pool.filter(e => ctx.anchorPool.includes(e.tag));
+      if (restricted.length) pool = restricted;
+    }
+    // L'activite impose une categorie d'objet.
+    if (famName === "action" && ctx.requiredProp) {
+      const withProp = pool.filter(e => e.prop === ctx.requiredProp);
+      if (withProp.length) pool = withProp;
+    }
 
     if (!pool.length) continue;
 
@@ -1683,15 +1994,19 @@ function composePose(opts = {}) {
           if (r) forced = r;
         }
         chosen.push({ family: famName, ...forced });
+        takeSlots(forced, ctx.usedSlots);
+        if (forced.blocks && forced.blocks.length)
+          forced.blocks.forEach(sl => { ctx.usedSlots[sl] = (SLOT_CAPACITY[sl] ?? 1); });
+        if (famName === "explicit" || famName === "undress") ctx.hasBareSkin = true;
         if (famName === "anchor") ctx.anchor = forced.tag;
         if (famName === "explicit") {
           hasExplicit = true;
           const pm = resolvePartnerMode(forced, ctx);
-          pm.forEach(t => { if (!extraTags.includes(t)) extraTags.push(t); });
+          pm.forEach(t => { if (!extraTags.includes(t)) { extraTags.push(t); reserveTagSlots(t, ctx, db); } });
           if (Array.isArray(forced._addTags))
-            forced._addTags.forEach(t => { if (!extraTags.includes(t)) extraTags.push(t); });
+            forced._addTags.forEach(t => { if (!extraTags.includes(t)) { extraTags.push(t); reserveTagSlots(t, ctx, db); } });
           if (Array.isArray(forced.forced_tags))
-            forced.forced_tags.forEach(t => { if (!extraTags.includes(t)) extraTags.push(t); });
+            forced.forced_tags.forEach(t => { if (!extraTags.includes(t)) { extraTags.push(t); reserveTagSlots(t, ctx, db); } });
         }
         if (forced.locks && forced.locks.length) {
           forced.locks.forEach(f => locked.add(f));
@@ -1706,8 +2021,10 @@ function composePose(opts = {}) {
 
     const used = [];
     for (let i = 0; i < howMany; i++) {
+      // Re-filtrer a chaque tirage : le precedent a pu consommer des slots.
       const remaining = pool.filter(e =>
         !used.includes(e.tag) && !used.some(u => sameSubject(u, e.tag))
+        && slotsFree(e, ctx.usedSlots)
       );
       if (!remaining.length) break;
       let picked = pickWeightedEntry(remaining);
@@ -1723,6 +2040,10 @@ function composePose(opts = {}) {
 
       used.push(picked.tag);
       chosen.push({ family: famName, ...picked });
+      takeSlots(picked, ctx.usedSlots);
+      if (picked.blocks && picked.blocks.length)
+        picked.blocks.forEach(sl => { ctx.usedSlots[sl] = (SLOT_CAPACITY[sl] ?? 1); });
+      if (famName === "explicit" || famName === "undress") ctx.hasBareSkin = true;
 
       if (famName === "anchor") ctx.anchor = picked.tag;
       if (picked.locks && picked.locks.length) {
@@ -1732,17 +2053,17 @@ function composePose(opts = {}) {
       if (famName === "explicit") {
         hasExplicit = true;
         const pm = resolvePartnerMode(picked, ctx);
-        pm.forEach(t => { if (!extraTags.includes(t)) extraTags.push(t); });
+        pm.forEach(t => { if (!extraTags.includes(t)) { extraTags.push(t); reserveTagSlots(t, ctx, db); } });
         // Tags additionnels du role (ex: spread legs pour le receveur).
         if (Array.isArray(picked._addTags)) {
           picked._addTags.forEach(t => {
-            if (!extraTags.includes(t)) extraTags.push(t);
+            if (!extraTags.includes(t)) { extraTags.push(t); reserveTagSlots(t, ctx, db); }
           });
         }
         // Tags de consequence imposes (vore -> stomach bulge, etc.)
         if (Array.isArray(picked.forced_tags)) {
           picked.forced_tags.forEach(t => {
-            if (!extraTags.includes(t)) extraTags.push(t);
+            if (!extraTags.includes(t)) { extraTags.push(t); reserveTagSlots(t, ctx, db); }
           });
         }
       }
@@ -1763,11 +2084,21 @@ function composePose(opts = {}) {
     // 2. On retire les cadrages qui couperaient l'action.
     parts = parts.filter(p =>
       !(p.family === "framing" && EXPLICIT_BAD_FRAMING.has(p.tag)));
-    // 3. Gore et acte sexuel ne cohabitent pas : l'acte gagne.
-    parts = parts.filter(p => !isGore(p.tag));
+    // 3. Gore et acte sexuel ne cohabitent pas — sauf si l'activite le
+    //    permet explicitement (guro act).
+    if (!ctx.allowsGore) parts = parts.filter(p => !isGore(p.tag));
   }
 
-  const tags = parts.map(c => c.tag).concat(extraTags);
+  /* Les tags de consequence (forced_tags, add_tags des roles) sont eux
+     aussi soumis aux verrous "aucun" : sans cela `vore` reintroduirait
+     `stomach bulge` alors que la famille gore est explicitement exclue. */
+  const _blocked = new Set(
+    Object.keys(ctx.locks).filter(k => ctx.locks[k] === "__none__"));
+  const _keep = (t) => !_blocked.has(_tagFamily[t]);
+
+  const tags = activityTags
+    .concat(parts.map(c => c.tag), extraTags.filter(_keep))
+    .filter((t, i, arr) => arr.indexOf(t) === i);
   const anchorTag = parts.find(c => c.family === "anchor")?.tag || "pose";
   const label = tags.slice(0, 3).join(", ");
 
@@ -1859,9 +2190,12 @@ function generateScene() {
     let ageBracket = state.ui.ageBracket || "adult";
     if (maxRating > 0) ageBracket = "adult";
 
-    pose = composePose({
+    // Le nouveau moteur choisit d'abord une activite, qui contraint le reste.
+    pose = composeScene({
       maxRating,
       ageBracket,
+      forcedActivity: state.ui.poseMode === "manual"
+        ? state.ui.poseLocks.activity : null,
       solo:        true,
       affords:     affordsOf(background),
       coveredSlots: coveredSlotsOf(state.ui.generatedGear),
@@ -1938,6 +2272,57 @@ const CHEST_SIZE_TAGS = {
    et c'est ELLE qui est retournee.
    -> C'est ICI qu'il faut intervenir pour changer le prompt.
    ════════════════════════════════════════════════════════════════ */
+/* Certains tags d'expression sont des emoticones : leurs parentheses ont
+   une signification syntaxique dans un prompt SD et doivent etre echappees,
+   et leurs underscores font partie du symbole (^_^ n'est pas ^ ^). */
+const EMOTICON_ESCAPE = new Set([";)", ">:)", ">:(", ";(", ">;)"]);
+/* Danbooru disambiguates homonyms with parentheses — `bow (weapon)` vs the
+   hair bow. Those parentheses are syntax in an SD prompt and must be
+   escaped, otherwise they open a weighting group. */
+const PAREN_TAG = /\([^)]*\)/;
+const EMOTICON_RAW = /^[:;=><\^|+*@_3dopqtix|\\\/-]{1,7}$/;
+
+function normalizeTagForPrompt(tag) {
+  if (EMOTICON_ESCAPE.has(tag)) return tag.replace(/([()])/g, "\\$1");
+  if (PAREN_TAG.test(tag))
+    return tag.replace(/_/g, " ").replace(/([()])/g, "\\$1");
+  if (EMOTICON_RAW.test(tag))   return tag;      // underscore preserve
+  return tag.replace(/_/g, " ");
+}
+
+/* ── TIRAGES MEMORISES ──────────────────────────────────────────────
+   Plusieurs tags sont choisis au moment de CONSTRUIRE le prompt et non
+   au moment de generer : ton de tenue, palette d'alignement, prise en
+   main de l'arme, ton de decor, details de classe. Retires a chaque
+   appel, ils changeaient meme sans regeneration — et echappaient donc
+   aux verrous. On memorise le resultat, invalide seulement quand la
+   famille correspondante est effectivement rejouee. */
+function stickyPick(key, list) {
+  if (!list || !list.length) return null;
+  state.ui.promptRolls = state.ui.promptRolls || {};
+  const cur = state.ui.promptRolls[key];
+  if (cur !== undefined && list.includes(cur)) return cur;
+  const v = pickRandom(list);
+  state.ui.promptRolls[key] = v;
+  return v;
+}
+
+function stickyPickFew(key, list, count) {
+  if (!list || !list.length) return [];
+  state.ui.promptRolls = state.ui.promptRolls || {};
+  const cur = state.ui.promptRolls[key];
+  if (Array.isArray(cur) && cur.every(t => list.includes(t))) return cur;
+  const v = pickFew(list, count);
+  state.ui.promptRolls[key] = v;
+  return v;
+}
+
+/* Oublie les tirages d'une famille : appele quand elle est regeneree. */
+function clearRolls(prefix) {
+  const r = state.ui.promptRolls || {};
+  Object.keys(r).forEach(k => { if (k.startsWith(prefix)) delete r[k]; });
+}
+
 function buildPrompt() {
   // Cadrages "difficiles" : dupliques en tete de prompt ET pres de la pose,
   // car SD les rate souvent sans renfort. Les autres ne vont qu'en tete.
@@ -1963,13 +2348,13 @@ function buildPrompt() {
   const poseBodyTags = [];
   if (scene?.pose?._parts) {
     scene.pose._parts.forEach(p => {
-      const tag = p.tag.replace(/_/g, " ");
+      const tag = normalizeTagForPrompt(p.tag);
       if (COMPO_FAMILIES.has(p.family)) compoTags.push(tag);
       else poseBodyTags.push(tag);
     });
   } else if (scene?.pose) {
     // Filet de securite si _parts absent : on garde tout dans le corps.
-    (scene.pose.tags || []).forEach(t => poseBodyTags.push(t.replace(/_/g, " ")));
+    (scene.pose.tags || []).forEach(t => poseBodyTags.push(normalizeTagForPrompt(t)));
   }
 
   const morph = app.morphology;
@@ -2302,13 +2687,24 @@ function buildPrompt() {
 
   // ── BLOCK 2: Character ──
   const b2 = [];
-  // solo + gender
-  b2.push("solo");
+  // Comptage de personnages. 'solo' est faux des qu'un partenaire faceless
+  // est present : on utilise alors 'solo focus' (un sujet principal, une
+  // autre presence secondaire).
+  const _poseTags = (scene?.pose?.parts || []).map(p => p.tag)
+    .concat(scene?.pose?.tags || []);
+  const _hasFaceless = _poseTags.some(t =>
+    t === "faceless male" || t === "faceless female" || t === "faceless");
+  b2.push(_hasFaceless ? "solo focus" : "solo");
   if (isMale)        b2.push("(1boy:1.4)", "male", "masculine");
   else if (isFemale) b2.push("1girl");
   else               b2.push("1person", "androgynous");
   // Cadrage en tete : place juste apres le gender anchor, avant l'apparence.
   compoTags.forEach(t => b2.push(t));
+  /* Les tags de cadrage sont places tot dans le prompt (ils portent plus),
+     mais ils appartiennent LOGIQUEMENT a la pose. On les memorise pour que
+     l'affichage et le verrou les rattachent a la bonne famille, ou qu'ils
+     se trouvent. */
+  state.ui.lastCompoTags = [...compoTags];
 
   // race
   if (state.ui.includeRaceTags) {
@@ -2447,11 +2843,16 @@ function buildPrompt() {
 
   // detail bias
   if (app.detailBias.length > 0) {
-    pickFew(app.detailBias, Math.min(2, app.detailBias.length)).forEach(t => b3.push(t.replace(/_/g, " ")));
+    stickyPickFew("gear_detail", app.detailBias, Math.min(2, app.detailBias.length))
+      .forEach(t => b3.push(t.replace(/_/g, " ")));
   }
 
   // alignment
   if (state.ui.includeAlignmentTags && app.alignmentEffects.length > 0) {
+    /* Ces tags sont produits par generateAppearance : ils appartiennent
+       LOGIQUEMENT a l'apparence, meme s'ils sont places dans le bloc
+       equipement. On les memorise pour le verrou et la couleur. */
+    state.ui.lastAlignTags = app.alignmentEffects.map(e => e.replace(/_/g, " "));
     app.alignmentEffects.forEach(e => b3.push(e.replace(/_/g, " ")));
     const ae  = state.data.alignmentEffects;
     const val = state.ui.alignmentValue;
@@ -2460,8 +2861,10 @@ function buildPrompt() {
       if (side && Math.abs(val) > 15) {
         const abs = Math.abs(val);
         let bucket = abs <= 35 ? side.low_intensity : abs <= 70 ? side.mid_intensity : side.high_intensity;
-        if (bucket?.palette_bias) b3.push(pickRandom(bucket.palette_bias).replace(/_/g, " "));
-        if (bucket?.gear)         b3.push(pickRandom(bucket.gear).replace(/_/g, " "));
+        const _pb = stickyPick("align_palette", bucket?.palette_bias);
+        const _ag = stickyPick("align_gear",    bucket?.gear);
+        if (_pb) b3.push(_pb.replace(/_/g, " "));
+        if (_ag) b3.push(_ag.replace(/_/g, " "));
       }
     }
   }
@@ -2471,13 +2874,15 @@ function buildPrompt() {
     b3.push("naked");
   } else if (gear) {
     (gear.tags || []).forEach(t => b3.push(t.replace(/_/g, " ")));
-    if (gear.tone?.length) b3.push(pickRandom(gear.tone).replace(/_/g, " ") + " tone");
+    const _gt = stickyPick("gear_tone", gear.tone);
+    if (_gt) b3.push(_gt.replace(/_/g, " ") + " tone");
   }
 
   // weapon
   if (weapon) {
     (weapon.tags || []).slice(0, 3).forEach(t => b3.push(t.replace(/_/g, " ")));
-    if (weapon.handling_tags?.length) b3.push(pickRandom(weapon.handling_tags).replace(/_/g, " "));
+    const _wh = stickyPick("gear_handling", weapon.handling_tags);
+    if (_wh) b3.push(_wh.replace(/_/g, " "));
   }
 
   // ── BLOCK 4: Pose ──
@@ -2496,12 +2901,20 @@ function buildPrompt() {
       // First tag gets " background" suffix
       b5.push(i === 0 ? clean + " background" : clean);
     });
-    if (scene.background.tone?.length)
-      b5.push(pickRandom(scene.background.tone).replace(/_/g, " "));
+    const _bt = stickyPick("bg_tone", scene.background.tone);
+    if (_bt) b5.push(_bt.replace(/_/g, " "));
   }
 
   // ── Dedupe each block, then join with ", \n" between blocks ──
-  const blocks = [block0, b1, b2, b3, b4, b5].map(dedupe).filter(b => b.length > 0);
+  /* Les blocs vides sont retires : l'index d'affichage ne correspond donc
+     PAS a l'index de construction. On memorise la categorie de chaque bloc
+     effectivement emis, sinon couleurs et verrous se decalent. */
+  const CATS = ["embeds", "quality", "appearance", "equipment", "pose", "background"];
+  const raw   = [block0, b1, b2, b3, b4, b5].map(dedupe);
+  const kept  = [];
+  const blocks = [];
+  raw.forEach((b, i) => { if (b.length) { blocks.push(b); kept.push(CATS[i]); } });
+  state.ui.lastBlockCats = kept;
   return blocks.map(b => b.join(", ")).join(",\n");
 }
 
@@ -2615,6 +3028,8 @@ function confirmCurrentStep() {
     state.ui.generatedGear       = null;
     state.ui.generatedWeapon     = null;
     state.ui.generatedScene      = null;
+    state.ui.promptLocks         = {};
+    state.ui.promptRolls = {};
     unlockStep("appearance");
     goToStep("appearance");
 
@@ -2628,6 +3043,8 @@ function confirmCurrentStep() {
     state.ui.generatedGear   = null;
     state.ui.generatedWeapon = null;
     state.ui.generatedScene  = null;
+    state.ui.promptLocks         = {};
+    state.ui.promptRolls = {};
     unlockStep("gear");
     goToStep("gear");
 
@@ -2680,13 +3097,27 @@ function doGenerate() {
 }
 
 function doRegenerate() {
-  // Re-roll everything (called from output step)
-  state.ui.generatedAppearance = generateAppearance(true);
-  generateGear();
-  generateScene();
+  /* Ne relance que les familles NON verrouillees. Un clic sur un tag
+     verrouille sa famille : c'est ce qui permet de garder un personnage
+     et de ne rejouer que sa pose, sa tenue ou son decor. */
+  const L = state.ui.promptLocks || {};
+
+  if (!L.appearance) { state.ui.generatedAppearance = generateAppearance(true); clearRolls("align_"); }
+  if (!L.equipment)  { generateGear(); clearRolls("gear_"); }
+  if (!L.pose || !L.background) {
+    const keptPose = L.pose ? state.ui.generatedScene?.pose : null;
+    const keptBg   = L.background ? state.ui.generatedScene?.background : null;
+    generateScene();
+    if (keptPose) state.ui.generatedScene.pose = keptPose;
+    if (keptBg)   state.ui.generatedScene.background = keptBg;
+    if (!L.background) clearRolls("bg_");
+  }
+
   const prompt = buildPrompt();
   renderPromptOutput(prompt);
-  setStatus("REGENERATED");
+  /* On passe l'intitule a refreshLockStatus plutot que d'appeler
+     setStatus, qui remplacerait les pastilles par du texte. */
+  refreshLockStatus("REGENERATED");
 }
 
 function doRerollStep() {
@@ -2771,6 +3202,7 @@ function doRandomBuild() {
   }
 
   dom.regenerateButton.style.display = "inline-flex";
+  refreshLockStatus();
   goToStep("output");
   setStatus("RANDOM BUILD GENERATED");
 }
@@ -2835,6 +3267,7 @@ function doDarkBuild(allowExtreme = false) {
   }
 
   dom.regenerateButton.style.display = "inline-flex";
+  refreshLockStatus();
   goToStep("output");
   setStatus(allowExtreme ? "EXTREME BUILD GENERATED" : "DARK BUILD GENERATED");
 }
@@ -3156,6 +3589,65 @@ function saveCustomPresetsToStorage() {
 }
 
 /* Reconstruit le menu deroulant : integres d'abord, puis perso. */
+/* The quality preset is remembered between sessions: picking it again on
+   every launch was the single most repeated action. */
+function saveQualityPreset() {
+  try { localStorage.setItem("af_qualityPreset", state.ui.qualityPreset); } catch (_) {}
+}
+
+function loadQualityPreset() {
+  try {
+    const v = localStorage.getItem("af_qualityPreset");
+    if (v && (QUALITY_PRESETS[v] || state.ui.customPresets?.[v]))
+      state.ui.qualityPreset = v;
+  } catch (_) {}
+}
+
+/* Fills one <select> with the built-in presets plus the user's own. */
+function fillPresetSelect(sel) {
+  if (!sel) return;
+  sel.innerHTML = "";
+  Object.keys(QUALITY_PRESETS).forEach(id => {
+    const o = document.createElement("option");
+    o.value = id;
+    o.textContent = QUALITY_PRESET_LABELS[id] || id;
+    sel.appendChild(o);
+  });
+  const custom = Object.keys(state.ui.customPresets || {});
+  if (custom.length) {
+    const grp = document.createElement("optgroup");
+    grp.label = "— My presets —";
+    custom.forEach(id => {
+      const o = document.createElement("option");
+      o.value = id;
+      o.textContent = id.replace(/_/g, " ");
+      grp.appendChild(o);
+    });
+    sel.appendChild(grp);
+  }
+  sel.value = state.ui.qualityPreset;
+}
+
+/* Both pickers (step 05 and the forge deck) show the same value. */
+function syncPresetSelects() {
+  fillPresetSelect(dom.qualityPresetSelect);
+  fillPresetSelect(document.getElementById("deckPresetSelect"));
+}
+
+function wireDeckPreset() {
+  const sel = document.getElementById("deckPresetSelect");
+  sel?.addEventListener("change", () => {
+    state.ui.qualityPreset = sel.value;
+    saveQualityPreset();
+    if (dom.qualityPresetSelect) dom.qualityPresetSelect.value = sel.value;
+  });
+  dom.qualityPresetSelect?.addEventListener("change", () => {
+    state.ui.qualityPreset = dom.qualityPresetSelect.value;
+    saveQualityPreset();
+    if (sel) sel.value = state.ui.qualityPreset;
+  });
+}
+
 function rebuildPresetSelect() {
   const sel = dom.qualityPresetSelect;
   if (!sel) return;
@@ -3856,9 +4348,68 @@ const POSE_FAMILY_GROUPS = {
 
 
 
+/* Builds the ACTIVITY dropdown, grouped by family.
+   Activities above the active rating ceiling are not listed. */
+function buildActivitySelect() {
+  const sel = document.getElementById("lockActivity");
+  const scenes = state.data.scenes;
+  if (!sel || !scenes) return;
+
+  const f = state.ui.poseRatingFilters;
+  const LVL = { sfw: 0, ecchi: 1, nsfw: 2, extreme: 3 };
+  const maxRating = f.extreme ? 3 : f.nsfw ? 2 : f.ecchi ? 1 : 0;
+  const current = sel.value;
+
+  while (sel.options.length > 1) sel.remove(1);
+
+  let stillValid = false;
+  for (const [famName, fam] of Object.entries(scenes)) {
+    const acts = (fam.activities || []).filter(a =>
+      (LVL[a.rating || fam.rating || "sfw"] ?? 0) <= maxRating);
+    if (!acts.length) continue;
+
+    const grp = document.createElement("optgroup");
+    grp.label = fam.label || famName;
+    acts.forEach(a => {
+      const opt = document.createElement("option");
+      opt.value = a.id;
+      opt.textContent = a.id.charAt(0).toUpperCase() + a.id.slice(1);
+      grp.appendChild(opt);
+      if (a.id === current) stillValid = true;
+    });
+    sel.appendChild(grp);
+  }
+
+  if (stillValid) sel.value = current;
+  else { sel.value = ""; delete state.ui.poseLocks.activity; }
+}
+
+/* Finds an activity by id across every family. */
+function findActivity(id) {
+  const scenes = state.data.scenes || {};
+  for (const [famName, fam] of Object.entries(scenes)) {
+    const a = (fam.activities || []).find(x => x.id === id);
+    if (a) return { ...a, family: famName };
+  }
+  return null;
+}
+
+/* Sentinel value meaning "explicitly nothing from this family".
+   Distinct from "" which means "let the engine decide". */
+const LOCK_NONE = "__none__";
+
 function buildPoseLockSelects() {
   const db = state.data.actions;
   if (!db) return;
+
+  buildActivitySelect();
+
+  /* A locked activity restricts which anchors make sense: sleeping does
+     not go with flying. If no activity is locked, every anchor stays
+     available. */
+  const act = state.ui.poseLocks.activity
+    ? findActivity(state.ui.poseLocks.activity) : null;
+  const allowedAnchors = act ? expandAnchors(act.anchors) : null;
  
   // Niveau de rating maximum autorise par les cases cochees.
   const f = state.ui.poseRatingFilters;
@@ -3875,13 +4426,25 @@ function buildPoseLockSelects() {
     const current = sel.value;
  
     while (sel.options.length > 1) sel.remove(1);
+
+    /* Optional families get an explicit "None" entry: without it the user
+       can only say "surprise me", never "leave this out". */
+    if ((fam.cardinality?.min ?? 0) === 0) {
+      const none = document.createElement("option");
+      none.value = LOCK_NONE;
+      none.textContent = "— None —";
+      sel.appendChild(none);
+    }
  
     const items = fam.entries.map(raw => {
       if (typeof raw === "string") return { tag: raw, weight: 1, rating: "sfw" };
       return { tag: raw.tag, weight: raw.weight ?? 1, rating: raw.rating || "sfw" };
     })
-    // FILTRE PAR RATING : on ne garde que ce que les cases autorisent.
-    .filter(it => (RATING_LEVEL[it.rating] ?? 0) <= maxRating);
+    // Rating ceiling from the checkboxes.
+    .filter(it => (RATING_LEVEL[it.rating] ?? 0) <= maxRating)
+    // A locked activity narrows the anchor list.
+    .filter(it => !(famName === "anchor" && allowedAnchors
+                    && !allowedAnchors.includes(it.tag)));
  
     items.sort((a, b) => (b.weight - a.weight) || a.tag.localeCompare(b.tag));
  
@@ -3895,12 +4458,23 @@ function buildPoseLockSelects() {
  
     // Si le tag verrouille est encore autorise, on le re-selectionne.
     // Sinon on retombe sur "Aleatoire" ET on retire le verrou de l'etat.
-    if (current && items.some(it => it.tag === current)) {
+    if (current === LOCK_NONE) {
+      sel.value = LOCK_NONE;               // toujours valide
+    } else if (current && items.some(it => it.tag === current)) {
       sel.value = current;
     } else if (current) {
       sel.value = "";
       delete state.ui.poseLocks[famName];
     }
+
+    /* Un menu sans aucune option utile est masque, avec son intitule.
+       Cela retire automatiquement les menus NSFW en mode SFW, sans
+       liste de familles a maintenir a la main. */
+    const empty = items.length === 0;   // ni tag utile, ni raison d'afficher
+    const label = sel.previousElementSibling;
+    sel.style.display = empty ? "none" : "";
+    if (label && label.classList.contains("field-label"))
+      label.style.display = empty ? "none" : "";
   });
 }
 
@@ -3935,6 +4509,15 @@ function wirePoseLockSelects() {
       else     delete state.ui.poseLocks[fam];
     });
   });
+
+  /* Changing the activity rebuilds the anchor list: an anchor lock that
+     no longer fits is released rather than silently ignored. */
+  document.getElementById("lockActivity")?.addEventListener("change", (e) => {
+    const val = e.target.value;
+    if (val) state.ui.poseLocks.activity = val;
+    else     delete state.ui.poseLocks.activity;
+    buildPoseLockSelects();
+  });
 }
 
 
@@ -3963,6 +4546,60 @@ const BLOCK_LABELS = [
   "EMBEDS", "QUALITY", "CHARACTER", "EQUIPMENT", "POSE", "BACKGROUND"
 ];
 
+/* Familles verrouillables. La categorie est LOGIQUE : elle ne depend pas
+   de la position du tag dans le prompt. */
+const LOCK_CATS = ["quality", "appearance", "equipment", "pose", "background"];
+/* Couleur par categorie logique, plus par position. */
+const CAT_COLORS = {
+  embeds:     "#c0a8ff",
+  quality:    "#7de8e8",
+  appearance: "#7dc4a8",
+  equipment:  "#e0c070",
+  pose:       "#e07898",
+  background: "#78b8e0",
+};
+
+function categoryOfTag(tag, blockIndex) {
+  /* Deux familles sont placees dans un bloc qui n'est pas le leur, pour des
+     raisons de poids dans le prompt. On les rattache a leur origine. */
+  if ((state.ui.lastCompoTags || []).includes(tag)) return "pose";        // cadrage
+  if ((state.ui.lastAlignTags || []).includes(tag)) return "appearance";  // alignement
+  return (state.ui.lastBlockCats || [])[blockIndex] || "quality";
+}
+
+function toggleLock(cat) {
+  if (!cat || cat === "embeds" || !LOCK_CATS.includes(cat)) return;
+  state.ui.promptLocks = state.ui.promptLocks || {};
+  if (state.ui.promptLocks[cat]) delete state.ui.promptLocks[cat];
+  else state.ui.promptLocks[cat] = true;
+  renderPromptOutput(dom.promptOutput?.value || "");
+  refreshLockStatus();
+}
+
+/* Le bandeau de statut liste ce qui restera intact au prochain REGENERATE. */
+function refreshLockStatus(lead) {
+  const pill = dom.generationStatus;
+  if (!pill) return;
+  const locked = Object.keys(state.ui.promptLocks || {});
+  pill.classList.add("is-wide");
+  pill.classList.remove("is-danger");
+  if (!locked.length) {
+    pill.classList.remove("has-locks");
+    pill.textContent = lead || "CLICK A TAG TO LOCK ITS FAMILY";
+    pill.title = "";
+  } else {
+    pill.classList.add("has-locks");
+    /* Pastilles colorees plutot que des noms : quatre familles en toutes
+       lettres saturent la capsule, et la couleur renvoie directement au
+       color-coding du prompt. Le nom complet reste en infobulle. */
+    const chips = locked.map(c =>
+      `<span class="lock-chip" style="background:${CAT_COLORS[c] || "#888"};"></span>`
+    ).join("");
+    pill.innerHTML = `<span class="lock-lead">${lead || "🔒 KEPT"}</span>${chips}`;
+    pill.title = "Locked: " + locked.join(", ");
+  }
+}
+
 function renderPromptOutput(rawPrompt) {
   // Store raw text in hidden textarea for clipboard
   if (dom.promptOutput) dom.promptOutput.value = rawPrompt;
@@ -3979,18 +4616,35 @@ function renderPromptOutput(rawPrompt) {
   const blocks = rawPrompt.split(",\n");
 
   display.innerHTML = blocks.map((block, i) => {
-    const color = BLOCK_COLORS[i] || "#dde5ed";
-    const label = BLOCK_LABELS[i] || `BLOCK ${i + 1}`;
+    const blockCat = (state.ui.lastBlockCats || [])[i] || "quality";
+    const color = CAT_COLORS[blockCat] || "#dde5ed";
+    const label = blockCat.toUpperCase();
 
     // Split tags within the block, preserve weighted tags like (tag:1.4)
     const tags = block.split(",").map(t => t.trim()).filter(Boolean);
 
-    const tagSpans = tags.map(t =>
-      `<span class="prompt-tag" style="color:${color};">${escapeHtml(t)}</span>`
-    ).join('<span class="prompt-comma">, </span>');
+    const tagSpans = tags.map(t => {
+      const cat = categoryOfTag(t, i);
+      const lockedCls = (state.ui.promptLocks || {})[cat] ? " is-locked" : "";
+      // Un tag de cadrage garde la couleur de la pose meme s'il est
+      // physiquement place dans le bloc personnage.
+      const c = CAT_COLORS[cat] || color;
+      return `<span class="prompt-tag${lockedCls}" data-cat="${cat}" `
+           + `style="color:${c};" title="Click to lock ${cat}">${escapeHtml(t)}</span>`;
+    }).join('<span class="prompt-comma">, </span>');
 
     return `<span class="prompt-block" data-block="${label}">${tagSpans}</span>`;
   }).join('<span class="prompt-nl">,<br/></span>');
+
+  /* Delegation : un seul ecouteur pour tous les tags, repose apres chaque
+     rendu sans risque d'en accumuler. */
+  if (!display.dataset.lockWired) {
+    display.addEventListener("click", (e) => {
+      const el = e.target.closest(".prompt-tag");
+      if (el && el.dataset.cat) toggleLock(el.dataset.cat);
+    });
+    display.dataset.lockWired = "1";
+  }
 }
 
 

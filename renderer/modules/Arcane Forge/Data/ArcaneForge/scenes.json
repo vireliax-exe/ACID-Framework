@@ -1,0 +1,2992 @@
+{
+  "schema": "acidfw.shared.scenes.v1",
+  "version": "1.1.0",
+  "notes": "Activity layer. Limb, expression and framing tags live in actions.json.",
+  "vocabulary": {
+    "anchor_groups": {
+      "upright": [
+        "standing",
+        "walking",
+        "leaning on object",
+        "standing in liquid",
+        "standing split",
+        "leaning on person",
+        "leaning on another",
+        "leaning on rail",
+        "leaning on table",
+        "standing on liquid",
+        "standing on object",
+        "standing on one leg",
+        "walking on liquid"
+      ],
+      "grounded": [
+        "sitting",
+        "kneeling",
+        "seiza",
+        "squatting",
+        "wariza",
+        "yokozuwari",
+        "indian style",
+        "sitting on floor",
+        "sitting on ground",
+        "sitting on person",
+        "sitting on lap",
+        "sitting on shoulders",
+        "sitting on face",
+        "sitting in tree",
+        "sitting on animal",
+        "sitting on box",
+        "sitting on branch",
+        "sitting on object",
+        "sitting on stairs",
+        "sitting on table",
+        "sitting on water",
+        "straddling",
+        "butterfly sitting",
+        "sitting backwards",
+        "sitting sideways"
+      ],
+      "prone": [
+        "lying",
+        "all fours",
+        "bent over",
+        "on back",
+        "lying on back",
+        "on stomach",
+        "lying on stomach",
+        "on side",
+        "lying on side",
+        "on hands and knees",
+        "fetal position",
+        "reclining",
+        "lying on person",
+        "lying on lap",
+        "crawling",
+        "lying on water",
+        "top-down bottom-up"
+      ],
+      "aerial": [
+        "flying",
+        "floating",
+        "midair",
+        "floating in water",
+        "hanging",
+        "upside-down",
+        "handstand"
+      ],
+      "dynamic": [
+        "running",
+        "jumping",
+        "midair"
+      ],
+      "any": [
+        "standing",
+        "sitting",
+        "kneeling",
+        "lying",
+        "squatting",
+        "walking",
+        "leaning on object",
+        "all fours",
+        "bent over",
+        "on back",
+        "lying on back",
+        "on stomach",
+        "lying on stomach",
+        "on side",
+        "lying on side",
+        "on hands and knees",
+        "fetal position",
+        "reclining",
+        "seiza",
+        "wariza",
+        "yokozuwari",
+        "indian style",
+        "sitting on floor",
+        "sitting on ground",
+        "standing in liquid",
+        "standing split",
+        "sitting on person",
+        "sitting on lap",
+        "lying on person",
+        "lying on lap",
+        "leaning on person",
+        "leaning on another",
+        "sitting on shoulders",
+        "sitting on face",
+        "crawling",
+        "lying on water",
+        "leaning on rail",
+        "leaning on table",
+        "standing on liquid",
+        "standing on object",
+        "standing on one leg",
+        "walking on liquid",
+        "sitting in tree",
+        "sitting on animal",
+        "sitting on box",
+        "sitting on branch",
+        "sitting on object",
+        "sitting on stairs",
+        "sitting on table",
+        "sitting on water",
+        "straddling",
+        "butterfly sitting",
+        "sitting backwards",
+        "sitting sideways",
+        "top-down bottom-up"
+      ]
+    },
+    "body_slots": {
+      "one_arm": "occupies one arm, the other stays free",
+      "both_arms": "occupies both arms",
+      "one_leg": "occupies one leg",
+      "both_legs": "occupies both legs",
+      "mouth": "occupies the mouth"
+    },
+    "face_slots": {
+      "eyes": "eye shape or state",
+      "mouth": "mouth shape",
+      "smile": "presence of a smile",
+      "brows": "eyebrows"
+    },
+    "moods": [
+      "neutral",
+      "focused",
+      "aggressive",
+      "joyful",
+      "sad",
+      "distressed",
+      "embarrassed",
+      "seductive",
+      "weary",
+      "solemn"
+    ],
+    "targets": {
+      "none": "no partner, injects 'solo'",
+      "viewer": "the viewer is the target, injects 'pov' and the '... viewer' variant",
+      "faceless": "anonymous partner, injects 'solo focus' + 'faceless male/female'",
+      "object": "the target is a scene element"
+    },
+    "gore_levels": {
+      "surface": "compatible with any act",
+      "limb": "incompatible with acts requiring the affected limb",
+      "fatal": "passive activities only"
+    }
+  },
+  "families": {
+    "combat": {
+      "label": "Combat",
+      "rating": "sfw",
+      "default_mood": [
+        "aggressive",
+        "focused"
+      ],
+      "activities": [
+        {
+          "id": "punching",
+          "tags": [
+            "punching"
+          ],
+          "anchors": [
+            "upright",
+            "standing on one leg",
+            "dynamic"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "viewer",
+            "faceless",
+            "object",
+            "none"
+          ],
+          "mood": [
+            "aggressive",
+            "focused"
+          ]
+        },
+        {
+          "id": "kicking",
+          "tags": [
+            "kicking"
+          ],
+          "anchors": [
+            "upright",
+            "standing on one leg",
+            "dynamic"
+          ],
+          "occupies": [
+            "one_leg"
+          ],
+          "targets": [
+            "viewer",
+            "faceless",
+            "object",
+            "none"
+          ],
+          "mood": [
+            "aggressive",
+            "focused"
+          ]
+        },
+        {
+          "id": "slashing",
+          "tags": [
+            "slashing"
+          ],
+          "anchors": [
+            "upright",
+            "dynamic"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "viewer",
+            "faceless",
+            "none"
+          ],
+          "mood": [
+            "aggressive",
+            "focused"
+          ],
+          "requires_prop": "blade"
+        },
+        {
+          "id": "stabbing",
+          "tags": [
+            "stab"
+          ],
+          "anchors": [
+            "upright",
+            "dynamic",
+            "bent over"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "faceless",
+            "none"
+          ],
+          "mood": [
+            "aggressive",
+            "focused"
+          ],
+          "requires_prop": "blade"
+        },
+        {
+          "id": "aiming",
+          "tags": [
+            "aiming",
+            "aiming at viewer"
+          ],
+          "anchors": [
+            "upright",
+            "kneeling",
+            "lying"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "viewer",
+            "faceless",
+            "none"
+          ],
+          "mood": [
+            "focused"
+          ],
+          "requires_prop": "ranged"
+        },
+        {
+          "id": "unsheathing",
+          "tags": [
+            "unsheathing"
+          ],
+          "anchors": [
+            "upright",
+            "grounded"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused",
+            "solemn"
+          ],
+          "requires_prop": "blade"
+        },
+        {
+          "id": "guarding",
+          "tags": [
+            "guard"
+          ],
+          "anchors": [
+            "upright",
+            "kneeling"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused",
+            "solemn"
+          ]
+        },
+        {
+          "id": "blocking",
+          "tags": [
+            "blocking",
+            "incoming attack"
+          ],
+          "anchors": [
+            "upright",
+            "kneeling"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "faceless",
+            "none"
+          ],
+          "mood": [
+            "focused",
+            "distressed"
+          ]
+        },
+        {
+          "id": "charging",
+          "tags": [],
+          "note": "no tag of its own: expressed through the dynamic anchor and the weapon",
+          "anchors": [
+            "dynamic"
+          ],
+          "occupies": [],
+          "targets": [
+            "viewer",
+            "faceless",
+            "none"
+          ],
+          "mood": [
+            "aggressive"
+          ]
+        },
+        {
+          "id": "dual wielding",
+          "tags": [
+            "dual wielding"
+          ],
+          "anchors": [
+            "upright",
+            "dynamic"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "viewer",
+            "faceless",
+            "none"
+          ],
+          "mood": [
+            "aggressive",
+            "focused"
+          ],
+          "requires_prop": "blade"
+        },
+        {
+          "id": "taunting",
+          "tags": [
+            "taunting"
+          ],
+          "anchors": [
+            "upright"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "viewer",
+            "faceless"
+          ],
+          "mood": [
+            "aggressive",
+            "joyful"
+          ]
+        },
+        {
+          "id": "victorious",
+          "tags": [
+            "victory pose"
+          ],
+          "anchors": [
+            "upright",
+            "standing on object"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "none",
+            "viewer"
+          ],
+          "mood": [
+            "joyful",
+            "focused"
+          ]
+        },
+        {
+          "id": "defeated",
+          "tags": [
+            "defeat"
+          ],
+          "anchors": [
+            "prone",
+            "kneeling"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "distressed",
+            "weary"
+          ]
+        },
+        {
+          "id": "planting weapon",
+          "tags": [
+            "planted sword"
+          ],
+          "anchors": [
+            "upright",
+            "kneeling"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "solemn",
+            "weary"
+          ],
+          "requires_prop": "blade"
+        }
+      ]
+    },
+    "rest": {
+      "label": "Rest & idle",
+      "rating": "sfw",
+      "default_mood": [
+        "neutral",
+        "weary"
+      ],
+      "activities": [
+        {
+          "id": "idle",
+          "tags": [],
+          "anchors": [
+            "upright",
+            "grounded"
+          ],
+          "occupies": [],
+          "targets": [
+            "none",
+            "viewer"
+          ],
+          "mood": [
+            "neutral",
+            "joyful",
+            "solemn"
+          ]
+        },
+        {
+          "id": "resting",
+          "tags": [],
+          "anchors": [
+            "grounded",
+            "prone",
+            "leaning on object"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "weary",
+            "neutral"
+          ]
+        },
+        {
+          "id": "sleeping",
+          "tags": [
+            "sleeping"
+          ],
+          "anchors": [
+            "prone",
+            "grounded"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "weary",
+            "neutral"
+          ]
+        },
+        {
+          "id": "napping",
+          "tags": [
+            "sleeping",
+            "zzz"
+          ],
+          "anchors": [
+            "grounded",
+            "leaning on object"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "weary"
+          ]
+        },
+        {
+          "id": "waking up",
+          "tags": [
+            "waking up"
+          ],
+          "anchors": [
+            "prone",
+            "grounded"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "weary"
+          ]
+        },
+        {
+          "id": "stretching",
+          "tags": [
+            "stretching"
+          ],
+          "anchors": [
+            "upright",
+            "grounded"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "weary",
+            "neutral"
+          ]
+        },
+        {
+          "id": "daydreaming",
+          "tags": [],
+          "anchors": [
+            "grounded",
+            "leaning on object"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "neutral",
+            "sad",
+            "joyful"
+          ]
+        },
+        {
+          "id": "waiting",
+          "tags": [],
+          "anchors": [
+            "upright",
+            "grounded"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "neutral",
+            "weary"
+          ]
+        },
+        {
+          "id": "meditating",
+          "tags": [
+            "meditation"
+          ],
+          "anchors": [
+            "seiza",
+            "indian style",
+            "floating"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "solemn",
+            "focused"
+          ]
+        },
+        {
+          "id": "sunbathing",
+          "tags": [
+            "sunbathing"
+          ],
+          "anchors": [
+            "prone",
+            "grounded"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "neutral",
+            "joyful"
+          ]
+        },
+        {
+          "id": "posing for portrait",
+          "tags": [],
+          "anchors": [
+            "upright",
+            "grounded"
+          ],
+          "occupies": [],
+          "targets": [
+            "viewer"
+          ],
+          "mood": [
+            "neutral",
+            "joyful",
+            "solemn"
+          ]
+        }
+      ]
+    },
+    "locomotion": {
+      "label": "Movement",
+      "rating": "sfw",
+      "default_mood": [
+        "focused",
+        "neutral"
+      ],
+      "activities": [
+        {
+          "id": "walking",
+          "tags": [
+            "walking"
+          ],
+          "anchors": [
+            "walking"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "neutral",
+            "joyful",
+            "solemn"
+          ]
+        },
+        {
+          "id": "running",
+          "tags": [
+            "running"
+          ],
+          "anchors": [
+            "running"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused",
+            "joyful",
+            "distressed"
+          ]
+        },
+        {
+          "id": "fleeing",
+          "tags": [
+            "running",
+            "looking back"
+          ],
+          "anchors": [
+            "running"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "distressed"
+          ]
+        },
+        {
+          "id": "sneaking",
+          "tags": [],
+          "anchors": [
+            "crawling",
+            "bent over",
+            "squatting"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused"
+          ]
+        },
+        {
+          "id": "climbing",
+          "tags": [
+            "climbing"
+          ],
+          "anchors": [
+            "hanging",
+            "all fours"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused",
+            "distressed"
+          ]
+        },
+        {
+          "id": "jumping",
+          "tags": [
+            "jumping"
+          ],
+          "anchors": [
+            "jumping",
+            "midair"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "joyful",
+            "focused"
+          ]
+        },
+        {
+          "id": "falling",
+          "tags": [
+            "falling"
+          ],
+          "anchors": [
+            "midair",
+            "upside-down"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "distressed"
+          ]
+        },
+        {
+          "id": "flying",
+          "tags": [
+            "flying"
+          ],
+          "anchors": [
+            "flying",
+            "floating",
+            "midair"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "joyful",
+            "solemn",
+            "focused"
+          ]
+        },
+        {
+          "id": "floating",
+          "tags": [
+            "floating"
+          ],
+          "anchors": [
+            "floating",
+            "midair"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "solemn",
+            "neutral"
+          ]
+        },
+        {
+          "id": "swimming",
+          "tags": [
+            "swimming"
+          ],
+          "anchors": [
+            "lying on water",
+            "floating in water"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "joyful",
+            "neutral"
+          ]
+        },
+        {
+          "id": "riding",
+          "tags": [
+            "riding"
+          ],
+          "anchors": [
+            "sitting on animal",
+            "straddling"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused",
+            "joyful"
+          ]
+        },
+        {
+          "id": "dancing",
+          "tags": [
+            "dancing"
+          ],
+          "anchors": [
+            "upright",
+            "midair",
+            "standing on one leg"
+          ],
+          "occupies": [],
+          "targets": [
+            "none",
+            "viewer"
+          ],
+          "mood": [
+            "joyful",
+            "seductive",
+            "solemn"
+          ]
+        },
+        {
+          "id": "balancing",
+          "tags": [
+            "balancing"
+          ],
+          "anchors": [
+            "standing on one leg",
+            "standing on object"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused"
+          ]
+        }
+      ]
+    },
+    "magic": {
+      "label": "Magic & ritual",
+      "rating": "sfw",
+      "default_mood": [
+        "focused",
+        "solemn"
+      ],
+      "activities": [
+        {
+          "id": "casting spell",
+          "tags": [
+            "magic"
+          ],
+          "anchors": [
+            "upright",
+            "floating",
+            "kneeling"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "none",
+            "viewer",
+            "faceless"
+          ],
+          "mood": [
+            "focused",
+            "aggressive",
+            "solemn"
+          ]
+        },
+        {
+          "id": "channeling",
+          "tags": [
+            "magic",
+            "aura"
+          ],
+          "anchors": [
+            "upright",
+            "floating"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused",
+            "solemn"
+          ]
+        },
+        {
+          "id": "summoning",
+          "tags": [
+            "magic circle"
+          ],
+          "anchors": [
+            "upright",
+            "kneeling",
+            "floating"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused",
+            "solemn",
+            "aggressive"
+          ]
+        },
+        {
+          "id": "ritual",
+          "tags": [
+            "magic circle"
+          ],
+          "anchors": [
+            "kneeling",
+            "seiza",
+            "upright"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "solemn"
+          ]
+        },
+        {
+          "id": "praying",
+          "tags": [
+            "praying"
+          ],
+          "anchors": [
+            "kneeling",
+            "seiza",
+            "upright"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "solemn",
+            "sad"
+          ]
+        },
+        {
+          "id": "enchanting",
+          "tags": [],
+          "anchors": [
+            "grounded",
+            "bent over"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused"
+          ],
+          "requires_prop": "magic"
+        },
+        {
+          "id": "divining",
+          "tags": [],
+          "anchors": [
+            "grounded",
+            "bent over"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused",
+            "solemn"
+          ],
+          "requires_prop": "magic"
+        },
+        {
+          "id": "reading grimoire",
+          "tags": [
+            "reading"
+          ],
+          "anchors": [
+            "grounded",
+            "upright"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused",
+            "solemn"
+          ],
+          "requires_prop": "magic"
+        }
+      ]
+    },
+    "craft": {
+      "label": "Craft & work",
+      "rating": "sfw",
+      "default_mood": [
+        "focused"
+      ],
+      "activities": [
+        {
+          "id": "crafting",
+          "tags": [],
+          "anchors": [
+            "grounded",
+            "bent over",
+            "upright"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused"
+          ],
+          "requires_prop": "tool"
+        },
+        {
+          "id": "repairing",
+          "tags": [],
+          "anchors": [
+            "grounded",
+            "bent over"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused"
+          ],
+          "requires_prop": "tool"
+        },
+        {
+          "id": "writing",
+          "tags": [
+            "writing"
+          ],
+          "anchors": [
+            "grounded",
+            "bent over"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused",
+            "neutral"
+          ],
+          "requires_prop": "writing"
+        },
+        {
+          "id": "drawing",
+          "tags": [],
+          "anchors": [
+            "grounded",
+            "bent over"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused",
+            "joyful"
+          ],
+          "requires_prop": "writing",
+          "note": "no tag of its own: expressed through the held brush"
+        },
+        {
+          "id": "reading",
+          "tags": [
+            "reading"
+          ],
+          "anchors": [
+            "grounded",
+            "prone",
+            "leaning on object"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "neutral",
+            "focused"
+          ],
+          "requires_prop": "book"
+        },
+        {
+          "id": "playing instrument",
+          "tags": [],
+          "anchors": [
+            "upright",
+            "grounded"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none",
+            "viewer"
+          ],
+          "mood": [
+            "joyful",
+            "solemn",
+            "focused"
+          ],
+          "requires_prop": "instrument"
+        },
+        {
+          "id": "singing",
+          "tags": [
+            "singing"
+          ],
+          "anchors": [
+            "upright",
+            "grounded"
+          ],
+          "occupies": [
+            "one_arm",
+            "mouth"
+          ],
+          "targets": [
+            "none",
+            "viewer"
+          ],
+          "mood": [
+            "joyful",
+            "solemn"
+          ]
+        },
+        {
+          "id": "sewing",
+          "tags": [
+            "sewing"
+          ],
+          "anchors": [
+            "grounded",
+            "seiza"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused",
+            "neutral"
+          ]
+        },
+        {
+          "id": "cleaning",
+          "tags": [
+            "cleaning"
+          ],
+          "anchors": [
+            "upright",
+            "bent over",
+            "kneeling"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "neutral",
+            "weary"
+          ],
+          "requires_prop": "tool"
+        },
+        {
+          "id": "gathering",
+          "tags": [],
+          "anchors": [
+            "squatting",
+            "kneeling",
+            "bent over"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused",
+            "neutral"
+          ]
+        },
+        {
+          "id": "interacting",
+          "tags": [],
+          "anchors": [
+            "upright",
+            "bent over",
+            "squatting"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "object",
+            "none"
+          ],
+          "mood": [
+            "neutral",
+            "focused"
+          ]
+        },
+        {
+          "id": "carrying",
+          "tags": [
+            "carrying"
+          ],
+          "anchors": [
+            "upright",
+            "walking"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "neutral",
+            "weary",
+            "focused"
+          ]
+        },
+        {
+          "id": "lighting a flame",
+          "tags": [],
+          "anchors": [
+            "upright",
+            "kneeling",
+            "bent over"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused",
+            "solemn"
+          ],
+          "requires_prop": "light"
+        },
+        {
+          "id": "fishing",
+          "tags": [
+            "fishing"
+          ],
+          "anchors": [
+            "grounded",
+            "upright"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "neutral",
+            "weary"
+          ],
+          "needs": [
+            "water"
+          ]
+        },
+        {
+          "id": "gardening",
+          "tags": [],
+          "anchors": [
+            "squatting",
+            "kneeling",
+            "bent over"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "neutral",
+            "joyful"
+          ],
+          "requires_prop": "flower"
+        }
+      ]
+    },
+    "food": {
+      "label": "Food & drink",
+      "rating": "sfw",
+      "default_mood": [
+        "neutral",
+        "joyful"
+      ],
+      "activities": [
+        {
+          "id": "cooking",
+          "tags": [
+            "cooking"
+          ],
+          "anchors": [
+            "upright",
+            "bent over"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused",
+            "joyful"
+          ],
+          "requires_prop": "tool"
+        },
+        {
+          "id": "eating",
+          "tags": [
+            "eating"
+          ],
+          "anchors": [
+            "grounded",
+            "upright"
+          ],
+          "occupies": [
+            "one_arm",
+            "mouth"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "joyful",
+            "neutral"
+          ],
+          "requires_prop": "food"
+        },
+        {
+          "id": "drinking",
+          "tags": [
+            "drinking"
+          ],
+          "anchors": [
+            "grounded",
+            "upright",
+            "leaning on object"
+          ],
+          "occupies": [
+            "one_arm",
+            "mouth"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "neutral",
+            "weary",
+            "joyful"
+          ],
+          "requires_prop": "drink"
+        },
+        {
+          "id": "toasting",
+          "tags": [],
+          "anchors": [
+            "grounded",
+            "upright"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "viewer",
+            "none"
+          ],
+          "mood": [
+            "joyful"
+          ],
+          "requires_prop": "drink"
+        },
+        {
+          "id": "smoking",
+          "tags": [
+            "smoking"
+          ],
+          "anchors": [
+            "upright",
+            "grounded",
+            "leaning on object"
+          ],
+          "occupies": [
+            "one_arm",
+            "mouth"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "weary",
+            "neutral",
+            "seductive"
+          ],
+          "requires_prop": "smoke"
+        }
+      ]
+    },
+    "social": {
+      "label": "Social & expression",
+      "rating": "sfw",
+      "default_mood": [
+        "neutral"
+      ],
+      "activities": [
+        {
+          "id": "greeting",
+          "tags": [
+            "waving"
+          ],
+          "anchors": [
+            "upright",
+            "grounded"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "viewer",
+            "faceless"
+          ],
+          "mood": [
+            "joyful",
+            "neutral"
+          ]
+        },
+        {
+          "id": "talking",
+          "tags": [
+            "talking"
+          ],
+          "anchors": [
+            "upright",
+            "grounded"
+          ],
+          "occupies": [],
+          "targets": [
+            "viewer",
+            "faceless"
+          ],
+          "mood": [
+            "neutral",
+            "joyful",
+            "aggressive"
+          ]
+        },
+        {
+          "id": "pointing",
+          "tags": [
+            "pointing"
+          ],
+          "anchors": [
+            "upright",
+            "grounded"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "viewer",
+            "object",
+            "faceless"
+          ],
+          "mood": [
+            "neutral",
+            "aggressive",
+            "joyful"
+          ]
+        },
+        {
+          "id": "bowing",
+          "tags": [
+            "bowing"
+          ],
+          "anchors": [
+            "upright",
+            "kneeling",
+            "seiza"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "viewer",
+            "faceless"
+          ],
+          "mood": [
+            "solemn",
+            "sad"
+          ]
+        },
+        {
+          "id": "saluting",
+          "tags": [
+            "salute"
+          ],
+          "anchors": [
+            "upright"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "viewer",
+            "faceless"
+          ],
+          "mood": [
+            "solemn",
+            "focused"
+          ]
+        },
+        {
+          "id": "laughing",
+          "tags": [
+            "laughing"
+          ],
+          "anchors": [
+            "upright",
+            "grounded"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "none",
+            "viewer"
+          ],
+          "mood": [
+            "joyful"
+          ]
+        },
+        {
+          "id": "crying",
+          "tags": [
+            "crying"
+          ],
+          "anchors": [
+            "grounded",
+            "prone",
+            "kneeling"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "sad",
+            "distressed"
+          ]
+        },
+        {
+          "id": "threatening",
+          "tags": [],
+          "anchors": [
+            "upright",
+            "bent over"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "viewer",
+            "faceless"
+          ],
+          "mood": [
+            "aggressive"
+          ]
+        },
+        {
+          "id": "emotional outburst",
+          "tags": [],
+          "anchors": [
+            "upright",
+            "kneeling"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "object",
+            "none"
+          ],
+          "mood": [
+            "embarrassed",
+            "aggressive",
+            "distressed",
+            "sad"
+          ]
+        },
+        {
+          "id": "comforting",
+          "tags": [],
+          "anchors": [
+            "grounded",
+            "kneeling"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "faceless"
+          ],
+          "mood": [
+            "sad",
+            "solemn"
+          ]
+        },
+        {
+          "id": "hugging",
+          "tags": [
+            "hug"
+          ],
+          "anchors": [
+            "upright",
+            "grounded",
+            "prone"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "faceless"
+          ],
+          "mood": [
+            "joyful",
+            "sad",
+            "seductive"
+          ]
+        },
+        {
+          "id": "flirting",
+          "tags": [],
+          "anchors": [
+            "upright",
+            "grounded",
+            "leaning on object"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "viewer",
+            "faceless"
+          ],
+          "mood": [
+            "seductive",
+            "joyful"
+          ],
+          "rating": "ecchi"
+        },
+        {
+          "id": "teasing",
+          "tags": [],
+          "anchors": [
+            "upright",
+            "bent over",
+            "grounded"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "viewer"
+          ],
+          "mood": [
+            "seductive",
+            "joyful"
+          ],
+          "rating": "ecchi"
+        }
+      ]
+    },
+    "care": {
+      "label": "Body care",
+      "rating": "sfw",
+      "default_mood": [
+        "neutral"
+      ],
+      "activities": [
+        {
+          "id": "bathing",
+          "tags": [
+            "bathing"
+          ],
+          "anchors": [
+            "grounded",
+            "prone"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "neutral",
+            "weary"
+          ],
+          "needs": [
+            "water"
+          ],
+          "rating": "ecchi"
+        },
+        {
+          "id": "washing",
+          "tags": [],
+          "anchors": [
+            "upright",
+            "bent over",
+            "squatting"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "neutral"
+          ],
+          "needs": [
+            "water"
+          ]
+        },
+        {
+          "id": "grooming hair",
+          "tags": [
+            "adjusting hair"
+          ],
+          "anchors": [
+            "grounded",
+            "upright"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "neutral",
+            "joyful"
+          ]
+        },
+        {
+          "id": "dressing",
+          "tags": [],
+          "anchors": [
+            "upright",
+            "grounded"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "neutral"
+          ],
+          "rating": "ecchi"
+        },
+        {
+          "id": "undressing",
+          "tags": [
+            "undressing"
+          ],
+          "anchors": [
+            "upright",
+            "grounded",
+            "prone"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none",
+            "viewer"
+          ],
+          "mood": [
+            "seductive",
+            "neutral"
+          ],
+          "rating": "ecchi"
+        },
+        {
+          "id": "bandaging",
+          "tags": [],
+          "anchors": [
+            "grounded",
+            "kneeling"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused",
+            "weary"
+          ]
+        },
+        {
+          "id": "training",
+          "tags": [
+            "exercising"
+          ],
+          "anchors": [
+            "upright",
+            "all fours"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "focused",
+            "weary"
+          ]
+        }
+      ]
+    },
+    "leisure": {
+      "label": "Leisure & nature",
+      "rating": "sfw",
+      "default_mood": [
+        "neutral",
+        "joyful"
+      ],
+      "activities": [
+        {
+          "id": "petting animal",
+          "tags": [],
+          "anchors": [
+            "squatting",
+            "kneeling",
+            "sitting"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "object"
+          ],
+          "mood": [
+            "joyful",
+            "neutral"
+          ],
+          "requires_prop": "animal"
+        },
+        {
+          "id": "playing with animal",
+          "tags": [],
+          "anchors": [
+            "squatting",
+            "sitting",
+            "all fours"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "object"
+          ],
+          "mood": [
+            "joyful"
+          ],
+          "requires_prop": "animal"
+        },
+        {
+          "id": "picnicking",
+          "tags": [],
+          "anchors": [
+            "sitting",
+            "seiza",
+            "lying"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "joyful",
+            "neutral"
+          ],
+          "requires_prop": "food"
+        },
+        {
+          "id": "playing in water",
+          "tags": [],
+          "anchors": [
+            "standing in liquid",
+            "sitting on water",
+            "floating in water"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "joyful"
+          ],
+          "needs": [
+            "water"
+          ]
+        },
+        {
+          "id": "contemplating",
+          "tags": [],
+          "anchors": [
+            "upright",
+            "grounded",
+            "leaning on rail"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "solemn",
+            "sad",
+            "neutral"
+          ]
+        },
+        {
+          "id": "watching",
+          "tags": [],
+          "anchors": [
+            "upright",
+            "grounded",
+            "leaning on rail"
+          ],
+          "occupies": [],
+          "targets": [
+            "object",
+            "none"
+          ],
+          "mood": [
+            "neutral",
+            "focused"
+          ]
+        },
+        {
+          "id": "shopping",
+          "tags": [
+            "shopping"
+          ],
+          "anchors": [
+            "upright",
+            "walking"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "joyful",
+            "neutral"
+          ],
+          "requires_prop": "bag"
+        }
+      ]
+    },
+    "distress": {
+      "label": "Distress & captivity",
+      "rating": "nsfw",
+      "default_mood": [
+        "distressed"
+      ],
+      "activities": [
+        {
+          "id": "restrained",
+          "tags": [],
+          "anchors": [
+            "standing",
+            "leaning on object",
+            "sitting",
+            "kneeling",
+            "squatting",
+            "seiza",
+            "lying",
+            "all fours",
+            "bent over",
+            "hanging"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "distressed",
+            "weary",
+            "seductive"
+          ]
+        },
+        {
+          "id": "struggling",
+          "tags": [
+            "struggling"
+          ],
+          "anchors": [
+            "lying",
+            "all fours",
+            "bent over",
+            "kneeling"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "distressed",
+            "aggressive"
+          ]
+        },
+        {
+          "id": "suspended",
+          "tags": [
+            "suspension"
+          ],
+          "anchors": [
+            "hanging",
+            "midair",
+            "upside-down"
+          ],
+          "occupies": [
+            "both_arms",
+            "both_legs"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "distressed",
+            "weary"
+          ]
+        },
+        {
+          "id": "captive",
+          "tags": [],
+          "anchors": [
+            "sitting",
+            "kneeling",
+            "squatting",
+            "seiza",
+            "lying",
+            "all fours",
+            "bent over"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "distressed",
+            "weary",
+            "sad"
+          ]
+        },
+        {
+          "id": "wounded",
+          "tags": [
+            "injury"
+          ],
+          "anchors": [
+            "kneeling",
+            "lying",
+            "leaning on object"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "distressed",
+            "weary"
+          ],
+          "rating": "sfw"
+        }
+      ]
+    },
+    "suggestive": {
+      "label": "Suggestive",
+      "rating": "ecchi",
+      "default_mood": [
+        "seductive"
+      ],
+      "activities": [
+        {
+          "id": "posing suggestively",
+          "tags": [],
+          "anchors": [
+            "standing",
+            "leaning on object",
+            "sitting",
+            "kneeling",
+            "squatting",
+            "seiza",
+            "lying",
+            "all fours",
+            "bent over"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "viewer"
+          ],
+          "mood": [
+            "seductive"
+          ]
+        },
+        {
+          "id": "exposing",
+          "tags": [
+            "clothes lift"
+          ],
+          "anchors": [
+            "standing",
+            "leaning on object",
+            "sitting",
+            "kneeling",
+            "squatting",
+            "seiza"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "viewer"
+          ],
+          "mood": [
+            "seductive",
+            "embarrassed"
+          ]
+        },
+        {
+          "id": "clothes pull",
+          "tags": [
+            "clothes pull"
+          ],
+          "anchors": [
+            "standing",
+            "leaning on object",
+            "sitting",
+            "kneeling",
+            "squatting",
+            "seiza"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "viewer"
+          ],
+          "mood": [
+            "seductive",
+            "embarrassed"
+          ]
+        },
+        {
+          "id": "wet clothes",
+          "tags": [
+            "wet clothes"
+          ],
+          "anchors": [
+            "standing",
+            "leaning on object",
+            "sitting",
+            "kneeling",
+            "squatting",
+            "seiza",
+            "lying",
+            "all fours",
+            "bent over"
+          ],
+          "occupies": [],
+          "targets": [
+            "viewer",
+            "none"
+          ],
+          "mood": [
+            "seductive"
+          ],
+          "needs": [
+            "water"
+          ]
+        },
+        {
+          "id": "implied intimacy",
+          "tags": [
+            "implied sex"
+          ],
+          "anchors": [
+            "lying",
+            "all fours",
+            "bent over",
+            "sitting",
+            "kneeling",
+            "squatting",
+            "seiza"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "viewer",
+            "faceless"
+          ],
+          "mood": [
+            "seductive"
+          ]
+        },
+        {
+          "id": "inviting",
+          "tags": [
+            "sex invitation"
+          ],
+          "anchors": [
+            "lying",
+            "all fours",
+            "bent over",
+            "sitting",
+            "kneeling",
+            "squatting",
+            "seiza"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "viewer"
+          ],
+          "mood": [
+            "seductive"
+          ]
+        }
+      ]
+    },
+    "intimate": {
+      "label": "Intimate",
+      "rating": "nsfw",
+      "default_mood": [
+        "seductive"
+      ],
+      "activities": [
+        {
+          "id": "self-touch",
+          "tags": [],
+          "anchors": [
+            "lying",
+            "all fours",
+            "bent over",
+            "sitting",
+            "kneeling",
+            "squatting",
+            "seiza",
+            "standing",
+            "leaning on object"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "none",
+            "viewer"
+          ],
+          "mood": [
+            "seductive"
+          ]
+        },
+        {
+          "id": "presenting",
+          "tags": [
+            "presenting"
+          ],
+          "anchors": [
+            "lying",
+            "all fours",
+            "bent over",
+            "squatting",
+            "kneeling"
+          ],
+          "occupies": [],
+          "targets": [
+            "viewer",
+            "faceless"
+          ],
+          "mood": [
+            "seductive"
+          ]
+        },
+        {
+          "id": "oral giving",
+          "tags": [],
+          "anchors": [
+            "kneeling",
+            "all fours",
+            "seiza",
+            "squatting"
+          ],
+          "occupies": [
+            "mouth"
+          ],
+          "targets": [
+            "viewer",
+            "faceless"
+          ],
+          "mood": [
+            "seductive",
+            "focused"
+          ]
+        },
+        {
+          "id": "oral receiving",
+          "tags": [],
+          "anchors": [
+            "lying",
+            "sitting",
+            "reclining",
+            "standing"
+          ],
+          "occupies": [],
+          "targets": [
+            "faceless"
+          ],
+          "mood": [
+            "seductive",
+            "distressed"
+          ]
+        },
+        {
+          "id": "manual giving",
+          "tags": [],
+          "anchors": [
+            "standing",
+            "leaning on object",
+            "sitting",
+            "kneeling",
+            "squatting",
+            "seiza",
+            "lying"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "viewer",
+            "faceless"
+          ],
+          "mood": [
+            "seductive",
+            "focused"
+          ]
+        },
+        {
+          "id": "manual receiving",
+          "tags": [],
+          "anchors": [
+            "lying",
+            "sitting",
+            "standing"
+          ],
+          "occupies": [],
+          "targets": [
+            "faceless"
+          ],
+          "mood": [
+            "seductive",
+            "distressed"
+          ]
+        },
+        {
+          "id": "body-based act",
+          "tags": [],
+          "anchors": [
+            "kneeling",
+            "sitting",
+            "squatting"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "viewer",
+            "faceless"
+          ],
+          "mood": [
+            "seductive"
+          ]
+        },
+        {
+          "id": "penetration facing",
+          "tags": [],
+          "anchors": [
+            "lying",
+            "sitting",
+            "standing",
+            "straddling"
+          ],
+          "occupies": [],
+          "targets": [
+            "viewer",
+            "faceless"
+          ],
+          "mood": [
+            "seductive",
+            "distressed"
+          ]
+        },
+        {
+          "id": "penetration from behind",
+          "tags": [],
+          "anchors": [
+            "all fours",
+            "bent over",
+            "lying",
+            "standing"
+          ],
+          "occupies": [],
+          "targets": [
+            "faceless"
+          ],
+          "mood": [
+            "seductive",
+            "distressed"
+          ]
+        },
+        {
+          "id": "toy use",
+          "tags": [
+            "sex toy"
+          ],
+          "anchors": [
+            "lying",
+            "sitting",
+            "squatting",
+            "all fours"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "none",
+            "viewer"
+          ],
+          "mood": [
+            "seductive"
+          ]
+        },
+        {
+          "id": "bondage act",
+          "tags": [],
+          "anchors": [
+            "kneeling",
+            "lying",
+            "hanging",
+            "standing"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "faceless",
+            "viewer"
+          ],
+          "mood": [
+            "seductive",
+            "distressed"
+          ]
+        },
+        {
+          "id": "aftermath",
+          "tags": [
+            "after sex"
+          ],
+          "anchors": [
+            "lying",
+            "sitting",
+            "kneeling",
+            "all fours"
+          ],
+          "occupies": [],
+          "targets": [
+            "none",
+            "faceless"
+          ],
+          "mood": [
+            "weary",
+            "seductive"
+          ]
+        }
+      ]
+    },
+    "extreme_state": {
+      "label": "Extreme — body state",
+      "rating": "extreme",
+      "default_mood": [
+        "distressed"
+      ],
+      "activities": [
+        {
+          "id": "bleeding",
+          "tags": [
+            "blood"
+          ],
+          "anchors": [
+            "lying",
+            "kneeling",
+            "standing"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "distressed",
+            "weary"
+          ]
+        },
+        {
+          "id": "severely wounded",
+          "tags": [
+            "injury",
+            "blood"
+          ],
+          "anchors": [
+            "lying",
+            "kneeling",
+            "all fours"
+          ],
+          "occupies": [
+            "one_arm"
+          ],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "distressed",
+            "weary"
+          ]
+        },
+        {
+          "id": "mutilated",
+          "tags": [],
+          "anchors": [
+            "lying",
+            "hanging",
+            "kneeling"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "distressed"
+          ]
+        },
+        {
+          "id": "dying",
+          "tags": [],
+          "anchors": [
+            "lying",
+            "kneeling",
+            "all fours"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "distressed",
+            "weary",
+            "sad"
+          ]
+        },
+        {
+          "id": "tortured",
+          "tags": [
+            "torture"
+          ],
+          "anchors": [
+            "hanging",
+            "kneeling",
+            "lying",
+            "standing"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "faceless",
+            "none"
+          ],
+          "mood": [
+            "distressed"
+          ]
+        },
+        {
+          "id": "body horror",
+          "tags": [
+            "body horror"
+          ],
+          "anchors": [
+            "standing",
+            "leaning on object",
+            "lying",
+            "all fours",
+            "bent over"
+          ],
+          "occupies": [],
+          "targets": [
+            "none",
+            "viewer"
+          ],
+          "mood": [
+            "distressed",
+            "aggressive"
+          ]
+        }
+      ]
+    },
+    "extreme_act": {
+      "label": "Extreme — acts",
+      "rating": "extreme",
+      "default_mood": [
+        "distressed"
+      ],
+      "activities": [
+        {
+          "id": "non-consensual",
+          "tags": [
+            "forced"
+          ],
+          "anchors": [
+            "lying",
+            "all fours",
+            "bent over",
+            "standing"
+          ],
+          "occupies": [
+            "both_arms"
+          ],
+          "targets": [
+            "faceless"
+          ],
+          "mood": [
+            "distressed"
+          ]
+        },
+        {
+          "id": "bestiality",
+          "tags": [
+            "bestiality"
+          ],
+          "anchors": [
+            "all fours",
+            "bent over",
+            "lying"
+          ],
+          "occupies": [],
+          "targets": [
+            "faceless"
+          ],
+          "mood": [
+            "distressed",
+            "seductive"
+          ]
+        },
+        {
+          "id": "vore",
+          "tags": [
+            "vore"
+          ],
+          "anchors": [
+            "standing",
+            "lying"
+          ],
+          "occupies": [],
+          "targets": [
+            "faceless"
+          ],
+          "mood": [
+            "distressed"
+          ]
+        },
+        {
+          "id": "guro act",
+          "tags": [
+            "guro"
+          ],
+          "anchors": [
+            "lying",
+            "hanging",
+            "kneeling"
+          ],
+          "occupies": [],
+          "targets": [
+            "faceless",
+            "none"
+          ],
+          "mood": [
+            "distressed"
+          ],
+          "allows_gore": true,
+          "note": "the only activity that lifts the gore/explicit exclusion"
+        },
+        {
+          "id": "watersports",
+          "tags": [
+            "peeing"
+          ],
+          "anchors": [
+            "squatting",
+            "standing",
+            "lying",
+            "all fours"
+          ],
+          "occupies": [],
+          "targets": [
+            "none",
+            "viewer"
+          ],
+          "mood": [
+            "distressed",
+            "seductive"
+          ]
+        },
+        {
+          "id": "scat",
+          "tags": [
+            "scat"
+          ],
+          "anchors": [
+            "squatting",
+            "all fours"
+          ],
+          "occupies": [],
+          "targets": [
+            "none"
+          ],
+          "mood": [
+            "distressed"
+          ]
+        },
+        {
+          "id": "necrophilia",
+          "tags": [
+            "necrophilia"
+          ],
+          "anchors": [
+            "lying",
+            "kneeling",
+            "bent over"
+          ],
+          "occupies": [],
+          "targets": [
+            "faceless"
+          ],
+          "mood": [
+            "distressed"
+          ]
+        },
+        {
+          "id": "extreme insertion",
+          "tags": [
+            "deep penetration"
+          ],
+          "anchors": [
+            "lying",
+            "all fours",
+            "squatting",
+            "sitting"
+          ],
+          "occupies": [],
+          "targets": [
+            "faceless"
+          ],
+          "mood": [
+            "distressed",
+            "seductive"
+          ]
+        },
+        {
+          "id": "extreme restraint",
+          "tags": [],
+          "anchors": [
+            "hanging",
+            "kneeling",
+            "lying"
+          ],
+          "occupies": [
+            "both_arms",
+            "both_legs"
+          ],
+          "targets": [
+            "faceless",
+            "none"
+          ],
+          "mood": [
+            "distressed"
+          ]
+        }
+      ]
+    }
+  }
+}

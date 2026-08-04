@@ -1016,7 +1016,7 @@ body::before {
 
 /* ── Output footer ──────────────────────────────────────────── */
 .output-footer {
-  display: grid; grid-template-columns: auto minmax(180px, 1fr) auto;
+  display: grid; grid-template-columns: auto minmax(220px, 1fr) auto;
   align-items: center; gap: 10px; width: 100%; margin-top: 8px;
 }
 
@@ -1672,3 +1672,62 @@ body::before {
 /* Etat coupe : l'icone s'eteint visuellement. */
 .topbar-audio-btn.muted { opacity: 0.55; }
 .topbar-audio-btn.muted .topbar-audio-icon { filter: grayscale(1); }
+
+/* ── Quality preset picker, sitting above the build buttons ────────── */
+.deck-preset-row { margin-bottom: 10px; }
+
+.deck-preset-label {
+  display: block; margin-bottom: 5px;
+  font-family: var(--font-tech); font-size: 0.66rem; letter-spacing: 0.12em;
+  color: var(--text-dim); text-transform: uppercase;
+}
+
+.deck-preset-select { width: 100%; height: 32px; font-size: 0.82rem; }
+
+/* ── Locked prompt categories ──────────────────────────────────────── */
+/* A locked family stays lit so you can see at a glance what REGENERATE
+   will leave untouched. */
+.prompt-tag.is-locked {
+  background: rgba(124, 85, 212, 0.20);
+  box-shadow: inset 0 0 0 1px rgba(160, 120, 240, 0.45);
+  border-radius: 4px;
+}
+
+.prompt-tag { cursor: pointer; }
+
+/* The status pill stretches between BACK and SAVE CHARACTER so it can
+   list the locked families without truncating. */
+/* La capsule occupe tout l'espace entre BACK et le groupe de droite :
+   elle doit pouvoir lister plusieurs familles verrouillees sans tronquer.
+   `max-width` est explicitement leve, sinon la regle de base la bride a
+   200px. */
+.status-pill.is-wide {
+  max-width: none;
+  width: 100%;
+  justify-content: center;
+  letter-spacing: 0.10em;
+  padding: 0 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Pastille de famille verrouillee : reprend la couleur du bloc dans le
+   prompt, ce qui evite d'ecrire les noms et garde la capsule lisible
+   quel que soit le nombre de verrous. */
+.lock-chip {
+  display: inline-block;
+  width: 11px; height: 11px;
+  margin-left: 6px;
+  border-radius: 3px;
+  vertical-align: -1px;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.35);
+}
+
+.lock-lead { letter-spacing: 0.14em; }
+
+.status-pill.has-locks {
+  border-color: rgba(160,120,240,0.45);
+  color: #c9b4ff;
+  background: linear-gradient(180deg, rgba(38, 30, 62, 0.98), rgba(22, 18, 38, 0.98));
+}
