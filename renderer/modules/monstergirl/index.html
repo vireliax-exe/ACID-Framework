@@ -1,479 +1,1016 @@
-<!doctype html>
-<html lang="fr">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <title>ACID Framework - Monster Girl Generator</title>
-  <link rel="stylesheet" href="./style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data:;" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACID Framework — Arcane Forge</title>
+  <link rel="stylesheet" href="./monstergirl.css" />
 </head>
 <body>
-<div class="app" id="app" data-mode="select">
+  <div class="app-shell">
 
-  <!-- ══ HEADER ════════════════════════════════════════════════════ -->
-  <header class="top">
-    <div class="brand">
-      <button id="backToMainBtn" class="backToMainBtn" type="button" aria-label="Back to main menu">
-        <img src="../../../assets/acid-header-tight.png" alt="Back to main menu" />
-      </button>
-    </div>
-    <div class="topRightRow">
-      <div class="topTabs" id="topTabs">
-        <button id="tabGenTop" class="tabBtnTop active">GENERATOR</button>
-        <button id="tabHistTop" class="tabBtnTop">HISTORY</button>
-      </div>
-      <div class="badge moduleWrap" id="moduleWrap">
-        <button id="moduleBtn" class="badge moduleBtn" type="button" aria-haspopup="true" aria-expanded="false">
-          ACTIVE MODULE:
-          <span id="activeModuleLabel" class="hl">MONSTERGIRL</span>
-          <span class="caret">▾</span>
+    <!-- ═══ TOPBAR ═══ -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="brand-wrap brand-button" id="backToLauncherBtn" type="button" title="Back to launcher">
+          <img src="../../../assets/acid-header-tight.png" alt="ACID Framework" class="brand-logo" id="brandLogo" />
         </button>
       </div>
-    </div>
-  </header>
-
-  <!-- ══ MODE SELECT ══════════════════════════════════════════════ -->
-  <div id="modeSelect" class="modeSelect-screen">
-    <div class="modeSelect-inner">
-      <div class="modeSelect-title">// SELECT MODE</div>
-      <div class="modeCards">
-        <button id="btnInstantBuild" class="modeCard" type="button">
-          <div class="modeCard-icon">⚄</div>
-          <div class="modeCard-name">INSTANT BUILD</div>
-          <div class="modeCard-desc">Sliders + themes → generate.<br>Fast, procedural, always surprising.</div>
-        </button>
-        <button id="btnPreciseGraft" class="modeCard" type="button">
-          <div class="modeCard-icon">⬡</div>
-          <div class="modeCard-name">PRECISE GRAFT</div>
-          <div class="modeCard-desc">DNA base → body scan → wizard.<br>Total control over every trait.</div>
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- ══ INSTANT BUILD ════════════════════════════════════════════ -->
-  <div id="instantBuildLayout" class="ib-layout">
-    <div class="content">
-
-      <aside class="panel controls panelStrong">
-        <div class="panelTitle">
-          CONTROL DECK
-          <button type="button" id="embedToggleBtn" class="embedToggleBtn embedToggleInTitle" title="Manage embeddings">
-            <span class="embedToggleDot" id="embedToggleDot"></span> EMBEDS
+      <div class="topbar-right">
+        <button class="topbar-btn active" id="tabArcaneForge">MONSTER GIRL</button>
+        <button class="topbar-btn" id="tabHistory">CHARACTERS</button>
+        <div class="module-dropdown-wrap" id="moduleWrap">
+          <button class="module-pill module-pill-button" id="moduleBtn" type="button" aria-expanded="false">
+            <span class="module-pill-label">ACTIVE MODULE:</span>
+            <span class="module-pill-value" id="activeModuleLabel">MONSTER GIRL</span>
+            <span class="module-pill-caret">▼</span>
           </button>
-          <button id="instantBackBtn" class="backModeBtn" type="button" title="Back">←</button>
         </div>
 
-        <div class="sectionTitle">MONSTER INTENSITY</div>
-        <div class="sliderBlock">
-          <div class="sliderTop">
-            <span class="lbl">TRANSFORMATION</span>
-            <span id="monsterVal" class="val">50%</span>
-          </div>
-          <div class="rangeShell" id="monsterShell">
-            <div class="rangeFill"></div>
-            <input id="monsterSlider" type="range" min="0" max="100" value="50">
-          </div>
-          <div class="mode" id="monsterMode">KEMONOMIMI</div>
+        <button
+          class="topbar-audio-btn"
+          id="moduleAudioBtn"
+          type="button"
+          title="Mute audio"
+          aria-label="AUDIO ON"
+        ><span id="moduleAudioIcon" class="topbar-audio-icon">&#128266;</span></button>
+      </div>
+    </header>
+
+    <!-- ═══ MAIN LAYOUT ═══ -->
+    <main class="main-layout wizard-layout">
+
+      <!-- LEFT: CONTROL DECK -->
+      <aside class="control-panel panel-frame wizard-nav">
+        <div class="panel-header">
+          <span class="panel-dot"></span>
+          <span class="panel-title">FORGE DECK</span>
+        </div>
+        <div class="wizard-steps" id="wizardSteps">
+          <button class="wizard-step active" data-step="species" type="button">
+            <span class="wizard-step-index">01</span>
+            <span class="wizard-step-label">SPECIES</span>
+          </button>
+          <button class="wizard-step locked" data-step="appearance" type="button" disabled>
+            <span class="wizard-step-index">02</span>
+            <span class="wizard-step-label">APPEARANCE</span>
+          </button>
+          <button class="wizard-step locked" data-step="gear" type="button" disabled>
+            <span class="wizard-step-index">03</span>
+            <span class="wizard-step-label">EQUIPMENT</span>
+          </button>
+          <button class="wizard-step locked" data-step="scene" type="button" disabled>
+            <span class="wizard-step-index">04</span>
+            <span class="wizard-step-label">SCENE SETUP</span>
+          </button>
+          <button class="wizard-step locked" data-step="prompt" type="button" disabled>
+            <span class="wizard-step-index">05</span>
+            <span class="wizard-step-label">PROMPT OPTIONS</span>
+          </button>
+          <button class="wizard-step locked" data-step="summary" type="button" disabled>
+            <span class="wizard-step-index">06</span>
+            <span class="wizard-step-label">SUMMARY</span>
+          </button>
         </div>
 
-        <div class="sectionTitle">SUGGESTIVE INTENSITY</div>
-        <div class="sliderBlock">
-          <div class="sliderTop">
-            <span class="lbl">EXPLICITNESS</span>
-            <span id="nsfwVal" class="val">30%</span>
+        <!-- RANDOM BUILD + DARK BUILD — anchored at bottom of Forge Deck -->
+        <div class="forge-deck-actions">
+          <div class="deck-preset-row">
+            <label class="deck-preset-label" for="deckPresetSelect">QUALITY PRESET</label>
+            <select id="deckPresetSelect" class="acid-select deck-preset-select"></select>
           </div>
-          <div class="rangeShell" id="nsfwShell">
-            <div class="rangeFill"></div>
-            <input id="nsfwSlider" type="range" min="0" max="100" value="30">
-          </div>
-          <div class="modeRow">
-            <div class="mode" id="nsfwMode">GENERAL</div>
-            <div class="clothesThemeRow clothesThemeRowInline">
-              <div id="clothesThemeMode" class="triSlider" role="group" aria-label="Clothes theme mode" data-mode="biased" tabindex="0">
-                <div class="triTrack"></div>
-                <button type="button" class="triZone" data-mode="unlocked" aria-label="Unlocked"></button>
-                <button type="button" class="triZone" data-mode="biased" aria-label="Theme biased"></button>
-                <button type="button" class="triZone" data-mode="locked" aria-label="Theme locked"></button>
-                <div class="triTicks">
-                  <span class="triTick"></span><span class="triTick"></span><span class="triTick"></span>
-                </div>
-                <div class="triThumb" aria-hidden="true"></div>
-                <div class="triTooltip" role="tooltip" aria-hidden="true">
-                  <div class="triTooltipTitle">CLOTHES THEME MODE</div>
-                  <div class="triTooltipLine"><span class="triDot">🔓</span> UNLOCKED : freestyle</div>
-                  <div class="triTooltipLine"><span class="triDot">◆</span> BIASED : prefers theme accurate clothing</div>
-                  <div class="triTooltipLine"><span class="triDot">🔒</span> LOCKED : only theme accurate clothing</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
 
-        <div class="themesBox">
-          <div class="themesTitle">THEMES</div>
-          <div id="themes" class="themesGrid"></div>
+          <button class="random-build-deck-btn" id="randomBuildButton" type="button">
+            <span class="rbd-icon">⚄</span>
+            <span class="rbd-label">RANDOM BUILD</span>
+          </button>
+          <div class="dark-build-split" role="group" aria-label="Dark build">
+  <button class="dark-build-deck-btn dbs-main" id="darkBuildButton" type="button">
+    <span class="rbd-icon">⛧</span>
+    <span class="rbd-label">DARK BUILD</span>
+  </button>
+  <button class="dark-build-deck-btn dbs-extreme" id="extremeBuildButton" type="button">
+    <span class="rbd-label">EXTREME</span>
+  </button>
+</div>
         </div>
-
       </aside>
 
-      <!-- Embed popover -->
-      <div id="embedPopover" class="embedPopover" hidden>
-        <div class="embedPopoverTitle">EMBEDDINGS</div>
-        <div class="embedBlock">
-          <div class="embedInputRow">
-            <input type="text" id="embedInput" class="embedInput" placeholder="embed name..." autocomplete="off" />
-            <button type="button" id="embedSaveBtn" class="embedIconBtn" title="Save">SAVE</button>
-          </div>
-          <div id="savedEmbedList" class="savedEmbedList"></div>
-        </div>
-      </div>
+      <!-- RIGHT: WORKSPACE -->
+      <section class="output-panel panel-frame wizard-workspace">
 
-      <main class="panel main panelStrong panelOutput">
-        <div class="panelTitle">OUTPUT</div>
-
-        <div id="viewGen" class="view active">
-          <div class="crtScope">
-            <div id="outputDisplay" class="mg-prompt-display"></div>
-            <textarea id="output" class="mg-output-hidden" spellcheck="false" readonly></textarea>
-            <div class="crtVignette"></div><div class="crtRGB"></div><div class="crtTracking"></div>
-            <div class="cryptTear"></div><div class="crtNoise"></div><div class="crtFlicker"></div>
-            <div class="crtBurn"></div><div class="crtGlow"></div><div class="crtReflection"></div>
-            <div class="crtHorizontalWobble"></div>
+        <div class="panel-header">
+          <div class="panel-header-left">
+            <span class="panel-dot"></span>
+            <span class="panel-title" id="workspaceTitle">SPECIES</span>
           </div>
-          <div class="dock dock4">
-            <button id="lockBtn" class="btn lockBtn">🔓</button>
-            <button id="generateBtn" class="btn primary">
-              <span class="tearBand"></span><span class="scanPop"></span><span class="surgeFlash"></span>
-              <span class="btnLabel" data-text="GENERATE">GENERATE</span>
+          <div class="panel-header-right">
+            <button type="button" id="sceneDetailToggle" class="detail-toggle hidden" aria-pressed="false" title="Toggle detailed scene breakdown">
+              <span class="detail-toggle-cap">ADV</span>
+              <span class="detail-toggle-lamp"></span>
             </button>
-            <div class="meta slim" id="meta">MONSTER 50% | SUGGESTIVE 30%</div>
-            <button id="copyBtn" class="btn">COPY</button>
           </div>
         </div>
 
-        <div id="viewHist" class="view">
-          <div class="historyTitle">HISTORY (LAST 10)</div>
-          <div class="history" id="historyList"></div>
-          <div class="dock dock2">
-            <div class="meta slim" id="historyHint">CLICK TO LOAD</div>
-            <button id="copyBtn2" class="btn" type="button">COPY</button>
+        <div class="workspace-body" id="workspaceBody">
+
+          <!-- ═══ STEP 01: SPECIES ═══ -->
+          <section class="workspace-step active" data-step-panel="species">
+
+            <!-- ── Vue A : choix du sujet ─────────────────────────── -->
+            <div class="mg-step1" id="mgChoiceView">
+              <div class="mg-subject-row">
+                <div class="mg-subject-field">
+                  <label class="field-label" for="ageBracket">AGE BRACKET</label>
+                  <select id="ageBracket" class="acid-select">
+                    <option value="adult">Adult</option>
+                    <option value="younger">Young</option>
+                    <option value="child">Child</option>
+                  </select>
+                  <div class="mini-status" id="ageLockNote" style="display:none;">
+                    NSFW and Dark Build force an adult subject.
+                  </div>
+                </div>
+
+                <div class="mg-subject-field mg-gender">
+                  <label class="field-label">GENDER</label>
+                  <div class="af-pick-grid" id="genderGrid">
+                    <button type="button" class="af-pick-btn is-selected" data-gender="female">FEMALE</button>
+                    <button type="button" class="af-pick-btn" data-gender="male">MALE</button>
+                    <button type="button" class="af-pick-btn" data-gender="androgynous">AMBIGUOUS</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mg-mode-choice">
+                <button type="button" class="mg-mode-btn" id="openSpeciesDb">
+                  <span class="mg-mode-title">SPECIES DATABASE</span>
+                  <span class="mg-mode-sub" id="speciesCount">— currently logged</span>
+                </button>
+                <button type="button" class="mg-mode-btn" id="openChimera">
+                  <span class="mg-mode-title">CHIMERA</span>
+                  <span class="mg-mode-sub">Build your own from scratch</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- ── Vue B : catalogue ──────────────────────────────── -->
+            <div class="mg-step1 hidden" id="mgDbView">
+              <div class="mg-subject-row">
+                <div class="mg-subject-field">
+                  <label class="field-label" for="ageBracketDb">AGE BRACKET</label>
+                  <select id="ageBracketDb" class="acid-select">
+                    <option value="adult">Adult</option>
+                    <option value="younger">Young</option>
+                    <option value="child">Child</option>
+                  </select>
+                </div>
+                <div class="mg-subject-field mg-gender">
+                  <label class="field-label">GENDER</label>
+                  <div class="af-pick-grid" id="genderGridDb">
+                    <button type="button" class="af-pick-btn is-selected" data-gender="female">FEMALE</button>
+                    <button type="button" class="af-pick-btn" data-gender="male">MALE</button>
+                    <button type="button" class="af-pick-btn" data-gender="androgynous">AMBIGUOUS</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mg-db-toolbar">
+                <button type="button" class="secondary-btn" id="speciesBack">◄ BACK</button>
+                <input type="text" id="speciesSearch" class="acid-input"
+                       placeholder="Search a species…" autocomplete="off" />
+                <select id="speciesCategory" class="acid-select mg-cat-select">
+                  <option value="">— All —</option>
+                </select>
+                <button type="button" class="secondary-btn" id="restoreHidden"
+                        title="Bring back hidden species">↺</button>
+              </div>
+
+              <div class="mg-card-grid" id="speciesGrid"></div>
+            </div>
+
+            <!-- Infobulle des attributs, suit le curseur -->
+            <div class="mg-tip" id="speciesTip"></div>
+          </section>
+
+          <!-- ═══ STEP 02: APPEARANCE ═══ -->
+          <section class="workspace-step" data-step-panel="appearance">
+            <div class="workspace-grid">
+
+              <!-- LEFT: Mode + Overrides -->
+              <div class="workspace-card">
+                <div class="workspace-card-title">APPEARANCE ENGINE</div>
+
+                <label class="field-label">GENERATION MODE</label>
+                <div class="segmented-group" style="margin-bottom: 16px;">
+                  <label class="segmented-option">
+                    <input type="radio" name="appearanceMode" value="auto" checked />
+                    <span>AUTO</span>
+                  </label>
+                  <label class="segmented-option">
+                    <input type="radio" name="appearanceMode" value="manual" />
+                    <span>MANUAL</span>
+                  </label>
+                </div>
+
+                <div id="appearanceAutoPanel" class="subpanel active">
+                  <div class="mini-status">
+                    Appearance will be generated automatically based on your race, class, and gender selection.
+                    Override specific attributes using Manual mode.
+                  </div>
+                </div>
+
+                <div id="appearanceManualPanel" class="subpanel">
+
+                  <!-- ── BASE APPEARANCE ── -->
+                  <div class="surface-section-title">BASE APPEARANCE</div>
+
+                  <!-- ── Traits non-humains : le coeur du mode chimera ── -->
+                <div class="mg-nonhuman">
+                  <div class="workspace-card-title">NON-HUMAN TRAITS</div>
+
+                  <label class="field-label">ANTHROPOMORPHISM
+                    <span class="mg-anthro-name" id="anthroName">Monster girl</span>
+                  </label>
+                  <div class="mg-anthro-wrap">
+                    <input type="range" id="anthroSlider" class="mg-anthro-slider"
+                           min="1" max="5" step="1" value="2" list="anthroTicks" />
+                    <datalist id="anthroTicks">
+                      <option value="1"></option><option value="2"></option>
+                      <option value="3"></option><option value="4"></option>
+                      <option value="5"></option>
+                    </datalist>
+                    <div class="mg-anthro-scale">
+                      <span>Kemonomimi</span><span>Monster</span><span>Anthro</span>
+                      <span>Aberration</span><span>Eldritch</span>
+                    </div>
+                  </div>
+
+                  <div class="mg-slot-grid">
+                    <div class="mg-slot">
+                      <label class="field-label" for="slotBase">BASE TYPE</label>
+                      <select id="slotBase" class="acid-select" data-mg-slot="base"></select>
+                    </div>
+                    <div class="mg-slot">
+                      <label class="field-label" for="slotEars">EARS</label>
+                      <select id="slotEars" class="acid-select" data-mg-slot="ears"></select>
+                    </div>
+                    <div class="mg-slot">
+                      <label class="field-label" for="slotHorns">HORNS</label>
+                      <select id="slotHorns" class="acid-select" data-mg-slot="horns"></select>
+                    </div>
+                    <div class="mg-slot">
+                      <label class="field-label" for="slotTail">TAIL</label>
+                      <select id="slotTail" class="acid-select" data-mg-slot="tail"></select>
+                    </div>
+                    <div class="mg-slot">
+                      <label class="field-label" for="slotWings">WINGS</label>
+                      <select id="slotWings" class="acid-select" data-mg-slot="wings"></select>
+                    </div>
+                    <div class="mg-slot">
+                      <label class="field-label" for="slotArms">ARMS</label>
+                      <select id="slotArms" class="acid-select" data-mg-slot="arms"></select>
+                    </div>
+                    <div class="mg-slot">
+                      <label class="field-label" for="slotLegs">LEGS</label>
+                      <select id="slotLegs" class="acid-select" data-mg-slot="legs"></select>
+                    </div>
+                    <div class="mg-slot">
+                      <label class="field-label" for="slotSurface">SURFACE</label>
+                      <select id="slotSurface" class="acid-select" data-mg-slot="surface"></select>
+                    </div>
+                  </div>
+
+                  <!-- Une seule couleur, appliquee aux appendices choisis -->
+                  <label class="field-label" for="traitColor">TRAIT COLOR
+                    <span style="opacity:.5;font-size:.68rem;">applies to horns, tail, wings, surface</span>
+                  </label>
+                  <select id="traitColor" class="acid-select"></select>
+
+                  <div class="workspace-card-title" style="margin-top:14px;">EYES</div>
+                  <div class="mg-slot-grid">
+                    <div class="mg-slot">
+                      <label class="field-label" for="slotEyeShape">EYE SHAPE</label>
+                      <select id="slotEyeShape" class="acid-select" data-mg-slot="eye_shape"></select>
+                    </div>
+                    <div class="mg-slot">
+                      <label class="field-label" for="slotEyePupils">PUPILS</label>
+                      <select id="slotEyePupils" class="acid-select" data-mg-slot="eye_pupils"></select>
+                    </div>
+                  </div>
+                  <label class="field-label">EYE DETAILS</label>
+                  <div class="mg-multi" id="eyeDetailsWrap">
+                    <button type="button" class="mg-multi-field" id="eyeDetailsField">
+                      <span class="mg-multi-value" id="eyeDetailsValue">— None —</span>
+                    </button>
+                    <div class="mg-multi-panel" id="eyeDetailsPanel">
+                      <div class="mg-multi-grid" id="eyeDetailsGrid"></div>
+                      <div class="mg-multi-foot">
+                        <button type="button" class="secondary-btn" id="eyeDetailsClear">CLEAR</button>
+                        <span class="mg-multi-count" id="eyeDetailsCount">0 selected</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="field-row" style="margin-top:8px;">
+                    <button type="button" class="secondary-btn" id="chimeraRandomize">ROLL TRAITS</button>
+                    <button type="button" class="secondary-btn" id="chimeraClear">CLEAR TRAITS</button>
+                    <button type="button" class="secondary-btn" id="saveSpecies">SAVE SPECIES</button>
+                  </div>
+                </div>
+
+                <label class="field-label" for="overrideSkinColor">SKIN COLOR</label>
+                  <select id="overrideSkinColor" class="acid-select">
+                    <option value="">— Auto —</option>
+                  </select>
+
+                  <label class="field-label" for="overrideHairColor">HAIR COLOR</label>
+                  <select id="overrideHairColor" class="acid-select">
+                    <option value="">— Auto —</option>
+                  </select>
+
+                  <label class="field-label" for="overrideHairStyle">HAIR STYLE</label>
+                  <select id="overrideHairStyle" class="acid-select">
+                    <option value="">— Auto —</option>
+                  </select>
+
+                  <label class="field-label" for="overrideEyeColor">EYE COLOR</label>
+                  <select id="overrideEyeColor" class="acid-select">
+                    <option value="">— Auto —</option>
+                  </select>
+
+                  <label class="field-label" for="overrideBuild">BODY BUILD</label>
+                  <select id="overrideBuild" class="acid-select">
+                    <option value="">— Auto —</option>
+                  </select>
+
+                  <label class="field-label" for="overrideHeight">HEIGHT</label>
+                  <select id="overrideHeight" class="acid-select">
+                    <option value="">— Auto —</option>
+                  </select>
+
+                  <label class="field-label" for="overrideFaceShape">FACE SHAPE</label>
+                  <select id="overrideFaceShape" class="acid-select">
+                    <option value="">— Auto —</option>
+                  </select>
+
+                  <!-- Chest size: shown for female / androgynous -->
+                  <div id="chestSizeRow" class="gender-conditional" style="display:none;">
+                    <label class="field-label" for="overrideChestSize">CHEST SIZE</label>
+                    <select id="overrideChestSize" class="acid-select">
+                      <option value="">— Auto —</option>
+                    </select>
+                  </div>
+
+                  <!-- Facial hair: shown for male (+ dwarf any gender) -->
+                  <div id="facialHairRow" class="gender-conditional" style="display:none;">
+                    <label class="field-label" for="overrideFacialHair">FACIAL HAIR</label>
+                    <select id="overrideFacialHair" class="acid-select">
+                      <option value="">— Auto —</option>
+                    </select>
+                  </div>
+
+                  <!-- ── SURFACE DETAILS ── -->
+                  <div class="surface-section-title" style="margin-top:14px;">SURFACE DETAILS</div>
+
+                  <label class="field-label" for="overrideSkinTexture">SKIN TEXTURE</label>
+                  <select id="overrideSkinTexture" class="acid-select">
+                    <option value="">— Auto —</option>
+                  </select>
+
+                  <label class="field-label" for="overrideGlowEffect">GLOW EFFECT</label>
+                  <select id="overrideGlowEffect" class="acid-select">
+                    <option value="">— Auto —</option>
+                  </select>
+
+                  <label class="field-label" for="overrideFantasyMarkings">FANTASY MARKINGS</label>
+                  <select id="overrideFantasyMarkings" class="acid-select">
+                    <option value="">— Auto —</option>
+                  </select>
+
+                  <label class="field-label" for="overrideFaceScar">FACE SCAR</label>
+                  <select id="overrideFaceScar" class="acid-select">
+                    <option value="">— Auto —</option>
+                  </select>
+
+                  <label class="field-label" for="overrideBodyScar">BODY SCAR</label>
+                  <select id="overrideBodyScar" class="acid-select">
+                    <option value="">— Auto —</option>
+                  </select>
+
+                  <label class="field-label" for="overrideTattooStyle">TATTOO STYLE</label>
+                  <select id="overrideTattooStyle" class="acid-select">
+                    <option value="">— Auto —</option>
+                  </select>
+
+                  <label class="field-label" for="overrideTattooPlacement">TATTOO PLACEMENT</label>
+                  <select id="overrideTattooPlacement" class="acid-select">
+                    <option value="">— Auto —</option>
+                  </select>
+
+                </div>
+
+              </div>
+
+              <!-- RIGHT: Preview -->
+              <div class="workspace-card">
+                <div class="workspace-card-title">APPEARANCE PREVIEW</div>
+                <div id="appearancePreviewBox" class="af-preview-box">
+                  <div class="af-preview-empty">Confirm to preview the generated appearance.</div>
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ═══ STEP 03: GEAR ═══ -->
+          <section class="workspace-step" data-step-panel="gear">
+            <div class="workspace-grid">
+
+              <!-- LEFT: Outfit selection -->
+              <div class="workspace-card">
+                <div class="workspace-card-title">OUTFIT SELECTION</div>
+
+                <label class="field-label">OUTFIT MODE</label>
+                <div class="segmented-group" style="margin-bottom:16px;">
+                  <label class="segmented-option">
+                    <input type="radio" name="gearMode" value="fashion" checked />
+                    <span>FASHION</span>
+                  </label>
+                  <label class="segmented-option">
+                    <input type="radio" name="gearMode" value="preset" />
+                    <span>PRESET</span>
+                  </label>
+                  <label class="segmented-option">
+                    <input type="radio" name="gearMode" value="none" />
+                    <span>NONE</span>
+                  </label>
+                </div>
+
+                <div id="gearFashionPanel" class="subpanel active">
+                  <div class="mini-status" style="margin-bottom:12px;">
+                    Outfit assembled slot by slot — suggestivity controls coverage.
+                  </div>
+                  <label class="field-label">SUGGESTIVITY
+                    <span style="float:right; font-variant-numeric:tabular-nums;" id="fashionSuggestivityValue">30%</span>
+                  </label>
+                  <input type="range" class="af-alignment-slider" id="fashionSuggestivity"
+                    min="0" max="100" value="30" step="5" style="margin-bottom:8px;" />
+                  <div style="display:flex; justify-content:space-between; font-size:0.72rem; opacity:0.55;">
+                    <span>FULL COVER</span>
+                    <span>SEMI-NUDE</span>
+                  </div>
+                </div>
+
+                <div id="gearPresetPanel" class="subpanel">
+                  <label class="field-label" for="presetCategorySelect">OUTFIT CATEGORY</label>
+                  <select id="presetCategorySelect" class="acid-select">
+                    <option value="">— Select category —</option>
+                  </select>
+
+                  <label class="field-label" for="presetSubcategorySelect">SUBCATEGORY</label>
+                  <select id="presetSubcategorySelect" class="acid-select">
+                    <option value="">— Select subcategory —</option>
+                  </select>
+
+                  <label class="field-label" for="outfitPresetSelect">OUTFIT</label>
+                  <select id="outfitPresetSelect" class="acid-select">
+                    <option value="">— Select outfit —</option>
+                  </select>
+                </div>
+
+                <div id="gearNonePanel" class="subpanel">
+                  <div class="mini-status">No clothing tags will be added.</div>
+                </div>
+              </div>
+
+              <!-- RIGHT: Loadout preview -->
+              <div class="workspace-card">
+                <div class="workspace-card-title">LOADOUT PREVIEW</div>
+                <div id="gearBreakdownBox" class="mini-status" style="white-space:pre-wrap; font-family: 'Consolas', monospace; font-size: 0.9rem;">
+No equipment configured yet.
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ═══ STEP 04: SCENE ═══ -->
+          <section class="workspace-step" data-step-panel="scene">
+            <div class="workspace-grid">
+
+              <!-- LEFT: Pose -->
+              <div class="workspace-card">
+                <div class="workspace-card-title">POSE SETUP</div>
+
+                <label class="field-label">POSE MODE</label>
+                <div class="segmented-group" style="margin-bottom:16px;">
+                  <label class="segmented-option">
+                    <input type="radio" name="poseMode" value="auto" checked />
+                    <span>RANDOM</span>
+                  </label>
+                  <label class="segmented-option">
+                    <input type="radio" name="poseMode" value="manual" />
+                    <span>MANUAL</span>
+                  </label>
+                  <label class="segmented-option">
+                    <input type="radio" name="poseMode" value="none" />
+                    <span>NONE</span>
+                  </label>
+                </div>
+
+                <label class="field-label">RATING FILTERS</label>
+                <div class="pose-rating-toggle-row">
+                  <label class="toggle-card compact-toggle" id="poseRatingSfwLabel">
+                    <input type="checkbox" id="poseRatingSfw" checked />
+                    <span>SFW</span>
+                  </label>
+                  <label class="toggle-card compact-toggle" id="poseRatingEcchiLabel">
+                    <input type="checkbox" id="poseRatingEcchi" />
+                    <span>ECCHI</span>
+                  </label>
+                  <label class="toggle-card compact-toggle" id="poseRatingNsfwLabel">
+                    <input type="checkbox" id="poseRatingNsfw" />
+                    <span>NSFW</span>
+                  </label>
+                  <label class="toggle-card compact-toggle" id="poseRatingExtremeLabel">
+                    <input type="checkbox" id="poseRatingExtreme" />
+                    <span>EXTREME</span>
+                  </label>
+                </div>
+
+                <div id="poseManualPanel" class="subpanel">
+  <div class="mini-status" style="margin-bottom:12px;">
+    Lock what matters, leave the rest on random.
+    Menus only list what the active ratings allow.
+  </div>
+
+  <label class="field-label" for="lockActivity">ACTIVITY</label>
+  <select id="lockActivity" class="acid-select">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockAnchor">ANCHOR (POSITION)</label>
+  <select id="lockAnchor" class="acid-select" data-lock-family="anchor">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockViewH">HORIZONTAL VIEW</label>
+  <select id="lockViewH" class="acid-select" data-lock-family="view_horizontal">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockViewV">VERTICAL VIEW / ANGLE</label>
+  <select id="lockViewV" class="acid-select" data-lock-family="view_vertical">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockFraming">FRAMING</label>
+  <select id="lockFraming" class="acid-select" data-lock-family="framing">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockExpression">EXPRESSION</label>
+  <select id="lockExpression" class="acid-select" data-lock-family="expression">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockFluids">FLUIDS</label>
+  <select id="lockFluids" class="acid-select" data-lock-family="fluids">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockUndress">UNDRESS</label>
+  <select id="lockUndress" class="acid-select" data-lock-family="undress">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockCensor">CENSORING</label>
+  <select id="lockCensor" class="acid-select" data-lock-family="censor">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockExplicit">EXPLICIT ACT</label>
+  <select id="lockExplicit" class="acid-select" data-lock-family="explicit">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockRestraint">RESTRAINT</label>
+  <select id="lockRestraint" class="acid-select" data-lock-family="restraint">
+    <option value="">— Random —</option>
+  </select>
+
+  <label class="field-label" for="lockGore">BODY DAMAGE</label>
+  <select id="lockGore" class="acid-select" data-lock-family="gore">
+    <option value="">— Random —</option>
+  </select>
+                </div>
+              </div>
+
+              <!-- RIGHT: Background -->
+              <div class="workspace-card">
+                <div class="workspace-card-title">BACKGROUND SETUP</div>
+
+                <label class="field-label">BACKGROUND MODE</label>
+                <div class="segmented-group" style="margin-bottom:16px;">
+                  <label class="segmented-option">
+                    <input type="radio" name="backgroundMode" value="auto" checked />
+                    <span>RANDOM</span>
+                  </label>
+                  <label class="segmented-option">
+                    <input type="radio" name="backgroundMode" value="manual" />
+                    <span>MANUAL</span>
+                  </label>
+                  <label class="segmented-option">
+                    <input type="radio" name="backgroundMode" value="none" />
+                    <span>NONE</span>
+                  </label>
+                </div>
+
+                <div id="backgroundManualPanel" class="subpanel">
+                  <label class="field-label" for="backgroundStyleSelect">BACKGROUND STYLE</label>
+                  <select id="backgroundStyleSelect" class="acid-select">
+                    <option value="">— Any style —</option>
+                    <option value="civilized_outdoors">Civilized — Outdoors</option>
+                    <option value="civilized_indoors">Civilized — Indoors</option>
+                    <option value="nature">Nature</option>
+                    <option value="wild_fantasy">Wild Fantasy</option>
+                    <option value="harsh_regions">Harsh Regions</option>
+                    <option value="dungeons_and_underground">Dungeons & Underground</option>
+                    <option value="ritual_and_arcane">Ritual & Arcane</option>
+                    <option value="nautical">Nautical</option>
+                    <option value="elite_and_dark_court">Elite & Dark Court</option>
+                  </select>
+
+                  <div class="scene-picker-head">
+                    <span class="scene-picker-title">AVAILABLE BACKGROUNDS</span>
+                    <span class="scene-picker-count" id="backgroundCount">0</span>
+                  </div>
+                  <div class="scene-picker-grid" id="backgroundPickerGrid">
+                    <div class="scene-picker-empty">Select a background style.</div>
+                  </div>
+                </div>
+
+                <div class="mini-status" style="margin-top: 14px;" id="sceneDebugBox">
+                  No scene configured yet.
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ═══ STEP 05: PROMPT OPTIONS ═══ -->
+          <section class="workspace-step" data-step-panel="prompt">
+            <div class="workspace-grid">
+              <div class="workspace-card">
+                <div class="workspace-card-title">PROMPT OPTIONS</div>
+
+                <div class="mini-status" style="margin-bottom:12px;">Pose and background tags are always included when set. Manage them in step 04.</div>
+                <div class="toggle-grid">
+                  <label class="toggle-card">
+                    <input type="checkbox" id="includeQualityTags" checked />
+                    <span>QUALITY TAGS</span>
+                  </label>
+                  <label class="toggle-card">
+                    <input type="checkbox" id="includeRaceTags" checked />
+                    <span>SPECIES TRAITS</span>
+                  </label>
+                </div>
+
+                 <select id="qualityPresetSelect" class="acid-select">
+                  <!-- Rempli par rebuildPresetSelect() : intégrés + perso -->
+                </select>
+              </div>
+              <div class="workspace-card">
+                <!-- Panneau a onglets : QUALITY d'abord (le plus utilise),
+                     EMBEDDINGS en second. Preserve la grille 2 colonnes. -->
+                <div class="card-tabs">
+                  <button type="button" class="card-tab active" data-tab="quality">QUALITY MANAGER</button>
+                  <button type="button" class="card-tab" data-tab="embed">
+                    EMBEDDINGS<span class="tab-dot" id="embedActiveDot"></span>
+                  </button>
+                </div>
+
+                <!-- ── Onglet QUALITY ── -->
+                <div class="card-tab-panel active" data-tab-panel="quality">
+                  <div class="mini-status" style="margin-bottom:12px;">
+                    Enregistre tes propres presets. Les presets intégrés sont protégés.
+                  </div>
+
+                  <label class="field-label" for="presetNameInput">NOM DU PRESET</label>
+                  <input type="text" id="presetNameInput" class="acid-input"
+                         placeholder="ex. Mon style Anima" autocomplete="off" />
+
+                  <label class="field-label" for="presetBodyInput">TAGS
+                    <span style="opacity:.55;font-size:.75rem;">(séparés par des virgules)</span>
+                  </label>
+                  <input type="text" id="presetBodyInput" class="acid-input"
+                         placeholder="masterpiece, best quality, ..." autocomplete="off" />
+
+                  <div class="field-row embed-action-row" style="margin-top: 6px; margin-bottom: 10px;">
+                    <button type="button" class="secondary-btn" id="savePresetButton">SAVE</button>
+                    <button type="button" class="secondary-btn" id="clearPresetButton">CLEAR</button>
+                  </div>
+
+                  <label class="field-label">MES PRESETS</label>
+                  <div id="customPresetList" class="saved-embed-list"></div>
+                </div>
+
+                <!-- ── Onglet EMBEDDINGS ── -->
+                <div class="card-tab-panel" data-tab-panel="embed">
+                  <label class="toggle-card" style="margin-bottom: 14px;">
+                    <input type="checkbox" id="enableEmbed" />
+                    <span>ENABLE EMBEDDINGS</span>
+                  </label>
+
+                  <label class="field-label" for="embedInput">Embed keywords <span style="opacity:.55;font-size:.75rem;">(comma-separated → output as &lt;embed:keyword&gt;)</span></label>
+                  <input type="text" id="embedInput" class="acid-input" placeholder="e.g. lazypos, style_v2" autocomplete="off" />
+
+                  <div class="field-row embed-action-row" style="margin-top: 6px; margin-bottom: 10px;">
+                    <button type="button" class="secondary-btn" id="saveEmbedButton">SAVE</button>
+                    <button type="button" class="secondary-btn" id="clearEmbedButton">CLEAR</button>
+                  </div>
+
+                  <label class="field-label">SAVED EMBEDS
+                    <span class="embed-legend">
+                      <span class="embed-legend-dot green">⚄</span> Random
+                      <span class="embed-legend-dot red">⛧</span> Dark
+                    </span>
+                  </label>
+                  <div id="savedEmbedList" class="saved-embed-list"></div>
+
+                  <div class="mini-status" id="embedStatusBox">Embed output: none</div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ═══ STEP 06: SUMMARY ═══ -->
+          <section class="workspace-step" data-step-panel="summary">
+            <div class="workspace-grid">
+              <div class="workspace-card">
+                <div class="workspace-card-title">CHARACTER MANIFEST</div>
+                <div class="build-summary summary-v2">
+                  <div class="summary-item">
+                    <span class="summary-label">SPECIES</span>
+                    <span class="summary-value" id="summaryRace">NONE</span>
+                  </div>
+                  <div class="summary-item">
+                    <span class="summary-label">GENDER</span>
+                    <span class="summary-value" id="summaryGender">FEMALE</span>
+                  </div>
+                  <div class="summary-item">
+                    <span class="summary-label">OUTFIT MODE</span>
+                    <span class="summary-value" id="summaryGearMode">AUTO</span>
+                  </div>
+                  <div class="summary-item">
+                    <span class="summary-label">SCENE</span>
+                    <span class="summary-value" id="summaryScene">RANDOM</span>
+                  </div>
+                  <div class="summary-item">
+                    <span class="summary-label">QUALITY PRESET</span>
+                    <span class="summary-value" id="summaryQualityPreset">ILLUSTRIOUS DEFAULT</span>
+                  </div>
+                  <div class="summary-item">
+                    <span class="summary-label">EMBEDDINGS</span>
+                    <span class="summary-value" id="summaryEmbeds">NONE</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="workspace-card">
+                <div class="workspace-card-title">GENERATION READINESS</div>
+
+                <div class="build-summary summary-v2">
+                  <div class="summary-item">
+                    <span class="summary-label">STYLE TAGS</span>
+                    <span class="summary-value" id="summaryIncludeStyle">ON</span>
+                  </div>
+                  <div class="summary-item">
+                    <span class="summary-label">QUALITY TAGS</span>
+                    <span class="summary-value" id="summaryIncludeQuality">ON</span>
+                  </div>
+                  <div class="summary-item">
+                    <span class="summary-label">POSE TAGS</span>
+                    <span class="summary-value" id="summaryIncludePose">ON</span>
+                  </div>
+                  <div class="summary-item">
+                    <span class="summary-label">BACKGROUND TAGS</span>
+                    <span class="summary-value" id="summaryIncludeBackground">ON</span>
+                  </div>
+                  <div class="summary-item">
+                    <span class="summary-label">SPECIES TRAITS</span>
+                    <span class="summary-value" id="summaryIncludeRace">ON</span>
+                  </div>
+                </div>
+
+                <div class="meta-card compact-meta" style="margin-top:14px;">
+                  <div class="meta-card-title">GENERATION NOTE</div>
+                  <div class="meta-card-body" id="summaryNote">
+                    Review your selections. Click GENERATE to build the prompt.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ═══ OUTPUT PANEL (hidden step) ═══ -->
+          <section class="workspace-step" data-step-panel="output">
+            <div class="workspace-output-screen">
+              <!-- Visible styled display -->
+              <div id="promptOutputDisplay" class="output-screen crt-screen prompt-display"></div>
+              <!-- Hidden textarea for clipboard copy -->
+              <textarea id="promptOutput" class="prompt-hidden" spellcheck="false" readonly></textarea>
+            </div>
+          </section>
+
+        </div><!-- /workspace-body -->
+
+        <!-- ═══ FOOTER ═══ -->
+        <div class="output-footer">
+          <div class="footer-left">
+            <button class="generate-btn" id="primaryActionButton">CONFIRM</button>
+          </div>
+          <div class="footer-center">
+            <div class="status-pill" id="generationStatus">READY</div>
+          </div>
+          <div class="footer-right">
+            <button class="secondary-btn" id="rerollStepButton" style="display:none;">REROLL</button>
+            <button class="secondary-btn save-char-btn" id="saveCharacterButton" style="display:none;">⚔ SAVE CHARACTER</button>
+            <button class="secondary-btn" id="regenerateButton" style="display:none;">REGENERATE</button>
+            <button class="secondary-btn" id="copyButton" style="display:none;">COPY</button>
           </div>
         </div>
-      </main>
 
+      </section>
+    </main>
+  </div>
+
+  <!-- ═══ CHARACTER DATABASE OVERLAY ═══ -->
+  <!-- Replaces the workspace body when active; sits inside main-layout -->
+  <div class="chardb-overlay hidden" id="chardbOverlay">
+
+    <!-- Header bar matching workspace panel-header -->
+    <div class="chardb-header">
+      <div class="chardb-header-left">
+        <span class="panel-dot" style="background:var(--line-orange);box-shadow:0 0 10px rgba(217,113,31,0.5);"></span>
+        <span class="panel-title">CHARACTER DATABASE</span>
+        <span class="chardb-count-pill" id="chardbCount">0 characters</span>
+      </div>
+      <div class="chardb-header-right">
+        <button class="secondary-btn" id="chardbCloseButton">✕ CLOSE</button>
+      </div>
+    </div>
+
+    <!-- Grid of character cards -->
+    <div class="chardb-grid" id="chardbGrid">
+      <div class="chardb-empty" id="chardbEmpty">
+        <div class="chardb-empty-icon">⚔</div>
+        <div class="chardb-empty-title">NO CHARACTERS SAVED</div>
+        <div class="chardb-empty-sub">Generate a character and use the Save Character button to add them here.</div>
+      </div>
     </div>
   </div>
 
-  <!-- ══ PRECISE GRAFT ════════════════════════════════════════════ -->
-  <div id="preciseGraftLayout" class="pg-layout">
-
-    <!-- Step nav -->
-    <div class="pg-topbar">
-      <button id="pgBackBtn" class="backModeBtn" type="button" title="Back">←</button>
-      <div class="pgSteps">
-        <button class="pgStep active" data-step="dna">01 DNA BASE</button>
-        <button class="pgStep locked" data-step="scan" disabled>02 BODY SCAN</button>
-        
-        <button class="pgStep locked" data-step="review" disabled>03 REVIEW</button>
-        <button class="pgStep locked" data-step="outfit" disabled>04 OUTFIT</button>
-        <button class="pgStep locked" data-step="scene" disabled>05 SCENE</button>
-        <button class="pgStep locked" data-step="output" disabled>06 OUTPUT</button>
+  <!-- ═══ SAVE CHARACTER DIALOG ═══ -->
+  <div class="savedialog-backdrop hidden" id="saveDialogBackdrop">
+    <div class="savedialog panel-frame" id="saveDialog">
+      <div class="panel-header">
+        <span class="panel-dot"></span>
+        <span class="panel-title">SAVE CHARACTER</span>
       </div>
-      <div class="pg-workspace-title" id="pgWorkspaceTitle">DNA BASE</div>
+
+      <label class="field-label" for="saveCharName">CHARACTER NAME</label>
+      <input type="text" id="saveCharName" class="acid-input" placeholder="e.g. Seraphine Ashveil" autocomplete="off" />
+
+      <label class="field-label">CHARACTER IMAGE <span style="opacity:.5;font-size:.68rem;">(optional — jpg/png/webp, any size)</span></label>
+      <div class="savedialog-img-row">
+        <div class="savedialog-img-preview" id="saveImgPreview">
+          <span class="savedialog-img-placeholder">No image</span>
+        </div>
+        <div class="savedialog-img-actions">
+          <label class="secondary-btn savedialog-upload-label" for="saveImgInput">📁 BROWSE</label>
+          <input type="file" id="saveImgInput" accept="image/png,image/jpeg,image/webp" style="display:none;" />
+          <button type="button" class="secondary-btn" id="saveImgClear">CLEAR</button>
+        </div>
+      </div>
+
+      <div class="savedialog-footer">
+        <button type="button" class="secondary-btn" id="saveDialogCancel">CANCEL</button>
+        <button type="button" class="generate-btn" id="saveDialogConfirm">SAVE</button>
+      </div>
     </div>
-
-    <!-- Workspace -->
-    <div class="pg-workspace">
-
-      <!-- 01 DNA BASE -->
-      <div class="pgStep-panel active" data-step-panel="dna">
-        <div class="pgPanel-inner">
-          <div class="pgSection-title">SELECT DNA BASE</div>
-
-          <div class="dnaGroupLabel">── HUMANOID ──</div>
-          <div id="dnaGrid" class="dnaGrid">
-            <button class="dnaCard" data-dna="human"     data-outline="human"   type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">HUMAN</div></button>
-            <button class="dnaCard" data-dna="feline"    data-outline="human"   type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">FELINE</div></button>
-            <button class="dnaCard" data-dna="canine"    data-outline="human"   type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">CANINE</div></button>
-            <button class="dnaCard" data-dna="avian"     data-outline="human"   type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">AVIAN</div></button>
-            <button class="dnaCard" data-dna="insectoid" data-outline="human"   type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">INSECTOID</div></button>
-            <button class="dnaCard" data-dna="eldritch"  data-outline="human"   type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">ELDRITCH</div></button>
-          </div>
-
-          <div class="dnaGroupLabel">── HYBRID LOWER BODY ──</div>
-          <div class="dnaGrid dnaGrid-hybrid">
-            <button class="dnaCard" data-dna="equine"  data-outline="equine"  type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">EQUINE</div></button>
-            <button class="dnaCard" data-dna="lamia"   data-outline="serpent" type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">LAMIA</div></button>
-            <button class="dnaCard" data-dna="aquatic" data-outline="serpent" type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">AQUATIC</div></button>
-            <button class="dnaCard" data-dna="arachne" data-outline="spider"  type="button"><div class="dnaCard-icon">◈</div><div class="dnaCard-name">ARACHNE</div></button>
-          </div>
-
-          <div class="pgStep-footer">
-            <button class="btn primary" id="dnaContinue" data-target="scan" disabled type="button">CONTINUE →</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- 02 BODY SCAN -->
-      <div class="pgStep-panel" data-step-panel="scan">
-        <div class="scanLayout">
-
-          <!-- Left zone buttons -->
-          <div class="scanButtons scanButtons-left" id="scanBtnsLeft"></div>
-
-          <!-- Center image -->
-          <div id="scanContainer" class="scanContainer scanCenter" data-corruption="">
-            <img id="scanImgBase" class="scanImgBase" src="" alt="body outline">
-            <img id="glowHead"  class="scanGlow" src="" alt="">
-            <img id="glowTorso" class="scanGlow" src="" alt="">
-            <img id="glowArms"  class="scanGlow" src="" alt="">
-            <img id="glowLower" class="scanGlow" src="" alt="">
-            <img id="glowTail"  class="scanGlow" src="" alt="">
-            <div class="scanScanlines"></div>
-            <div class="scanCorner tl"></div>
-            <div class="scanCorner tr"></div>
-            <div class="scanCorner br"></div>
-            <div class="scanCorner bl"></div>
-          </div>
-
-          <!-- Right zone buttons -->
-          <div class="scanButtons scanButtons-right" id="scanBtnsRight"></div>
-
-        </div>
-
-        <!-- Scan bottom bar: label + corruption slider -->
-        <div class="scanBottomBar">
-          <span id="scanDnaLabel" class="scanDnaLabelBar">HUMAN BASE</span>
-          <div class="scanCorruptionInline">
-            <span class="lbl">CORRUPTION</span>
-            <div class="corruptTrack" id="corruptionTrack">
-              <div class="corruptFill" id="corruptionFill"></div>
-              <div class="corruptThumb" id="corruptionThumb">&#11042;</div>
-            </div>
-            <span id="corruptionVal" class="val">0%</span>
-            <span id="corruptionMode" class="scanCorrMode">PURE</span>
-            <input id="corruptionSlider" type="range" min="0" max="100" value="0" style="display:none">
-          </div>
-        </div>
-
-        <!-- Zone popup -->
-        <div id="zonePopup" class="zonePopup" hidden>
-          <div class="zonePopupHeader">
-            <span id="zonePopupTitle" class="zonePopupTitle">HEAD</span>
-            <button id="zonePopupClose" class="zonePopupClose" type="button">✕</button>
-          </div>
-          <div id="zonePopupFields" class="zonePopupFields"></div>
-        </div>
-
-        <div class="pgStep-footer pgStep-footer-scan">
-          <button class="btn pgPrevBtn" data-target="dna" type="button">← DNA BASE</button>
-          <button class="btn primary pgNextBtn" data-target="outfit" type="button">OUTFIT →</button>
-        </div>
-      </div>
-
-
-
-      <!-- 04 OUTFIT -->
-      <!-- REVIEW STEP -->
-      <div class="pgStep-panel" data-step-panel="review">
-        <div class="pgStep-header">
-          <span>REVIEW &amp; REROLL</span>
-          <button id="reviewRerollAll" type="button" class="pgRerollAll">⟳ REROLL RANDOM</button>
-        </div>
-        <div id="reviewContainer" class="reviewContainer"></div>
-        <div class="pgStep-footer">
-          <button class="pgStepNav" data-target="scan">← BODY SCAN</button>
-          <button class="pgStepNav" data-target="outfit">OUTFIT →</button>
-        </div>
-      </div>
-
-            <div class="pgStep-panel" data-step-panel="outfit">
-        <div class="pgPanel-inner pgPanel-outfit">
-
-          <!-- Left: controls -->
-          <div class="outfitLeft">
-            <div class="pgSection-title">OUTFIT</div>
-
-            <div class="pgSubSection">SUGGESTIVE INTENSITY</div>
-            <div class="sliderBlock">
-              <div class="sliderTop">
-                <span class="lbl">EXPLICITNESS</span>
-                <span id="pgNsfwVal" class="val">30%</span>
-              </div>
-              <div class="rangeShell" id="pgNsfwShell">
-                <div class="rangeFill"></div>
-                <input id="pgNsfwSlider" type="range" min="0" max="100" value="30">
-              </div>
-              <div class="mode" id="pgNsfwMode">GENERAL</div>
-            </div>
-
-            <div class="pgSubSection">THEME</div>
-            <div id="pgThemes" class="themesGrid"></div>
-          </div>
-
-          <!-- Right: outfit preview -->
-          <div class="outfitRight">
-            <div class="pgSection-title" style="display:flex;justify-content:space-between;align-items:center;">
-              OUTFIT PREVIEW
-              <button id="pgOutfitReroll" class="btn pgRerollBtn" type="button">⟳ REROLL</button>
-            </div>
-            <div id="pgOutfitPreview" class="pgOutfitPreview">
-              <div class="pgOutfitHint">Generate a preview to see outfit tags</div>
-            </div>
-          </div>
-
-        </div>
-        <div class="pgStep-footer pgStep-footer-scan">
-          <button class="btn pgPrevBtn" data-target="scan" type="button">← BODY SCAN</button>
-          <button class="btn primary pgNextBtn" data-target="scene" type="button">SCENE →</button>
-        </div>
-      </div>
-
-      <!-- 04 SCENE -->
-      <div class="pgStep-panel" data-step-panel="scene">
-        <div class="pgPanel-inner">
-          <div class="pgSection-title">SCENE</div>
-
-          <!-- POSE block -->
-          <div class="sceneBlock">
-            <div class="sceneBlockTitle">POSE</div>
-
-            <!-- Threshold toggles — independent -->
-            <div class="sceneToggles">
-              <button class="sceneToggle active" data-thresh="sfw"     type="button">SFW</button>
-              <button class="sceneToggle active" data-thresh="ecchi"   type="button">ECCHI</button>
-              <button class="sceneToggle"        data-thresh="nsfw"    type="button">NSFW</button>
-              <button class="sceneToggle"        data-thresh="extreme" type="button">EXTREME</button>
-            </div>
-
-            <!-- Family + Pose dropdowns -->
-            <div class="sceneSelects">
-              <div class="pgField">
-                <div class="pgFieldLabel">FAMILY</div>
-                <select id="sceneFamilySelect" class="pgFieldSelect">
-                  <option value="">— RANDOM —</option>
-                </select>
-              </div>
-              <div class="pgField">
-                <div class="pgFieldLabel">POSE</div>
-                <select id="scenePoseSelect" class="pgFieldSelect">
-                  <option value="">— RANDOM —</option>
-                </select>
-              </div>
-            </div>
-
-
-          </div>
-
-          <!-- Expression + Background -->
-          <div class="sceneBlock">
-            <div class="sceneBlockTitle">MOOD &amp; SETTING</div>
-            <div class="sceneSelects">
-              <div class="pgField">
-                <div class="pgFieldLabel">EXPRESSION</div>
-                <select id="sceneExprSelect" class="pgFieldSelect">
-                  <option value="">— RANDOM —</option>
-                </select>
-              </div>
-              <div class="pgField">
-                <div class="pgFieldLabel">BG THEME</div>
-                <select id="sceneBgThemeSelect" class="pgFieldSelect">
-                  <option value="">— RANDOM —</option>
-                </select>
-              </div>
-            </div>
-            <div class="pgField" style="margin-top:4px;">
-              <div class="pgFieldLabel">BACKGROUND</div>
-              <select id="sceneBgSelect" class="pgFieldSelect">
-                <option value="">— RANDOM —</option>
-              </select>
-            </div>
-          </div>
-
-        </div>
-        <div class="pgStep-footer">
-          <button class="btn pgPrevBtn" data-target="outfit" type="button">← OUTFIT</button>
-          <button class="btn primary pgNextBtn" data-target="output" type="button">GENERATE →</button>
-        </div>
-      </div>
-
-      <!-- 06 OUTPUT -->
-      <div class="pgStep-panel" data-step-panel="output">
-        <div class="pgPanel-inner pgPanel-output">
-
-          <div class="pgOutputLeft">
-            <div class="pgSection-title">EMBEDDINGS</div>
-            <div class="embedBlock">
-              <div class="embedInputRow">
-                <input type="text" id="pgEmbedInput" class="embedInput" placeholder="embed name..." autocomplete="off" />
-                <button type="button" id="pgEmbedSaveBtn" class="embedIconBtn" title="Save">SAVE</button>
-              </div>
-              <div id="pgSavedEmbedList" class="savedEmbedList"></div>
-            </div>
-
-            <div class="pgOutputActions">
-              <button id="pgGenerateBtn" class="btn primary" type="button">
-                <span class="btnLabel" data-text="GENERATE">GENERATE</span>
-              </button>
-              <button id="pgLockBtn" class="btn lockBtn" type="button">🔓</button>
-              <button id="pgCopyBtn" class="btn" type="button">COPY</button>
-            </div>
-
-            <div class="pgStep-footer">
-              <button class="btn pgPrevBtn" data-target="scene" type="button">← SCENE</button>
-            </div>
-          </div>
-
-          <div class="pgOutputRight">
-            <div class="crtScope">
-              <div id="pgOutputDisplay" class="mg-prompt-display"></div>
-              <textarea id="pgOutput" class="mg-output-hidden" spellcheck="false" readonly></textarea>
-              <div class="crtVignette"></div><div class="crtRGB"></div><div class="crtTracking"></div>
-              <div class="cryptTear"></div><div class="crtNoise"></div><div class="crtFlicker"></div>
-              <div class="crtBurn"></div><div class="crtGlow"></div><div class="crtReflection"></div>
-              <div class="crtHorizontalWobble"></div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-    </div><!-- /pg-workspace -->
-  </div><!-- /preciseGraftLayout -->
-
-</div><!-- /app -->
-
-<div id="globalModuleMenu" class="moduleMenu global" hidden></div>
-
-<div id="mainMenuWipModal" class="wipModal" hidden>
-  <div class="wipModalCard" role="dialog" aria-modal="true" aria-labelledby="wipTitle">
-    <div id="wipTitle" class="wipTitle">MAIN MENU</div>
-    <div class="wipText">Main menu is a WIP.</div>
-    <button id="wipCloseBtn" class="btn primary wipCloseBtn" type="button">OK</button>
   </div>
-</div>
 
-<script src="./app.js"></script>
-<script>
-  const isEmbedded = (window.self !== window.top);
-  document.documentElement.classList.toggle('embedded', isEmbedded);
-  if (!isEmbedded) {
-    function getWindowBorderSize() {
-      try {
-        const testWin = window.open('', '', 'width=200,height=200');
-        if (testWin) { const bx=200-testWin.innerWidth, by=200-testWin.innerHeight; testWin.close(); return {x:bx,y:by}; }
-      } catch(e){}
-      return {x:16,y:39};
-    }
-    const border = getWindowBorderSize();
-    window.addEventListener('load', () => { if(window.innerWidth<1218||window.innerHeight<863) window.resizeTo(1218+border.x,863+border.y); });
-    window.addEventListener('resize', () => {
-      let nw=window.outerWidth,nh=window.outerHeight,nr=false;
-      if(window.innerWidth<1218){nw=1218+border.x;nr=true;}
-      if(window.innerHeight<863){nh=863+border.y;nr=true;}
-      if(nr) window.resizeTo(nw,nh);
-    });
-  }
-</script>
+  <!-- ═══ RENAME DIALOG ═══ -->
+  <div class="savedialog-backdrop hidden" id="renameDialogBackdrop">
+    <div class="savedialog panel-frame" id="renameDialog">
+      <div class="panel-header">
+        <span class="panel-dot"></span>
+        <span class="panel-title">MODIFY CHARACTER</span>
+      </div>
+
+      <label class="field-label" for="renameCharInput">NAME</label>
+      <input type="text" id="renameCharInput" class="acid-input" placeholder="Character name..." autocomplete="off" />
+
+      <label class="field-label">CHARACTER IMAGE <span style="opacity:.5;font-size:.68rem;">(optional — jpg/png/webp, any size)</span></label>
+      <div class="savedialog-img-row">
+        <div class="savedialog-img-preview" id="modifyImgPreview">
+          <span class="savedialog-img-placeholder">No image</span>
+        </div>
+        <div class="savedialog-img-actions">
+          <label class="secondary-btn savedialog-upload-label" for="modifyImgInput">📁 BROWSE</label>
+          <input type="file" id="modifyImgInput" accept="image/png,image/jpeg,image/webp" style="display:none;" />
+          <button type="button" class="secondary-btn" id="modifyImgClear">CLEAR</button>
+        </div>
+      </div>
+
+      <div class="savedialog-footer">
+        <button type="button" class="secondary-btn" id="renameDialogCancel">CANCEL</button>
+        <button type="button" class="generate-btn" id="renameDialogConfirm">SAVE</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="global-module-menu" id="globalModuleMenu" hidden></div>
+
+  <script src="./monstergirl.js"></script>
+
+  <!-- ═══ SAVE SPECIES DIALOG ═══ -->
+  <div class="savedialog-backdrop hidden" id="speciesDialogBackdrop">
+    <div class="savedialog panel-frame" id="speciesDialog">
+      <div class="panel-header">
+        <span class="panel-dot"></span>
+        <span class="panel-title">SAVE SPECIES</span>
+      </div>
+
+      <div class="mini-status" style="margin-bottom:12px;">
+        Adds a card to your species database.
+      </div>
+
+      <label class="field-label" for="newSpeciesName">SPECIES NAME</label>
+      <input type="text" id="newSpeciesName" class="acid-input"
+             placeholder="e.g. Ashfang Drake" autocomplete="off" />
+
+      <label class="field-label" for="newSpeciesCat">CATEGORY</label>
+      <select id="newSpeciesCat" class="acid-select"></select>
+
+      <label class="field-label">PORTRAIT <span style="opacity:.5;font-size:.68rem;">(optional)</span></label>
+      <div class="savedialog-img-row">
+        <div class="savedialog-img-preview" id="newSpeciesThumb">
+          <span class="savedialog-img-placeholder">No image</span>
+        </div>
+        <div class="savedialog-img-actions">
+          <label class="secondary-btn savedialog-upload-label" for="newSpeciesImgInput">📁 BROWSE</label>
+          <input type="file" id="newSpeciesImgInput" accept="image/png,image/jpeg,image/webp" style="display:none;" />
+          <button type="button" class="secondary-btn" id="newSpeciesImgClear">CLEAR</button>
+        </div>
+      </div>
+
+      <label class="field-label">TRAITS TO SAVE</label>
+      <div class="mini-status" id="newSpeciesTags" style="white-space:pre-wrap;"></div>
+
+      <div class="savedialog-footer">
+        <button type="button" class="secondary-btn" id="newSpeciesCancel">CANCEL</button>
+        <button type="button" class="generate-btn" id="newSpeciesConfirm">SAVE</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ EDIT SPECIES CARD ═══ -->
+  <div class="savedialog-backdrop hidden" id="editSpeciesBackdrop">
+    <div class="savedialog panel-frame" id="editSpeciesDialog">
+      <div class="panel-header">
+        <span class="panel-dot"></span>
+        <span class="panel-title">EDIT SPECIES CARD</span>
+      </div>
+
+      <label class="field-label" for="editSpeciesName">SPECIES NAME</label>
+      <input type="text" id="editSpeciesName" class="acid-input" autocomplete="off" />
+
+      <label class="field-label">PORTRAIT</label>
+      <div class="savedialog-img-row">
+        <div class="savedialog-img-preview" id="editSpeciesThumb">
+          <span class="savedialog-img-placeholder">No image</span>
+        </div>
+        <div class="savedialog-img-actions">
+          <label class="secondary-btn savedialog-upload-label" for="editSpeciesImgInput">📁 BROWSE</label>
+          <input type="file" id="editSpeciesImgInput" accept="image/png,image/jpeg,image/webp" style="display:none;" />
+        </div>
+      </div>
+
+      <label class="field-label">TAGS</label>
+      <div class="mini-status" id="editSpeciesTags" style="white-space:pre-wrap; max-height:110px; overflow-y:auto;"></div>
+
+      <div class="savedialog-footer">
+        <button type="button" class="secondary-btn is-danger" id="editSpeciesDelete">DELETE</button>
+        <button type="button" class="secondary-btn" id="editSpeciesCancel">CANCEL</button>
+        <button type="button" class="generate-btn" id="editSpeciesConfirm">SAVE</button>
+      </div>
+    </div>
+  </div>
+
 </body>
 </html>

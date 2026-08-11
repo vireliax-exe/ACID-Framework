@@ -1,0 +1,6175 @@
+{
+  "schema": "acidfw.arcaneforge.backgrounds.v3",
+  "generated_for": "ACID Framework - Arcane Forge",
+  "version": "4.1.0",
+  "notes": "Fantasy + modern registers. Descriptive tags are kept for nuance; each scene also carries real Danbooru anchors so it actually renders. `anchored: true` marks entries that received them.",
+  "backgrounds": {
+    "civilized_outdoors": [
+      {
+        "id": "village_street",
+        "label": "Village Street",
+        "tags": [
+          "village street",
+          "stone houses",
+          "cobblestone road",
+          "daytime",
+          "town",
+          "building",
+          "outdoors",
+          "day"
+        ],
+        "style_tags": [
+          "civilized",
+          "common"
+        ],
+        "tone": [
+          "warm",
+          "grounded"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "village_night",
+        "label": "Village at Night",
+        "tags": [
+          "village street",
+          "night",
+          "lanterns",
+          "quiet",
+          "town",
+          "building",
+          "outdoors"
+        ],
+        "style_tags": [
+          "civilized",
+          "common"
+        ],
+        "tone": [
+          "cozy",
+          "quiet"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "market_square",
+        "label": "Market Square",
+        "tags": [
+          "market square",
+          "stalls",
+          "town center",
+          "fantasy town",
+          "town",
+          "building",
+          "outdoors"
+        ],
+        "style_tags": [
+          "civilized",
+          "busy"
+        ],
+        "tone": [
+          "social",
+          "lively"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "castle_courtyard",
+        "label": "Castle Courtyard",
+        "tags": [
+          "castle courtyard",
+          "stone architecture",
+          "banner flags",
+          "guards",
+          "castle",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "noble",
+          "martial"
+        ],
+        "tone": [
+          "heroic",
+          "formal"
+        ],
+        "class_bias": [
+          "fighter",
+          "knight",
+          "paladin",
+          "guard"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "harbor_docks",
+        "label": "Harbor Docks",
+        "tags": [
+          "harbor",
+          "wooden docks",
+          "ships",
+          "nautical fantasy",
+          "ship",
+          "water",
+          "ocean"
+        ],
+        "style_tags": [
+          "nautical",
+          "travel"
+        ],
+        "tone": [
+          "adventure",
+          "busy"
+        ],
+        "class_bias": [
+          "rogue",
+          "ranger",
+          "merchant"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "city_gate",
+        "label": "City Gate",
+        "tags": [
+          "city gate",
+          "stone arch",
+          "road",
+          "guards",
+          "travelers",
+          "town",
+          "building",
+          "outdoors"
+        ],
+        "style_tags": [
+          "civilized",
+          "martial"
+        ],
+        "tone": [
+          "formal",
+          "imposing"
+        ],
+        "class_bias": [
+          "guard",
+          "fighter",
+          "knight"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "town_square_sunset",
+        "label": "Town Square Sunset",
+        "tags": [
+          "town square",
+          "golden light",
+          "sunset",
+          "fantasy architecture",
+          "town",
+          "building",
+          "outdoors"
+        ],
+        "style_tags": [
+          "civilized",
+          "romantic"
+        ],
+        "tone": [
+          "warm",
+          "calm"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "noble_garden",
+        "label": "Noble Garden",
+        "tags": [
+          "noble garden",
+          "hedges",
+          "flowers",
+          "fountain",
+          "estate",
+          "castle",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "noble",
+          "romantic"
+        ],
+        "tone": [
+          "elegant",
+          "peaceful"
+        ],
+        "class_bias": [
+          "noble",
+          "bard",
+          "merchant"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "town_walls",
+        "label": "Town Ramparts",
+        "tags": [
+          "town walls",
+          "ramparts",
+          "archer slits",
+          "overlooking countryside",
+          "town",
+          "building",
+          "outdoors"
+        ],
+        "style_tags": [
+          "martial",
+          "civilized"
+        ],
+        "tone": [
+          "heroic",
+          "strategic"
+        ],
+        "class_bias": [
+          "fighter",
+          "ranger",
+          "knight",
+          "guard"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "cathedral_steps",
+        "label": "Cathedral Steps",
+        "tags": [
+          "cathedral steps",
+          "grand entrance",
+          "stone facade",
+          "worshippers",
+          "church",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "holy",
+          "civilized"
+        ],
+        "tone": [
+          "solemn",
+          "grand"
+        ],
+        "class_bias": [
+          "cleric",
+          "paladin"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "guild_hall_exterior",
+        "label": "Guild Hall Exterior",
+        "tags": [
+          "guild hall",
+          "sigil banners",
+          "meeting place",
+          "fantasy city",
+          "town",
+          "building",
+          "outdoors"
+        ],
+        "style_tags": [
+          "civilized",
+          "arcane"
+        ],
+        "tone": [
+          "formal",
+          "busy"
+        ],
+        "class_bias": [
+          "wizard",
+          "artificer",
+          "merchant"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "slum_alley",
+        "label": "Slum Alley",
+        "tags": [
+          "narrow alley",
+          "crumbling walls",
+          "shadows",
+          "dim light",
+          "town",
+          "building",
+          "outdoors"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "common"
+        ],
+        "tone": [
+          "tense",
+          "gritty"
+        ],
+        "class_bias": [
+          "rogue",
+          "assassin",
+          "peasant"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "training_grounds",
+        "label": "Training Grounds",
+        "tags": [
+          "training grounds",
+          "weapon racks",
+          "sparring",
+          "dust",
+          "open yard",
+          "outdoors"
+        ],
+        "style_tags": [
+          "martial",
+          "civilized"
+        ],
+        "tone": [
+          "focused",
+          "energetic"
+        ],
+        "class_bias": [
+          "fighter",
+          "barbarian",
+          "monk",
+          "knight"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "parade_street",
+        "label": "Parade Street",
+        "tags": [
+          "parade",
+          "banners",
+          "crowd",
+          "celebration",
+          "fantasy city"
+        ],
+        "style_tags": [
+          "civilized",
+          "heroic"
+        ],
+        "tone": [
+          "lively",
+          "triumphant"
+        ]
+      },
+      {
+        "id": "cemetery_town",
+        "label": "Town Cemetery",
+        "tags": [
+          "cemetery",
+          "grave markers",
+          "iron fence",
+          "overgrown",
+          "town",
+          "building",
+          "outdoors"
+        ],
+        "style_tags": [
+          "gothic",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "somber",
+          "quiet"
+        ],
+        "class_bias": [
+          "cleric",
+          "necromancer",
+          "warlock"
+        ],
+        "anchored": true
+      }
+    ],
+    "civilized_indoors": [
+      {
+        "id": "tavern_interior",
+        "label": "Tavern Interior",
+        "tags": [
+          "tavern interior",
+          "wooden tables",
+          "warm lighting",
+          "fireplace",
+          "indoors",
+          "table",
+          "wooden floor"
+        ],
+        "style_tags": [
+          "social",
+          "common"
+        ],
+        "tone": [
+          "warm",
+          "cozy"
+        ],
+        "class_bias": [
+          "bard",
+          "rogue",
+          "innkeeper",
+          "merchant"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "tavern_backroom",
+        "label": "Tavern Back Room",
+        "tags": [
+          "tavern backroom",
+          "dim candles",
+          "secret meeting",
+          "low ceiling",
+          "indoors",
+          "table",
+          "wooden floor"
+        ],
+        "style_tags": [
+          "social",
+          "shady"
+        ],
+        "tone": [
+          "secretive",
+          "tense"
+        ],
+        "class_bias": [
+          "rogue",
+          "assassin",
+          "bard"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "noble_hall",
+        "label": "Noble Hall",
+        "tags": [
+          "noble hall",
+          "luxury interior",
+          "banners",
+          "candles",
+          "tapestries",
+          "indoors",
+          "architecture",
+          "column"
+        ],
+        "style_tags": [
+          "elite",
+          "court"
+        ],
+        "tone": [
+          "formal",
+          "regal"
+        ],
+        "class_bias": [
+          "noble",
+          "paladin",
+          "bard",
+          "merchant"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "library",
+        "label": "Library",
+        "tags": [
+          "library",
+          "bookshelves",
+          "scholarly interior",
+          "candlelight",
+          "scrolls"
+        ],
+        "style_tags": [
+          "scholar",
+          "arcane"
+        ],
+        "tone": [
+          "quiet",
+          "intellectual"
+        ],
+        "class_bias": [
+          "wizard",
+          "scholar",
+          "artificer"
+        ]
+      },
+      {
+        "id": "workshop",
+        "label": "Workshop",
+        "tags": [
+          "workshop",
+          "tools",
+          "crafting tables",
+          "artisan space",
+          "forge glow",
+          "indoors"
+        ],
+        "style_tags": [
+          "artisan",
+          "artificer"
+        ],
+        "tone": [
+          "practical",
+          "busy"
+        ],
+        "class_bias": [
+          "artificer",
+          "alchemist",
+          "artisan"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "throne_room_lit",
+        "label": "Lit Throne Room",
+        "tags": [
+          "throne room",
+          "golden light",
+          "pillars",
+          "royal audience",
+          "guards",
+          "castle",
+          "architecture",
+          "indoors",
+          "sunset"
+        ],
+        "style_tags": [
+          "elite",
+          "regal"
+        ],
+        "tone": [
+          "commanding",
+          "grand"
+        ],
+        "class_bias": [
+          "paladin",
+          "knight",
+          "noble",
+          "bard"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "war_room",
+        "label": "War Room",
+        "tags": [
+          "war room",
+          "tactical maps",
+          "candles",
+          "council table",
+          "strategy",
+          "outdoors",
+          "sky",
+          "smoke"
+        ],
+        "style_tags": [
+          "martial",
+          "elite"
+        ],
+        "tone": [
+          "tense",
+          "strategic"
+        ],
+        "class_bias": [
+          "fighter",
+          "knight",
+          "paladin",
+          "ranger"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "alchemist_lab",
+        "label": "Alchemist Laboratory",
+        "tags": [
+          "laboratory",
+          "bubbling flasks",
+          "glowing potions",
+          "cluttered shelves",
+          "indoors",
+          "fog"
+        ],
+        "style_tags": [
+          "arcane",
+          "artisan"
+        ],
+        "tone": [
+          "busy",
+          "curious"
+        ],
+        "class_bias": [
+          "alchemist",
+          "wizard",
+          "artificer"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "dungeon_cell",
+        "label": "Prison Cell",
+        "tags": [
+          "dungeon cell",
+          "iron bars",
+          "straw floor",
+          "torch light",
+          "damp stone",
+          "cave",
+          "indoors",
+          "dark"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "common"
+        ],
+        "tone": [
+          "bleak",
+          "tense"
+        ],
+        "class_bias": [
+          "rogue",
+          "assassin",
+          "fighter"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "chapel_interior",
+        "label": "Chapel Interior",
+        "tags": [
+          "chapel",
+          "stained glass",
+          "altar",
+          "candles",
+          "holy light",
+          "church",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "holy",
+          "ceremonial"
+        ],
+        "tone": [
+          "solemn",
+          "peaceful"
+        ],
+        "class_bias": [
+          "cleric",
+          "paladin",
+          "monk"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "mage_study",
+        "label": "Mage Study",
+        "tags": [
+          "mage study",
+          "floating books",
+          "arcane instruments",
+          "star map",
+          "candles",
+          "library",
+          "bookshelf",
+          "indoors"
+        ],
+        "style_tags": [
+          "arcane",
+          "scholar"
+        ],
+        "tone": [
+          "focused",
+          "mystical"
+        ],
+        "class_bias": [
+          "wizard",
+          "sorcerer",
+          "warlock"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "barracks",
+        "label": "Barracks",
+        "tags": [
+          "barracks",
+          "bunks",
+          "weapons on wall",
+          "soldiers equipment",
+          "torchlight",
+          "outdoors",
+          "indoors",
+          "bed",
+          "wooden floor"
+        ],
+        "style_tags": [
+          "martial",
+          "common"
+        ],
+        "tone": [
+          "rough",
+          "organized"
+        ],
+        "class_bias": [
+          "fighter",
+          "guard",
+          "knight",
+          "barbarian"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "bathhouse",
+        "label": "Bathhouse",
+        "tags": [
+          "bathhouse",
+          "steam",
+          "marble",
+          "warm light",
+          "ornate"
+        ],
+        "style_tags": [
+          "elite",
+          "sensual"
+        ],
+        "tone": [
+          "warm",
+          "relaxed"
+        ],
+        "class_bias": [
+          "noble",
+          "bard",
+          "merchant"
+        ]
+      },
+      {
+        "id": "throne_dark",
+        "label": "Dark Throne Chamber",
+        "tags": [
+          "dark throne room",
+          "black stone",
+          "infernal banners",
+          "ominous hall",
+          "castle",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "elite"
+        ],
+        "tone": [
+          "menacing",
+          "regal"
+        ],
+        "class_bias": [
+          "warlock",
+          "necromancer",
+          "paladin"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "forge",
+        "label": "Blacksmith Forge",
+        "tags": [
+          "blacksmith forge",
+          "anvil",
+          "glowing metal",
+          "sparks",
+          "heat",
+          "indoors"
+        ],
+        "style_tags": [
+          "artisan",
+          "martial"
+        ],
+        "tone": [
+          "intense",
+          "industrial"
+        ],
+        "class_bias": [
+          "artificer",
+          "fighter",
+          "barbarian"
+        ],
+        "anchored": true
+      }
+    ],
+    "nature": [
+      {
+        "id": "forest_path",
+        "label": "Forest Path",
+        "tags": [
+          "forest path",
+          "trees",
+          "woodland",
+          "dappled light",
+          "forest",
+          "tree",
+          "nature",
+          "outdoors"
+        ],
+        "style_tags": [
+          "nature",
+          "travel"
+        ],
+        "tone": [
+          "calm",
+          "adventurous"
+        ],
+        "class_bias": [
+          "ranger",
+          "druid",
+          "rogue"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "deep_forest",
+        "label": "Deep Forest",
+        "tags": [
+          "dense forest",
+          "ancient trees",
+          "root covered ground",
+          "dark canopy",
+          "forest",
+          "tree",
+          "nature",
+          "outdoors"
+        ],
+        "style_tags": [
+          "nature",
+          "wild"
+        ],
+        "tone": [
+          "mysterious",
+          "vast"
+        ],
+        "class_bias": [
+          "ranger",
+          "druid",
+          "barbarian"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "flower_field",
+        "label": "Flower Field",
+        "tags": [
+          "flower field",
+          "open meadow",
+          "wildflowers",
+          "soft light",
+          "field",
+          "grass",
+          "sky",
+          "outdoors"
+        ],
+        "style_tags": [
+          "nature",
+          "romantic"
+        ],
+        "tone": [
+          "gentle",
+          "bright"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "mountain_pass",
+        "label": "Mountain Pass",
+        "tags": [
+          "mountain pass",
+          "rocky path",
+          "highland",
+          "dramatic sky",
+          "mountain",
+          "sky",
+          "outdoors"
+        ],
+        "style_tags": [
+          "nature",
+          "heroic"
+        ],
+        "tone": [
+          "dramatic",
+          "adventurous"
+        ],
+        "class_bias": [
+          "ranger",
+          "barbarian",
+          "fighter"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "waterfall_pool",
+        "label": "Waterfall Pool",
+        "tags": [
+          "waterfall",
+          "clear pool",
+          "lush greenery",
+          "mist",
+          "water",
+          "outdoors",
+          "nature",
+          "fog"
+        ],
+        "style_tags": [
+          "nature",
+          "fantasy"
+        ],
+        "tone": [
+          "dreamlike",
+          "fresh"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "lakeside_shore",
+        "label": "Lakeside Shore",
+        "tags": [
+          "lake shore",
+          "calm water",
+          "reflection",
+          "sunrise"
+        ],
+        "style_tags": [
+          "nature",
+          "romantic"
+        ],
+        "tone": [
+          "peaceful",
+          "serene"
+        ]
+      },
+      {
+        "id": "cliff_edge",
+        "label": "Cliff Edge",
+        "tags": [
+          "cliff edge",
+          "ocean below",
+          "wind",
+          "dramatic view",
+          "coastal",
+          "mountain",
+          "sky",
+          "outdoors"
+        ],
+        "style_tags": [
+          "nature",
+          "heroic"
+        ],
+        "tone": [
+          "dramatic",
+          "vast"
+        ],
+        "class_bias": [
+          "ranger",
+          "barbarian",
+          "fighter"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "ancient_tree",
+        "label": "Ancient Tree",
+        "tags": [
+          "ancient tree",
+          "massive trunk",
+          "glowing moss",
+          "sacred grove",
+          "forest",
+          "tree",
+          "nature",
+          "outdoors"
+        ],
+        "style_tags": [
+          "nature",
+          "arcane"
+        ],
+        "tone": [
+          "mystical",
+          "awe"
+        ],
+        "class_bias": [
+          "druid",
+          "ranger",
+          "shaman"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "river_crossing",
+        "label": "River Crossing",
+        "tags": [
+          "river",
+          "stepping stones",
+          "current",
+          "forest backdrop",
+          "forest",
+          "tree",
+          "nature",
+          "outdoors"
+        ],
+        "style_tags": [
+          "nature",
+          "travel"
+        ],
+        "tone": [
+          "adventurous",
+          "calm"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "swamp",
+        "label": "Swamp",
+        "tags": [
+          "swamp",
+          "murky water",
+          "twisted trees",
+          "fog",
+          "insects"
+        ],
+        "style_tags": [
+          "nature",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "ominous",
+          "humid"
+        ],
+        "class_bias": [
+          "druid",
+          "ranger",
+          "shaman",
+          "necromancer"
+        ]
+      },
+      {
+        "id": "bamboo_grove",
+        "label": "Bamboo Grove",
+        "tags": [
+          "bamboo grove",
+          "filtered light",
+          "japanese inspired",
+          "serene",
+          "forest",
+          "tree",
+          "nature",
+          "outdoors"
+        ],
+        "style_tags": [
+          "nature",
+          "cultural"
+        ],
+        "tone": [
+          "calm",
+          "elegant"
+        ],
+        "class_bias": [
+          "monk",
+          "ranger"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "volcanic_valley",
+        "label": "Volcanic Valley",
+        "tags": [
+          "volcanic valley",
+          "lava flows",
+          "ash clouds",
+          "scorched earth",
+          "outdoors",
+          "fire",
+          "smoke",
+          "mountain"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "nature"
+        ],
+        "tone": [
+          "hostile",
+          "dramatic"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "night_forest",
+        "label": "Forest at Night",
+        "tags": [
+          "forest night",
+          "moonlight",
+          "fireflies",
+          "shadows"
+        ],
+        "style_tags": [
+          "nature",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "mysterious",
+          "soft"
+        ]
+      },
+      {
+        "id": "glacier",
+        "label": "Glacier",
+        "tags": [
+          "glacier",
+          "ice walls",
+          "frozen landscape",
+          "pale blue light",
+          "snow",
+          "winter",
+          "outdoors"
+        ],
+        "style_tags": [
+          "winter",
+          "nature"
+        ],
+        "tone": [
+          "cold",
+          "vast"
+        ],
+        "class_bias": [
+          "ranger",
+          "barbarian"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "autumn_forest",
+        "label": "Autumn Forest",
+        "tags": [
+          "autumn forest",
+          "orange leaves",
+          "fallen foliage",
+          "golden light",
+          "forest",
+          "tree",
+          "nature",
+          "outdoors",
+          "sunset"
+        ],
+        "style_tags": [
+          "nature",
+          "romantic"
+        ],
+        "tone": [
+          "warm",
+          "melancholic"
+        ],
+        "anchored": true
+      }
+    ],
+    "wild_fantasy": [
+      {
+        "id": "enchanted_forest",
+        "label": "Enchanted Forest",
+        "tags": [
+          "enchanted forest",
+          "glowing plants",
+          "fantasy woods",
+          "magic particles",
+          "forest",
+          "tree",
+          "nature",
+          "outdoors"
+        ],
+        "style_tags": [
+          "nature",
+          "arcane"
+        ],
+        "tone": [
+          "mystical",
+          "dreamlike"
+        ],
+        "class_bias": [
+          "druid",
+          "ranger",
+          "wizard"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "crystal_cavern",
+        "label": "Crystal Cavern",
+        "tags": [
+          "crystal cavern",
+          "glowing crystals",
+          "underground fantasy",
+          "refracting light",
+          "cave",
+          "indoors",
+          "dark"
+        ],
+        "style_tags": [
+          "arcane",
+          "fantasy"
+        ],
+        "tone": [
+          "mystical",
+          "ominous"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "ancient_ruins",
+        "label": "Ancient Ruins",
+        "tags": [
+          "ancient ruins",
+          "broken stone",
+          "forgotten temple",
+          "overgrown",
+          "church",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "ancient_fantasy",
+          "adventure"
+        ],
+        "tone": [
+          "mysterious",
+          "heroic"
+        ],
+        "class_bias": [
+          "ranger",
+          "wizard",
+          "rogue"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "floating_isles",
+        "label": "Floating Isles",
+        "tags": [
+          "floating isles",
+          "sky fantasy",
+          "floating rocks",
+          "clouds",
+          "sky",
+          "cloud",
+          "outdoors"
+        ],
+        "style_tags": [
+          "high_fantasy",
+          "arcane"
+        ],
+        "tone": [
+          "epic",
+          "dreamlike"
+        ],
+        "class_bias": [
+          "wizard",
+          "sorcerer",
+          "bard"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "spirit_realm",
+        "label": "Spirit Realm",
+        "tags": [
+          "spirit realm",
+          "ethereal landscape",
+          "translucent world",
+          "soul light",
+          "outdoors",
+          "sky",
+          "cloud",
+          "light particles"
+        ],
+        "style_tags": [
+          "arcane",
+          "high_fantasy"
+        ],
+        "tone": [
+          "ethereal",
+          "mystical"
+        ],
+        "class_bias": [
+          "shaman",
+          "cleric",
+          "warlock"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "fey_meadow",
+        "label": "Fey Meadow",
+        "tags": [
+          "fey meadow",
+          "glowing flowers",
+          "fairy lights",
+          "otherworldly beauty",
+          "field",
+          "grass",
+          "sky",
+          "outdoors"
+        ],
+        "style_tags": [
+          "fey",
+          "nature"
+        ],
+        "tone": [
+          "whimsical",
+          "dreamy"
+        ],
+        "class_bias": [
+          "bard",
+          "druid",
+          "ranger"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "shadow_plane",
+        "label": "Shadow Plane",
+        "tags": [
+          "shadow plane",
+          "dark reflections",
+          "inverted world",
+          "grey void",
+          "dark",
+          "abstract background"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "arcane"
+        ],
+        "tone": [
+          "ominous",
+          "surreal"
+        ],
+        "class_bias": [
+          "warlock",
+          "necromancer",
+          "rogue"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "infernal_wastes",
+        "label": "Infernal Wastes",
+        "tags": [
+          "infernal landscape",
+          "fire pillars",
+          "lava sky",
+          "dark rock",
+          "sky",
+          "cloud",
+          "outdoors"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "infernal"
+        ],
+        "tone": [
+          "hostile",
+          "dramatic"
+        ],
+        "class_bias": [
+          "warlock",
+          "paladin",
+          "barbarian"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "celestial_realm",
+        "label": "Celestial Realm",
+        "tags": [
+          "celestial realm",
+          "golden clouds",
+          "heavenly light",
+          "sacred architecture",
+          "sunset",
+          "sky",
+          "cloud",
+          "light particles"
+        ],
+        "style_tags": [
+          "holy",
+          "high_fantasy"
+        ],
+        "tone": [
+          "radiant",
+          "awe"
+        ],
+        "class_bias": [
+          "paladin",
+          "cleric",
+          "aasimar"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "void_between_worlds",
+        "label": "Void Between Worlds",
+        "tags": [
+          "void",
+          "stars",
+          "floating debris",
+          "dimensional rift",
+          "dark space",
+          "dark",
+          "abstract background"
+        ],
+        "style_tags": [
+          "arcane",
+          "high_fantasy"
+        ],
+        "tone": [
+          "cosmic",
+          "unsettling"
+        ],
+        "class_bias": [
+          "wizard",
+          "warlock",
+          "sorcerer"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "time_ruins",
+        "label": "Temporal Ruins",
+        "tags": [
+          "time ruins",
+          "frozen moment",
+          "crumbling time",
+          "paradox architecture",
+          "snow",
+          "winter",
+          "outdoors"
+        ],
+        "style_tags": [
+          "arcane",
+          "ancient_fantasy"
+        ],
+        "tone": [
+          "mysterious",
+          "unsettling"
+        ],
+        "class_bias": [
+          "wizard",
+          "artificer"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "dragon_lair",
+        "label": "Dragon Lair",
+        "tags": [
+          "dragon lair",
+          "treasure hoard",
+          "scorched stone",
+          "enormous chamber",
+          "bed",
+          "indoors",
+          "curtains"
+        ],
+        "style_tags": [
+          "high_fantasy",
+          "adventure"
+        ],
+        "tone": [
+          "epic",
+          "tense"
+        ],
+        "class_bias": [
+          "fighter",
+          "paladin",
+          "rogue"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "mushroom_forest",
+        "label": "Mushroom Forest",
+        "tags": [
+          "giant mushrooms",
+          "spore clouds",
+          "bioluminescent",
+          "underground forest",
+          "forest",
+          "tree",
+          "nature",
+          "outdoors"
+        ],
+        "style_tags": [
+          "nature",
+          "arcane"
+        ],
+        "tone": [
+          "whimsical",
+          "surreal"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "bone_field",
+        "label": "Bone Field",
+        "tags": [
+          "field of bones",
+          "ancient battlefield",
+          "skulls",
+          "grey sky",
+          "field",
+          "grass",
+          "sky",
+          "outdoors"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "ancient_fantasy"
+        ],
+        "tone": [
+          "grim",
+          "ominous"
+        ],
+        "class_bias": [
+          "necromancer",
+          "warlock",
+          "barbarian"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "astral_sea",
+        "label": "Astral Sea",
+        "tags": [
+          "astral sea",
+          "floating islands",
+          "silver void",
+          "cosmic ocean",
+          "dark",
+          "abstract background"
+        ],
+        "style_tags": [
+          "arcane",
+          "high_fantasy"
+        ],
+        "tone": [
+          "cosmic",
+          "peaceful"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "elven_treetop_city",
+        "label": "Elven Treetop City",
+        "tags": [
+          "elven city",
+          "treetops",
+          "bridges between trees",
+          "lanterns",
+          "living wood",
+          "forest",
+          "tree",
+          "nature",
+          "outdoors"
+        ],
+        "style_tags": [
+          "fey",
+          "high_fantasy"
+        ],
+        "tone": [
+          "elegant",
+          "mystical"
+        ],
+        "class_bias": [
+          "ranger",
+          "wizard",
+          "druid",
+          "bard"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "ancient_necropolis",
+        "label": "Ancient Necropolis",
+        "tags": [
+          "necropolis",
+          "massive tombs",
+          "stone statues",
+          "dead city",
+          "mist",
+          "fog",
+          "dark",
+          "architecture",
+          "column"
+        ],
+        "style_tags": [
+          "necromantic",
+          "ancient_fantasy"
+        ],
+        "tone": [
+          "grim",
+          "vast"
+        ],
+        "class_bias": [
+          "necromancer",
+          "warlock",
+          "rogue"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "dwarven_deep_forge",
+        "label": "Dwarven Deep Forge",
+        "tags": [
+          "dwarven forge",
+          "underground city",
+          "mechanical gears",
+          "fire glow",
+          "cave",
+          "indoors",
+          "dark"
+        ],
+        "style_tags": [
+          "artisan",
+          "high_fantasy"
+        ],
+        "tone": [
+          "industrial",
+          "proud"
+        ],
+        "class_bias": [
+          "artificer",
+          "fighter",
+          "barbarian"
+        ],
+        "anchored": true
+      }
+    ],
+    "harsh_regions": [
+      {
+        "id": "snowfield",
+        "label": "Snowfield",
+        "tags": [
+          "snowfield",
+          "winter landscape",
+          "cold wind",
+          "open plain",
+          "snow",
+          "winter",
+          "outdoors"
+        ],
+        "style_tags": [
+          "winter",
+          "nordic"
+        ],
+        "tone": [
+          "cold",
+          "stark"
+        ],
+        "class_bias": [
+          "barbarian",
+          "ranger"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "tundra",
+        "label": "Tundra",
+        "tags": [
+          "tundra",
+          "icy ground",
+          "distant mountains",
+          "bleak sky",
+          "snow",
+          "winter",
+          "outdoors"
+        ],
+        "style_tags": [
+          "winter",
+          "wild"
+        ],
+        "tone": [
+          "harsh",
+          "lonely"
+        ],
+        "class_bias": [
+          "barbarian",
+          "ranger"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "desert_dunes",
+        "label": "Desert Dunes",
+        "tags": [
+          "desert dunes",
+          "sand",
+          "dry wind",
+          "vast landscape",
+          "desert",
+          "sky"
+        ],
+        "style_tags": [
+          "desert",
+          "travel"
+        ],
+        "tone": [
+          "hot",
+          "vast"
+        ],
+        "class_bias": [
+          "ranger",
+          "rogue",
+          "merchant"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "volcanic_wasteland",
+        "label": "Volcanic Wasteland",
+        "tags": [
+          "volcanic ground",
+          "ash",
+          "embers",
+          "dark terrain",
+          "sulfur",
+          "desert",
+          "sand",
+          "sky"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "infernal"
+        ],
+        "tone": [
+          "hostile",
+          "ominous"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "storm_plains",
+        "label": "Storm Plains",
+        "tags": [
+          "storm plains",
+          "lightning",
+          "dark clouds",
+          "wind",
+          "flat horizon"
+        ],
+        "style_tags": [
+          "wild",
+          "nature"
+        ],
+        "tone": [
+          "dramatic",
+          "powerful"
+        ]
+      },
+      {
+        "id": "salt_flat",
+        "label": "Salt Flat",
+        "tags": [
+          "salt flat",
+          "white expanse",
+          "heat haze",
+          "cracked ground",
+          "outdoors",
+          "desert",
+          "sky",
+          "horizon"
+        ],
+        "style_tags": [
+          "desert",
+          "desolate"
+        ],
+        "tone": [
+          "stark",
+          "vast"
+        ],
+        "class_bias": [
+          "ranger",
+          "rogue"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "frozen_tundra_ruins",
+        "label": "Frozen Ruins",
+        "tags": [
+          "frozen ruins",
+          "ice encased stone",
+          "blizzard",
+          "ancient columns",
+          "snow",
+          "winter",
+          "outdoors"
+        ],
+        "style_tags": [
+          "winter",
+          "ancient_fantasy"
+        ],
+        "tone": [
+          "desolate",
+          "mysterious"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "jungle_dense",
+        "label": "Dense Jungle",
+        "tags": [
+          "dense jungle",
+          "thick vines",
+          "humidity",
+          "hidden ruins",
+          "tropical",
+          "forest",
+          "tree",
+          "nature",
+          "outdoors"
+        ],
+        "style_tags": [
+          "nature",
+          "wild"
+        ],
+        "tone": [
+          "lush",
+          "tense"
+        ],
+        "class_bias": [
+          "ranger",
+          "druid",
+          "barbarian"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "badlands",
+        "label": "Badlands",
+        "tags": [
+          "badlands",
+          "red rock",
+          "eroded stone",
+          "harsh sun",
+          "canyon",
+          "outdoors"
+        ],
+        "style_tags": [
+          "desert",
+          "wild"
+        ],
+        "tone": [
+          "harsh",
+          "vast"
+        ],
+        "class_bias": [
+          "ranger",
+          "barbarian",
+          "rogue"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "bog_marshland",
+        "label": "Boggy Marshland",
+        "tags": [
+          "marshland",
+          "bog",
+          "will o wisps",
+          "mist",
+          "twisted trees",
+          "water",
+          "fog",
+          "nature"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "nature"
+        ],
+        "tone": [
+          "creepy",
+          "quiet"
+        ],
+        "class_bias": [
+          "druid",
+          "ranger",
+          "necromancer"
+        ],
+        "anchored": true
+      }
+    ],
+    "dungeons_and_underground": [
+      {
+        "id": "stone_dungeon",
+        "label": "Stone Dungeon",
+        "tags": [
+          "stone dungeon",
+          "torches",
+          "dark corridor",
+          "underground",
+          "chains",
+          "cave",
+          "indoors",
+          "dark"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "adventure"
+        ],
+        "tone": [
+          "tense",
+          "ominous"
+        ],
+        "class_bias": [
+          "fighter",
+          "rogue",
+          "ranger"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "crypt",
+        "label": "Crypt",
+        "tags": [
+          "crypt",
+          "tombs",
+          "candles",
+          "grave chamber",
+          "carved stone",
+          "cave",
+          "indoors",
+          "dark"
+        ],
+        "style_tags": [
+          "necromantic",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "grim",
+          "haunted"
+        ],
+        "class_bias": [
+          "necromancer",
+          "cleric",
+          "warlock"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "cave",
+        "label": "Cave",
+        "tags": [
+          "cave",
+          "rock walls",
+          "shadows",
+          "underground",
+          "stalactites"
+        ],
+        "style_tags": [
+          "wild",
+          "adventure"
+        ],
+        "tone": [
+          "rough",
+          "mysterious"
+        ]
+      },
+      {
+        "id": "underground_temple",
+        "label": "Underground Temple",
+        "tags": [
+          "underground temple",
+          "pillars",
+          "ritual space",
+          "ancient stone",
+          "murals",
+          "church",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "ritual",
+          "ancient_fantasy"
+        ],
+        "tone": [
+          "mystical",
+          "solemn"
+        ],
+        "class_bias": [
+          "cleric",
+          "wizard",
+          "shaman"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "mine_shaft",
+        "label": "Abandoned Mine",
+        "tags": [
+          "mine shaft",
+          "support beams",
+          "mining cart",
+          "dim lanterns",
+          "dust",
+          "cave",
+          "indoors",
+          "dark"
+        ],
+        "style_tags": [
+          "artisan",
+          "adventure"
+        ],
+        "tone": [
+          "industrial",
+          "tense"
+        ],
+        "class_bias": [
+          "rogue",
+          "fighter",
+          "artificer"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "sewer_tunnel",
+        "label": "Sewer Tunnel",
+        "tags": [
+          "sewer tunnel",
+          "running water",
+          "damp stone",
+          "torchlight",
+          "graffiti",
+          "cave",
+          "indoors",
+          "dark"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "common"
+        ],
+        "tone": [
+          "gritty",
+          "tense"
+        ],
+        "class_bias": [
+          "rogue",
+          "assassin",
+          "ranger"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "underground_lake",
+        "label": "Underground Lake",
+        "tags": [
+          "underground lake",
+          "still black water",
+          "cave ceiling",
+          "reflected light",
+          "cave",
+          "indoors",
+          "dark"
+        ],
+        "style_tags": [
+          "adventure",
+          "arcane"
+        ],
+        "tone": [
+          "eerie",
+          "serene"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "catacombs",
+        "label": "Catacombs",
+        "tags": [
+          "catacombs",
+          "skull lined walls",
+          "narrow passages",
+          "torch",
+          "bones",
+          "outdoors"
+        ],
+        "style_tags": [
+          "necromantic",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "grim",
+          "oppressive"
+        ],
+        "class_bias": [
+          "necromancer",
+          "rogue",
+          "cleric"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "giant_cave_chamber",
+        "label": "Vast Cave Chamber",
+        "tags": [
+          "enormous cave",
+          "cathedral ceiling",
+          "underground",
+          "stalactite forest",
+          "church",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "adventure",
+          "wild"
+        ],
+        "tone": [
+          "vast",
+          "ominous"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "obsidian_halls",
+        "label": "Obsidian Halls",
+        "tags": [
+          "obsidian walls",
+          "black stone",
+          "dark elf architecture",
+          "cold light",
+          "outdoors",
+          "dark",
+          "architecture",
+          "column"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "elite"
+        ],
+        "tone": [
+          "cold",
+          "imposing"
+        ],
+        "class_bias": [
+          "warlock",
+          "rogue",
+          "assassin"
+        ],
+        "anchored": true
+      }
+    ],
+    "ritual_and_arcane": [
+      {
+        "id": "ritual_chamber",
+        "label": "Ritual Chamber",
+        "tags": [
+          "ritual chamber",
+          "magic circle",
+          "candles",
+          "arcane symbols",
+          "smoke"
+        ],
+        "style_tags": [
+          "ritual",
+          "arcane"
+        ],
+        "tone": [
+          "mystical",
+          "intense"
+        ],
+        "class_bias": [
+          "wizard",
+          "warlock",
+          "cleric"
+        ]
+      },
+      {
+        "id": "summoning_room",
+        "label": "Summoning Room",
+        "tags": [
+          "summoning room",
+          "glowing runes",
+          "dark magic",
+          "ritual space",
+          "tear",
+          "indoors",
+          "magic circle",
+          "dark"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "arcane"
+        ],
+        "tone": [
+          "ominous",
+          "charged"
+        ],
+        "class_bias": [
+          "warlock",
+          "necromancer",
+          "summoner"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "astral_observatory",
+        "label": "Astral Observatory",
+        "tags": [
+          "observatory",
+          "stars",
+          "arcane instruments",
+          "celestial space",
+          "telescope",
+          "dark",
+          "abstract background"
+        ],
+        "style_tags": [
+          "arcane",
+          "high_fantasy"
+        ],
+        "tone": [
+          "cosmic",
+          "intellectual"
+        ],
+        "class_bias": [
+          "wizard",
+          "artificer",
+          "scholar"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "sacred_sanctum",
+        "label": "Sacred Sanctum",
+        "tags": [
+          "sacred sanctum",
+          "holy light",
+          "pillars",
+          "ceremonial space",
+          "altar",
+          "church",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "holy",
+          "ceremonial"
+        ],
+        "tone": [
+          "radiant",
+          "solemn"
+        ],
+        "class_bias": [
+          "paladin",
+          "cleric",
+          "monk"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "arcane_laboratory",
+        "label": "Arcane Laboratory",
+        "tags": [
+          "arcane lab",
+          "floating orbs",
+          "experiment tables",
+          "energy fields",
+          "indoors",
+          "magic circle",
+          "dark"
+        ],
+        "style_tags": [
+          "arcane",
+          "artisan"
+        ],
+        "tone": [
+          "curious",
+          "intense"
+        ],
+        "class_bias": [
+          "wizard",
+          "artificer",
+          "alchemist"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "ley_line_nexus",
+        "label": "Ley Line Nexus",
+        "tags": [
+          "ley line nexus",
+          "earth magic",
+          "convergence point",
+          "glowing ground",
+          "outdoors",
+          "indoors",
+          "magic circle",
+          "dark"
+        ],
+        "style_tags": [
+          "nature",
+          "arcane"
+        ],
+        "tone": [
+          "powerful",
+          "mystical"
+        ],
+        "class_bias": [
+          "druid",
+          "wizard",
+          "sorcerer"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "necromantic_tower",
+        "label": "Necromantic Tower",
+        "tags": [
+          "necromantic tower",
+          "bone decor",
+          "dark windows",
+          "fog",
+          "ravens",
+          "outdoors"
+        ],
+        "style_tags": [
+          "necromantic",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "grim",
+          "ominous"
+        ],
+        "class_bias": [
+          "necromancer",
+          "warlock"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "holy_shrine",
+        "label": "Holy Shrine",
+        "tags": [
+          "holy shrine",
+          "outdoor altar",
+          "offerings",
+          "divine light",
+          "peaceful",
+          "church",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "holy",
+          "nature"
+        ],
+        "tone": [
+          "peaceful",
+          "sacred"
+        ],
+        "class_bias": [
+          "cleric",
+          "paladin",
+          "monk"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "dark_altar",
+        "label": "Dark Altar",
+        "tags": [
+          "dark altar",
+          "blood stains",
+          "offerings",
+          "candles",
+          "dark symbols",
+          "church",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "ritual"
+        ],
+        "tone": [
+          "ominous",
+          "intense"
+        ],
+        "class_bias": [
+          "warlock",
+          "necromancer",
+          "hexblade"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "arcane_forge",
+        "label": "Arcane Forge",
+        "tags": [
+          "arcane forge",
+          "magical fire",
+          "runic anvil",
+          "enchantment workshop",
+          "indoors",
+          "magic circle",
+          "dark"
+        ],
+        "style_tags": [
+          "arcane",
+          "artisan"
+        ],
+        "tone": [
+          "intense",
+          "focused"
+        ],
+        "class_bias": [
+          "artificer",
+          "wizard",
+          "hexblade"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "moonlit_stone_circle",
+        "label": "Moonlit Stone Circle",
+        "tags": [
+          "stone circle",
+          "moonlight",
+          "standing stones",
+          "night sky",
+          "mist"
+        ],
+        "style_tags": [
+          "nature",
+          "ritual"
+        ],
+        "tone": [
+          "mystical",
+          "peaceful"
+        ],
+        "class_bias": [
+          "druid",
+          "shaman",
+          "ranger"
+        ]
+      }
+    ],
+    "nautical": [
+      {
+        "id": "ship_deck",
+        "label": "Ship Deck",
+        "tags": [
+          "ship deck",
+          "wooden ship",
+          "sea",
+          "wind",
+          "sails",
+          "horizon"
+        ],
+        "style_tags": [
+          "nautical",
+          "adventure"
+        ],
+        "tone": [
+          "dynamic",
+          "travel"
+        ],
+        "class_bias": [
+          "rogue",
+          "ranger",
+          "merchant",
+          "fighter"
+        ]
+      },
+      {
+        "id": "captains_cabin",
+        "label": "Captain's Cabin",
+        "tags": [
+          "captain's cabin",
+          "maps",
+          "lantern light",
+          "ship interior",
+          "navigation",
+          "ship",
+          "water",
+          "ocean"
+        ],
+        "style_tags": [
+          "nautical",
+          "elite"
+        ],
+        "tone": [
+          "cozy",
+          "commanding"
+        ],
+        "class_bias": [
+          "rogue",
+          "merchant",
+          "bard"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "stormy_coast",
+        "label": "Stormy Coast",
+        "tags": [
+          "stormy coast",
+          "waves",
+          "rocks",
+          "dark clouds",
+          "spray",
+          "ship",
+          "water",
+          "ocean"
+        ],
+        "style_tags": [
+          "nautical",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "dramatic",
+          "wild"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "underwater_ruins",
+        "label": "Underwater Ruins",
+        "tags": [
+          "underwater ruins",
+          "coral",
+          "fish",
+          "light shafts",
+          "ancient stone"
+        ],
+        "style_tags": [
+          "nautical",
+          "ancient_fantasy"
+        ],
+        "tone": [
+          "mystical",
+          "serene"
+        ],
+        "class_bias": [
+          "ranger",
+          "druid",
+          "wizard"
+        ]
+      },
+      {
+        "id": "sea_cave",
+        "label": "Sea Cave",
+        "tags": [
+          "sea cave",
+          "crashing waves",
+          "tide pool",
+          "glistening rock",
+          "ship",
+          "water",
+          "ocean"
+        ],
+        "style_tags": [
+          "nautical",
+          "wild"
+        ],
+        "tone": [
+          "dramatic",
+          "fresh"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "coral_reef",
+        "label": "Coral Reef",
+        "tags": [
+          "coral reef",
+          "colorful fish",
+          "clear water",
+          "underwater",
+          "tropical"
+        ],
+        "style_tags": [
+          "nautical",
+          "nature"
+        ],
+        "tone": [
+          "vibrant",
+          "peaceful"
+        ]
+      },
+      {
+        "id": "ghost_ship",
+        "label": "Ghost Ship",
+        "tags": [
+          "ghost ship",
+          "fog",
+          "tattered sails",
+          "cursed vessel",
+          "dark sea",
+          "ship",
+          "water",
+          "ocean"
+        ],
+        "style_tags": [
+          "nautical",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "haunted",
+          "ominous"
+        ],
+        "class_bias": [
+          "warlock",
+          "necromancer",
+          "rogue"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "lighthouse",
+        "label": "Lighthouse",
+        "tags": [
+          "lighthouse",
+          "rocky coast",
+          "beam of light",
+          "night sea",
+          "storm"
+        ],
+        "style_tags": [
+          "nautical",
+          "travel"
+        ],
+        "tone": [
+          "dramatic",
+          "hopeful"
+        ]
+      },
+      {
+        "id": "island_shore",
+        "label": "Tropical Island Shore",
+        "tags": [
+          "tropical island",
+          "palm trees",
+          "white sand",
+          "clear lagoon",
+          "ship",
+          "water",
+          "ocean"
+        ],
+        "style_tags": [
+          "nautical",
+          "nature"
+        ],
+        "tone": [
+          "warm",
+          "peaceful"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "frozen_sea",
+        "label": "Frozen Sea",
+        "tags": [
+          "frozen sea",
+          "ice floes",
+          "aurora",
+          "night",
+          "silence"
+        ],
+        "style_tags": [
+          "nautical",
+          "winter"
+        ],
+        "tone": [
+          "cold",
+          "vast"
+        ],
+        "class_bias": [
+          "ranger",
+          "barbarian"
+        ]
+      }
+    ],
+    "elite_and_dark_court": [
+      {
+        "id": "throne_room",
+        "label": "Throne Room",
+        "tags": [
+          "throne room",
+          "grand hall",
+          "pillars",
+          "banners",
+          "royal court",
+          "castle",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "elite",
+          "regal"
+        ],
+        "tone": [
+          "commanding",
+          "formal"
+        ],
+        "class_bias": [
+          "paladin",
+          "knight",
+          "noble",
+          "bard"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "dark_throne_room",
+        "label": "Dark Throne Room",
+        "tags": [
+          "dark throne room",
+          "black stone",
+          "dark banners",
+          "ominous hall",
+          "castle",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "elite"
+        ],
+        "tone": [
+          "menacing",
+          "regal"
+        ],
+        "class_bias": [
+          "warlock",
+          "necromancer",
+          "paladin"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "gothic_hall",
+        "label": "Gothic Hall",
+        "tags": [
+          "gothic hall",
+          "arched windows",
+          "candles",
+          "dark interior",
+          "gargoyles",
+          "indoors",
+          "architecture",
+          "column"
+        ],
+        "style_tags": [
+          "gothic",
+          "elite"
+        ],
+        "tone": [
+          "dramatic",
+          "somber"
+        ],
+        "class_bias": [
+          "warlock",
+          "noble",
+          "bard"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "ballroom",
+        "label": "Grand Ballroom",
+        "tags": [
+          "ballroom",
+          "chandeliers",
+          "marble floor",
+          "dancers",
+          "formal evening",
+          "indoors",
+          "architecture",
+          "column"
+        ],
+        "style_tags": [
+          "elite",
+          "social"
+        ],
+        "tone": [
+          "elegant",
+          "lively"
+        ],
+        "class_bias": [
+          "bard",
+          "noble",
+          "merchant"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "council_chamber",
+        "label": "Council Chamber",
+        "tags": [
+          "council chamber",
+          "round table",
+          "advisors",
+          "scrolls",
+          "formal",
+          "bed",
+          "indoors",
+          "curtains"
+        ],
+        "style_tags": [
+          "elite",
+          "martial"
+        ],
+        "tone": [
+          "tense",
+          "formal"
+        ],
+        "class_bias": [
+          "paladin",
+          "knight",
+          "noble"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "arena",
+        "label": "Arena",
+        "tags": [
+          "arena",
+          "sand floor",
+          "crowds",
+          "high walls",
+          "bloodstains",
+          "desert",
+          "sand",
+          "sky"
+        ],
+        "style_tags": [
+          "martial",
+          "elite"
+        ],
+        "tone": [
+          "intense",
+          "epic"
+        ],
+        "class_bias": [
+          "fighter",
+          "barbarian",
+          "gladiator"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "infernal_court",
+        "label": "Infernal Court",
+        "tags": [
+          "infernal court",
+          "demonic decor",
+          "hellfire",
+          "dark lords",
+          "obsidian",
+          "indoors",
+          "architecture",
+          "column"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "infernal"
+        ],
+        "tone": [
+          "menacing",
+          "epic"
+        ],
+        "class_bias": [
+          "warlock",
+          "hexblade",
+          "tiefling"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "vampire_castle",
+        "label": "Vampire Castle",
+        "tags": [
+          "vampire castle",
+          "gothic towers",
+          "moonlight",
+          "gargoyles",
+          "mist",
+          "castle",
+          "architecture",
+          "indoors",
+          "fog"
+        ],
+        "style_tags": [
+          "gothic",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "ominous",
+          "elegant"
+        ],
+        "class_bias": [
+          "warlock",
+          "noble",
+          "necromancer"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "castle_dungeon_prison",
+        "label": "Castle Prison",
+        "tags": [
+          "castle prison",
+          "iron bars",
+          "chains",
+          "damp stone",
+          "torches",
+          "castle",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "elite"
+        ],
+        "tone": [
+          "bleak",
+          "tense"
+        ],
+        "class_bias": [
+          "rogue",
+          "fighter",
+          "paladin"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "torture_chamber",
+        "label": "Torture Chamber",
+        "tags": [
+          "torture chamber",
+          "iron implements",
+          "flickering torch",
+          "dark stone",
+          "bed",
+          "indoors",
+          "curtains"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "elite"
+        ],
+        "tone": [
+          "grim",
+          "intense"
+        ],
+        "class_bias": [
+          "warlock",
+          "necromancer",
+          "assassin"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "elven_audience_hall",
+        "label": "Elven Audience Hall",
+        "tags": [
+          "elven hall",
+          "carved wood",
+          "living architecture",
+          "soft light",
+          "nature motifs",
+          "forest",
+          "tree",
+          "nature",
+          "outdoors"
+        ],
+        "style_tags": [
+          "elite",
+          "fey"
+        ],
+        "tone": [
+          "elegant",
+          "serene"
+        ],
+        "class_bias": [
+          "ranger",
+          "wizard",
+          "bard",
+          "noble"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "dwarven_throne_hall",
+        "label": "Dwarven Throne Hall",
+        "tags": [
+          "dwarven hall",
+          "carved stone",
+          "runes",
+          "forge glow",
+          "vast ceiling",
+          "castle",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "elite",
+          "artisan"
+        ],
+        "tone": [
+          "imposing",
+          "proud"
+        ],
+        "class_bias": [
+          "fighter",
+          "artificer",
+          "paladin"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "pirate_flagship_deck",
+        "label": "Pirate Flagship Deck",
+        "tags": [
+          "flagship deck",
+          "cannons",
+          "skull flag",
+          "battle ready",
+          "sea",
+          "ship",
+          "water",
+          "ocean"
+        ],
+        "style_tags": [
+          "nautical",
+          "elite"
+        ],
+        "tone": [
+          "bold",
+          "adventurous"
+        ],
+        "class_bias": [
+          "rogue",
+          "fighter",
+          "bard"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "assassins_guildhall",
+        "label": "Assassin's Guildhall",
+        "tags": [
+          "guild hall",
+          "shadowed alcoves",
+          "daggers on walls",
+          "dim light",
+          "town",
+          "building",
+          "outdoors"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "elite"
+        ],
+        "tone": [
+          "secretive",
+          "cold"
+        ],
+        "class_bias": [
+          "rogue",
+          "assassin",
+          "warlock"
+        ],
+        "anchored": true
+      }
+    ],
+    "atmospheric_and_cinematic": [
+      {
+        "id": "foggy_crossroads",
+        "label": "Foggy Crossroads",
+        "tags": [
+          "foggy crossroads",
+          "mist",
+          "signpost",
+          "night",
+          "lonely road"
+        ],
+        "style_tags": [
+          "travel",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "mysterious",
+          "tense"
+        ]
+      },
+      {
+        "id": "cliff_overlook",
+        "label": "Cliff Overlook",
+        "tags": [
+          "cliff overlook",
+          "vast landscape below",
+          "wind",
+          "sunrise",
+          "hero moment"
+        ],
+        "style_tags": [
+          "nature",
+          "heroic"
+        ],
+        "tone": [
+          "epic",
+          "dramatic"
+        ]
+      },
+      {
+        "id": "abandoned_battlefield",
+        "label": "Abandoned Battlefield",
+        "tags": [
+          "battlefield",
+          "broken weapons",
+          "aftermath",
+          "crows",
+          "mist",
+          "ruins",
+          "outdoors",
+          "fog"
+        ],
+        "style_tags": [
+          "martial",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "somber",
+          "powerful"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "campfire_night",
+        "label": "Campfire Night",
+        "tags": [
+          "campfire",
+          "night sky",
+          "stars",
+          "forest edge",
+          "resting"
+        ],
+        "style_tags": [
+          "travel",
+          "nature"
+        ],
+        "tone": [
+          "warm",
+          "peaceful"
+        ]
+      },
+      {
+        "id": "dawn_horizon",
+        "label": "Dawn Horizon",
+        "tags": [
+          "dawn",
+          "horizon",
+          "open plain",
+          "first light",
+          "new beginning"
+        ],
+        "style_tags": [
+          "nature",
+          "heroic"
+        ],
+        "tone": [
+          "hopeful",
+          "vast"
+        ]
+      },
+      {
+        "id": "city_rooftop_night",
+        "label": "Rooftop at Night",
+        "tags": [
+          "rooftop",
+          "city below",
+          "night sky",
+          "wind",
+          "urban fantasy"
+        ],
+        "style_tags": [
+          "civilized",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "cool",
+          "tense"
+        ],
+        "class_bias": [
+          "rogue",
+          "assassin",
+          "bard"
+        ]
+      },
+      {
+        "id": "rainy_street",
+        "label": "Rain Soaked Street",
+        "tags": [
+          "rain",
+          "wet cobblestones",
+          "lanterns reflected",
+          "fantasy city",
+          "night"
+        ],
+        "style_tags": [
+          "civilized",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "moody",
+          "atmospheric"
+        ]
+      },
+      {
+        "id": "epic_sunset",
+        "label": "Epic Sunset",
+        "tags": [
+          "open landscape",
+          "dramatic sunset",
+          "golden sky",
+          "silhouette",
+          "sky",
+          "cloud",
+          "outdoors",
+          "sunset"
+        ],
+        "style_tags": [
+          "nature",
+          "heroic"
+        ],
+        "tone": [
+          "epic",
+          "warm"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "snowy_ruins",
+        "label": "Snowy Ruins",
+        "tags": [
+          "snow covered ruins",
+          "winter",
+          "silence",
+          "ancient stone",
+          "serene",
+          "snow",
+          "outdoors"
+        ],
+        "style_tags": [
+          "winter",
+          "ancient_fantasy"
+        ],
+        "tone": [
+          "quiet",
+          "melancholic"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "cave_entrance",
+        "label": "Cave Entrance",
+        "tags": [
+          "cave entrance",
+          "light from outside",
+          "threshold",
+          "rock arch",
+          "moss",
+          "cave",
+          "indoors",
+          "dark"
+        ],
+        "style_tags": [
+          "wild",
+          "adventure"
+        ],
+        "tone": [
+          "tense",
+          "adventurous"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "portal_nexus",
+        "label": "Portal Nexus",
+        "tags": [
+          "magical portal",
+          "swirling energy",
+          "dimensional gate",
+          "light",
+          "outdoors",
+          "magic circle",
+          "glowing",
+          "dark"
+        ],
+        "style_tags": [
+          "arcane",
+          "high_fantasy"
+        ],
+        "tone": [
+          "charged",
+          "epic"
+        ],
+        "class_bias": [
+          "wizard",
+          "sorcerer",
+          "warlock"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "silhouette_skyline",
+        "label": "Silhouette Skyline",
+        "tags": [
+          "fantasy city silhouette",
+          "dusk",
+          "dramatic sky",
+          "backlighting"
+        ],
+        "style_tags": [
+          "heroic",
+          "civilized"
+        ],
+        "tone": [
+          "epic",
+          "dramatic"
+        ]
+      },
+      {
+        "id": "windswept_hilltop",
+        "label": "Windswept Hilltop",
+        "tags": [
+          "hilltop",
+          "strong wind",
+          "open sky",
+          "lone figure spot",
+          "grass",
+          "field",
+          "sky",
+          "outdoors"
+        ],
+        "style_tags": [
+          "nature",
+          "heroic"
+        ],
+        "tone": [
+          "dramatic",
+          "free"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "rain_soaked_battlefield",
+        "label": "Rain Soaked Battlefield",
+        "tags": [
+          "rain",
+          "muddy field",
+          "aftermath",
+          "fallen banners",
+          "fog"
+        ],
+        "style_tags": [
+          "martial",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "somber",
+          "intense"
+        ],
+        "class_bias": [
+          "fighter",
+          "paladin",
+          "barbarian"
+        ]
+      },
+      {
+        "id": "last_light_mountain",
+        "label": "Last Light on the Mountain",
+        "tags": [
+          "mountain peak",
+          "last sunlight",
+          "vast shadow below",
+          "lone silhouette",
+          "mountain",
+          "sky",
+          "outdoors"
+        ],
+        "style_tags": [
+          "nature",
+          "heroic"
+        ],
+        "tone": [
+          "epic",
+          "serene"
+        ],
+        "anchored": true
+      }
+    ],
+    "intimate_and_boudoir": [
+      {
+        "id": "candlelit_bedroom",
+        "label": "Candlelit Bedroom",
+        "tags": [
+          "bedroom",
+          "candlelight",
+          "soft sheets",
+          "intimate setting"
+        ],
+        "style_tags": [
+          "intimate",
+          "elite"
+        ],
+        "tone": [
+          "warm",
+          "sensual"
+        ]
+      },
+      {
+        "id": "bath_chamber",
+        "label": "Bath Chamber",
+        "tags": [
+          "bath chamber",
+          "steam",
+          "marble",
+          "rose petals",
+          "soft light"
+        ],
+        "style_tags": [
+          "intimate",
+          "elite"
+        ],
+        "tone": [
+          "sensual",
+          "peaceful"
+        ]
+      },
+      {
+        "id": "garden_gazebo",
+        "label": "Garden Gazebo",
+        "tags": [
+          "garden gazebo",
+          "vines",
+          "moonlight",
+          "private",
+          "quiet"
+        ],
+        "style_tags": [
+          "intimate",
+          "nature"
+        ],
+        "tone": [
+          "romantic",
+          "calm"
+        ]
+      },
+      {
+        "id": "silk_tent_interior",
+        "label": "Silk Tent Interior",
+        "tags": [
+          "silk tent",
+          "lanterns",
+          "cushions",
+          "desert luxe",
+          "intimate",
+          "desert",
+          "sand",
+          "sky"
+        ],
+        "style_tags": [
+          "intimate",
+          "cultural"
+        ],
+        "tone": [
+          "warm",
+          "sensual"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "moonlit_balcony",
+        "label": "Moonlit Balcony",
+        "tags": [
+          "balcony",
+          "moonlight",
+          "city below",
+          "night breeze",
+          "stone rail"
+        ],
+        "style_tags": [
+          "intimate",
+          "elite"
+        ],
+        "tone": [
+          "romantic",
+          "calm"
+        ]
+      },
+      {
+        "id": "hot_spring",
+        "label": "Hot Spring",
+        "tags": [
+          "hot spring",
+          "steam",
+          "natural pool",
+          "night sky",
+          "rocks",
+          "moss"
+        ],
+        "style_tags": [
+          "intimate",
+          "nature"
+        ],
+        "tone": [
+          "warm",
+          "peaceful"
+        ]
+      },
+      {
+        "id": "mirror_hall",
+        "label": "Mirror Hall",
+        "tags": [
+          "hall of mirrors",
+          "reflections",
+          "candlelight",
+          "opulent",
+          "indoors",
+          "architecture",
+          "column"
+        ],
+        "style_tags": [
+          "intimate",
+          "elite"
+        ],
+        "tone": [
+          "surreal",
+          "elegant"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "secret_garden",
+        "label": "Secret Garden",
+        "tags": [
+          "walled garden",
+          "hidden fountain",
+          "overgrown beauty",
+          "afternoon light",
+          "ruins",
+          "outdoors"
+        ],
+        "style_tags": [
+          "intimate",
+          "nature"
+        ],
+        "tone": [
+          "peaceful",
+          "romantic"
+        ],
+        "anchored": true
+      }
+    ],
+    "battlefield": [
+      {
+        "id": "siege_castle_walls",
+        "label": "Siege of Castle Walls",
+        "tags": [
+          "siege",
+          "castle walls",
+          "ladders",
+          "catapults",
+          "battle",
+          "castle",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "martial",
+          "heroic"
+        ],
+        "tone": [
+          "intense",
+          "epic"
+        ],
+        "class_bias": [
+          "fighter",
+          "paladin",
+          "knight",
+          "barbarian"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "active_battlefield",
+        "label": "Active Battlefield",
+        "tags": [
+          "battlefield",
+          "clashing soldiers",
+          "smoke",
+          "chaos",
+          "swords"
+        ],
+        "style_tags": [
+          "martial",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "intense",
+          "chaotic"
+        ],
+        "class_bias": [
+          "fighter",
+          "barbarian",
+          "paladin",
+          "ranger"
+        ]
+      },
+      {
+        "id": "hill_of_the_fallen",
+        "label": "Hill of the Fallen",
+        "tags": [
+          "hill",
+          "fallen soldiers",
+          "after battle",
+          "ravens",
+          "mist",
+          "swords in ground"
+        ],
+        "style_tags": [
+          "martial",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "somber",
+          "powerful"
+        ]
+      },
+      {
+        "id": "forest_ambush",
+        "label": "Forest Ambush",
+        "tags": [
+          "forest",
+          "ambush",
+          "arrows",
+          "chaos",
+          "shadows",
+          "trees",
+          "tree",
+          "nature",
+          "outdoors"
+        ],
+        "style_tags": [
+          "martial",
+          "nature"
+        ],
+        "tone": [
+          "tense",
+          "chaotic"
+        ],
+        "class_bias": [
+          "ranger",
+          "rogue",
+          "assassin",
+          "fighter"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "ruined_bridge_battle",
+        "label": "Bridge Battle",
+        "tags": [
+          "ruined bridge",
+          "river below",
+          "battle",
+          "crumbling stone",
+          "fog"
+        ],
+        "style_tags": [
+          "martial",
+          "heroic"
+        ],
+        "tone": [
+          "intense",
+          "dramatic"
+        ],
+        "class_bias": [
+          "fighter",
+          "paladin",
+          "barbarian"
+        ]
+      },
+      {
+        "id": "burning_village",
+        "label": "Burning Village",
+        "tags": [
+          "burning village",
+          "fire",
+          "smoke",
+          "chaos",
+          "destruction"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "martial"
+        ],
+        "tone": [
+          "dramatic",
+          "hostile"
+        ]
+      },
+      {
+        "id": "dragon_attack_ruins",
+        "label": "Dragon Attack",
+        "tags": [
+          "dragon attack",
+          "ruins",
+          "fire",
+          "fleeing figures",
+          "destruction",
+          "epic"
+        ],
+        "style_tags": [
+          "high_fantasy",
+          "martial"
+        ],
+        "tone": [
+          "epic",
+          "chaotic"
+        ],
+        "class_bias": [
+          "fighter",
+          "paladin",
+          "ranger"
+        ]
+      },
+      {
+        "id": "gladiator_arena",
+        "label": "Gladiator Arena",
+        "tags": [
+          "arena",
+          "sand floor",
+          "roaring crowd",
+          "high stone walls",
+          "sunlight"
+        ],
+        "style_tags": [
+          "martial",
+          "elite"
+        ],
+        "tone": [
+          "intense",
+          "epic"
+        ],
+        "class_bias": [
+          "fighter",
+          "barbarian",
+          "rogue"
+        ]
+      }
+    ],
+    "sacred_and_religious": [
+      {
+        "id": "outdoor_altar",
+        "label": "Outdoor Altar",
+        "tags": [
+          "outdoor altar",
+          "stone slab",
+          "offerings",
+          "forest clearing",
+          "divine light",
+          "church",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "holy",
+          "nature"
+        ],
+        "tone": [
+          "sacred",
+          "peaceful"
+        ],
+        "class_bias": [
+          "cleric",
+          "druid",
+          "paladin",
+          "shaman"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "ruined_temple_overgrown",
+        "label": "Ruined Temple",
+        "tags": [
+          "ruined temple",
+          "overgrown stones",
+          "fallen pillars",
+          "vines",
+          "ancient",
+          "church",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "ancient_fantasy",
+          "holy"
+        ],
+        "tone": [
+          "mystical",
+          "somber"
+        ],
+        "class_bias": [
+          "cleric",
+          "wizard",
+          "ranger"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "cathedral_interior",
+        "label": "Cathedral Interior",
+        "tags": [
+          "cathedral",
+          "stained glass",
+          "vaulted ceiling",
+          "altar",
+          "golden light"
+        ],
+        "style_tags": [
+          "holy",
+          "civilized"
+        ],
+        "tone": [
+          "solemn",
+          "grand"
+        ],
+        "class_bias": [
+          "cleric",
+          "paladin",
+          "bard"
+        ]
+      },
+      {
+        "id": "sunken_shrine",
+        "label": "Sunken Shrine",
+        "tags": [
+          "sunken shrine",
+          "partially flooded",
+          "underwater glow",
+          "ancient carvings",
+          "church",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "holy",
+          "nautical"
+        ],
+        "tone": [
+          "eerie",
+          "sacred"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "pilgrimage_road",
+        "label": "Pilgrimage Road",
+        "tags": [
+          "pilgrimage road",
+          "waymarkers",
+          "travelers",
+          "shrine at end",
+          "dawn",
+          "church",
+          "architecture",
+          "indoors",
+          "sunrise"
+        ],
+        "style_tags": [
+          "holy",
+          "travel"
+        ],
+        "tone": [
+          "hopeful",
+          "solemn"
+        ],
+        "class_bias": [
+          "cleric",
+          "monk",
+          "paladin"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "oracle_cave",
+        "label": "Oracle Cave",
+        "tags": [
+          "oracle cave",
+          "vapors",
+          "glowing pool",
+          "carved faces",
+          "mystic light",
+          "cave",
+          "indoors",
+          "dark"
+        ],
+        "style_tags": [
+          "ritual",
+          "holy"
+        ],
+        "tone": [
+          "mystical",
+          "intense"
+        ],
+        "class_bias": [
+          "cleric",
+          "wizard",
+          "shaman"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "floating_temple",
+        "label": "Floating Temple",
+        "tags": [
+          "floating temple",
+          "cloud walkways",
+          "divine architecture",
+          "sky",
+          "golden",
+          "church",
+          "architecture",
+          "indoors",
+          "sunset"
+        ],
+        "style_tags": [
+          "holy",
+          "high_fantasy"
+        ],
+        "tone": [
+          "radiant",
+          "awe"
+        ],
+        "class_bias": [
+          "paladin",
+          "cleric"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "bone_altar_battlefield",
+        "label": "Bone Altar",
+        "tags": [
+          "bone altar",
+          "skull offerings",
+          "infernal shrine",
+          "dark ceremony",
+          "church",
+          "architecture",
+          "indoors"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "ritual"
+        ],
+        "tone": [
+          "grim",
+          "ominous"
+        ],
+        "class_bias": [
+          "warlock",
+          "necromancer",
+          "shaman"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "zen_garden",
+        "label": "Zen Garden",
+        "tags": [
+          "zen garden",
+          "raked sand",
+          "stone lanterns",
+          "bonsai",
+          "tranquil",
+          "desert",
+          "sand",
+          "sky"
+        ],
+        "style_tags": [
+          "cultural",
+          "holy"
+        ],
+        "tone": [
+          "peaceful",
+          "focused"
+        ],
+        "class_bias": [
+          "monk",
+          "ranger",
+          "bard"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "ancient_obelisk_field",
+        "label": "Obelisk Field",
+        "tags": [
+          "obelisks",
+          "ancient inscriptions",
+          "desert",
+          "sunlight",
+          "mystery"
+        ],
+        "style_tags": [
+          "ancient_fantasy",
+          "holy"
+        ],
+        "tone": [
+          "mysterious",
+          "vast"
+        ]
+      }
+    ],
+    "travel_and_roads": [
+      {
+        "id": "crossroads_day",
+        "label": "Crossroads",
+        "tags": [
+          "crossroads",
+          "signpost",
+          "open road",
+          "countryside",
+          "clear sky"
+        ],
+        "style_tags": [
+          "travel",
+          "civilized"
+        ],
+        "tone": [
+          "hopeful",
+          "adventurous"
+        ]
+      },
+      {
+        "id": "country_inn",
+        "label": "Country Inn",
+        "tags": [
+          "country inn",
+          "warm sign",
+          "thatched roof",
+          "horses hitched",
+          "evening",
+          "indoors",
+          "table",
+          "wooden floor"
+        ],
+        "style_tags": [
+          "travel",
+          "social"
+        ],
+        "tone": [
+          "warm",
+          "cozy"
+        ],
+        "class_bias": [
+          "bard",
+          "rogue",
+          "ranger",
+          "merchant"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "mountain_road",
+        "label": "Mountain Road",
+        "tags": [
+          "mountain road",
+          "switchbacks",
+          "stone path",
+          "distant peak",
+          "wind",
+          "mountain",
+          "sky",
+          "outdoors"
+        ],
+        "style_tags": [
+          "travel",
+          "nature"
+        ],
+        "tone": [
+          "adventurous",
+          "dramatic"
+        ],
+        "class_bias": [
+          "ranger",
+          "fighter",
+          "merchant"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "forest_road_fog",
+        "label": "Foggy Forest Road",
+        "tags": [
+          "forest road",
+          "morning fog",
+          "tall trees",
+          "mysterious",
+          "alone",
+          "forest",
+          "tree",
+          "nature",
+          "outdoors",
+          "fog"
+        ],
+        "style_tags": [
+          "travel",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "mysterious",
+          "calm"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "old_stone_bridge",
+        "label": "Old Stone Bridge",
+        "tags": [
+          "stone bridge",
+          "river below",
+          "moss covered",
+          "ancient",
+          "travel",
+          "water",
+          "outdoors",
+          "nature"
+        ],
+        "style_tags": [
+          "travel",
+          "ancient_fantasy"
+        ],
+        "tone": [
+          "timeless",
+          "peaceful"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "caravan_rest",
+        "label": "Caravan Rest",
+        "tags": [
+          "caravan",
+          "wagons",
+          "campfire",
+          "open road",
+          "rest stop",
+          "merchants",
+          "road",
+          "outdoors",
+          "sky"
+        ],
+        "style_tags": [
+          "travel",
+          "social"
+        ],
+        "tone": [
+          "warm",
+          "busy"
+        ],
+        "class_bias": [
+          "merchant",
+          "bard",
+          "ranger",
+          "rogue"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "coastal_cliffside_path",
+        "label": "Coastal Cliffside Path",
+        "tags": [
+          "coastal path",
+          "cliff edge",
+          "sea below",
+          "wind",
+          "seabirds",
+          "mountain",
+          "sky",
+          "outdoors"
+        ],
+        "style_tags": [
+          "travel",
+          "nautical"
+        ],
+        "tone": [
+          "dramatic",
+          "free"
+        ],
+        "class_bias": [
+          "ranger",
+          "rogue",
+          "bard"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "abandoned_waystation",
+        "label": "Abandoned Waystation",
+        "tags": [
+          "abandoned waystation",
+          "crumbling walls",
+          "overgrown",
+          "eerie",
+          "alone",
+          "ruins",
+          "outdoors"
+        ],
+        "style_tags": [
+          "travel",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "eerie",
+          "lonely"
+        ],
+        "class_bias": [
+          "rogue",
+          "ranger",
+          "assassin"
+        ],
+        "anchored": true
+      }
+    ],
+    "alien_biomes": [
+      {
+        "id": "bioluminescent_swamp",
+        "label": "Bioluminescent Swamp",
+        "tags": [
+          "swamp",
+          "glowing plants",
+          "bioluminescent water",
+          "mist",
+          "alien flora",
+          "water",
+          "fog",
+          "nature"
+        ],
+        "style_tags": [
+          "nature",
+          "arcane"
+        ],
+        "tone": [
+          "eerie",
+          "dreamlike"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "giant_mushroom_plains",
+        "label": "Giant Mushroom Plains",
+        "tags": [
+          "giant mushrooms",
+          "spore clouds",
+          "flat terrain",
+          "alien landscape",
+          "misty",
+          "outdoors",
+          "simple background",
+          "gradient background"
+        ],
+        "style_tags": [
+          "nature",
+          "arcane"
+        ],
+        "tone": [
+          "surreal",
+          "whimsical"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "coral_forest_terrestrial",
+        "label": "Coral Forest",
+        "tags": [
+          "coral formations",
+          "land coral",
+          "fantasy biome",
+          "alien colors",
+          "dry sea bed",
+          "forest",
+          "tree",
+          "nature",
+          "outdoors"
+        ],
+        "style_tags": [
+          "nature",
+          "ancient_fantasy"
+        ],
+        "tone": [
+          "surreal",
+          "vast"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "salt_crystal_desert",
+        "label": "Salt Crystal Desert",
+        "tags": [
+          "salt flat",
+          "crystal formations",
+          "white expanse",
+          "heat haze",
+          "alien",
+          "desert",
+          "sand",
+          "sky"
+        ],
+        "style_tags": [
+          "desert",
+          "arcane"
+        ],
+        "tone": [
+          "stark",
+          "mystical"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "volcanic_ashlands",
+        "label": "Volcanic Ashlands",
+        "tags": [
+          "ashland",
+          "grey terrain",
+          "ash drifts",
+          "dead trees",
+          "volcanic sky",
+          "Morrowind",
+          "sky",
+          "cloud",
+          "outdoors"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "nature"
+        ],
+        "tone": [
+          "desolate",
+          "ominous"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "mangrove_labyrinth",
+        "label": "Mangrove Labyrinth",
+        "tags": [
+          "mangrove",
+          "twisted roots",
+          "brackish water",
+          "fog",
+          "labyrinthine",
+          "outdoors"
+        ],
+        "style_tags": [
+          "nature",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "claustrophobic",
+          "mysterious"
+        ],
+        "class_bias": [
+          "ranger",
+          "druid",
+          "rogue"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "bone_valley",
+        "label": "Bone Valley",
+        "tags": [
+          "valley of bones",
+          "giant skeleton",
+          "ancient creature",
+          "desolate",
+          "bleached white",
+          "outdoors",
+          "bone",
+          "desert",
+          "sky"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "ancient_fantasy"
+        ],
+        "tone": [
+          "grim",
+          "vast"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "tundra_bioluminescent",
+        "label": "Glowing Tundra",
+        "tags": [
+          "frozen tundra",
+          "bioluminescent ice",
+          "aurora",
+          "alien pale light",
+          "snow",
+          "winter",
+          "outdoors"
+        ],
+        "style_tags": [
+          "winter",
+          "arcane"
+        ],
+        "tone": [
+          "ethereal",
+          "cold"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "floating_rock_sea",
+        "label": "Floating Rock Sea",
+        "tags": [
+          "floating rocks",
+          "void below",
+          "chains",
+          "platforms",
+          "alien sky",
+          "dark",
+          "abstract background"
+        ],
+        "style_tags": [
+          "high_fantasy",
+          "arcane"
+        ],
+        "tone": [
+          "surreal",
+          "vertiginous"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "carnivorous_plant_jungle",
+        "label": "Carnivorous Jungle",
+        "tags": [
+          "carnivorous plants",
+          "giant pitcher plants",
+          "humid",
+          "dangerous flora",
+          "alien",
+          "forest",
+          "tree",
+          "nature",
+          "outdoors"
+        ],
+        "style_tags": [
+          "nature",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "hostile",
+          "lush"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "deep_sea_trench",
+        "label": "Deep Sea Trench",
+        "tags": [
+          "ocean trench",
+          "bioluminescent creatures",
+          "crushing dark",
+          "abyssal",
+          "ancient",
+          "outdoors",
+          "underwater",
+          "water",
+          "dark"
+        ],
+        "style_tags": [
+          "nautical",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "eerie",
+          "vast"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "obsidian_plains",
+        "label": "Obsidian Plains",
+        "tags": [
+          "obsidian flat",
+          "black glass",
+          "reflective ground",
+          "volcanic sky",
+          "alien",
+          "sky",
+          "cloud",
+          "outdoors"
+        ],
+        "style_tags": [
+          "dark_fantasy",
+          "nature"
+        ],
+        "tone": [
+          "stark",
+          "ominous"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "red_dust_mesa",
+        "label": "Red Dust Mesa",
+        "tags": [
+          "red rock mesa",
+          "dust storms",
+          "canyon",
+          "alien sky",
+          "vast",
+          "sky",
+          "cloud",
+          "outdoors"
+        ],
+        "style_tags": [
+          "desert",
+          "nature"
+        ],
+        "tone": [
+          "harsh",
+          "vast"
+        ],
+        "class_bias": [
+          "ranger",
+          "barbarian"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "aurora_glacier_cave",
+        "label": "Aurora Glacier Cave",
+        "tags": [
+          "glacier cave",
+          "aurora visible through ice",
+          "blue light",
+          "crystal clear",
+          "snow",
+          "winter",
+          "outdoors"
+        ],
+        "style_tags": [
+          "winter",
+          "arcane"
+        ],
+        "tone": [
+          "ethereal",
+          "peaceful"
+        ],
+        "anchored": true
+      }
+    ],
+    "exotic_wilderness": [
+      {
+        "id": "savanna_baobab",
+        "label": "Savanna at Dusk",
+        "tags": [
+          "savanna",
+          "baobab trees",
+          "dusk",
+          "silhouettes",
+          "vast plain",
+          "field",
+          "grass",
+          "sky",
+          "outdoors",
+          "sunset"
+        ],
+        "style_tags": [
+          "nature",
+          "travel"
+        ],
+        "tone": [
+          "warm",
+          "vast"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "river_delta",
+        "label": "River Delta",
+        "tags": [
+          "river delta",
+          "braided streams",
+          "lush banks",
+          "birds",
+          "flat light",
+          "water",
+          "outdoors",
+          "nature"
+        ],
+        "style_tags": [
+          "nature",
+          "travel"
+        ],
+        "tone": [
+          "serene",
+          "vast"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "mangrove_coast",
+        "label": "Mangrove Coast",
+        "tags": [
+          "mangrove coast",
+          "roots in water",
+          "tidal flat",
+          "humid",
+          "birds",
+          "water",
+          "outdoors",
+          "nature"
+        ],
+        "style_tags": [
+          "nature",
+          "nautical"
+        ],
+        "tone": [
+          "lush",
+          "peaceful"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "chalk_cliffs",
+        "label": "White Chalk Cliffs",
+        "tags": [
+          "chalk cliffs",
+          "sea below",
+          "white stone",
+          "wind",
+          "dramatic",
+          "outdoors"
+        ],
+        "style_tags": [
+          "nature",
+          "heroic"
+        ],
+        "tone": [
+          "dramatic",
+          "stark"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "rice_terrace",
+        "label": "Rice Terraces",
+        "tags": [
+          "rice terraces",
+          "stepped fields",
+          "mist",
+          "morning light",
+          "cultural",
+          "fog",
+          "field",
+          "water",
+          "mountain"
+        ],
+        "style_tags": [
+          "cultural",
+          "nature"
+        ],
+        "tone": [
+          "peaceful",
+          "vast"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "geothermal_field",
+        "label": "Geothermal Field",
+        "tags": [
+          "geothermal vents",
+          "steam",
+          "colorful minerals",
+          "alien ground",
+          "hot"
+        ],
+        "style_tags": [
+          "nature",
+          "arcane"
+        ],
+        "tone": [
+          "alien",
+          "dramatic"
+        ]
+      },
+      {
+        "id": "estuary_fog",
+        "label": "Foggy Estuary",
+        "tags": [
+          "estuary",
+          "fog",
+          "tidal marsh",
+          "ghostly trees",
+          "calm water",
+          "water",
+          "nature"
+        ],
+        "style_tags": [
+          "nature",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "mysterious",
+          "quiet"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "mesa_plateau",
+        "label": "Mesa Plateau",
+        "tags": [
+          "mesa plateau",
+          "flat top",
+          "sheer drop",
+          "vast canyon",
+          "wind",
+          "outdoors"
+        ],
+        "style_tags": [
+          "nature",
+          "heroic"
+        ],
+        "tone": [
+          "vast",
+          "dramatic"
+        ],
+        "class_bias": [
+          "ranger",
+          "barbarian"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "kelp_forest_underwater",
+        "label": "Kelp Forest",
+        "tags": [
+          "kelp forest",
+          "underwater",
+          "shafts of light",
+          "fish",
+          "green gold"
+        ],
+        "style_tags": [
+          "nautical",
+          "nature"
+        ],
+        "tone": [
+          "dreamlike",
+          "serene"
+        ]
+      },
+      {
+        "id": "peat_bog_ancient",
+        "label": "Ancient Peat Bog",
+        "tags": [
+          "peat bog",
+          "dark water",
+          "preserved ancient",
+          "mist",
+          "silence",
+          "water",
+          "fog",
+          "nature"
+        ],
+        "style_tags": [
+          "nature",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "eerie",
+          "timeless"
+        ],
+        "class_bias": [
+          "druid",
+          "ranger",
+          "shaman"
+        ],
+        "anchored": true
+      }
+    ],
+    "stylized_flat": [
+      {
+        "id": "white_paper_bg",
+        "label": "White Paper Background",
+        "tags": [
+          "white background",
+          "paper texture",
+          "minimalist",
+          "clean"
+        ],
+        "style_tags": [
+          "stylized"
+        ],
+        "tone": [
+          "clean",
+          "flat"
+        ]
+      },
+      {
+        "id": "black_ink_bg",
+        "label": "Black Ink Background",
+        "tags": [
+          "black background",
+          "ink texture",
+          "high contrast",
+          "illustrative"
+        ],
+        "style_tags": [
+          "stylized"
+        ],
+        "tone": [
+          "bold",
+          "flat"
+        ]
+      },
+      {
+        "id": "vector_gradient_purple",
+        "label": "Purple Gradient",
+        "tags": [
+          "purple gradient",
+          "smooth transition",
+          "vector art",
+          "studio",
+          "outdoors",
+          "simple background",
+          "gradient background"
+        ],
+        "style_tags": [
+          "stylized"
+        ],
+        "tone": [
+          "elegant",
+          "flat"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "vector_gradient_blue",
+        "label": "Blue Gradient",
+        "tags": [
+          "blue gradient",
+          "cool tones",
+          "vector art",
+          "clean",
+          "outdoors",
+          "simple background",
+          "gradient background"
+        ],
+        "style_tags": [
+          "stylized"
+        ],
+        "tone": [
+          "cool",
+          "flat"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "vector_gradient_warm",
+        "label": "Warm Sunset Gradient",
+        "tags": [
+          "orange pink gradient",
+          "warm tones",
+          "sunset gradient",
+          "vector",
+          "sunset",
+          "simple background",
+          "gradient background"
+        ],
+        "style_tags": [
+          "stylized"
+        ],
+        "tone": [
+          "warm",
+          "flat"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "halftone_bg",
+        "label": "Halftone Pattern",
+        "tags": [
+          "halftone pattern",
+          "comic style",
+          "dot pattern",
+          "retro print",
+          "outdoors",
+          "simple background",
+          "gradient background"
+        ],
+        "style_tags": [
+          "stylized"
+        ],
+        "tone": [
+          "graphic",
+          "bold"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "crosshatch_bg",
+        "label": "Crosshatch Background",
+        "tags": [
+          "crosshatch",
+          "ink lines",
+          "engraving style",
+          "illustrative",
+          "outdoors",
+          "simple background",
+          "gradient background"
+        ],
+        "style_tags": [
+          "stylized"
+        ],
+        "tone": [
+          "graphic",
+          "textured"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "watercolor_wash",
+        "label": "Watercolor Wash",
+        "tags": [
+          "watercolor background",
+          "paint wash",
+          "soft edges",
+          "artistic",
+          "outdoors",
+          "fire",
+          "smoke",
+          "mountain"
+        ],
+        "style_tags": [
+          "stylized"
+        ],
+        "tone": [
+          "soft",
+          "artistic"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "monochrome_sepia",
+        "label": "Sepia Monochrome",
+        "tags": [
+          "sepia tone",
+          "monochrome",
+          "aged photo look",
+          "warm brown",
+          "outdoors"
+        ],
+        "style_tags": [
+          "stylized"
+        ],
+        "tone": [
+          "nostalgic",
+          "flat"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "comic_panel_bg",
+        "label": "Comic Panel Background",
+        "tags": [
+          "comic panel",
+          "bold outlines",
+          "cel shaded background",
+          "graphic novel",
+          "outdoors",
+          "simple background",
+          "gradient background"
+        ],
+        "style_tags": [
+          "stylized"
+        ],
+        "tone": [
+          "graphic",
+          "bold"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "blueprint_bg",
+        "label": "Blueprint Background",
+        "tags": [
+          "blueprint",
+          "technical drawing",
+          "white on blue",
+          "grid lines",
+          "outdoors",
+          "simple background",
+          "gradient background"
+        ],
+        "style_tags": [
+          "stylized"
+        ],
+        "tone": [
+          "technical",
+          "cold"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "neon_noir_flat",
+        "label": "Neon Noir Flat",
+        "tags": [
+          "neon colors",
+          "dark flat background",
+          "cyberpunk adjacent",
+          "glowing outlines",
+          "outdoors",
+          "simple background",
+          "gradient background"
+        ],
+        "style_tags": [
+          "stylized"
+        ],
+        "tone": [
+          "bold",
+          "electric"
+        ],
+        "anchored": true
+      }
+    ],
+    "void_and_fx": [
+      {
+        "id": "pure_black",
+        "label": "Pure Black",
+        "tags": [
+          "black background",
+          "void",
+          "absolute dark",
+          "clean",
+          "dark",
+          "abstract background"
+        ],
+        "style_tags": [
+          "void"
+        ],
+        "tone": [
+          "pure",
+          "stark"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "black_particles",
+        "label": "Black with Particles",
+        "tags": [
+          "black background",
+          "floating particles",
+          "dust motes",
+          "minimal",
+          "sky",
+          "cloud",
+          "outdoors"
+        ],
+        "style_tags": [
+          "void"
+        ],
+        "tone": [
+          "ethereal",
+          "calm"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "black_light_rays",
+        "label": "Black with Light Rays",
+        "tags": [
+          "black background",
+          "light rays",
+          "god rays",
+          "dramatic light",
+          "void"
+        ],
+        "style_tags": [
+          "void"
+        ],
+        "tone": [
+          "dramatic",
+          "ethereal"
+        ]
+      },
+      {
+        "id": "black_arcane_sparks",
+        "label": "Arcane Sparks on Black",
+        "tags": [
+          "black background",
+          "arcane sparks",
+          "energy crackle",
+          "glowing",
+          "void"
+        ],
+        "style_tags": [
+          "void",
+          "arcane"
+        ],
+        "tone": [
+          "charged",
+          "mystical"
+        ]
+      },
+      {
+        "id": "black_ember_glow",
+        "label": "Ember Glow on Black",
+        "tags": [
+          "black background",
+          "floating embers",
+          "red orange glow",
+          "fire traces",
+          "sky",
+          "cloud",
+          "outdoors"
+        ],
+        "style_tags": [
+          "void",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "warm",
+          "intense"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "black_holy_light",
+        "label": "Holy Light on Black",
+        "tags": [
+          "black background",
+          "holy light beams",
+          "golden rays",
+          "divine",
+          "particles",
+          "sunset"
+        ],
+        "style_tags": [
+          "void",
+          "holy"
+        ],
+        "tone": [
+          "radiant",
+          "solemn"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "black_mist_tendrils",
+        "label": "Mist Tendrils on Black",
+        "tags": [
+          "black background",
+          "mist tendrils",
+          "dark smoke",
+          "atmospheric",
+          "ominous",
+          "fog"
+        ],
+        "style_tags": [
+          "void",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "ominous",
+          "ethereal"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "black_bubbles",
+        "label": "Bubbles on Black",
+        "tags": [
+          "black background",
+          "floating bubbles",
+          "iridescent",
+          "underwater feel",
+          "minimal"
+        ],
+        "style_tags": [
+          "void"
+        ],
+        "tone": [
+          "dreamy",
+          "surreal"
+        ]
+      },
+      {
+        "id": "black_aurora",
+        "label": "Aurora on Black",
+        "tags": [
+          "black background",
+          "aurora colors",
+          "northern lights",
+          "green purple",
+          "void",
+          "dark",
+          "abstract background"
+        ],
+        "style_tags": [
+          "void",
+          "arcane"
+        ],
+        "tone": [
+          "ethereal",
+          "cold"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "black_infernal_smoke",
+        "label": "Infernal Smoke on Black",
+        "tags": [
+          "black background",
+          "red smoke",
+          "hellfire traces",
+          "dark red glow",
+          "infernal",
+          "outdoors"
+        ],
+        "style_tags": [
+          "void",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "ominous",
+          "dramatic"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "black_starfield",
+        "label": "Starfield on Black",
+        "tags": [
+          "black background",
+          "stars",
+          "cosmic",
+          "deep space feeling",
+          "scattered light",
+          "dark",
+          "abstract background"
+        ],
+        "style_tags": [
+          "void",
+          "arcane"
+        ],
+        "tone": [
+          "vast",
+          "peaceful"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "black_shadow_wisps",
+        "label": "Shadow Wisps on Black",
+        "tags": [
+          "black background",
+          "shadow wisps",
+          "flowing dark",
+          "void tendrils",
+          "necrotic",
+          "dark",
+          "abstract background"
+        ],
+        "style_tags": [
+          "void",
+          "dark_fantasy"
+        ],
+        "tone": [
+          "haunting",
+          "ethereal"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "black_crystal_shards",
+        "label": "Crystal Shards on Black",
+        "tags": [
+          "black background",
+          "crystal shards",
+          "light refraction",
+          "floating pieces",
+          "sky",
+          "cloud",
+          "outdoors"
+        ],
+        "style_tags": [
+          "void",
+          "arcane"
+        ],
+        "tone": [
+          "striking",
+          "cold"
+        ],
+        "anchored": true
+      },
+      {
+        "id": "black_petals",
+        "label": "Petals on Black",
+        "tags": [
+          "black background",
+          "falling petals",
+          "nature contrast",
+          "soft",
+          "elegant"
+        ],
+        "style_tags": [
+          "void",
+          "nature"
+        ],
+        "tone": [
+          "elegant",
+          "melancholic"
+        ]
+      }
+    ],
+    "urban_modern": [
+      {
+        "id": "city_street",
+        "label": "City Street",
+        "tags": [
+          "street",
+          "city",
+          "sidewalk",
+          "street light"
+        ],
+        "style_tags": [
+          "urban",
+          "common"
+        ],
+        "tone": [
+          "neutral",
+          "grounded"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "neon_district",
+        "label": "Neon District",
+        "tags": [
+          "city",
+          "neon lights",
+          "city lights",
+          "night"
+        ],
+        "style_tags": [
+          "urban",
+          "nocturnal"
+        ],
+        "tone": [
+          "cold",
+          "vivid"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "rooftop_city",
+        "label": "City Rooftop",
+        "tags": [
+          "rooftop",
+          "skyline",
+          "skyscraper",
+          "city lights"
+        ],
+        "style_tags": [
+          "urban",
+          "elevated"
+        ],
+        "tone": [
+          "cold",
+          "open"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "back_alley",
+        "label": "Back Alley",
+        "tags": [
+          "alley",
+          "street light",
+          "night",
+          "graffiti"
+        ],
+        "style_tags": [
+          "urban",
+          "seedy"
+        ],
+        "tone": [
+          "cold",
+          "grim"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "crosswalk",
+        "label": "Crosswalk",
+        "tags": [
+          "crosswalk",
+          "traffic light",
+          "street",
+          "city"
+        ],
+        "style_tags": [
+          "urban",
+          "common"
+        ],
+        "tone": [
+          "neutral"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "train_station",
+        "label": "Train Station",
+        "tags": [
+          "train station",
+          "train interior"
+        ],
+        "style_tags": [
+          "urban",
+          "transit"
+        ],
+        "tone": [
+          "neutral",
+          "grounded"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "shopping_district",
+        "label": "Shopping District",
+        "tags": [
+          "city",
+          "shop",
+          "street",
+          "crowd"
+        ],
+        "style_tags": [
+          "urban",
+          "common"
+        ],
+        "tone": [
+          "warm",
+          "busy"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "parking_lot",
+        "label": "Parking Lot",
+        "tags": [
+          "parking lot",
+          "car",
+          "night"
+        ],
+        "style_tags": [
+          "urban",
+          "liminal"
+        ],
+        "tone": [
+          "cold",
+          "empty"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "bridge_night",
+        "label": "Bridge at Night",
+        "tags": [
+          "bridge",
+          "city lights",
+          "night",
+          "river"
+        ],
+        "style_tags": [
+          "urban",
+          "nocturnal"
+        ],
+        "tone": [
+          "cold",
+          "calm"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "construction_site",
+        "label": "Construction Site",
+        "tags": [
+          "construction site",
+          "scaffolding",
+          "outdoors",
+          "building",
+          "sky"
+        ],
+        "style_tags": [
+          "urban",
+          "industrial"
+        ],
+        "tone": [
+          "harsh",
+          "grounded"
+        ],
+        "era": "modern",
+        "anchored": true
+      }
+    ],
+    "interiors_modern": [
+      {
+        "id": "bedroom_modern",
+        "label": "Bedroom",
+        "tags": [
+          "bedroom",
+          "bed",
+          "window",
+          "indoors"
+        ],
+        "style_tags": [
+          "domestic",
+          "intimate"
+        ],
+        "tone": [
+          "warm",
+          "soft"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "living_room",
+        "label": "Living Room",
+        "tags": [
+          "living room",
+          "couch",
+          "indoors"
+        ],
+        "style_tags": [
+          "domestic",
+          "common"
+        ],
+        "tone": [
+          "warm"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "kitchen_modern",
+        "label": "Kitchen",
+        "tags": [
+          "kitchen",
+          "indoors",
+          "counter"
+        ],
+        "style_tags": [
+          "domestic",
+          "common"
+        ],
+        "tone": [
+          "warm",
+          "grounded"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "bathroom_modern",
+        "label": "Bathroom",
+        "tags": [
+          "bathroom",
+          "bathtub",
+          "mirror",
+          "tiles"
+        ],
+        "style_tags": [
+          "domestic",
+          "intimate"
+        ],
+        "tone": [
+          "cool",
+          "clean"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "classroom",
+        "label": "Classroom",
+        "tags": [
+          "classroom",
+          "desk",
+          "blackboard",
+          "window"
+        ],
+        "style_tags": [
+          "institutional",
+          "common"
+        ],
+        "tone": [
+          "neutral"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "school_hallway",
+        "label": "School Hallway",
+        "tags": [
+          "hallway",
+          "indoors"
+        ],
+        "style_tags": [
+          "institutional",
+          "liminal"
+        ],
+        "tone": [
+          "neutral",
+          "empty"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "office_interior",
+        "label": "Office",
+        "tags": [
+          "office",
+          "office chair",
+          "computer",
+          "indoors"
+        ],
+        "style_tags": [
+          "institutional",
+          "common"
+        ],
+        "tone": [
+          "cold",
+          "neutral"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "library_modern",
+        "label": "Library",
+        "tags": [
+          "library",
+          "bookshelf",
+          "indoors"
+        ],
+        "style_tags": [
+          "institutional",
+          "quiet"
+        ],
+        "tone": [
+          "warm",
+          "calm"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "cafe_interior",
+        "label": "Cafe",
+        "tags": [
+          "cafe",
+          "table",
+          "window",
+          "indoors"
+        ],
+        "style_tags": [
+          "social",
+          "common"
+        ],
+        "tone": [
+          "warm",
+          "soft"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "restaurant_interior",
+        "label": "Restaurant",
+        "tags": [
+          "restaurant",
+          "table",
+          "indoors"
+        ],
+        "style_tags": [
+          "social",
+          "common"
+        ],
+        "tone": [
+          "warm"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "nightclub",
+        "label": "Nightclub",
+        "tags": [
+          "indoors",
+          "neon lights",
+          "crowd",
+          "night"
+        ],
+        "style_tags": [
+          "social",
+          "nocturnal"
+        ],
+        "tone": [
+          "vivid",
+          "loud"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "gym_interior",
+        "label": "Gym",
+        "tags": [
+          "indoors",
+          "exercise machine",
+          "outdoors"
+        ],
+        "style_tags": [
+          "institutional",
+          "athletic"
+        ],
+        "tone": [
+          "neutral",
+          "harsh"
+        ],
+        "era": "modern",
+        "anchored": true
+      },
+      {
+        "id": "hospital_room",
+        "label": "Hospital Room",
+        "tags": [
+          "hospital",
+          "bed",
+          "indoors"
+        ],
+        "style_tags": [
+          "institutional",
+          "clinical"
+        ],
+        "tone": [
+          "cold",
+          "sterile"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "laboratory",
+        "label": "Laboratory",
+        "tags": [
+          "laboratory",
+          "indoors",
+          "computer"
+        ],
+        "style_tags": [
+          "institutional",
+          "clinical"
+        ],
+        "tone": [
+          "cold",
+          "sterile"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "convenience_store",
+        "label": "Convenience Store",
+        "tags": [
+          "shop",
+          "indoors",
+          "shelf"
+        ],
+        "style_tags": [
+          "urban",
+          "common"
+        ],
+        "tone": [
+          "neutral",
+          "bright"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "hotel_room",
+        "label": "Hotel Room",
+        "tags": [
+          "bed",
+          "indoors",
+          "window",
+          "curtains"
+        ],
+        "style_tags": [
+          "domestic",
+          "intimate"
+        ],
+        "tone": [
+          "warm",
+          "soft"
+        ],
+        "era": "modern"
+      }
+    ],
+    "scifi": [
+      {
+        "id": "spaceship_interior",
+        "label": "Spaceship Interior",
+        "tags": [
+          "science fiction",
+          "indoors"
+        ],
+        "style_tags": [
+          "scifi",
+          "enclosed"
+        ],
+        "tone": [
+          "cold",
+          "technical"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "cockpit_scifi",
+        "label": "Cockpit",
+        "tags": [
+          "cockpit",
+          "science fiction"
+        ],
+        "style_tags": [
+          "scifi",
+          "enclosed"
+        ],
+        "tone": [
+          "cold",
+          "technical"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "cyber_city",
+        "label": "Cyber City",
+        "tags": [
+          "cyberpunk",
+          "city",
+          "neon lights",
+          "night"
+        ],
+        "style_tags": [
+          "scifi",
+          "urban"
+        ],
+        "tone": [
+          "cold",
+          "vivid"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "server_room",
+        "label": "Server Room",
+        "tags": [
+          "indoors",
+          "computer",
+          "cable"
+        ],
+        "style_tags": [
+          "scifi",
+          "technical"
+        ],
+        "tone": [
+          "cold",
+          "sterile"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "industrial_complex",
+        "label": "Industrial Complex",
+        "tags": [
+          "industrial pipe",
+          "indoors"
+        ],
+        "style_tags": [
+          "scifi",
+          "industrial"
+        ],
+        "tone": [
+          "harsh",
+          "grim"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "wasteland",
+        "label": "Wasteland",
+        "tags": [
+          "ruins",
+          "wasteland",
+          "sky"
+        ],
+        "style_tags": [
+          "scifi",
+          "desolate"
+        ],
+        "tone": [
+          "harsh",
+          "empty"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "ruined_city",
+        "label": "Ruined City",
+        "tags": [
+          "ruins",
+          "city",
+          "rubble",
+          "overgrown"
+        ],
+        "style_tags": [
+          "scifi",
+          "desolate"
+        ],
+        "tone": [
+          "grim",
+          "melancholic"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "space_void",
+        "label": "Deep Space",
+        "tags": [
+          "space",
+          "star (sky)",
+          "science fiction"
+        ],
+        "style_tags": [
+          "scifi",
+          "cosmic"
+        ],
+        "tone": [
+          "cold",
+          "vast"
+        ],
+        "era": "modern"
+      }
+    ],
+    "leisure_modern": [
+      {
+        "id": "beach_modern",
+        "label": "Beach",
+        "tags": [
+          "beach",
+          "ocean",
+          "sand",
+          "sky"
+        ],
+        "style_tags": [
+          "outdoor",
+          "leisure"
+        ],
+        "tone": [
+          "warm",
+          "open"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "poolside",
+        "label": "Poolside",
+        "tags": [
+          "pool",
+          "water",
+          "outdoors",
+          "summer"
+        ],
+        "style_tags": [
+          "outdoor",
+          "leisure"
+        ],
+        "tone": [
+          "warm",
+          "bright"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "onsen",
+        "label": "Hot Spring",
+        "tags": [
+          "onsen",
+          "steam",
+          "rock",
+          "water"
+        ],
+        "style_tags": [
+          "outdoor",
+          "intimate"
+        ],
+        "tone": [
+          "warm",
+          "calm"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "bathhouse",
+        "label": "Bathhouse",
+        "tags": [
+          "bathhouse",
+          "steam",
+          "indoors",
+          "tiles"
+        ],
+        "style_tags": [
+          "indoor",
+          "intimate"
+        ],
+        "tone": [
+          "warm",
+          "soft"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "amusement_park",
+        "label": "Amusement Park",
+        "tags": [
+          "amusement park",
+          "ferris wheel",
+          "crowd"
+        ],
+        "style_tags": [
+          "outdoor",
+          "leisure"
+        ],
+        "tone": [
+          "vivid",
+          "busy"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "festival_night",
+        "label": "Festival at Night",
+        "tags": [
+          "festival",
+          "lantern",
+          "night",
+          "crowd"
+        ],
+        "style_tags": [
+          "outdoor",
+          "social"
+        ],
+        "tone": [
+          "warm",
+          "vivid"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "city_park",
+        "label": "City Park",
+        "tags": [
+          "park",
+          "park bench",
+          "tree",
+          "grass"
+        ],
+        "style_tags": [
+          "outdoor",
+          "common"
+        ],
+        "tone": [
+          "warm",
+          "calm"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "balcony_view",
+        "label": "Balcony",
+        "tags": [
+          "balcony",
+          "city lights",
+          "night",
+          "railing"
+        ],
+        "style_tags": [
+          "urban",
+          "elevated"
+        ],
+        "tone": [
+          "cool",
+          "calm"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "stadium",
+        "label": "Stadium",
+        "tags": [
+          "stadium",
+          "crowd",
+          "field"
+        ],
+        "style_tags": [
+          "outdoor",
+          "social"
+        ],
+        "tone": [
+          "vivid",
+          "loud"
+        ],
+        "era": "modern"
+      },
+      {
+        "id": "arcade",
+        "label": "Arcade",
+        "tags": [
+          "indoors",
+          "arcade cabinet",
+          "neon lights"
+        ],
+        "style_tags": [
+          "indoor",
+          "social"
+        ],
+        "tone": [
+          "vivid",
+          "nostalgic"
+        ],
+        "era": "modern"
+      }
+    ]
+  }
+}

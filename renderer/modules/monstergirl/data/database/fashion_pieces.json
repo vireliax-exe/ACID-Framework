@@ -1,0 +1,5071 @@
+{
+  "schema": "acidfw.arcaneforge.fashion_pieces.v2",
+  "generated_for": "ACID Framework - Arcane Forge",
+  "version": "3.0.0",
+  "notes": "Fantasy + modern registers. `era` marks pieces that only fit a contemporary or sci-fi setting.",
+  "fashion_pieces": {
+    "head": [
+      {
+        "id": "open_head",
+        "tags": [
+          "no_headwear"
+        ],
+        "exposure": "max",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "simple_hood",
+        "tags": [
+          "hood",
+          "cloth_hood",
+          "travel_hood"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "deep_shadow_hood",
+        "tags": [
+          "deep_hood",
+          "shadowed_hood",
+          "concealing_hood"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "linen_headscarf",
+        "tags": [
+          "headscarf",
+          "linen_wrap",
+          "simple_headwear"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "merchant_headwrap",
+        "tags": [
+          "headscarf",
+          "turban"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "noble_headpiece",
+        "tags": [
+          "noble_headpiece",
+          "ornamental_headwear",
+          "delicate_crownlet"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "tiara",
+        "tags": [
+          "tiara",
+          "gemmed_tiara",
+          "delicate_crown"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "female",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "circlet",
+        "tags": [
+          "circlet",
+          "metal_circlet",
+          "simple_crown"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "flower_crown",
+        "tags": [
+          "flower_crown",
+          "woven_flowers",
+          "nature_headpiece"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "laurel_wreath",
+        "tags": [
+          "laurel_wreath",
+          "leaf_wreath",
+          "ceremonial_headpiece"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "horned_crown",
+        "tags": [
+          "horned_crown",
+          "infernal_crown",
+          "dark_regalia"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "samurai_helmet",
+        "tags": [
+          "kabuto",
+          "samurai_helmet",
+          "lamellar_headgear"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 55
+      },
+      {
+        "id": "knight_helmet",
+        "tags": [
+          "knight_helmet",
+          "plate_helmet",
+          "heavy_armor_head"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 55
+      },
+      {
+        "id": "crested_helm",
+        "tags": [
+          "crested_helm",
+          "ceremonial_helmet",
+          "ancient_war_helmet"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 55
+      },
+      {
+        "id": "feather_headdress",
+        "tags": [
+          "feather_headdress",
+          "tribal_headpiece",
+          "ritual_feathers"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "bone_headdress",
+        "tags": [
+          "bone_headdress",
+          "tribal_bone_headwear",
+          "ritual_bones"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "desert_wrap",
+        "tags": [
+          "desert_wrap",
+          "head_wrap",
+          "sand_nomad_headwear"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "turban",
+        "tags": [
+          "turban",
+          "wrapped_headwear",
+          "ornamental_wrap"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "tricorn_hat",
+        "tags": [
+          "tricorn_hat",
+          "pirate_hat",
+          "captain_hat"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "broad_travel_hat",
+        "tags": [
+          "broad_hat",
+          "traveler_hat",
+          "weathered_headwear"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "top_hat",
+        "tags": [
+          "top_hat",
+          "steampunk_hat",
+          "formal_hat"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "goggles_headband",
+        "tags": [
+          "goggles",
+          "headband_goggles",
+          "engineer_headgear"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "shrine_hair_ornament",
+        "tags": [
+          "hair_ornament",
+          "ceremonial_hairpiece",
+          "japanese_fantasy"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "witch_hat",
+        "tags": [
+          "witch_hat",
+          "pointed_hat",
+          "arcane_headwear",
+          "tall_brim"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "half_helm",
+        "tags": [
+          "half_helm",
+          "open_face_helmet",
+          "nose_guard"
+        ],
+        "exposure": "none",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 60
+      },
+      {
+        "id": "druidic_leaf_crown",
+        "tags": [
+          "leaf_crown",
+          "druidic_headwear",
+          "nature_wreath"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "blindfold",
+        "tags": [
+          "blindfold",
+          "cloth_eye_cover",
+          "sensory"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 30,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "messy_bedhead",
+        "tags": [
+          "messy_hair"
+        ],
+        "exposure": "max",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 50,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "wide_brim_hat",
+        "tags": [
+          "brimmed_hat",
+          "hat"
+        ],
+        "exposure": "none",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "wizard_hat_brim",
+        "tags": [
+          "brimmed_wizard_hat",
+          "witch_hat"
+        ],
+        "exposure": "none",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "tokin_hat",
+        "tags": [
+          "tokin_hat"
+        ],
+        "exposure": "none",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "mob_cap",
+        "tags": [
+          "mob_cap"
+        ],
+        "exposure": "none",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "hairband_simple",
+        "tags": [
+          "hairband"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "nurse_style_headdress",
+        "tags": [
+          "maid_headdress"
+        ],
+        "exposure": "none",
+        "layer": "ornamental",
+        "gender": "female",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "horned_helmet",
+        "tags": [
+          "horned_helmet",
+          "helmet"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "winged_helmet",
+        "tags": [
+          "winged_helmet",
+          "helmet"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "crown_ornate",
+        "tags": [
+          "crown",
+          "jewelry"
+        ],
+        "exposure": "none",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "baseball_cap",
+        "tags": [
+          "baseball_cap"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "beanie",
+        "tags": [
+          "beanie"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "visor_cap",
+        "tags": [
+          "visor_cap"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "headphones",
+        "tags": [
+          "headphones"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "cyber_visor",
+        "tags": [
+          "headgear"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      }
+    ],
+    "face": [
+      {
+        "id": "open_face",
+        "tags": [
+          "no_face_cover"
+        ],
+        "exposure": "max",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "half_mask",
+        "tags": [
+          "half_mask",
+          "decorative_mask",
+          "masked"
+        ],
+        "exposure": "low",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "lace_half_mask",
+        "tags": [
+          "lace_half_mask",
+          "court_mask",
+          "ornamental_facewear"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "veil",
+        "tags": [
+          "veil",
+          "light_face_veil",
+          "soft_face_cover"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "dark_veil",
+        "tags": [
+          "dark_veil",
+          "occult_veil",
+          "ritual_face_cover"
+        ],
+        "exposure": "low",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "coin_veil",
+        "tags": [
+          "coin_veil",
+          "dancer_face_veil",
+          "ornamental_chain_veil"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "metal_face_guard",
+        "tags": [
+          "metal_face_guard",
+          "helmet_face_guard",
+          "armor_face"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 50
+      },
+      {
+        "id": "bone_mask",
+        "tags": [
+          "bone_mask",
+          "ritual_mask",
+          "tribal_mask"
+        ],
+        "exposure": "none",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "plague_mask",
+        "tags": [
+          "plague_mask",
+          "doctor_mask",
+          "steampunk_mask"
+        ],
+        "exposure": "none",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "painted_face_markings",
+        "tags": [
+          "painted_face",
+          "warpaint_face",
+          "ritual_face_paint"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "feather_face_veil",
+        "tags": [
+          "feather_veil",
+          "dancer_veil",
+          "ornate_face_cover"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "sheer_veil",
+        "tags": [
+          "sheer_veil",
+          "transparent_veil",
+          "barely_there_veil"
+        ],
+        "exposure": "high",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 40,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "fox_mask",
+        "tags": [
+          "fox_mask"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "oni_mask",
+        "tags": [
+          "oni_mask"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "domino_mask",
+        "tags": [
+          "domino_mask"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "monocle",
+        "tags": [
+          "monocle"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "glasses_modern",
+        "tags": [
+          "glasses"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "sunglasses",
+        "tags": [
+          "sunglasses"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "mouth_mask",
+        "tags": [
+          "mouth_mask"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "goggles_modern",
+        "tags": [
+          "goggles"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      }
+    ],
+    "neck": [
+      {
+        "id": "bare_neck",
+        "tags": [],
+        "exposure": "max",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "simple_scarf",
+        "tags": [
+          "scarf",
+          "cloth_wrap",
+          "neckwear"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "winter_scarf",
+        "tags": [
+          "winter_scarf",
+          "warm_cloth_wrap",
+          "cold_weather"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "fur_collar",
+        "tags": [
+          "fur_collar",
+          "winter_neckwear",
+          "nordic_trim"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "lace_choker",
+        "tags": [
+          "lace_choker",
+          "ornamental_choker",
+          "gothic_neckwear"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "metal_choker",
+        "tags": [
+          "metal_choker",
+          "rigid_neckpiece",
+          "dark_jewelry"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "holy_pendant",
+        "tags": [
+          "holy_pendant",
+          "sacred_symbol",
+          "radiant_jewelry"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "bone_necklace",
+        "tags": [
+          "bone_necklace",
+          "tribal_necklace",
+          "ritual_charms"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "gemmed_collar",
+        "tags": [
+          "gemmed_collar",
+          "ornamental_neckpiece",
+          "noble_jewelry"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "chain_neck_drape",
+        "tags": [
+          "chain_neck_drape",
+          "metal_jewelry",
+          "dark_chainwear"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "bead_prayer_necklace",
+        "tags": [
+          "prayer_beads",
+          "bead_necklace",
+          "religious_neckwear"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "torc",
+        "tags": [
+          "torc",
+          "ancient_neckpiece",
+          "celtic_jewelry"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "collar_ring",
+        "tags": [
+          "collar_ring",
+          "thick_collar",
+          "submissive_collar",
+          "decorative"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 35,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "ribbon_choker",
+        "tags": [
+          "ribbon_choker",
+          "thin_ribbon",
+          "delicate_neckwear"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "coin_necklace",
+        "tags": [
+          "coin_necklace",
+          "layered_coins",
+          "belly_dancer_necklace"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 10,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "neckerchief",
+        "tags": [
+          "neckerchief"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "cravat",
+        "tags": [
+          "cravat"
+        ],
+        "exposure": "none",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "high_collar",
+        "tags": [
+          "high_collar"
+        ],
+        "exposure": "none",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "cross_necklace",
+        "tags": [
+          "cross_necklace",
+          "necklace"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "pearl_necklace",
+        "tags": [
+          "pearl_necklace",
+          "necklace"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "frilled_collar",
+        "tags": [
+          "frilled_collar"
+        ],
+        "exposure": "none",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "necktie",
+        "tags": [
+          "necktie"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "bowtie",
+        "tags": [
+          "bowtie"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "sailor_collar",
+        "tags": [
+          "sailor_collar"
+        ],
+        "exposure": "none",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "headset_collar",
+        "tags": [
+          "headphones_around_neck"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      }
+    ],
+    "shoulders": [
+      {
+        "id": "open_shoulders",
+        "tags": [
+          "bare_shoulders"
+        ],
+        "exposure": "max",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "fur_mantle",
+        "tags": [
+          "fur_trim",
+          "cape"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "metal_pauldrons",
+        "tags": [
+          "pauldrons",
+          "shoulder_armor",
+          "metal_shoulders"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 60
+      },
+      {
+        "id": "layered_spaulders",
+        "tags": [
+          "spaulders",
+          "segmented_shoulder_armor",
+          "fantasy_armor"
+        ],
+        "exposure": "none",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 65
+      },
+      {
+        "id": "bone_spike_shoulders",
+        "tags": [
+          "bone_spike_shoulders",
+          "ritual_shoulder",
+          "tribal_bone"
+        ],
+        "exposure": "none",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "feather_shoulder_drape",
+        "tags": [
+          "feather_drape",
+          "avian_shoulder",
+          "ritual_feathers"
+        ],
+        "exposure": "low",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "silk_shawl",
+        "tags": [
+          "silk_shawl",
+          "soft_shoulder_wrap",
+          "noble_layer"
+        ],
+        "exposure": "low",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "chain_shoulder_drape",
+        "tags": [
+          "chain_drape",
+          "metal_shoulder_jewelry",
+          "chainwear"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "cape_clasp_shoulders",
+        "tags": [
+          "cape_clasp",
+          "shoulder_fastener",
+          "noble_fastening"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "open_shirt_shoulder",
+        "tags": [
+          "off_shoulder",
+          "bare_shoulder_shirt",
+          "falling_collar"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 15,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "bardic_shoulder_pin",
+        "tags": [
+          "shoulder_pin",
+          "brooch_fastening",
+          "bard_accessory"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "leather_shoulder_strap",
+        "tags": [
+          "leather_strap",
+          "diagonal_shoulder_strap",
+          "minimal_harness"
+        ],
+        "exposure": "high",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "shawl",
+        "tags": [
+          "shawl"
+        ],
+        "exposure": "none",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "single_pauldron",
+        "tags": [
+          "single_pauldron",
+          "pauldrons"
+        ],
+        "exposure": "none",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "fur_stole",
+        "tags": [
+          "stole",
+          "fur_trim"
+        ],
+        "exposure": "none",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      }
+    ],
+    "chest": [
+      {
+        "id": "bare_chest",
+        "tags": [],
+        "exposure": "max",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 55,
+        "suggestivity_max": 100,
+        "tags_by_gender": {
+          "female": [
+            "breasts_out",
+            "nipples"
+          ],
+          "male": [
+            "topless_male",
+            "bare_pectorals"
+          ]
+        }
+      },
+      {
+        "id": "linen_bra",
+        "tags": [
+          "linen_bra",
+          "simple_underwear_top",
+          "basic_chestwear"
+        ],
+        "exposure": "high",
+        "layer": "underwear",
+        "gender": "female",
+        "suggestivity_min": 35,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "cloth_bindings",
+        "tags": [
+          "chest_sarashi",
+          "bandages"
+        ],
+        "exposure": "high",
+        "layer": "underwear",
+        "gender": "any",
+        "suggestivity_min": 30,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "lace_bra",
+        "tags": [
+          "lace_bra",
+          "ornamental_underwear_top",
+          "lingerie_top"
+        ],
+        "exposure": "high",
+        "layer": "underwear",
+        "gender": "female",
+        "suggestivity_min": 45,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "silk_wrap_top",
+        "tags": [
+          "silk_wrap_top",
+          "wrapped_chest_cloth",
+          "fantasy_wrap"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 25,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "simple_tunic_top",
+        "tags": [
+          "simple_tunic",
+          "linen_top",
+          "commonwear_top"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "peasant_bodice",
+        "tags": [
+          "corset",
+          "shirt"
+        ],
+        "exposure": "medium",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "open_front_shirt",
+        "tags": [
+          "open_shirt",
+          "parted_shirt",
+          "revealing_shirt"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 25,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "fitted_shirt",
+        "tags": [
+          "fitted_shirt",
+          "tailored_top",
+          "townwear_top"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "ruffled_blouse",
+        "tags": [
+          "ruffled_blouse",
+          "ornamental_blouse",
+          "court_top"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "corset_top",
+        "tags": [
+          "corset",
+          "structured_bodice",
+          "fitted_torso_top"
+        ],
+        "exposure": "medium",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "underbust_corset",
+        "tags": [
+          "underbust_corset",
+          "waist_shaping_corset",
+          "revealing_corset"
+        ],
+        "exposure": "high",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 30,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "leather_bustier",
+        "tags": [
+          "leather_bustier",
+          "tight_fit",
+          "fantasy_bustier"
+        ],
+        "exposure": "high",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "noble_bodice",
+        "tags": [
+          "bodice",
+          "embroidered_bodice",
+          "noble_chestwear"
+        ],
+        "exposure": "low",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "priestess_bodice",
+        "tags": [
+          "japanese_clothes",
+          "sarashi"
+        ],
+        "exposure": "medium",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "dancer_bra_top",
+        "tags": [
+          "dancer_top",
+          "coin_bra",
+          "belly_dancer_top",
+          "ornamental"
+        ],
+        "exposure": "high",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "chainmail_top",
+        "tags": [
+          "chainmail_top",
+          "metal_links",
+          "armor_chest"
+        ],
+        "exposure": "medium",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "chainmail_bikini_top",
+        "tags": [
+          "chainmail_bikini_top",
+          "fantasy_armor_top",
+          "revealing_armor"
+        ],
+        "exposure": "high",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 25,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "scale_armor_top",
+        "tags": [
+          "scale_armor_top",
+          "layered_scales",
+          "chest_armor"
+        ],
+        "exposure": "low",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "brigandine_vest",
+        "tags": [
+          "brigandine_vest",
+          "studded_vest",
+          "armor_top"
+        ],
+        "exposure": "low",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "plate_cuirass",
+        "tags": [
+          "plate_cuirass",
+          "heavy_chest_armor",
+          "metal_breastplate"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 50
+      },
+      {
+        "id": "dragonbone_breastplate",
+        "tags": [
+          "dragonbone_breastplate",
+          "bone_armor_chest",
+          "epic_armor"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 50
+      },
+      {
+        "id": "arcane_rune_plate",
+        "tags": [
+          "arcane_plate",
+          "rune_chest_armor",
+          "enchanted_breastplate"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 50
+      },
+      {
+        "id": "living_bark_chestpiece",
+        "tags": [
+          "bark_chestpiece",
+          "nature_armor_top",
+          "druid_armor"
+        ],
+        "exposure": "low",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "samurai_dou",
+        "tags": [
+          "dou",
+          "samurai_chest_armor",
+          "lamellar_torso"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 50
+      },
+      {
+        "id": "pharaonic_breastband",
+        "tags": [
+          "gold_breastband",
+          "ancient_chestwear",
+          "egyptian_fantasy"
+        ],
+        "exposure": "high",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "sports_wrap",
+        "tags": [
+          "tight_wrap_top",
+          "minimal_chest_cover",
+          "athletic_top"
+        ],
+        "exposure": "high",
+        "layer": "underwear",
+        "gender": "any",
+        "suggestivity_min": 30,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "deep_v_tunic",
+        "tags": [
+          "deep_v_tunic",
+          "open_neckline",
+          "revealing_top"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 15,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "torn_shirt",
+        "tags": [
+          "torn_shirt",
+          "damaged_clothing",
+          "battle_worn_top"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 25,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "sheer_blouse",
+        "tags": [
+          "sheer_blouse",
+          "transparent_top",
+          "see_through_fabric"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 45,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "half_robe_chest",
+        "tags": [
+          "half_robe",
+          "open_chest_robe",
+          "arcane_partial_robe"
+        ],
+        "exposure": "medium",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "rope_harness_chest",
+        "tags": [
+          "rope_harness",
+          "shibari_inspired",
+          "decorative_ties"
+        ],
+        "exposure": "high",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 50,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "male_open_vest",
+        "tags": [
+          "open_vest",
+          "bare_pectorals"
+        ],
+        "exposure": "high",
+        "layer": "structured_cloth",
+        "gender": "male",
+        "suggestivity_min": 15,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "collared_shirt",
+        "tags": [
+          "collared_shirt",
+          "shirt"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "sleeveless_shirt",
+        "tags": [
+          "sleeveless_shirt"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "crop_top",
+        "tags": [
+          "crop_top",
+          "midriff"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 30,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "camisole",
+        "tags": [
+          "camisole"
+        ],
+        "exposure": "high",
+        "layer": "underwear",
+        "gender": "female",
+        "suggestivity_min": 30,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "front_tie_top",
+        "tags": [
+          "front-tie_top"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 40,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "blouse",
+        "tags": [
+          "blouse"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "breastplate_plain",
+        "tags": [
+          "breastplate",
+          "armor"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "bra_simple",
+        "tags": [
+          "bra"
+        ],
+        "exposure": "high",
+        "layer": "underwear",
+        "gender": "female",
+        "suggestivity_min": 45,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "off_shoulder_shirt",
+        "tags": [
+          "off-shoulder_shirt",
+          "bare_shoulders"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "tshirt",
+        "tags": [
+          "t-shirt"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "tank_top",
+        "tags": [
+          "tank_top"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 10,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "crop_top_modern",
+        "tags": [
+          "crop_top",
+          "midriff"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 30,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "turtleneck",
+        "tags": [
+          "turtleneck"
+        ],
+        "exposure": "none",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "sleeveless_turtleneck",
+        "tags": [
+          "sleeveless_turtleneck"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 15,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "ribbed_sweater",
+        "tags": [
+          "ribbed_sweater",
+          "sweater"
+        ],
+        "exposure": "none",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "dress_shirt",
+        "tags": [
+          "dress_shirt",
+          "collared_shirt"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "sports_bra",
+        "tags": [
+          "sports_bra"
+        ],
+        "exposure": "high",
+        "layer": "underwear",
+        "gender": "female",
+        "suggestivity_min": 35,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "swimsuit_one_piece",
+        "tags": [
+          "one-piece_swimsuit"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 30,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "bodysuit_tight",
+        "tags": [
+          "bodysuit"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "latex_bodysuit",
+        "tags": [
+          "latex_bodysuit",
+          "latex"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 40,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "bikini_top",
+        "tags": [
+          "bikini"
+        ],
+        "exposure": "high",
+        "layer": "underwear",
+        "gender": "female",
+        "suggestivity_min": 45,
+        "suggestivity_max": 100,
+        "era": "modern"
+      }
+    ],
+    "torso": [
+      {
+        "id": "open_torso",
+        "tags": [
+          "no_torso_layer"
+        ],
+        "exposure": "max",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "simple_vest",
+        "tags": [
+          "vest",
+          "simple_vest",
+          "civil_layer"
+        ],
+        "exposure": "medium",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "tailored_vest",
+        "tags": [
+          "tailored_vest",
+          "structured_vest",
+          "noble_layer"
+        ],
+        "exposure": "medium",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "simple_jacket",
+        "tags": [
+          "simple_jacket",
+          "townwear_outer",
+          "light_outerwear"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "short_jacket",
+        "tags": [
+          "short_jacket",
+          "fitted_jacket",
+          "townwear_outer"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "long_coat",
+        "tags": [
+          "long_coat",
+          "outer_coat",
+          "dramatic_coat"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "noble_coat",
+        "tags": [
+          "noble_coat",
+          "ornamental_coat",
+          "luxury_outerwear"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "travel_cloak_layer",
+        "tags": [
+          "travel_cloak",
+          "road_cloak",
+          "outer_layer"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "heavy_wool_cloak",
+        "tags": [
+          "heavy_cloak",
+          "wool_cloak",
+          "cold_outerwear"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "split_front_coat",
+        "tags": [
+          "split_front_coat",
+          "revealing_coat",
+          "dramatic_outerwear"
+        ],
+        "exposure": "medium",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 10,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "open_robe",
+        "tags": [
+          "open_robe",
+          "parted_robe",
+          "layered_arcane_outerwear"
+        ],
+        "exposure": "medium",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 10,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "mage_robe_outer",
+        "tags": [
+          "mage_robe",
+          "outer_robe",
+          "spellcaster_layer"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "dark_ritual_robe",
+        "tags": [
+          "dark_ritual_robe",
+          "occult_outerwear",
+          "sigiled_robe"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "holy_vestment_outer",
+        "tags": [
+          "robe",
+          "cape"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "pirate_captain_coat",
+        "tags": [
+          "pirate_captain_coat",
+          "embroidered_coat",
+          "sea_captain"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "steampunk_tailcoat",
+        "tags": [
+          "tailcoat",
+          "steampunk_coat",
+          "retro_futurist"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "tattered_capelet",
+        "tags": [
+          "tattered_capelet",
+          "worn_shoulder_cloak",
+          "dark_travel"
+        ],
+        "exposure": "medium",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "kimono_outer_layer",
+        "tags": [
+          "kimono_outer",
+          "flowing_outer",
+          "japanese_fantasy_robe"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "hanfu_outer_layer",
+        "tags": [
+          "hanfu_outer",
+          "flowing_sleeved_outerwear",
+          "eastern_fantasy"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "unbuttoned_shirt",
+        "tags": [
+          "unbuttoned_shirt",
+          "parted_shirt_torso",
+          "open_front"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 30,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "cropped_jacket",
+        "tags": [
+          "cropped_jacket",
+          "midriff_jacket",
+          "short_outerwear"
+        ],
+        "exposure": "medium",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 10,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "robe_slipping_off",
+        "tags": [
+          "robe_slipping",
+          "falling_robe",
+          "half_worn_robe"
+        ],
+        "exposure": "high",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 45,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "leather_duster",
+        "tags": [
+          "leather_duster",
+          "long_leather_coat",
+          "ranger_outerwear"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "loose_toga",
+        "tags": [
+          "toga",
+          "draped_cloth",
+          "greco_roman_outerwear"
+        ],
+        "exposure": "medium",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "open_jacket_layer",
+        "tags": [
+          "open_jacket",
+          "jacket"
+        ],
+        "exposure": "medium",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "hooded_cloak",
+        "tags": [
+          "cloak",
+          "hood"
+        ],
+        "exposure": "none",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "sleeveless_dress",
+        "tags": [
+          "sleeveless_dress",
+          "dress"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "short_dress",
+        "tags": [
+          "short_dress",
+          "dress"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "strapless_dress",
+        "tags": [
+          "strapless_dress",
+          "bare_shoulders"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 35,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "long_dress",
+        "tags": [
+          "long_dress",
+          "dress"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "china_dress",
+        "tags": [
+          "china_dress"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "haori",
+        "tags": [
+          "haori",
+          "japanese_clothes"
+        ],
+        "exposure": "none",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "yukata",
+        "tags": [
+          "yukata",
+          "japanese_clothes"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "poncho",
+        "tags": [
+          "poncho"
+        ],
+        "exposure": "none",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "tabard_over",
+        "tags": [
+          "tabard",
+          "surcoat"
+        ],
+        "exposure": "none",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "hoodie",
+        "tags": [
+          "hoodie",
+          "hood"
+        ],
+        "exposure": "none",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "cardigan",
+        "tags": [
+          "cardigan"
+        ],
+        "exposure": "none",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "open_cardigan",
+        "tags": [
+          "open_cardigan",
+          "cardigan"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "sweater_vest",
+        "tags": [
+          "sweater_vest"
+        ],
+        "exposure": "none",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "blazer",
+        "tags": [
+          "blazer"
+        ],
+        "exposure": "none",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "suit_jacket",
+        "tags": [
+          "suit_jacket",
+          "suit"
+        ],
+        "exposure": "none",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "lab_coat",
+        "tags": [
+          "lab_coat"
+        ],
+        "exposure": "none",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "track_suit",
+        "tags": [
+          "track_suit"
+        ],
+        "exposure": "none",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "overalls",
+        "tags": [
+          "overalls"
+        ],
+        "exposure": "none",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "jumpsuit",
+        "tags": [
+          "jumpsuit"
+        ],
+        "exposure": "none",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "mecha_pilot_suit",
+        "tags": [
+          "mecha_pilot_suit",
+          "bodysuit"
+        ],
+        "exposure": "medium",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 15,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "school_uniform",
+        "tags": [
+          "school_uniform"
+        ],
+        "exposure": "none",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "serafuku",
+        "tags": [
+          "serafuku",
+          "school_uniform"
+        ],
+        "exposure": "none",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "military_uniform",
+        "tags": [
+          "military_uniform"
+        ],
+        "exposure": "none",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "police_uniform",
+        "tags": [
+          "police_uniform"
+        ],
+        "exposure": "none",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      }
+    ],
+    "waist": [
+      {
+        "id": "no_waistpiece",
+        "tags": [
+          "no_waist_layer"
+        ],
+        "exposure": "max",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "simple_belt",
+        "tags": [
+          "belt",
+          "leather_belt",
+          "simple_waistwear"
+        ],
+        "exposure": "max",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "utility_belt",
+        "tags": [
+          "utility_belt",
+          "belt_pouches",
+          "adventurer_belt"
+        ],
+        "exposure": "medium",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "cloth_sash",
+        "tags": [
+          "sash",
+          "fabric_sash",
+          "waist_wrap"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "ornamental_sash",
+        "tags": [
+          "ornamental_sash",
+          "embroidered_sash",
+          "court_waistwear"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "coin_belt",
+        "tags": [
+          "coin_belt",
+          "dancer_belt",
+          "ornamental_waist_jewelry"
+        ],
+        "exposure": "high",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 15,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "armor_tasset_belt",
+        "tags": [
+          "tasset_belt",
+          "armor_waistpiece",
+          "metal_skirt_plates"
+        ],
+        "exposure": "low",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "layered_hip_wrap",
+        "tags": [
+          "sarong",
+          "skirt"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "corset_belt",
+        "tags": [
+          "corset_belt",
+          "structured_waistpiece",
+          "tight_waistwear"
+        ],
+        "exposure": "medium",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "chain_waist_drape",
+        "tags": [
+          "chain_waist_drape",
+          "metal_waist_jewelry",
+          "dark_ornament"
+        ],
+        "exposure": "high",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "rope_belt",
+        "tags": [
+          "rope_belt",
+          "simple_tied_waist",
+          "humble_waistwear"
+        ],
+        "exposure": "max",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "low_slung_belt",
+        "tags": [
+          "low_slung_belt",
+          "hip_belt",
+          "suggestive_waistwear"
+        ],
+        "exposure": "high",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 25,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "waist_ties",
+        "tags": [
+          "sash",
+          "obi"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 30,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "garter_belt",
+        "tags": [
+          "garter_belt"
+        ],
+        "exposure": "high",
+        "layer": "underwear",
+        "gender": "female",
+        "suggestivity_min": 40,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "belt_pouch",
+        "tags": [
+          "belt_pouch",
+          "belt"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "studded_belt",
+        "tags": [
+          "studded_belt",
+          "belt"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "thigh_belt",
+        "tags": [
+          "thigh_belt"
+        ],
+        "exposure": "medium",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "shoulder_belt",
+        "tags": [
+          "shoulder_belt",
+          "belt"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      }
+    ],
+    "hips": [
+      {
+        "id": "open_hips",
+        "tags": [
+          "no_hip_layer"
+        ],
+        "exposure": "max",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 50,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "loincloth",
+        "tags": [
+          "loincloth",
+          "minimal_clothing",
+          "primitive_hipwear"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 30,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "short_hip_wrap",
+        "tags": [
+          "short_hip_wrap",
+          "wrapped_hip_cloth",
+          "minimal_skirt"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "apron_skirt",
+        "tags": [
+          "apron_skirt",
+          "front_panel_skirt",
+          "civil_ritual"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "split_skirt_panel",
+        "tags": [
+          "split_skirt",
+          "layered_skirt_panels",
+          "revealing_skirt"
+        ],
+        "exposure": "medium",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 15,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "chainmail_skirt",
+        "tags": [
+          "chainmail_skirt",
+          "mail_hip_layer",
+          "armor_skirt"
+        ],
+        "exposure": "low",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "lamellar_waist_guard",
+        "tags": [
+          "lamellar_waist",
+          "segmented_hip_armor",
+          "samurai_hip"
+        ],
+        "exposure": "low",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "noble_overskirt",
+        "tags": [
+          "overskirt",
+          "ornamental_hip_layer",
+          "court_panels"
+        ],
+        "exposure": "low",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "bone_hip_guard",
+        "tags": [
+          "bone_hip_guard",
+          "ritual_hip_armor",
+          "tribal_bones"
+        ],
+        "exposure": "medium",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "bead_hip_chains",
+        "tags": [
+          "hip_chains",
+          "ornamental_hip_jewelry",
+          "dancer"
+        ],
+        "exposure": "high",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "pharaonic_hip_drape",
+        "tags": [
+          "pharaonic_hip",
+          "ornamental_hip_cloth",
+          "ancient_fantasy"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "mini_loincloth_front",
+        "tags": [
+          "loincloth"
+        ],
+        "exposure": "max",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 60,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "wrap_sarong",
+        "tags": [
+          "sarong",
+          "island_wrap",
+          "hip_draped_cloth"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "tribal_beads_hip",
+        "tags": [
+          "tribal_hip_beads",
+          "decorative_beadwork",
+          "waist_adorn"
+        ],
+        "exposure": "high",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 10,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "pleated_skirt",
+        "tags": [
+          "pleated_skirt",
+          "skirt"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "frilled_skirt",
+        "tags": [
+          "frilled_skirt",
+          "skirt"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "layered_skirt",
+        "tags": [
+          "layered_skirt",
+          "skirt"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "hakama_skirt",
+        "tags": [
+          "hakama_skirt",
+          "hakama"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "waist_apron",
+        "tags": [
+          "waist_apron",
+          "apron"
+        ],
+        "exposure": "none",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "miniskirt",
+        "tags": [
+          "miniskirt",
+          "skirt"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 25,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "pencil_skirt_modern",
+        "tags": [
+          "pencil_skirt",
+          "skirt"
+        ],
+        "exposure": "low",
+        "layer": "structured_cloth",
+        "gender": "female",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "denim_shorts",
+        "tags": [
+          "denim_shorts",
+          "shorts"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 15,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "short_shorts",
+        "tags": [
+          "short_shorts",
+          "shorts"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 30,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "bike_shorts",
+        "tags": [
+          "bike_shorts",
+          "shorts"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "micro_shorts",
+        "tags": [
+          "micro_shorts",
+          "shorts"
+        ],
+        "exposure": "max",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 45,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "bikini_bottom",
+        "tags": [
+          "bikini"
+        ],
+        "exposure": "high",
+        "layer": "underwear",
+        "gender": "female",
+        "suggestivity_min": 45,
+        "suggestivity_max": 100,
+        "era": "modern"
+      }
+    ],
+    "legs": [
+      {
+        "id": "bare_legs",
+        "tags": [
+          "bare_legs"
+        ],
+        "exposure": "max",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 50,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "simple_trousers",
+        "tags": [
+          "simple_trousers",
+          "linen_pants",
+          "commonwear"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "patched_trousers",
+        "tags": [
+          "patched_trousers",
+          "worn_legwear",
+          "rural"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "fitted_pants",
+        "tags": [
+          "fitted_pants",
+          "tailored_legwear",
+          "townwear_pants"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "wide_trousers",
+        "tags": [
+          "wide_trousers",
+          "loose_legwear",
+          "desert_pants"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "hakama",
+        "tags": [
+          "hakama",
+          "japanese_legwear",
+          "martial_skirt_pants"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "leggings",
+        "tags": [
+          "leggings",
+          "tight_legwear",
+          "fitted_lowerwear"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "lace_stockings",
+        "tags": [
+          "lace_stockings",
+          "ornamental_legwear",
+          "gothic"
+        ],
+        "exposure": "medium",
+        "layer": "underwear",
+        "gender": "any",
+        "suggestivity_min": 15,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "thighhigh_stockings",
+        "tags": [
+          "thighhigh_stockings",
+          "long_stockings",
+          "revealing"
+        ],
+        "exposure": "medium",
+        "layer": "underwear",
+        "gender": "any",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "armored_leggings",
+        "tags": [
+          "armored_leggings",
+          "plated_legs",
+          "fantasy_leg_armor"
+        ],
+        "exposure": "none",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 60
+      },
+      {
+        "id": "plate_legs",
+        "tags": [
+          "plate_armor_legs",
+          "heavy_leg_armor",
+          "knight_legwear"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 50
+      },
+      {
+        "id": "samurai_leg_armor",
+        "tags": [
+          "samurai_leg_armor",
+          "lamellar_legs",
+          "japanese_armor"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 50
+      },
+      {
+        "id": "short_skirt",
+        "tags": [
+          "short_skirt",
+          "simple_skirt",
+          "light_lowerwear"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "long_skirt",
+        "tags": [
+          "long_skirt",
+          "full_skirt",
+          "civil_noble_lowerwear"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "slit_skirt",
+        "tags": [
+          "slit_skirt",
+          "revealing_skirt",
+          "fantasy_lowerwear"
+        ],
+        "exposure": "medium",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 10,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "layered_ritual_skirt",
+        "tags": [
+          "ritual_skirt",
+          "ceremonial_layers",
+          "ornamental"
+        ],
+        "exposure": "low",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "micro_skirt_fantasy",
+        "tags": [
+          "micro_skirt",
+          "revealing_fantasy_skirt",
+          "sexy_skirt"
+        ],
+        "exposure": "high",
+        "layer": "structured_cloth",
+        "gender": "any",
+        "suggestivity_min": 35,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "loinwrap_strips",
+        "tags": [
+          "loinwrap_strips",
+          "minimal_tribal_legwear",
+          "strapped_cloth"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 30,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "ceremonial_sarong",
+        "tags": [
+          "ceremonial_sarong",
+          "wrapped_lowerwear",
+          "islander_desert"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "underwear_bottom_only",
+        "tags": [
+          "panties",
+          "underwear_bottom",
+          "briefs",
+          "minimal_legwear"
+        ],
+        "exposure": "high",
+        "layer": "underwear",
+        "gender": "any",
+        "suggestivity_min": 50,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "boxer_shorts",
+        "tags": [
+          "boxer_shorts",
+          "loose_underwear",
+          "male_underwear"
+        ],
+        "exposure": "high",
+        "layer": "underwear",
+        "gender": "male",
+        "suggestivity_min": 50,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "torn_pants",
+        "tags": [
+          "torn_pants",
+          "shredded_legwear",
+          "damaged_battle_pants"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 15,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "thigh_wrap_only",
+        "tags": [
+          "thigh_straps",
+          "minimal_thigh_wrap",
+          "decorative_leg"
+        ],
+        "exposure": "high",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 40,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "shorts",
+        "tags": [
+          "shorts",
+          "cut_off_shorts",
+          "brief_legwear"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "dhoti",
+        "tags": [
+          "dhoti",
+          "wrapped_lower_cloth",
+          "south_asian_fantasy"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "thighhighs_plain",
+        "tags": [
+          "thighhighs"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 10,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "pantyhose_plain",
+        "tags": [
+          "pantyhose"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 10,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "fishnet_legwear",
+        "tags": [
+          "fishnet_thighhighs"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 40,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "greaves",
+        "tags": [
+          "greaves",
+          "armor"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "baggy_pants",
+        "tags": [
+          "baggy_pants",
+          "pants"
+        ],
+        "exposure": "none",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "tight_pants",
+        "tags": [
+          "tight_pants",
+          "pants"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 15,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "jeans",
+        "tags": [
+          "jeans",
+          "denim"
+        ],
+        "exposure": "none",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "leggings_modern",
+        "tags": [
+          "leggings"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 15,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "black_leggings",
+        "tags": [
+          "black_leggings",
+          "leggings"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 15,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "spandex_shorts",
+        "tags": [
+          "spandex_shorts"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 30,
+        "suggestivity_max": 100,
+        "era": "modern"
+      }
+    ],
+    "feet": [
+      {
+        "id": "barefoot",
+        "tags": [
+          "barefoot"
+        ],
+        "exposure": "max",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "simple_shoes",
+        "tags": [
+          "simple_shoes",
+          "plain_footwear",
+          "commonwear_shoes"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "soft_leather_shoes",
+        "tags": [
+          "soft_leather_shoes",
+          "merchant_shoes",
+          "townwear"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "leather_boots",
+        "tags": [
+          "boots",
+          "leather_boots",
+          "adventurer_boots"
+        ],
+        "exposure": "none",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "travel_boots",
+        "tags": [
+          "travel_boots",
+          "road_boots",
+          "weathered_footwear"
+        ],
+        "exposure": "none",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "knee_boots",
+        "tags": [
+          "knee_boots",
+          "tall_boots",
+          "styled_footwear"
+        ],
+        "exposure": "none",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "sandals",
+        "tags": [
+          "sandals",
+          "open_footwear",
+          "ancient_desert_footwear"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "strapped_sandals",
+        "tags": [
+          "strapped_sandals",
+          "warrior_sandals",
+          "ritual_footwear"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "fur_boots",
+        "tags": [
+          "fur_boots",
+          "winter_boots",
+          "nordic_footwear"
+        ],
+        "exposure": "none",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "court_slippers",
+        "tags": [
+          "court_slippers",
+          "soft_formal_footwear",
+          "ornamental_shoes"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "plate_sabaton",
+        "tags": [
+          "sabatons",
+          "plate_foot_armor",
+          "knight_footwear"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 50
+      },
+      {
+        "id": "samurai_suneate_boots",
+        "tags": [
+          "samurai_boots",
+          "japanese_leg_armor_feet",
+          "lamellar"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 50
+      },
+      {
+        "id": "heeled_boots",
+        "tags": [
+          "heeled_boots",
+          "stylized_boots",
+          "seductive_footwear"
+        ],
+        "exposure": "none",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "ankle_straps",
+        "tags": [
+          "ankle_straps",
+          "thin_strapped_sandals",
+          "sensual_footwear"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 15,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "thigh_high_boots",
+        "tags": [
+          "thigh_high_boots",
+          "over_knee_boots",
+          "seductive_boots"
+        ],
+        "exposure": "none",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 10,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "platform_shoes",
+        "tags": [
+          "platform_shoes",
+          "chunky_soles",
+          "fantasy_elevation"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "thigh_boots",
+        "tags": [
+          "thigh_boots",
+          "boots"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 15,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "armored_boots",
+        "tags": [
+          "armored_boots",
+          "boots"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "cross_laced_boots",
+        "tags": [
+          "cross-laced_boots",
+          "boots"
+        ],
+        "exposure": "none",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "ankle_boots",
+        "tags": [
+          "ankle_boots",
+          "boots"
+        ],
+        "exposure": "none",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "geta_sandals",
+        "tags": [
+          "geta"
+        ],
+        "exposure": "none",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "fur_trimmed_boots",
+        "tags": [
+          "fur-trimmed_boots",
+          "boots"
+        ],
+        "exposure": "none",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "high_heel_boots",
+        "tags": [
+          "high_heel_boots",
+          "boots"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "sneakers",
+        "tags": [
+          "sneakers",
+          "shoes"
+        ],
+        "exposure": "none",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "loafers",
+        "tags": [
+          "loafers",
+          "shoes"
+        ],
+        "exposure": "none",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "mary_janes",
+        "tags": [
+          "mary_janes",
+          "shoes"
+        ],
+        "exposure": "none",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "flip_flops",
+        "tags": [
+          "flip-flops"
+        ],
+        "exposure": "none",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "platform_footwear",
+        "tags": [
+          "platform_heels"
+        ],
+        "exposure": "none",
+        "layer": "base_cloth",
+        "gender": "female",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      }
+    ],
+    "arms": [
+      {
+        "id": "bare_arms",
+        "tags": [
+          "bare_arms"
+        ],
+        "exposure": "max",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "long_sleeves",
+        "tags": [
+          "long_sleeves",
+          "full_arm_coverage",
+          "cloth_sleeves"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "rolled_sleeves",
+        "tags": [
+          "rolled_sleeves",
+          "work_sleeves",
+          "casual_armwear"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "sleeveless_cut",
+        "tags": [
+          "sleeveless",
+          "open_arms",
+          "arm_exposure"
+        ],
+        "exposure": "high",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "cloth_arm_wraps",
+        "tags": [
+          "arm_wraps",
+          "cloth_wrappings",
+          "martial_tribal"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "lace_sleeves",
+        "tags": [
+          "lace_sleeves",
+          "ornamental_armwear",
+          "gothic_sleeves"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "detached_sleeves",
+        "tags": [
+          "detached_sleeves",
+          "floating_sleeves",
+          "ornamental"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "bracers",
+        "tags": [
+          "bracers",
+          "forearm_guards",
+          "light_arm_armor"
+        ],
+        "exposure": "medium",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "plate_armguards",
+        "tags": [
+          "plate_armguards",
+          "metal_arm_armor",
+          "heavy_forearm"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 60
+      },
+      {
+        "id": "bone_armguards",
+        "tags": [
+          "bone_armguards",
+          "tribal_arm_armor",
+          "ritual_bones"
+        ],
+        "exposure": "medium",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "silk_arm_drapes",
+        "tags": [
+          "silk_arm_drapes",
+          "ornamental_sleeve_drapes",
+          "court"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "elbow_length_gloves",
+        "tags": [
+          "elbow_gloves",
+          "long_gloves",
+          "opera_gloves"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "arm_chains",
+        "tags": [
+          "arm_chains",
+          "slave_bangles",
+          "decorative_chains"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 25,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "bandaged_arms",
+        "tags": [
+          "bandaged_arms",
+          "wrapped_wounds",
+          "fighter_wraps"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "arm_warmers_modern",
+        "tags": [
+          "arm_warmers"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "mechanical_arms",
+        "tags": [
+          "mechanical_arms"
+        ],
+        "exposure": "none",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      }
+    ],
+    "hands": [
+      {
+        "id": "bare_hands",
+        "tags": [],
+        "exposure": "max",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "simple_gloves",
+        "tags": [
+          "gloves",
+          "simple_gloves",
+          "civil_handwear"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "fingerless_gloves",
+        "tags": [
+          "fingerless_gloves",
+          "rogue_gloves",
+          "utility"
+        ],
+        "exposure": "medium",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "lace_gloves",
+        "tags": [
+          "lace_gloves",
+          "ornamental_gloves",
+          "court_handwear"
+        ],
+        "exposure": "low",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "gauntlets",
+        "tags": [
+          "gauntlets",
+          "armor_gloves",
+          "metal_hand_armor"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 60
+      },
+      {
+        "id": "ritual_hand_chains",
+        "tags": [
+          "hand_chains",
+          "ritual_hand_jewelry",
+          "ornamental"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "bracelet_stack",
+        "tags": [
+          "bracelets",
+          "stacked_wrist_jewelry",
+          "ornamental"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "smith_work_gloves",
+        "tags": [
+          "work_gloves",
+          "forge_gloves",
+          "artisan_handwear"
+        ],
+        "exposure": "low",
+        "layer": "base_cloth",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "wrist_cuffs",
+        "tags": [
+          "wrist_cuffs",
+          "leather_cuffs",
+          "restraint_cuffs"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "clawed_tips",
+        "tags": [
+          "claw_tips",
+          "pointed_finger_caps",
+          "dark_fantasy_hands"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "ring_collection",
+        "tags": [
+          "many_rings",
+          "stacked_rings",
+          "ornate_hand_jewelry"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "half_gloves",
+        "tags": [
+          "half_gloves",
+          "gloves"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "fur_trimmed_gloves",
+        "tags": [
+          "fur-trimmed_gloves",
+          "gloves"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "mittens",
+        "tags": [
+          "mittens"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "bracer_pair",
+        "tags": [
+          "bracer"
+        ],
+        "exposure": "none",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "single_gauntlet",
+        "tags": [
+          "single_gauntlet",
+          "gauntlets"
+        ],
+        "exposure": "none",
+        "layer": "armor_heavy",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "asymmetrical_gloves",
+        "tags": [
+          "asymmetrical_gloves",
+          "gloves"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "latex_gloves",
+        "tags": [
+          "latex_gloves",
+          "gloves"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "fingerless_gloves_modern",
+        "tags": [
+          "fingerless_gloves",
+          "gloves"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      }
+    ],
+    "back": [
+      {
+        "id": "open_back",
+        "tags": [
+          "no_back_layer"
+        ],
+        "exposure": "max",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "short_cape",
+        "tags": [
+          "short_cape",
+          "capelet",
+          "heroic_backwear"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "long_cape",
+        "tags": [
+          "long_cape",
+          "flowing_cape",
+          "dramatic_backwear"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "travel_cloak",
+        "tags": [
+          "travel_cloak",
+          "road_cloak",
+          "practical_back_layer"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "fur_cloak",
+        "tags": [
+          "fur_cloak",
+          "nordic_backwear",
+          "winter_cloak"
+        ],
+        "exposure": "low",
+        "layer": "outerwear",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "ritual_back_drape",
+        "tags": [
+          "ritual_drape",
+          "ornamental_back_fabric",
+          "ceremonial"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "feathered_backpiece",
+        "tags": [
+          "feathered_backpiece",
+          "ornamental_feather",
+          "avian_drape"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "chain_back_drape",
+        "tags": [
+          "chain_back_drape",
+          "ornamental_chain",
+          "dark_jewelry"
+        ],
+        "exposure": "high",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 15,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "banner_backcloth",
+        "tags": [
+          "banner_backcloth",
+          "heraldic_back_layer",
+          "ceremonial"
+        ],
+        "exposure": "low",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "open_back_drape",
+        "tags": [
+          "backless_outfit",
+          "cape"
+        ],
+        "exposure": "high",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 20,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "spine_tattoo_reveal",
+        "tags": [
+          "spine_tattoo",
+          "bare_back",
+          "tattoo_display"
+        ],
+        "exposure": "high",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 30,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "wing_harness",
+        "tags": [
+          "wing_harness",
+          "back_harness",
+          "winged_backpiece"
+        ],
+        "exposure": "medium",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "backpack",
+        "tags": [
+          "backpack"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "quiver_back",
+        "tags": [
+          "quiver"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "school_backpack",
+        "tags": [
+          "backpack",
+          "randoseru"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "mechanical_wings_gear",
+        "tags": [
+          "mechanical_wings"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      }
+    ],
+    "accessories": [
+      {
+        "id": "none_accessories",
+        "tags": [
+          "no_accessories"
+        ],
+        "exposure": "max",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "earrings",
+        "tags": [
+          "earrings",
+          "small_jewelry",
+          "ornamental"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "ring_set",
+        "tags": [
+          "rings",
+          "hand_jewelry",
+          "ornamental"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "belt_pouches",
+        "tags": [
+          "belt_pouches",
+          "utility_pouches",
+          "adventurer"
+        ],
+        "exposure": "medium",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "scroll_case",
+        "tags": [
+          "scroll_case",
+          "bookish_accessory",
+          "wizard_gear"
+        ],
+        "exposure": "medium",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "holy_relic",
+        "tags": [
+          "holy_relic",
+          "sacred_accessory",
+          "cleric_item"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "bone_charms",
+        "tags": [
+          "bone_charms",
+          "tribal_accessory",
+          "ritual_bones"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "flower_garlands",
+        "tags": [
+          "flower_wreath",
+          "nature_accessory",
+          "romantic"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "perfume_bottle",
+        "tags": [
+          "perfume_bottle",
+          "luxury_accessory",
+          "court_item"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "vial_bandolier",
+        "tags": [
+          "vial_bandolier",
+          "alchemy_vials",
+          "utility_strap"
+        ],
+        "exposure": "medium",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "coin_jewelry_set",
+        "tags": [
+          "coin_jewelry",
+          "dancer_jewelry",
+          "hip_neck_coins"
+        ],
+        "exposure": "high",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 15,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "captain_brooch",
+        "tags": [
+          "captain_brooch",
+          "nautical_brooch",
+          "pirate_accessory"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "goggles_accessory",
+        "tags": [
+          "goggles",
+          "steampunk_goggles",
+          "engineer_accessory"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "fan_accessory",
+        "tags": [
+          "fan",
+          "court_fan",
+          "ornamental_hand_accessory"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "prayer_beads_accessory",
+        "tags": [
+          "prayer_beads",
+          "religious_accessory",
+          "monk"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "shell_jewelry",
+        "tags": [
+          "shell_jewelry",
+          "coastal_accessory",
+          "islander"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "torc_accessory",
+        "tags": [
+          "torc_accessory",
+          "ancient_neck_ring",
+          "celtic"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "quiver",
+        "tags": [
+          "quiver",
+          "arrow_quiver",
+          "ranger_accessory"
+        ],
+        "exposure": "medium",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "spellbook_satchel",
+        "tags": [
+          "spellbook_satchel",
+          "arcane_bag",
+          "mage_accessory"
+        ],
+        "exposure": "medium",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "thieves_tools",
+        "tags": [
+          "thieves_tools_belt",
+          "lockpick_pouch",
+          "rogue_accessory"
+        ],
+        "exposure": "medium",
+        "layer": "armor_light",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "body_chains",
+        "tags": [
+          "body_chains",
+          "torso_chains",
+          "decorative_metal_chain"
+        ],
+        "exposure": "high",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 35,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "face_gems",
+        "tags": [
+          "face_gems",
+          "jewel_face_decor",
+          "ornate_face_gems"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "tail_accessory",
+        "tags": [
+          "tail_ribbon",
+          "tail_bell",
+          "tail_ornament"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "horn_rings",
+        "tags": [
+          "horn_rings",
+          "horn_ornament",
+          "draconic_accessory"
+        ],
+        "exposure": "medium",
+        "layer": "ornamental",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "bracelet",
+        "tags": [
+          "bracelet",
+          "jewelry"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "brooch",
+        "tags": [
+          "brooch",
+          "jewelry"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "armlet",
+        "tags": [
+          "armlet"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "anklet",
+        "tags": [
+          "anklet"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "hoop_earrings",
+        "tags": [
+          "hoop_earrings",
+          "earrings"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "feather_ornament",
+        "tags": [
+          "feather_hair_ornament"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "spiked_bracelet",
+        "tags": [
+          "spiked_bracelet",
+          "bracelet"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "bead_bracelet",
+        "tags": [
+          "bead_bracelet",
+          "bracelet"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "hat_feather",
+        "tags": [
+          "hat_feather"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100
+      },
+      {
+        "id": "wristwatch",
+        "tags": [
+          "watch",
+          "wristwatch"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "piercing_modern",
+        "tags": [
+          "ear_piercing",
+          "piercing"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "navel_piercing",
+        "tags": [
+          "navel_piercing",
+          "piercing"
+        ],
+        "exposure": "medium",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 25,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "choker_modern",
+        "tags": [
+          "choker"
+        ],
+        "exposure": "none",
+        "layer": "accessory",
+        "gender": "any",
+        "suggestivity_min": 0,
+        "suggestivity_max": 100,
+        "era": "modern"
+      },
+      {
+        "id": "garter_straps_modern",
+        "tags": [
+          "garter_straps"
+        ],
+        "exposure": "high",
+        "layer": "underwear",
+        "gender": "female",
+        "suggestivity_min": 35,
+        "suggestivity_max": 100,
+        "era": "modern"
+      }
+    ]
+  }
+}

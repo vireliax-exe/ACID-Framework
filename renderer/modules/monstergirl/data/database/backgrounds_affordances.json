@@ -1,0 +1,1044 @@
+{
+  "schema": "acidfw.backgrounds.affordances.v1",
+  "vocabulary": [
+    "ground",
+    "seat",
+    "table",
+    "bed",
+    "wall",
+    "stairs",
+    "branch",
+    "rock",
+    "water",
+    "ledge",
+    "railing",
+    "pillar"
+  ],
+  "notes": "Liste fermee. Une ancre est eligible si ses 'needs' sont inclus dans les 'affords' du background tire. Liste vide = fond abstrait, seules les ancres sans needs passent.",
+  "affordances": {
+    "village_street": [
+      "ground",
+      "wall",
+      "rock"
+    ],
+    "village_night": [
+      "ground",
+      "wall"
+    ],
+    "market_square": [
+      "ground",
+      "wall"
+    ],
+    "castle_courtyard": [
+      "ground",
+      "wall",
+      "rock"
+    ],
+    "harbor_docks": [
+      "ground",
+      "wall",
+      "water",
+      "railing"
+    ],
+    "city_gate": [
+      "ground",
+      "wall",
+      "rock"
+    ],
+    "town_square_sunset": [
+      "ground",
+      "wall"
+    ],
+    "noble_garden": [
+      "ground",
+      "wall"
+    ],
+    "town_walls": [
+      "ground",
+      "wall",
+      "ledge"
+    ],
+    "cathedral_steps": [
+      "ground",
+      "wall",
+      "stairs",
+      "rock",
+      "railing",
+      "pillar"
+    ],
+    "guild_hall_exterior": [
+      "ground",
+      "seat",
+      "wall",
+      "pillar"
+    ],
+    "slum_alley": [
+      "ground",
+      "wall"
+    ],
+    "training_grounds": [
+      "ground",
+      "wall"
+    ],
+    "parade_street": [
+      "ground",
+      "wall"
+    ],
+    "cemetery_town": [
+      "ground",
+      "wall"
+    ],
+    "tavern_interior": [
+      "ground",
+      "seat",
+      "table",
+      "wall"
+    ],
+    "tavern_backroom": [
+      "ground",
+      "seat",
+      "table",
+      "wall"
+    ],
+    "noble_hall": [
+      "ground",
+      "seat",
+      "table",
+      "wall",
+      "pillar"
+    ],
+    "library": [
+      "ground",
+      "seat",
+      "table",
+      "wall"
+    ],
+    "workshop": [
+      "ground",
+      "seat",
+      "table",
+      "wall"
+    ],
+    "throne_room_lit": [
+      "ground",
+      "seat",
+      "table",
+      "wall",
+      "pillar"
+    ],
+    "war_room": [
+      "ground",
+      "seat",
+      "table",
+      "wall"
+    ],
+    "alchemist_lab": [
+      "ground",
+      "seat",
+      "table",
+      "wall"
+    ],
+    "dungeon_cell": [
+      "ground",
+      "seat",
+      "table",
+      "wall",
+      "rock"
+    ],
+    "chapel_interior": [
+      "ground",
+      "seat",
+      "table",
+      "wall",
+      "pillar"
+    ],
+    "mage_study": [
+      "ground",
+      "seat",
+      "table",
+      "wall"
+    ],
+    "barracks": [
+      "ground",
+      "seat",
+      "table",
+      "bed",
+      "wall"
+    ],
+    "bathhouse": [
+      "ground",
+      "seat",
+      "table",
+      "wall",
+      "water"
+    ],
+    "throne_dark": [
+      "ground",
+      "seat",
+      "table",
+      "wall",
+      "rock",
+      "pillar"
+    ],
+    "forge": [
+      "ground",
+      "seat",
+      "table",
+      "wall"
+    ],
+    "forest_path": [
+      "ground",
+      "branch",
+      "rock"
+    ],
+    "deep_forest": [
+      "ground",
+      "branch",
+      "rock"
+    ],
+    "flower_field": [
+      "ground",
+      "rock"
+    ],
+    "mountain_pass": [
+      "ground",
+      "rock"
+    ],
+    "waterfall_pool": [
+      "ground",
+      "rock",
+      "water"
+    ],
+    "lakeside_shore": [
+      "ground",
+      "rock",
+      "water"
+    ],
+    "cliff_edge": [
+      "ground",
+      "rock",
+      "water",
+      "ledge"
+    ],
+    "ancient_tree": [
+      "ground",
+      "branch",
+      "rock"
+    ],
+    "river_crossing": [
+      "ground",
+      "stairs",
+      "branch",
+      "rock",
+      "water"
+    ],
+    "swamp": [
+      "ground",
+      "branch",
+      "rock",
+      "water"
+    ],
+    "bamboo_grove": [
+      "ground",
+      "branch",
+      "rock"
+    ],
+    "volcanic_valley": [
+      "ground",
+      "wall",
+      "rock"
+    ],
+    "night_forest": [
+      "ground",
+      "branch",
+      "rock"
+    ],
+    "glacier": [
+      "ground",
+      "wall",
+      "rock"
+    ],
+    "autumn_forest": [
+      "ground",
+      "branch",
+      "rock"
+    ],
+    "enchanted_forest": [
+      "ground",
+      "branch",
+      "rock"
+    ],
+    "crystal_cavern": [
+      "ground",
+      "rock"
+    ],
+    "ancient_ruins": [
+      "ground",
+      "stairs",
+      "rock",
+      "pillar"
+    ],
+    "floating_isles": [
+      "ground",
+      "rock"
+    ],
+    "spirit_realm": [
+      "ground",
+      "rock"
+    ],
+    "fey_meadow": [
+      "ground",
+      "rock"
+    ],
+    "shadow_plane": [
+      "ground",
+      "rock"
+    ],
+    "infernal_wastes": [
+      "ground",
+      "rock",
+      "pillar"
+    ],
+    "celestial_realm": [
+      "ground",
+      "rock"
+    ],
+    "void_between_worlds": [
+      "ground",
+      "rock"
+    ],
+    "time_ruins": [
+      "ground",
+      "rock",
+      "pillar"
+    ],
+    "dragon_lair": [
+      "ground",
+      "rock"
+    ],
+    "mushroom_forest": [
+      "ground",
+      "wall",
+      "branch",
+      "rock"
+    ],
+    "bone_field": [
+      "ground",
+      "rock"
+    ],
+    "astral_sea": [
+      "ground",
+      "rock",
+      "water"
+    ],
+    "elven_treetop_city": [
+      "ground",
+      "branch",
+      "rock",
+      "ledge",
+      "railing"
+    ],
+    "ancient_necropolis": [
+      "ground",
+      "rock"
+    ],
+    "dwarven_deep_forge": [
+      "ground",
+      "seat",
+      "table",
+      "rock"
+    ],
+    "snowfield": [
+      "ground",
+      "rock"
+    ],
+    "tundra": [
+      "ground",
+      "rock"
+    ],
+    "desert_dunes": [
+      "ground",
+      "rock"
+    ],
+    "volcanic_wasteland": [
+      "ground",
+      "rock"
+    ],
+    "storm_plains": [
+      "ground",
+      "rock"
+    ],
+    "salt_flat": [
+      "ground",
+      "rock"
+    ],
+    "frozen_tundra_ruins": [
+      "ground",
+      "rock",
+      "pillar"
+    ],
+    "jungle_dense": [
+      "ground",
+      "branch",
+      "rock",
+      "pillar"
+    ],
+    "badlands": [
+      "ground",
+      "rock"
+    ],
+    "bog_marshland": [
+      "ground",
+      "branch",
+      "rock",
+      "water"
+    ],
+    "stone_dungeon": [
+      "ground",
+      "wall",
+      "rock"
+    ],
+    "crypt": [
+      "ground",
+      "wall",
+      "rock",
+      "pillar"
+    ],
+    "cave": [
+      "ground",
+      "wall",
+      "rock"
+    ],
+    "underground_temple": [
+      "ground",
+      "wall",
+      "stairs",
+      "rock",
+      "pillar"
+    ],
+    "mine_shaft": [
+      "ground",
+      "wall",
+      "rock",
+      "water"
+    ],
+    "sewer_tunnel": [
+      "ground",
+      "wall",
+      "rock",
+      "water"
+    ],
+    "underground_lake": [
+      "ground",
+      "wall",
+      "rock",
+      "water"
+    ],
+    "catacombs": [
+      "ground",
+      "wall",
+      "rock",
+      "pillar"
+    ],
+    "giant_cave_chamber": [
+      "ground",
+      "wall",
+      "stairs",
+      "branch",
+      "rock",
+      "pillar"
+    ],
+    "obsidian_halls": [
+      "ground",
+      "seat",
+      "wall",
+      "rock",
+      "pillar"
+    ],
+    "ritual_chamber": [
+      "ground",
+      "pillar"
+    ],
+    "summoning_room": [
+      "ground",
+      "wall",
+      "pillar"
+    ],
+    "astral_observatory": [
+      "ground",
+      "pillar"
+    ],
+    "sacred_sanctum": [
+      "ground",
+      "pillar"
+    ],
+    "arcane_laboratory": [
+      "ground",
+      "seat",
+      "table",
+      "pillar"
+    ],
+    "ley_line_nexus": [
+      "ground",
+      "pillar"
+    ],
+    "necromantic_tower": [
+      "ground",
+      "stairs",
+      "ledge",
+      "pillar"
+    ],
+    "holy_shrine": [
+      "ground",
+      "pillar"
+    ],
+    "dark_altar": [
+      "ground",
+      "pillar"
+    ],
+    "arcane_forge": [
+      "ground",
+      "seat",
+      "table",
+      "pillar"
+    ],
+    "moonlit_stone_circle": [
+      "ground",
+      "rock",
+      "pillar"
+    ],
+    "ship_deck": [
+      "ground",
+      "water",
+      "railing"
+    ],
+    "captains_cabin": [
+      "ground",
+      "wall",
+      "water",
+      "railing"
+    ],
+    "stormy_coast": [
+      "ground",
+      "rock",
+      "water"
+    ],
+    "underwater_ruins": [
+      "ground",
+      "rock",
+      "water",
+      "pillar"
+    ],
+    "sea_cave": [
+      "ground",
+      "rock",
+      "water"
+    ],
+    "coral_reef": [
+      "ground",
+      "water"
+    ],
+    "ghost_ship": [
+      "ground",
+      "water",
+      "railing"
+    ],
+    "lighthouse": [
+      "ground",
+      "rock",
+      "water"
+    ],
+    "island_shore": [
+      "ground",
+      "branch",
+      "water"
+    ],
+    "frozen_sea": [
+      "ground",
+      "water"
+    ],
+    "throne_room": [
+      "ground",
+      "seat",
+      "wall",
+      "pillar"
+    ],
+    "dark_throne_room": [
+      "ground",
+      "seat",
+      "wall",
+      "rock",
+      "pillar"
+    ],
+    "gothic_hall": [
+      "ground",
+      "seat",
+      "wall",
+      "ledge",
+      "pillar"
+    ],
+    "ballroom": [
+      "ground",
+      "seat",
+      "wall",
+      "pillar"
+    ],
+    "council_chamber": [
+      "ground",
+      "seat",
+      "wall",
+      "pillar"
+    ],
+    "arena": [
+      "ground",
+      "seat",
+      "wall",
+      "pillar"
+    ],
+    "infernal_court": [
+      "ground",
+      "seat",
+      "wall",
+      "rock",
+      "pillar"
+    ],
+    "vampire_castle": [
+      "ground",
+      "seat",
+      "wall",
+      "stairs",
+      "pillar"
+    ],
+    "castle_dungeon_prison": [
+      "ground",
+      "seat",
+      "wall",
+      "rock",
+      "pillar"
+    ],
+    "torture_chamber": [
+      "ground",
+      "seat",
+      "wall",
+      "rock",
+      "pillar"
+    ],
+    "elven_audience_hall": [
+      "ground",
+      "seat",
+      "wall",
+      "pillar"
+    ],
+    "dwarven_throne_hall": [
+      "ground",
+      "seat",
+      "table",
+      "wall",
+      "rock",
+      "pillar"
+    ],
+    "pirate_flagship_deck": [
+      "ground",
+      "seat",
+      "wall",
+      "water",
+      "railing",
+      "pillar"
+    ],
+    "assassins_guildhall": [
+      "ground",
+      "seat",
+      "wall",
+      "pillar"
+    ],
+    "foggy_crossroads": [
+      "ground"
+    ],
+    "cliff_overlook": [
+      "ground",
+      "rock",
+      "ledge"
+    ],
+    "abandoned_battlefield": [
+      "ground"
+    ],
+    "campfire_night": [
+      "ground",
+      "branch"
+    ],
+    "dawn_horizon": [
+      "ground",
+      "seat",
+      "table"
+    ],
+    "city_rooftop_night": [
+      "ground",
+      "ledge"
+    ],
+    "rainy_street": [
+      "ground",
+      "rock"
+    ],
+    "epic_sunset": [
+      "ground"
+    ],
+    "snowy_ruins": [
+      "ground",
+      "rock",
+      "pillar"
+    ],
+    "cave_entrance": [
+      "ground",
+      "rock"
+    ],
+    "portal_nexus": [
+      "ground",
+      "water"
+    ],
+    "silhouette_skyline": [
+      "ground"
+    ],
+    "windswept_hilltop": [
+      "ground"
+    ],
+    "rain_soaked_battlefield": [
+      "ground"
+    ],
+    "last_light_mountain": [
+      "ground",
+      "rock"
+    ],
+    "candlelit_bedroom": [
+      "ground",
+      "seat",
+      "bed",
+      "wall"
+    ],
+    "bath_chamber": [
+      "ground",
+      "seat",
+      "water"
+    ],
+    "garden_gazebo": [
+      "ground",
+      "seat"
+    ],
+    "silk_tent_interior": [
+      "ground",
+      "seat",
+      "wall"
+    ],
+    "moonlit_balcony": [
+      "ground",
+      "seat",
+      "rock",
+      "ledge",
+      "railing"
+    ],
+    "hot_spring": [
+      "ground",
+      "seat",
+      "rock",
+      "water"
+    ],
+    "mirror_hall": [
+      "ground",
+      "seat",
+      "pillar"
+    ],
+    "secret_garden": [
+      "ground",
+      "seat",
+      "wall"
+    ],
+    "siege_castle_walls": [
+      "ground",
+      "wall"
+    ],
+    "active_battlefield": [
+      "ground"
+    ],
+    "hill_of_the_fallen": [
+      "ground"
+    ],
+    "forest_ambush": [
+      "ground",
+      "branch"
+    ],
+    "ruined_bridge_battle": [
+      "ground",
+      "rock",
+      "water",
+      "ledge",
+      "railing",
+      "pillar"
+    ],
+    "burning_village": [
+      "ground"
+    ],
+    "dragon_attack_ruins": [
+      "ground",
+      "pillar"
+    ],
+    "gladiator_arena": [
+      "ground",
+      "wall",
+      "rock"
+    ],
+    "outdoor_altar": [
+      "ground",
+      "wall",
+      "stairs",
+      "branch",
+      "rock",
+      "pillar"
+    ],
+    "ruined_temple_overgrown": [
+      "ground",
+      "wall",
+      "stairs",
+      "rock",
+      "pillar"
+    ],
+    "cathedral_interior": [
+      "ground",
+      "wall",
+      "stairs",
+      "pillar"
+    ],
+    "sunken_shrine": [
+      "ground",
+      "wall",
+      "stairs",
+      "water",
+      "pillar"
+    ],
+    "pilgrimage_road": [
+      "ground",
+      "wall",
+      "stairs",
+      "pillar"
+    ],
+    "oracle_cave": [
+      "ground",
+      "wall",
+      "stairs",
+      "rock",
+      "water",
+      "pillar"
+    ],
+    "floating_temple": [
+      "ground",
+      "wall",
+      "stairs",
+      "pillar"
+    ],
+    "bone_altar_battlefield": [
+      "ground",
+      "wall",
+      "stairs",
+      "pillar"
+    ],
+    "zen_garden": [
+      "ground",
+      "wall",
+      "stairs",
+      "rock",
+      "pillar"
+    ],
+    "ancient_obelisk_field": [
+      "ground",
+      "wall",
+      "stairs",
+      "pillar"
+    ],
+    "crossroads_day": [
+      "ground"
+    ],
+    "country_inn": [
+      "ground",
+      "seat",
+      "table"
+    ],
+    "mountain_road": [
+      "ground",
+      "rock"
+    ],
+    "forest_road_fog": [
+      "ground",
+      "branch"
+    ],
+    "old_stone_bridge": [
+      "ground",
+      "rock",
+      "water",
+      "ledge",
+      "railing"
+    ],
+    "caravan_rest": [
+      "ground"
+    ],
+    "coastal_cliffside_path": [
+      "ground",
+      "rock",
+      "water",
+      "ledge"
+    ],
+    "abandoned_waystation": [
+      "ground",
+      "wall"
+    ],
+    "bioluminescent_swamp": [
+      "ground",
+      "rock",
+      "water"
+    ],
+    "giant_mushroom_plains": [
+      "ground",
+      "wall",
+      "rock"
+    ],
+    "coral_forest_terrestrial": [
+      "ground",
+      "branch",
+      "rock"
+    ],
+    "salt_crystal_desert": [
+      "ground",
+      "rock"
+    ],
+    "volcanic_ashlands": [
+      "ground",
+      "branch",
+      "rock"
+    ],
+    "mangrove_labyrinth": [
+      "ground",
+      "branch",
+      "rock",
+      "water"
+    ],
+    "bone_valley": [
+      "ground",
+      "wall",
+      "rock"
+    ],
+    "tundra_bioluminescent": [
+      "ground",
+      "rock"
+    ],
+    "floating_rock_sea": [
+      "ground",
+      "rock",
+      "water"
+    ],
+    "carnivorous_plant_jungle": [
+      "ground",
+      "branch",
+      "rock"
+    ],
+    "deep_sea_trench": [
+      "ground",
+      "rock",
+      "water"
+    ],
+    "obsidian_plains": [
+      "ground",
+      "rock"
+    ],
+    "red_dust_mesa": [
+      "ground",
+      "rock"
+    ],
+    "aurora_glacier_cave": [
+      "ground",
+      "rock"
+    ],
+    "savanna_baobab": [
+      "ground",
+      "branch",
+      "rock"
+    ],
+    "river_delta": [
+      "ground",
+      "branch",
+      "rock",
+      "water"
+    ],
+    "mangrove_coast": [
+      "ground",
+      "branch",
+      "rock",
+      "water"
+    ],
+    "chalk_cliffs": [
+      "ground",
+      "branch",
+      "rock",
+      "water",
+      "ledge"
+    ],
+    "rice_terrace": [
+      "ground",
+      "stairs",
+      "branch",
+      "rock",
+      "ledge",
+      "railing"
+    ],
+    "geothermal_field": [
+      "ground",
+      "branch",
+      "rock"
+    ],
+    "estuary_fog": [
+      "ground",
+      "branch",
+      "rock",
+      "water"
+    ],
+    "mesa_plateau": [
+      "ground",
+      "branch",
+      "rock"
+    ],
+    "kelp_forest_underwater": [
+      "ground",
+      "branch",
+      "rock",
+      "water"
+    ],
+    "peat_bog_ancient": [
+      "ground",
+      "branch",
+      "rock",
+      "water"
+    ],
+    "white_paper_bg": [],
+    "black_ink_bg": [],
+    "vector_gradient_purple": [],
+    "vector_gradient_blue": [],
+    "vector_gradient_warm": [],
+    "halftone_bg": [],
+    "crosshatch_bg": [],
+    "watercolor_wash": [],
+    "monochrome_sepia": [],
+    "comic_panel_bg": [],
+    "blueprint_bg": [],
+    "neon_noir_flat": [],
+    "pure_black": [],
+    "black_particles": [],
+    "black_light_rays": [],
+    "black_arcane_sparks": [],
+    "black_ember_glow": [],
+    "black_holy_light": [],
+    "black_mist_tendrils": [],
+    "black_bubbles": [],
+    "black_aurora": [],
+    "black_infernal_smoke": [],
+    "black_starfield": [],
+    "black_shadow_wisps": [],
+    "black_crystal_shards": [],
+    "black_petals": []
+  }
+}

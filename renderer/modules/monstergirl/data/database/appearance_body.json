@@ -1,0 +1,265 @@
+{
+  "schema": "acidfw.arcaneforge.appearance_body.v2",
+  "generated_for": "ACID Framework - Arcane Forge",
+  "version": "3.1.0",
+  "appearance_body": {
+    "height": [
+      "very_short",
+      "short",
+      "towering"
+    ],
+    "build": [
+      "petite",
+      "toned",
+      "graceful",
+      "curvy",
+      "plush",
+      "muscular"
+    ],
+    "body_proportions": [
+      "long_legs",
+      "very_long_legs",
+      "short_legs",
+      "long_torso",
+      "broad_shoulders",
+      "very_broad_shoulders",
+      "narrow_waist",
+      "wide_hips",
+      "very_wide_hips",
+      "straight_figure",
+      "top_heavy",
+      "bottom_heavy",
+      "hourglass_figure",
+      "thick_limbs",
+      "slender_limbs"
+    ],
+    "chest_sizes": [
+      "very_small",
+      "small",
+      "heavy_bust",
+      "massive_bust"
+    ],
+    "waist_types": [
+      "narrow_waist",
+      "very_narrow_waist"
+    ],
+    "hip_types": [
+      "wide_hips",
+      "very_wide_hips"
+    ],
+    "shoulder_types": [
+      "broad_shoulders",
+      "very_broad_shoulders"
+    ],
+    "back_types": [
+      "slim_back",
+      "toned_back",
+      "athletic_back",
+      "broad_back",
+      "muscular_back",
+      "scarred_back",
+      "delicate_back",
+      "straight_back"
+    ],
+    "arm_types": [
+      "muscular_arms",
+      "long_arms"
+    ],
+    "hand_types": [
+      "small_hands",
+      "long_fingers",
+      "clawed_hands"
+    ],
+    "leg_types": [
+      "slender_legs",
+      "thin_legs",
+      "toned_legs",
+      "athletic_legs",
+      "muscular_legs",
+      "powerful_legs",
+      "soft_legs",
+      "scarred_legs",
+      "freckled_legs",
+      "long_legs",
+      "very_long_legs",
+      "short_legs",
+      "thick_thighs",
+      "slim_thighs"
+    ],
+    "thigh_types": [
+      "slim_thighs",
+      "soft_thighs",
+      "toned_thighs",
+      "athletic_thighs",
+      "thick_thighs",
+      "powerful_thighs",
+      "scarred_thighs",
+      "freckled_thighs"
+    ],
+    "foot_types": [
+      "small_feet",
+      "delicate_feet",
+      "barefoot_feet",
+      "rough_feet",
+      "scarred_feet",
+      "calloused_feet",
+      "elegant_feet",
+      "strong_feet"
+    ],
+    "neck_types": [
+      "long_neck",
+      "thick_neck"
+    ],
+    "stomach_types": [
+      "flat_stomach",
+      "soft_stomach",
+      "toned_stomach",
+      "defined_abs",
+      "light_abs",
+      "muscular_abs",
+      "scarred_stomach"
+    ],
+    "overall_silhouette": [
+      "delicate_silhouette",
+      "balanced_silhouette",
+      "graceful_silhouette",
+      "heroic_silhouette",
+      "athletic_silhouette",
+      "sensual_silhouette",
+      "imposing_silhouette",
+      "compact_silhouette",
+      "elongated_silhouette",
+      "powerful_silhouette"
+    ],
+    "symmetry": [
+      "rough_asymmetry"
+    ],
+    "body_hair": [
+      "minimal_body_hair",
+      "light_body_hair",
+      "soft_body_hair",
+      "visible_body_hair",
+      "thick_body_hair",
+      "chest_hair_heavy"
+    ],
+    "race_sensitive_body_features": [
+      "(equine lower body:1.4), four horse legs",
+      "(fish tail lower body:1.4), mermaid tail",
+      "bird legs, talon feet",
+      "bark_textured_limbs"
+    ],
+    "tails": [
+      "tail",
+      "cat tail",
+      "fox tail",
+      "wolf tail",
+      "dog tail",
+      "dragon tail",
+      "demon tail",
+      "horse tail",
+      "cow tail",
+      "rabbit tail",
+      "bunny tail",
+      "mouse tail",
+      "fish tail",
+      "shark tail",
+      "snake tail",
+      "tiger tail",
+      "raccoon tail",
+      "tanuki tail",
+      "lion tail",
+      "scorpion tail",
+      "multiple tails",
+      "tail fin",
+      "black tail",
+      "white tail",
+      "tail ornament",
+      "tail raised"
+    ],
+    "wings": [
+      "wings",
+      "feathered wings",
+      "bat wings",
+      "demon wings",
+      "angel wings",
+      "dragon wings",
+      "insect wings",
+      "butterfly wings",
+      "fairy wings",
+      "bird wings",
+      "ice wings",
+      "multiple wings",
+      "single wing",
+      "asymmetrical wings",
+      "low wings",
+      "head wings",
+      "hip wings",
+      "detached wings",
+      "black wings",
+      "white wings",
+      "red wings",
+      "winged arms"
+    ],
+    "limbs": [
+      "claws",
+      "talons",
+      "animal hands",
+      "animal feet",
+      "hooves",
+      "webbed hands",
+      "webbed feet",
+      "extra arms",
+      "extra legs",
+      "tentacles",
+      "monster girl",
+      "taur",
+      "centaur",
+      "lamia",
+      "mermaid",
+      "harpy",
+      "arachne"
+    ],
+    "nonhuman_morphology": [
+      "monster girl",
+      "monster",
+      "taur",
+      "lamia",
+      "centaur",
+      "mermaid",
+      "harpy",
+      "arachne",
+      "slime girl",
+      "plant girl",
+      "insect girl",
+      "spider girl",
+      "dragon girl",
+      "lizard girl",
+      "cat girl",
+      "fox girl",
+      "wolf girl",
+      "cow girl",
+      "shark girl",
+      "jellyfish girl",
+      "moth girl",
+      "bee girl",
+      "snake girl",
+      "bird girl",
+      "fish girl",
+      "demon girl",
+      "angel",
+      "furry female",
+      "body horror",
+      "eldritch abomination"
+    ],
+    "size": [
+      "minigirl",
+      "giant",
+      "giantess",
+      "petite",
+      "shortstack",
+      "tall female",
+      "huge breasts"
+    ]
+  },
+  "notes": "Dead sections removed: Danbooru has no vocabulary for them. Every remaining tag renders."
+}

@@ -1,0 +1,208 @@
+{
+  "schema": "acidfw.arcaneforge.appearance_hair.v2",
+  "generated_for": "ACID Framework - Arcane Forge",
+  "version": "3.1.0",
+  "appearance_hair": {
+    "hair_lengths": [
+      "bald",
+      "very_short",
+      "short"
+    ],
+    "hair_texture_base": [
+      "pin_straight_hair",
+      "straight_hair",
+      "soft_straight_hair",
+      "slightly_wavy_hair",
+      "wavy_hair",
+      "loose_curly_hair",
+      "curly_hair",
+      "tight_curly_hair",
+      "messy_hair",
+      "feathered_hair"
+    ],
+    "hair_styles_short": [
+      "pixie_cut",
+      "soft_pixie_cut",
+      "textured_pixie_cut",
+      "undercut",
+      "side_shave",
+      "double_side_shave",
+      "mohawk",
+      "slicked_back_short_hair"
+    ],
+    "hair_styles_medium": [
+      "medium_straight_hair",
+      "medium_wavy_hair",
+      "medium_curly_hair",
+      "medium_layered_hair",
+      "wolf_cut",
+      "messy_medium_hair",
+      "sleek_medium_hair",
+      "side_swept_medium_hair",
+      "medium_feathered_hair",
+      "shoulder_length_curls",
+      "medium_hime_cut"
+    ],
+    "hair_styles_long": [
+      "long_straight_hair",
+      "long_wavy_hair",
+      "long_curly_hair",
+      "very_long_straight_hair",
+      "very_long_wavy_hair",
+      "very_long_curly_hair",
+      "long_layered_hair",
+      "long_feathered_hair",
+      "long_hime_cut",
+      "flowing_long_hair"
+    ],
+    "hair_styles_updos": [
+      "double_bun",
+      "loose_updo",
+      "elegant_updo",
+      "formal_updo",
+      "braided_updo",
+      "twisted_updo",
+      "royal_updo",
+      "warrior_updo",
+      "half_updo",
+      "crown_updo",
+      "ornate_updo"
+    ],
+    "hair_styles_tails": [
+      "ponytail",
+      "high_ponytail",
+      "low_ponytail",
+      "side_ponytail",
+      "long_ponytail",
+      "braided_ponytail",
+      "curly_ponytail",
+      "high_twin_tails",
+      "low_twin_tails",
+      "drill_twintails",
+      "loose_twin_tails",
+      "warrior_tail",
+      "ribbon_tied_ponytail"
+    ],
+    "hair_styles_braids": [
+      "single_braid",
+      "long_single_braid",
+      "short_braid",
+      "side_braid",
+      "loose_side_braid",
+      "tight_side_braid",
+      "crown_braid",
+      "halo_braid",
+      "rope_braid",
+      "fishbone_braid",
+      "thick_braid"
+    ],
+    "hair_styles_bangs": [
+      "blunt_bangs",
+      "wispy_bangs",
+      "side_bangs",
+      "short_bangs",
+      "long_bangs",
+      "parted_bangs",
+      "asymmetrical_bangs"
+    ],
+    "hair_parting": [
+      "deep_side_part"
+    ],
+    "hairline": [
+      "soft_hairline",
+      "straight_hairline",
+      "rounded_hairline",
+      "uneven_hairline",
+      "high_hairline",
+      "low_hairline"
+    ],
+    "strands_and_flyaways": [
+      "clean_hairline"
+    ],
+    "hair_finish": [
+      "healthy_shine",
+      "wet_hair"
+    ],
+    "hair_colors_natural": [
+      "black",
+      "brown",
+      "blonde",
+      "red",
+      "orange",
+      "grey",
+      "white"
+    ],
+    "hair_colors_fantasy": [
+      "pink",
+      "purple",
+      "blue",
+      "green",
+      "aqua",
+      "multicolored",
+      "streaked"
+    ],
+    "hair_color_patterns": [
+      "two_tone_split",
+      "money_piece_highlights",
+      "soft_highlights",
+      "heavy_highlights",
+      "streaked_hair"
+    ],
+    "special_hair_materials": [
+      "vine hair, trailing vines"
+    ],
+    "facial_hair_styles": [
+      "light_stubble",
+      "heavy_stubble",
+      "short_beard",
+      "trimmed_beard",
+      "full_beard",
+      "goatee",
+      "chin_beard",
+      "sideburns",
+      "forked_beard",
+      "pointed_beard",
+      "braided_beard",
+      "wild_beard",
+      "warrior_beard",
+      "royal_beard",
+      "scruffy_beard",
+      "neatly_trimmed_beard"
+    ],
+    "facial_hair_texture": [
+      "soft_facial_hair",
+      "coarse_facial_hair",
+      "thick_facial_hair",
+      "patchy_facial_hair",
+      "well_groomed_facial_hair",
+      "wild_facial_hair"
+    ],
+    "nonhuman_hair": [
+      "tentacle hair",
+      "living hair",
+      "flaming hair",
+      "glowing hair",
+      "wet hair",
+      "floating hair",
+      "very long hair",
+      "absurdly long hair",
+      "bald",
+      "feathered hair"
+    ],
+    "hair_colors_exotic": [
+      "green hair",
+      "blue hair",
+      "purple hair",
+      "pink hair",
+      "aqua hair",
+      "multicolored hair",
+      "gradient hair",
+      "streaked hair",
+      "two-tone hair",
+      "rainbow hair",
+      "colored inner hair",
+      "split-color hair"
+    ]
+  },
+  "notes": "Dead sections removed: Danbooru has no vocabulary for them. Every remaining tag renders."
+}

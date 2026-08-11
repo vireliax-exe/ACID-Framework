@@ -1,0 +1,552 @@
+{
+  "schema": "acidfw.arcaneforge.appearance_surface.v2",
+  "generated_for": "ACID Framework - Arcane Forge",
+  "version": "3.1.0",
+  "appearance_surface": {
+    "skin": {
+      "skin_colors_humanlike": [
+        "pale skin",
+        "warm pale skin",
+        "cool pale skin",
+        "deep pale skin",
+        "bright pale skin",
+        "soft pale skin",
+        "ashen pale skin",
+        "olive pale skin",
+        "bronze pale skin",
+        "ruddy pale skin",
+        "ivory pale skin",
+        "white skin",
+        "warm white skin",
+        "cool white skin",
+        "deep white skin",
+        "bright white skin",
+        "soft white skin",
+        "ashen white skin",
+        "olive white skin",
+        "bronze white skin",
+        "ruddy white skin",
+        "ivory white skin",
+        "dark skin",
+        "warm dark skin",
+        "cool dark skin",
+        "deep dark skin",
+        "bright dark skin",
+        "soft dark skin",
+        "ashen dark skin",
+        "olive dark skin",
+        "bronze dark skin",
+        "ruddy dark skin",
+        "ivory dark skin",
+        "very dark skin",
+        "warm very dark skin",
+        "cool very dark skin",
+        "deep very dark skin",
+        "bright very dark skin",
+        "soft very dark skin",
+        "ashen very dark skin",
+        "olive very dark skin",
+        "bronze very dark skin",
+        "ruddy very dark skin",
+        "ivory very dark skin",
+        "black skin",
+        "warm black skin",
+        "cool black skin",
+        "deep black skin",
+        "bright black skin",
+        "soft black skin",
+        "ashen black skin",
+        "olive black skin",
+        "bronze black skin",
+        "ruddy black skin",
+        "ivory black skin"
+      ],
+      "skin_colors_fantasy": [
+        "green skin",
+        "deep green skin",
+        "bright green skin",
+        "soft green skin",
+        "ashen green skin",
+        "mossy green skin",
+        "ember green skin",
+        "frost green skin",
+        "dusky green skin",
+        "blue skin",
+        "deep blue skin",
+        "bright blue skin",
+        "soft blue skin",
+        "ashen blue skin",
+        "mossy blue skin",
+        "ember blue skin",
+        "frost blue skin",
+        "dusky blue skin",
+        "purple skin",
+        "deep purple skin",
+        "bright purple skin",
+        "soft purple skin",
+        "ashen purple skin",
+        "mossy purple skin",
+        "ember purple skin",
+        "frost purple skin",
+        "dusky purple skin",
+        "grey skin",
+        "deep grey skin",
+        "bright grey skin",
+        "soft grey skin",
+        "ashen grey skin",
+        "mossy grey skin",
+        "ember grey skin",
+        "frost grey skin",
+        "dusky grey skin",
+        "red skin",
+        "deep red skin",
+        "bright red skin",
+        "soft red skin",
+        "ashen red skin",
+        "mossy red skin",
+        "ember red skin",
+        "frost red skin",
+        "dusky red skin",
+        "pink skin",
+        "deep pink skin",
+        "bright pink skin",
+        "soft pink skin",
+        "ashen pink skin",
+        "mossy pink skin",
+        "ember pink skin",
+        "frost pink skin",
+        "dusky pink skin",
+        "yellow skin",
+        "deep yellow skin",
+        "bright yellow skin",
+        "soft yellow skin",
+        "ashen yellow skin",
+        "mossy yellow skin",
+        "ember yellow skin",
+        "frost yellow skin",
+        "dusky yellow skin",
+        "orange skin",
+        "deep orange skin",
+        "bright orange skin",
+        "soft orange skin",
+        "ashen orange skin",
+        "mossy orange skin",
+        "ember orange skin",
+        "frost orange skin",
+        "dusky orange skin"
+      ],
+      "skin_textures": [
+        "animal print",
+        "bandages",
+        "body markings",
+        "burn scar",
+        "dirty",
+        "feathers",
+        "freckles",
+        "glowing",
+        "leaf",
+        "moss",
+        "petals",
+        "scar",
+        "shiny skin",
+        "sparkle",
+        "tanlines",
+        "veins",
+        "vines",
+        "wet"
+      ],
+      "skin_translucency": [
+        "soft_translucent_skin",
+        "light_translucent_skin",
+        "glassy_translucent_skin"
+      ],
+      "skin_colors_nonhuman": [
+        "black scales",
+        "green scales",
+        "red scales",
+        "blue scales",
+        "brown scales",
+        "white scales",
+        "grey scales",
+        "olive scales",
+        "teal scales",
+        "bronze scales",
+        "pale scales",
+        "black body fur",
+        "brown body fur",
+        "dark brown body fur",
+        "golden body fur",
+        "grey body fur",
+        "pale body fur",
+        "white body fur",
+        "mottled body fur",
+        "dark body fur",
+        "scales",
+        "body fur",
+        "feathers",
+        "colored skin",
+        "multicolored skin"
+      ]
+    },
+    "freckles_and_complexion": {
+      "freckle_types": [
+        "light_freckles",
+        "medium_freckles",
+        "heavy_freckles",
+        "nose_freckles",
+        "cheek_freckles",
+        "shoulder_freckles",
+        "sun_freckles",
+        "scattered_freckles",
+        "dense_freckles",
+        "faint_gold_freckles",
+        "fantasy_freckles"
+      ],
+      "blush_types": [
+        "soft_blush",
+        "cheek_blush",
+        "nose_blush",
+        "intense_blush",
+        "cold_blush",
+        "embarrassed_blush"
+      ],
+      "complexion_details": [
+        "faint_smile_lines"
+      ]
+    },
+    "surface_features": {
+      "surface_features": [
+        "subtle_body_hair",
+        "visible_body_hair",
+        "goosebumps",
+        "water_droplets",
+        "ash_dust",
+        "radiant_particles",
+        "glitter_dust",
+        "snow_dust",
+        "pollen_dust",
+        "light_smoke_smudge",
+        "sand_dust"
+      ],
+      "body_hair_distribution": [
+        "light_arm_hair",
+        "light_leg_hair",
+        "light_chest_hair",
+        "visible_chest_hair",
+        "thick_chest_hair",
+        "happy_trail",
+        "soft_back_hair"
+      ],
+      "moisture_details": [
+        "condensation_droplets"
+      ]
+    },
+    "natural_markings": {
+      "beauty_marks": [
+        "beauty_mark_cheek",
+        "beauty_mark_collarbone"
+      ],
+      "birthmarks": [
+        "birthmark_small",
+        "birthmark_cheek"
+      ],
+      "pigmentation": [
+        "sun_spots"
+      ]
+    },
+    "fantasy_markings": {
+      "fantasy_markings": [
+        "arcane_markings",
+        "infernal_markings",
+        "radiant_markings",
+        "vine_markings",
+        "feline_spots",
+        "tribal_markings",
+        "glowing_runes",
+        "corruption_veins",
+        "burning_runes"
+      ],
+      "face_markings": [
+        "forehead_mark",
+        "under_eye_markings",
+        "mask_like_markings",
+        "asymmetrical_face_markings",
+        "jawline_markings"
+      ],
+      "body_markings": [
+        "shoulder_markings",
+        "collarbone_markings",
+        "arm_markings",
+        "hand_markings",
+        "back_markings",
+        "waist_markings",
+        "thigh_markings",
+        "leg_markings",
+        "sternum_markings",
+        "rib_markings",
+        "spine_markings",
+        "hip_markings",
+        "ankle_markings",
+        "full_body_markings"
+      ],
+      "marking_density": [
+        "faint_markings",
+        "subtle_markings",
+        "defined_markings",
+        "heavy_markings",
+        "dense_markings"
+      ]
+    },
+    "scars": {
+      "face_scars": [
+        "small_scar_cheek",
+        "nose_bridge_scar",
+        "split_lip_scar",
+        "chin_scar",
+        "forehead_scar",
+        "crossface_scar",
+        "eyebrow_scar",
+        "jawline_scar",
+        "temple_scar",
+        "old_face_scar"
+      ],
+      "body_scars": [
+        "small_arm_scar",
+        "small_leg_scar",
+        "shoulder_scar",
+        "chest_scar",
+        "abdomen_scar",
+        "back_scar",
+        "thigh_scar",
+        "whip_marks",
+        "stab_scar",
+        "healed_surgical_scar",
+        "spine_scar"
+      ],
+      "scar_styles": [
+        "fine_scar",
+        "faded_scar",
+        "fresh_scar",
+        "raised_scar",
+        "ragged_scar",
+        "clean_cut_scar",
+        "jagged_scar",
+        "burnt_scar",
+        "old_white_scar",
+        "stitched_scar"
+      ],
+      "scar_density": [
+        "single_scar"
+      ]
+    },
+    "tattoos": {
+      "tattoo_styles": [
+        "fine_line_tattoo",
+        "tribal_tattoo",
+        "arcane_tattoo",
+        "ritual_tattoo",
+        "military_tattoo",
+        "noble_tattoo",
+        "religious_tattoo",
+        "beast_tattoo",
+        "vine_tattoo",
+        "floral_tattoo",
+        "celestial_tattoo",
+        "infernal_tattoo",
+        "geometric_tattoo",
+        "runic_tattoo",
+        "ornamental_tattoo",
+        "blackwork_tattoo",
+        "sigil_tattoo",
+        "protective_ward_tattoo",
+        "sacred_text_tattoo",
+        "map_like_tattoo",
+        "constellation_tattoo",
+        "oceanic_tattoo",
+        "thorn_tattoo"
+      ],
+      "tattoo_placement": [
+        "face_tattoo_small",
+        "temple_tattoo",
+        "neck_tattoo",
+        "collarbone_tattoo",
+        "shoulder_tattoo",
+        "upper_arm_tattoo",
+        "full_sleeve_tattoo",
+        "forearm_tattoo",
+        "hand_tattoo",
+        "finger_tattoo",
+        "chest_tattoo",
+        "sternum_tattoo",
+        "side_torso_tattoo",
+        "back_tattoo",
+        "lower_back_tattoo",
+        "spine_tattoo",
+        "hip_tattoo",
+        "thigh_tattoo",
+        "leg_tattoo",
+        "ankle_tattoo",
+        "full_body_tattoo"
+      ],
+      "tattoo_intensity": [
+        "faint_tattoo",
+        "subtle_tattoo",
+        "defined_tattoo",
+        "heavy_tattoo",
+        "glowing_tattoo"
+      ],
+      "tattoo_age": [
+        "fresh_tattoo",
+        "recent_tattoo",
+        "settled_tattoo",
+        "aged_tattoo",
+        "faded_tattoo"
+      ]
+    },
+    "grime_and_damage": {
+      "dirt_levels": [
+        "light_dirt",
+        "heavy_dirt",
+        "road_dust",
+        "field_dirt"
+      ],
+      "blood_levels": [
+        "heavy_blood_splatter",
+        "dried_blood"
+      ],
+      "ash_and_soot": [
+        "heavy_soot"
+      ],
+      "wear_signs": [
+        "fresh_scratches",
+        "old_scratches",
+        "bruise_heavy",
+        "weather_cracked_skin"
+      ]
+    },
+    "special_surface_details": {
+      "veins": [
+        "subtle_visible_veins",
+        "glowing_veins_gold",
+        "corruption_veins_dark"
+      ],
+      "cracks": [
+        "glowing_cracks"
+      ],
+      "plant_growth": [
+        "vine_wrapped_limbs",
+        "branch_growth_small",
+        "petals_at_collarbone",
+        "fern_growth_small"
+      ],
+      "scales_and_fur": [
+        "scale_patches_legs",
+        "soft_fur_patches_legs",
+        "full_forearm_scales",
+        "subtle_spine_scales"
+      ],
+      "particles_and_aura_traces": [
+        "soft_light_particles",
+        "ember_particles",
+        "arcane_sparks"
+      ]
+    },
+    "nonhuman_extensions": {
+      "horn_surface_states": [
+        "smooth_horns",
+        "ridged_horns",
+        "weathered_horns",
+        "cracked_horns",
+        "polished_horns",
+        "scarred_horns",
+        "gold_tipped_horns",
+        "burned_horns"
+      ],
+      "wing_surface_states": [
+        "clean_feathers",
+        "ruffled_feathers",
+        "scarred_wings",
+        "charred_feathers",
+        "frosted_wings",
+        "dusty_feathers"
+      ]
+    },
+    "nonhuman_surfaces": {
+      "scales": [
+        "scales",
+        "black scales",
+        "green scales",
+        "red scales",
+        "blue scales",
+        "brown scales",
+        "white scales",
+        "gold scales",
+        "purple scales",
+        "dragon girl",
+        "lizard girl"
+      ],
+      "fur": [
+        "body fur",
+        "furry female",
+        "animal print",
+        "fur collar"
+      ],
+      "chitin": [
+        "carapace",
+        "insect girl",
+        "arthropod girl",
+        "spider girl",
+        "bee girl",
+        "moth girl"
+      ],
+      "slime": [
+        "slime girl",
+        "transparent",
+        "wet",
+        "dripping"
+      ],
+      "plant": [
+        "plant girl",
+        "vines",
+        "leaf",
+        "flower",
+        "moss",
+        "branch"
+      ],
+      "mineral": [
+        "crystal",
+        "gem",
+        "ice",
+        "robot girl",
+        "android"
+      ],
+      "undead": [
+        "zombie",
+        "skeleton",
+        "mummy",
+        "bandages",
+        "rotting",
+        "stitches",
+        "cracked skin"
+      ]
+    },
+    "nonhuman_skin_colors": [
+      "colored skin",
+      "multicolored skin",
+      "green skin",
+      "blue skin",
+      "purple skin",
+      "red skin",
+      "grey skin",
+      "black skin",
+      "white skin",
+      "pink skin",
+      "yellow skin",
+      "orange skin",
+      "very dark skin",
+      "pale skin",
+      "dark skin"
+    ]
+  },
+  "notes": "Dead sections removed: Danbooru has no vocabulary for them. Every remaining tag renders."
+}

@@ -1,6 +1,6 @@
 {
   "schema": "acidfw.shared.actions.v1",
-  "version": "3.3.0",
+  "version": "3.4.0",
   "generated_for": "ACID Framework - Arcane Forge / Character Builder / Monster Girl",
   "notes": "Librairie unifiee poses/actions. REGLE D'EDITION : une entree qui prend tous les 'defaults' de sa famille s'ecrit comme une simple string. Une entree qui differe s'ecrit comme un objet portant UNIQUEMENT ses surcharges. tech_tier null = hors axe technologique, passe quel que soit le mode de coherence (a distinguer de la valeur 50). anchors '*' = compatible avec toutes les ancres.",
   "source": {
@@ -1738,6 +1738,12 @@
           "weight": 1.0,
           "rating": "extreme",
           "level": "surface"
+        },
+        {
+          "tag": "absorption",
+          "weight": 0.5,
+          "rating": "extreme",
+          "level": "fatal"
         }
       ],
       "note": "Body damage. level: surface (any act) / limb (blocks the affected limb) / fatal (passive activities only). blocks: slots made unusable."
@@ -3971,6 +3977,41 @@
             "all fours",
             "kneeling"
           ]
+        },
+        {
+          "tag": "interspecies",
+          "weight": 2.0,
+          "rating": "nsfw"
+        },
+        {
+          "tag": "size difference",
+          "weight": 2.0,
+          "rating": "ecchi"
+        },
+        {
+          "tag": "egg laying",
+          "weight": 1.5,
+          "rating": "extreme"
+        },
+        {
+          "tag": "tentacles under clothes",
+          "weight": 1.5,
+          "rating": "nsfw"
+        },
+        {
+          "tag": "cloaca",
+          "weight": 1.0,
+          "rating": "extreme"
+        },
+        {
+          "tag": "tail insertion",
+          "weight": 1.0,
+          "rating": "extreme"
+        },
+        {
+          "tag": "tail pussy",
+          "weight": 0.5,
+          "rating": "extreme"
         }
       ]
     },
@@ -9570,6 +9611,27 @@
           "mood": [
             "weary"
           ]
+        },
+        {
+          "tag": "mind control",
+          "weight": 2.0,
+          "mood": [
+            "distressed",
+            "seductive"
+          ],
+          "occupies": [
+            "eyes"
+          ]
+        },
+        {
+          "tag": "possession",
+          "weight": 1.5,
+          "mood": [
+            "distressed"
+          ],
+          "occupies": [
+            "eyes"
+          ]
         }
       ],
       "note": "occupies: face slots taken (eyes/mouth/smile/brows). Empty = stackable. mood: compatible emotional registers."
@@ -9881,6 +9943,14 @@
           "tag": "headshot (composition)",
           "weight": 2.0,
           "escape": true
+        },
+        {
+          "tag": "x-ray",
+          "weight": 2.0
+        },
+        {
+          "tag": "cross-section",
+          "weight": 2.0
         }
       ],
       "note": "What the frame shows and where it cuts."
@@ -19430,6 +19500,14 @@
           "uses": [
             "one_arm"
           ]
+        },
+        {
+          "tag": "suction cups",
+          "weight": 1.5
+        },
+        {
+          "tag": "monster",
+          "weight": 2.0
         }
       ],
       "note": "Object interactions. prop: object category (matches requires_prop in scenes.json). uses: body slots."
@@ -20017,6 +20095,23 @@
           "mood": [
             "joyful",
             "seductive"
+          ]
+        },
+        {
+          "tag": "corruption",
+          "weight": 2.0,
+          "kind": "ambient",
+          "mood": [
+            "distressed",
+            "seductive"
+          ]
+        },
+        {
+          "tag": "transformation",
+          "weight": 2.0,
+          "kind": "ambient",
+          "mood": [
+            "distressed"
           ]
         }
       ]

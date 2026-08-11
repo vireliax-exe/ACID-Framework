@@ -1208,6 +1208,17 @@ function generateFashionOutfit(suggestivity) {
   const slotDefs    = rules?.slot_framework?.slots || {};
   const incomp      = rules?.incompatibility_rules || [];
   const synergies   = rules?.synergy_rules || [];
+  const coverage    = rules?.coverage_logic || {};
+  const layering    = rules?.layering_rules || {};
+
+  /* Regles d'ouverture : chacune se declenche au-dela d'un seuil et
+     autorise une liberte supplementaire. Sans elles on passe brutalement
+     d'une tenue complete a un emplacement vide, sans etape intermediaire. */
+  const opening = new Set(
+    (rules?.explicitness_opening_rules || [])
+      .filter(o => suggestivity >= (o.if_explicitness_min ?? 0))
+      .map(o => o.rule_id)
+  );
   const classBias   = rules?.class_influence_rules?.[classId] || {};
   const alignVal    = state.ui.alignmentValue || 0;
   const alignKey    = alignVal > 30 ? "paragon" : alignVal < -30 ? "hellbound" : "neutral";
@@ -1215,14 +1226,15 @@ function generateFashionOutfit(suggestivity) {
 
   // Slot processing order (primary first, then secondary, then tertiary)
   const SLOT_ORDER = [
-    "chest", "legs",                                    // primary
-    "torso", "hips", "feet",                            // secondary
+    "chest", "legs",                                     // primary
+    "torso", "hips", "waist", "feet",                    // secondary
     "head", "face", "neck", "shoulders",                 // tertiary
-    "arms", "hands", "back", "accessories"              // tertiary
+    "arms", "hands", "back", "accessories"               // tertiary
   ];
 
   const chosen = {};   // slot → piece object
   const chosenIds = new Set();
+  const lastLayerBySlot = {};   // pour l'ordre des couches
 
   for (const slot of SLOT_ORDER) {
     const slotPieces = pieces[slot] || [];
@@ -1233,8 +1245,15 @@ function generateFashionOutfit(suggestivity) {
     const fillProb    = fillProbs[profile] ?? (slotDef.default_fill_probability ?? 0.5);
     const canBeEmpty  = slotDef.can_be_empty !== false;
 
-    // Roll to see if this slot is filled
-    if (canBeEmpty && Math.random() > fillProb) {
+    /* Regles d'ouverture : au-dela de certains seuils, un emplacement
+       primaire peut rester vide sans qu'on cherche a le remplacer. */
+    let mayBeEmpty = canBeEmpty;
+    if (slot === "chest" && opening.has("allow_chest_empty")) mayBeEmpty = true;
+    if (slot === "legs"  && opening.has("allow_legs_empty"))  mayBeEmpty = true;
+    if (slot === "hips"  && opening.has("allow_hips_empty_as_final")) mayBeEmpty = true;
+    if (opening.has("allow_fully_minimal_sets")) mayBeEmpty = true;
+
+    if (mayBeEmpty && Math.random() > fillProb) {
       chosen[slot] = null;
       continue;
     }
@@ -1273,6 +1292,33 @@ function generateFashionOutfit(suggestivity) {
       if (alignBias.boost_piece_ids?.includes(piece.id)) w *= 1.8;
       if (alignBias.boost_style_tags?.some(t => piece.tags?.includes(t))) w *= 1.4;
 
+      /* Un sous-vetement ne devient une couche visible qu'a partir d'un
+         certain seuil : en dessous il reste sous les vetements. */
+      if (piece.layer === "underwear") {
+        w *= opening.has("allow_underwear_visible") ? 1.4 : 0.15;
+      }
+
+      /* Armure fragmentee : au-dela du seuil, une piece lourde peut
+         cotoyer une piece tres exposante ailleurs. */
+      if ((piece.layer || "").startsWith("armor") &&
+          !opening.has("allow_extreme_fragmented_armor")) {
+        const revealing = Object.values(chosen).some(p =>
+          p && ["high", "max"].includes(p.exposure || ""));
+        if (revealing) w *= 0.3;
+      }
+
+      /* Couches : une piece qui se pose par-dessus celle deja choisie sur
+         ce slot est privilegiee ; une qui passerait dessous est ecartee. */
+      const order = layering.preferred_layer_order || [];
+      const prevLayer = lastLayerBySlot[slot];
+      if (prevLayer && piece.layer) {
+        const a = order.indexOf(prevLayer), b = order.indexOf(piece.layer);
+        if (a >= 0 && b >= 0) {
+          if (b > a)      w *= 1.5;
+          else if (b < a) w *= 0.25;
+        }
+      }
+
       // Synergy boost: if a previously chosen piece boosts this one
       for (const syn of synergies) {
         if (syn.if_has_any?.some(id => chosenIds.has(id)) &&
@@ -1297,10 +1343,41 @@ function generateFashionOutfit(suggestivity) {
     if (picked) {
       chosen[slot] = picked.piece;
       chosenIds.add(picked.piece.id);
+      if (picked.piece.layer) lastLayerBySlot[slot] = picked.piece.layer;
     } else {
       chosen[slot] = null;
     }
   }
+
+  /* ── Garde-fous de couverture ──────────────────────────────────────
+     Sans eux, un tirage malheureux laisse le sujet nu alors que la
+     suggestivite demandee etait faible. On rhabille l'emplacement le
+     moins exposant disponible. */
+  (coverage.primary_slot_safety_rules || []).forEach(rule => {
+    if (suggestivity > (rule.if_explicitness_max ?? 100)) return;
+    const group = rule.require_at_least_one_filled_from || [];
+    if (group.some(sl => chosen[sl])) return;          // deja couvert
+
+    // Une piece longue dans un autre emplacement peut suffire.
+    const override = rule.allow_override_with_tags || [];
+    const covered = Object.values(chosen).some(p =>
+      p && (p.tags || []).some(t => override.includes(t)));
+    if (covered) return;
+
+    for (const sl of group) {
+      const pool = (pieces[sl] || []).filter(p => {
+        const pg = p.gender || "any";
+        if (pg !== "any" && gender !== "androgynous" && pg !== gender) return false;
+        return ["none", "low"].includes(p.exposure || "medium");
+      });
+      if (pool.length) {
+        const p = pickRandom(pool);
+        chosen[sl] = p;
+        chosenIds.add(p.id);
+        break;
+      }
+    }
+  });
 
   // Assemble tags from all chosen pieces
   const tags = [];
